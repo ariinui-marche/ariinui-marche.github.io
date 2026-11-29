@@ -1474,11 +1474,12 @@ function candleSvg(day, dly, view, id) {
     const x0 = LEFT + xOff + step * d1x.pos;
     fib = fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" stroke="#f5b642" stroke-opacity="0.5" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
   }
-  let hb = '', evb = '', sepSvg = '', xhT = '', zoneSvg = '', rsiSvg = '';
+  let hb = '', evb = '', sepSvg = '', xhT = '', zoneSvg = '', rsiSvg = '', xNow = Infinity; // xNow = centre de la bougie courante (dernière barre de l'historique)
   if (hist) {
     const hs0 = stepB / 3 * vw.xz, edge = LEFT + xOff - stepB * 0.5 * vw.xz; // hs0 = largeur d'une barre
     const sg = Math.max(1, Math.floor(1.2 / hs0)); // très dézoomé : bougies regroupées (comme TradingView), le graphique reste fluide quel que soit le zoom
     const hs = hs0 * sg, hw = Math.max(1, hs * 0.7);
+    xNow = edge - 0.5 * hs;
     if (candleXh && candleXh.id === id) { const j = Math.floor((edge - candleXh.x) / hs), i = hist.length - 1 - j * sg; if (candleXh.x <= edge && j >= 0 && i >= 0) xhT = candleXhTime(hist[i][0]); } // les barres vont vers la gauche depuis `edge` (dernière barre) ; pas d'heure au-dessus des POH ni du futur
     const jMin = Math.max(0, Math.floor((edge - (W - AX)) / hs) - 1), jMax = Math.min(Math.ceil(hist.length / sg) - 1, Math.ceil((edge + hs) / hs));
     const is1D = candleHistTf === '1D' || candleHistTf === '1W', tfMin = candleHistTf === '1W' ? 10080 : is1D ? 1440 : +candleHistTf, tfSec = tfMin * 60, kLbl = Math.max(1, Math.round(80 / hs));
@@ -1725,11 +1726,12 @@ function candleSvg(day, dly, view, id) {
     if (names && !is1D) for (const w of wdays) hb += `<text x="${w.x.toFixed(1)}" y="${H - BOT - 2 * R - 26}" text-anchor="middle" style="fill:#4a4a4a;font-size:11px;letter-spacing:1px;pointer-events:none">${names[w.d]}</text>`;
   }
   const yl = Math.min(H - BOT, Math.max(TOP - 20, y(lastC))); // l'étiquette du dernier prix reste visible sur le bord
-  // PDH / PDL : plus haut / plus bas de D1, comme Arii SNIPER (jaune #F5B700 opacité 0,85, pointillé 1 px, étiquette à droite), depuis le début de D0
+  // PDH / PDL : plus haut / plus bas de D1, comme Arii SNIPER (jaune #F5B700 opacité 0,85, pointillé 1 px, étiquette à droite), depuis la bougie courante
   let pd = '';
+  if (!hist) xNow = LEFT + xOff + step * (Math.min(...cs.map((x) => x.pos)) - 0.5); // sans historique : les lignes partent juste avant le premier jeu et traversent tous les jeux
   const dr = (dly || []).slice(-2), pdD1 = dr.length === 2 ? { c: dr[0].slice(1, 5), pos: d1x.pos } : null, pdD0 = daily.length > 1 ? x0d : null;
   if (pdD1 && !RP) {
-    const xs = LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5);
+    const xs = Math.min(xNow, LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5));
     for (const [v, t] of [[pdD1.c[1], 'PDH'], [pdD1.c[2], 'PDL']]) {
       if (v < lo || v > hi) continue;
       axT.push({ y: y(v), t, c: '#F5B700' });
@@ -1737,7 +1739,7 @@ function candleSvg(day, dly, view, id) {
     }
   }
   if (pdD1 && !RP) { // PWH/PWL (vert) et PMH/PML (bleu) : même style et même départ que PDH/PDL, seulement s'ils sont dans l'échelle
-    const xs = LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5), h1d = id ? candleHistData[id + '|1D'] : null, d0b = (dly || [])[(dly || []).length - 1];
+    const xs = Math.min(xNow, LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5)), h1d = id ? candleHistData[id + '|1D'] : null, d0b = (dly || [])[(dly || []).length - 1];
     for (const [v, t, c] of candlePeriodLevels(h1d && h1d.bars, d0b && d0b[0])) {
       if (v < lo || v > hi) continue;
       axT.push({ y: y(v), t, c });
