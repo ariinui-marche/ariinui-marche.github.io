@@ -1196,6 +1196,19 @@ function candleSweepBallsAll(id, bars) { // tout le fichier 5 min ; les 2 premie
   candleBallsCache[id] = { bars, n: bars.length, k: lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4], v };
   return v;
 }
+// Sweeps weekly / monthly : même règle que le daily (sweepMarks), semaines lundi-dimanche et mois en journées UTC+2 comme PWH/PWL et PMH/PML. Calcul sur tout l'historique 1h (aucun appel serveur).
+// La période en cours est provisoire. Les 2 premières périodes du fichier sont écartées (la 1re est incomplète).
+const candleWeekKey = (t) => Math.floor((Math.floor((t + 7200) / 86400) + 3) / 7), candleMonthKey = (t) => { const d = new Date((t + 7200) * 1000); return d.getUTCFullYear() * 12 + d.getUTCMonth(); };
+const candlePerSweepCache = {};
+function candlePeriodSweeps(id, bars) {
+  if (!window.CDXP || !bars || bars.length < 100) return null;
+  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4], c = candlePerSweepCache[id];
+  if (c && c.bars === bars && c.k === k) return c.v;
+  const run = (key) => { const k0 = key(bars[0][0]), f = bars.find((b) => key(b[0]) >= k0 + 2); return f ? window.CDXP.sweepMarks(bars, 0, f[0], key, false) : []; };
+  const v = { w: run(candleWeekKey), m: run(candleMonthKey) };
+  candlePerSweepCache[id] = { bars, k, v };
+  return v;
+}
 function candleDtfxGet(key, bars) {
   const a = bars[0], z = bars[bars.length - 1], p = bars[bars.length - 2] || z, k = bars.length + '|' + a[0] + '|' + p[2] + '|' + p[3] + '|' + p[4] + '|' + z[0] + '|' + z[2] + '|' + z[3] + '|' + z[4], c = candleDtfxCache[key];
   return c && c.k === k ? c.v : (candleDtfxCache[key] = { k, v: candleDtfxCalc(bars) }).v;
@@ -1634,6 +1647,28 @@ function candleSvg(day, dly, view, id) {
           const x = xOfT(m.t), yy = y(m.p);
           if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
           hb += `<text class="pc-star" x="${x.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:15px;pointer-events:none">&#9733;</text>`;
+        }
+      }
+    }
+    if (!RP && candleZones && ['1', '5', '60', '240'].includes(candleHistTf)) { // boules de sweep weekly (verte, « W ») et monthly (bleue, « M »), bouton « Zones » ; écartées de la mèche pour laisser voir les boules daily
+      const h1 = candleHistData[id + '|60'], ps = h1 && h1.bars.length ? candlePeriodSweeps(id, candleDtfxLive(id, '60', h1.bars)) : null;
+      if (ps) {
+        const idxAt = (t) => { let a = 0, b = hist.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= t) a = m; else b = m - 1; } return a; };
+        const used = {};
+        for (const [list, col, lab] of [[ps.w, '#22c55e', 'W'], [ps.m, '#3b82f6', 'M']]) {
+          for (const m of list) {
+            if (m.t + 3600 <= hist[0][0]) continue; // plus ancien que les bougies affichées
+            let q = idxAt(m.t);
+            if (tfMin < 60) { // 1 min / 5 min : la bougie de l'extrême dans l'heure du sweep
+              for (let i = q; i < hist.length && hist[i][0] < m.t + 3600; i++) if (hist[i][0] >= m.t - 60 && (hist[q][0] < m.t - 60 || (m.hi ? hist[i][2] > hist[q][2] : hist[i][3] < hist[q][3]))) q = i;
+              if (hist[q][0] < m.t - 60) continue; // trou dans les barres affichées
+            }
+            const slot = Math.floor((hist.length - 1 - q) / sg), x = edge - (slot + 0.5) * hs, uk = slot + (m.hi ? 'H' : 'L'), n = used[uk] || 0;
+            used[uk] = n + 1;
+            const yy = y(m.p) + (m.hi ? -1 : 1) * (16 + n * 17);
+            if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
+            hb += `<circle class="pc-pball pc-pball-${lab}" cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="8" fill="${col}" fill-opacity=".95"/><text x="${x.toFixed(1)}" y="${(yy + 3.2).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${lab}</text>`;
+          }
         }
       }
     }
