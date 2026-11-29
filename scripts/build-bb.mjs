@@ -58,11 +58,13 @@ for (const pair of PAIRS) {
       ...periodMarks(daily, (t) => weekKey(t + 7200)).map((m) => ({ ...m, k: 'W' })),
       ...periodMarks(daily, (t) => monthKey(t + 7200)).map((m) => ({ ...m, k: 'M' })),
     ];
+    // « at » = heure à laquelle le haut / bas balayé a été atteint (5 min, sinon 1h) : sert à l'affichage et au tri ; indispensable en daily, où t n'est que l'ouverture de la bougie
+    const reached = (m, span) => { const f = (b) => b[0] >= m.t && b[0] < m.t + span && (m.hi ? b[2] >= m.p - m.p * 1e-9 : b[3] <= m.p + m.p * 1e-9), x = m5.find(f), y = h1.find(f); return y && (!x || x[0] >= y[0] + 3600) ? y[0] : x ? x[0] : m.t; };
     for (const [tf, bars, marks] of [['60', h1, intra1], ['240', h4, intra4], ['1D', daily, onDaily]]) {
       for (const m of marks) {
         if ((tf === '1D' ? Math.floor((m.t + 14400) / 86400) : dayKey(m.t)) !== today) continue;
         const bb = bbAt(bars, barAt(bars, m.t));
-        if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) signals.push({ pair, tf, kind: m.k, t: m.t, hi: m.hi, price: m.p, band: m.hi ? bb.u : bb.l, day: today });
+        if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) signals.push({ pair, tf, kind: m.k, t: m.t, at: reached(m, tf === '1D' ? 86400 : 3600), hi: m.hi, price: m.p, band: m.hi ? bb.u : bb.l, day: today });
       }
     }
   } catch (e) { fails.push(`${pair} : ${e.message}`); }

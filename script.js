@@ -754,6 +754,7 @@ function candleBbSigOf(id) {
   const now = Date.now() / 1000; // fichier resté sans mise à jour : un signal de plus de 4 jours n'est plus « de la journée »
   return ((candleBbSig && candleBbSig.signals) || []).filter((x) => x.pair === id && CANDLE_YEL_TF[x.tf] && now - x.t < 4 * 86400);
 }
+const candleBbLast = (id) => candleBbSigOf(id).reduce((a, x) => Math.max(a, x.at || x.t), 0); // heure du signal le plus récent du symbole
 function candleBbBadge(id) { // UN seul repère : unité de temps puis sens (sweep d'un haut = ▼, d'un bas = ▲)
   const sig = candleBbSigOf(id);
   if (!sig.length) return '';
@@ -761,7 +762,7 @@ function candleBbBadge(id) { // UN seul repère : unité de temps puis sens (swe
     const l = sig.filter((x) => x.tf === tf);
     return l.length ? `${CANDLE_YEL_TF[tf][0]} ${l.some((x) => !x.hi) ? '▲' : ''}${l.some((x) => x.hi) ? '▼' : ''}` : '';
   }).filter(Boolean).join(' · ');
-  return `<span class="cd-yel cd-bbsig">BB ${txt}</span>`;
+  return `<span class="cd-yel cd-bbsig">BB ${txt} ${alerteTime(candleBbLast(id))}</span>`; // heure = signal le plus récent (celle qui sert au tri)
 }
 async function candleBbSigLoad() {
   if (Date.now() - candleBbSigAt < 120000) return;
@@ -2050,7 +2051,7 @@ function candleRender() {
   if (!candlePoh) { list.innerHTML = '<div class="charts-intro">POH candles unavailable right now.</div>'; return; }
   const rows = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && (!candleF.fibo || candleInfo(p.id).fibo) && (!candleF.sweep || candleInfo(p.id).sweep) && (!candleF.both || candleInfo(p.id).both) && (!candleF.bias || candleInfo(p.id).bias) && (!candleF.yellow || candleInfo(p.id).yellow) && (!candleF.boll || candleInfo(p.id).boll))
     .map((p) => ({ p, s: chartsCandles ? chartsScore(p.id) : { group: 2, move: 0 } }))
-    .sort((x, y) => x.s.group - y.s.group || y.s.move - x.s.move);
+    .sort((x, y) => (candleF.boll ? candleBbLast(y.p.id) - candleBbLast(x.p.id) : 0) || x.s.group - y.s.group || y.s.move - x.s.move); // filtre Bollinger : du signal le plus récent au plus ancien
   let date = '';
   const wasMini = !!list.querySelector(':scope > .cd-mini'); // la liste affichée est encore celle des 4 bougies : sa position ne dit rien sur la paire
   const keep = candleMini || wasMini ? 0 : candleIndex(), keepId = candleMini ? null : (!wasMini && list.clientWidth ? candleCurId() : null) || candleLastId(), keepTop = candleMini ? list.scrollTop : 0, Wm = Math.max(300, Math.round(window.innerWidth));
