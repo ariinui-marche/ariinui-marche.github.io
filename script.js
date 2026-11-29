@@ -12,27 +12,13 @@ const SOURCE_CURRENCY = {
 // ── Focus devise : la devise du prochain event High pilote la page ──
 let focusMode = true; // toujours activé à l'ouverture ; l'interrupteur ne vaut que pour la session en cours
 let focusCcys = [];
-let lastCurrencyData;
-let lastTrendData;
 const focusActive = () => focusMode && focusCcys.length > 0;
 const inFocus = (ccy) => !focusActive() || focusCcys.includes(ccy);
-
-const CURRENCY_FLAGS = {
-  USD: '🇺🇸', EUR: '🇪🇺', GBP: '🇬🇧', JPY: '🇯🇵',
-  CHF: '🇨🇭', AUD: '🇦🇺', CAD: '🇨🇦', NZD: '🇳🇿',
-};
 
 const COUNTRY_FLAGS = {
   USD: '🇺🇸', EUR: '🇪🇺', GBP: '🇬🇧', JPY: '🇯🇵',
   AUD: '🇦🇺', NZD: '🇳🇿', CAD: '🇨🇦', CHF: '🇨🇭', CNY: '🇨🇳',
 };
-
-function scoreColor(score) {
-  if (score >= 70) return 'var(--green)';
-  if (score >= 45) return '#a3e635';
-  if (score >= 30) return 'var(--orange)';
-  return 'var(--red)';
-}
 
 async function loadJSON(path) {
   const res = await fetch(`${path}?t=${Date.now()}`);
@@ -40,199 +26,11 @@ async function loadJSON(path) {
   return res.json();
 }
 
-const CURRENCY_NAMES = {
-  USD: 'US Dollar', EUR: 'Euro', GBP: 'British Pound', JPY: 'Japanese Yen',
-  CHF: 'Swiss Franc', AUD: 'Australian Dollar', CAD: 'Canadian Dollar', NZD: 'New Zealand Dollar',
-};
-
-// Force Devise: live proxy déjà utilisé par TradeJournal Pro (BabyPips bloque les IPs
-// cloud génériques type GitHub Actions, ce proxy Vercel est whitelisté — voir décision session)
-const MARKET_DATA_URL = 'https://ariinui-api.vercel.app/api/market-data';
-
-async function fetchMarketRaw() {
-  try { const c = JSON.parse(localStorage.getItem('marketRawCache') || 'null'); if (c && Date.now() - c.t < 1800000 && c.d && Object.keys(c.d).length) return c.d; } catch (e) { /* pas de cache */ } // cache 30 min : économie du quota Vercel
-  const res = await fetch(MARKET_DATA_URL);
-  if (!res.ok) throw new Error(`market-data: HTTP ${res.status}`);
-  const json = await res.json();
-  if (json.error) throw new Error(json.error);
-  const d = json?.data || {};
-  try { localStorage.setItem('marketRawCache', JSON.stringify({ t: Date.now(), d })); } catch (e) { /* quota */ }
-  return d;
-}
-
-function computeCurrencyStrength(raw) {
-  const rawCurrencies = raw?.currencies || [];
-
-  const changes = rawCurrencies.map((c) => {
-    const id = (c.id?.includes(':') ? c.id.split(':').pop() : c.id || '').toUpperCase();
-    return { id, name: CURRENCY_NAMES[id] || c.name, changePct: (c.change?.indicator?.pct || 0) * 100 };
-  }).filter((c) => CURRENCY_NAMES[c.id]); // garde les 8 devises forex, écarte XAU/BTC de cette section
-
-  const pctValues = changes.map((c) => c.changePct);
-  const min = Math.min(...pctValues);
-  const max = Math.max(...pctValues);
-  const range = max - min || 1;
-
-  const currencies = changes
-    .map((c) => ({
-      id: c.id,
-      name: c.name,
-      score: Math.round(((c.changePct - min) / range) * 100),
-      changePct: c.changePct,
-      rank: 0,
-    }))
-    .sort((a, b) => b.score - a.score)
-    .map((c, i) => ({ ...c, rank: i + 1 }));
-
-  return { timestamp: new Date().toISOString(), currencies };
-}
-
-// ── Trend Momentum — per-currency score (0-100) + 4-tier label (Very
-// Bearish/Bearish/Bullish/Very Bullish), same live/dynamic min-max scoring
-// pattern as Currency Strength, but driven by price distance vs a fast SMA
-// (50) and a slow SMA (200) instead of the 1D %change — using sma50/sma200
-// pct already present in the same /api/market-data payload (same pairs
-// array already fetched for Currency Strength — no extra proxy call).
-function momentumLabel(score) {
-  if (score >= 70) return 'Very Bullish';
-  if (score >= 45) return 'Bullish';
-  if (score >= 30) return 'Bearish';
-  return 'Very Bearish';
-}
-
-function computeTrendMomentum(raw) {
-  const pairs = raw?.pairs || [];
-  const acc = {};
-  Object.keys(CURRENCY_NAMES).forEach((code) => { acc[code] = { fast: [], slow: [] }; });
-
-  pairs.forEach((p) => {
-    const rawId = p.id || '';
-    const id = (rawId.includes(':') ? rawId.split(':').pop() : rawId).toUpperCase();
-    if (id.length !== 6) return; // écarte tout id qui n'est pas une paire base/quote à 3+3
-    const base = id.slice(0, 3);
-    const quote = id.slice(3, 6);
-    const fast = p.sma50?.indicator?.pct;  // écart prix vs SMA rapide
-    const slow = p.sma200?.indicator?.pct; // écart prix vs SMA lente
-    // Base et quote héritent du même écart, mais en signe opposé pour la quote
-    // (une paire haussière = base fort / quote faible).
-    if (acc[base]) {
-      if (typeof fast === 'number') acc[base].fast.push(fast);
-      if (typeof slow === 'number') acc[base].slow.push(slow);
-    }
-    if (acc[quote]) {
-      if (typeof fast === 'number') acc[quote].fast.push(-fast);
-      if (typeof slow === 'number') acc[quote].slow.push(-slow);
-    }
-  });
-
-  const avg = (arr) => (arr.length ? arr.reduce((a, b) => a + b, 0) / arr.length : 0);
-
-  const combined = Object.entries(acc)
-    .map(([id, v]) => ({ id, name: CURRENCY_NAMES[id], fast: avg(v.fast), slow: avg(v.slow) }))
-    // Fast (SMA50) pondéré plus fort que Slow (SMA200) — sinon le score bouge à peine
-    // d'un rechargement à l'autre sur plusieurs jours (SMA200 quasi figée par nature).
-    .map((c) => ({ ...c, raw: c.fast * 0.7 + c.slow * 0.3 }));
-
-  const rawValues = combined.map((c) => c.raw);
-  const min = Math.min(...rawValues);
-  const max = Math.max(...rawValues);
-  const range = max - min || 1;
-
-  const currencies = combined
-    .map((c) => ({ ...c, score: Math.round(((c.raw - min) / range) * 100), rank: 0 }))
-    .sort((a, b) => b.score - a.score)
-    .map((c, i) => ({ ...c, rank: i + 1 }));
-
-  return { timestamp: new Date().toISOString(), currencies };
-}
-
-function renderTrendMomentum(data) {
-  lastTrendData = data;
-  const grid = document.getElementById('trendGrid');
-  if (!grid) return;
-  if (!data?.currencies?.length) {
-    grid.innerHTML = '<div class="empty-state">Data unavailable</div>';
-    return;
-  }
-  grid.innerHTML = data.currencies.map((c) => {
-    const label = momentumLabel(c.score);
-    return `
-      <div class="trend-card">
-        <div class="row1">
-          <span><span class="flag">${CURRENCY_FLAGS[c.id] || ''}</span> <span class="id">${c.id}</span></span>
-          <span class="rank">#${c.rank}</span>
-        </div>
-        <div class="bar-track">
-          <div class="bar-fill" style="width:${c.score}%; background:${scoreColor(c.score)}"></div>
-        </div>
-        <div class="stats">
-          <span>${c.score}/100</span>
-          <span class="trend-badge" style="color:${scoreColor(c.score)}">${label}</span>
-        </div>
-      </div>`;
-  }).join('');
-  parseEmoji(grid);
-}
-
-function renderCurrencies(data) {
-  lastCurrencyData = data;
-  const grid = document.getElementById('currencyGrid');
-  if (!data?.currencies?.length) {
-    grid.innerHTML = '<div class="empty-state">Data unavailable</div>';
-    return;
-  }
-  grid.innerHTML = data.currencies.map((c) => {
-    const pctClass = c.changePct >= 0 ? 'pct-pos' : 'pct-neg';
-    const pctSign = c.changePct >= 0 ? '+' : '';
-    return `
-      <div class="currency-card">
-        <div class="row1">
-          <span><span class="flag">${CURRENCY_FLAGS[c.id] || ''}</span> <span class="id">${c.id}</span></span>
-          <span class="rank">#${c.rank}</span>
-        </div>
-        <div class="bar-track">
-          <div class="bar-fill" style="width:${c.score}%; background:${scoreColor(c.score)}"></div>
-        </div>
-        <div class="stats">
-          <span>${c.score}/100</span>
-          <span class="${pctClass}">${pctSign}${c.changePct.toFixed(2)}%</span>
-        </div>
-      </div>`;
-  }).join('');
-  parseEmoji(grid);
-}
-
 function parseEmoji(el) {
   if (window.twemoji) twemoji.parse(el, { folder: 'svg', ext: '.svg' });
 }
 
-// ── Live Correlation — pick 2-3 pairs, see if they move together ────────
-// Direct correlation checker: pick exactly the pairs you're considering
-// trading (2 or 3) and a timeframe, see the correlation strength between
-// them — avoids accidentally trading pairs that move in the same direction
-// (double exposure) or missing an easy hedge.
-// Data: Yahoo Finance (Pearson), fetched on demand — only when a pair or
-// timeframe button is pressed, never polled — via TradeJournal Pro's
-// api/live-correlation.ts (same Vercel proxy already used for Currency
-// Strength above; Yahoo Finance blocks direct browser calls via CORS,
-// confirmed by testing — a server proxy is required). Timeframe options
-// mirror myfxbook's correlation tool (5min…1 month) — same method (Pearson
-// on Yahoo Finance price data) but a different underlying feed than
-// myfxbook's own broker ticks, so expect similar but not identical numbers.
-
-const LIVE_CORR_URL = 'https://ariinui-api.vercel.app/api/live-correlation';
-
-const CORR_TIMEFRAMES = [
-  { id: '5m', label: '5 min' },
-  { id: '15m', label: '15 min' },
-  { id: '30m', label: '30 min' },
-  { id: '1h', label: '1 hour' },
-  { id: '4h', label: '4 hours' },
-  { id: '1d', label: '1 day' },
-  { id: '1w', label: '1 week' },
-  { id: '1mo', label: '1 month' },
-];
-
+// Liste des symboles (utilisée par Charts et CANDLE)
 const CORR_ALL_PAIRS = [
   { id: 'EURUSD', label: 'EUR/USD', category: 'Major' },
   { id: 'GBPUSD', label: 'GBP/USD', category: 'Major' },
@@ -273,221 +71,8 @@ const CANDLE_PAIRS = CORR_ALL_PAIRS.concat(CANDLE_EXTRA);
 const candleLbl = (id) => (CANDLE_PAIRS.find((p) => p.id === id) || { label: id }).label;
 const CANDLE_IDX_CCY = { US30: 'USD', USTEC: 'USD', US500: 'USD', DE40: 'EUR', UK100: 'GBP', JP225: 'JPY' }; // devise des news affichées sur les indices
 const candleDec = (v) => (v >= 1000 ? 2 : v >= 20 ? 3 : 5); // décimales affichées
-const CORR_DEFAULT_COUNT = 10;
-const CORR_MIN_SELECT = 2;
-const CORR_MAX_SELECT = 3;
-
-let corrSelected = new Set(); // empty by default — pick the exact pairs you're weighing
-let corrShowAllPairs = false;
-let corrTimeframe = '1d';
-let corrLoading = false;
-let corrError = null;
-let corrCombos = null; // [{pairA,pairB,r}] from the last successful live fetch
-let corrFetchSeq = 0; // guards against a stale response overwriting a newer one
-
-function corrLevel(r) {
-  if (r >= 0.7) return 'DANGER';
-  if (r >= 0.4) return 'ATTENTION';
-  if (r >= -0.4) return 'OK';
-  if (r >= -0.7) return 'DIVERSIFIED';
-  return 'HEDGE';
-}
-
-const CORR_LEVEL_COLOR = {
-  DANGER: 'var(--red)', ATTENTION: 'var(--orange)', OK: '#a3e635',
-  DIVERSIFIED: 'var(--green)', HEDGE: 'var(--green)',
-};
-
-// Plain-language reading of what the correlation means for trading both pairs
-// at once — same phrasing logic as TradeJournal Pro's api/live-correlation.ts.
-function corrAdvice(pairA, pairB, r, level) {
-  const pct = Math.round(Math.abs(r) * 100);
-  switch (level) {
-    case 'DANGER':
-      return `${pairA} and ${pairB} move in the same direction ${pct}% of the time. Opening both in the same direction doubles your real risk. Reduce size on one, or avoid holding both at once.`;
-    case 'ATTENTION':
-      return `Moderate correlation (${pct}%). ${pairA} and ${pairB} tend to follow each other partially. If you trade both, reduce your total exposure on the shared currency.`;
-    case 'OK':
-      return `${pairA} and ${pairB} move independently. You can trade both at the same time without significant double-exposure risk.`;
-    case 'DIVERSIFIED':
-      return `Good diversification. ${pairA} and ${pairB} tend to move in opposite directions (${pct}% opposition), which naturally reduces your overall risk.`;
-    case 'HEDGE':
-      return `${pairA} and ${pairB} move in opposite directions ${pct}% of the time — an excellent natural hedge. A position on each protects the other in a market shock.`;
-  }
-}
-
-function corrGlobalVerdict(combos) {
-  const dangers = combos.filter((c) => c.level === 'DANGER');
-  const attentions = combos.filter((c) => c.level === 'ATTENTION');
-  const hedges = combos.filter((c) => c.level === 'HEDGE' || c.level === 'DIVERSIFIED');
-  if (dangers.length > 0) {
-    const names = [...new Set(dangers.flatMap((c) => [c.a, c.b]))];
-    return { text: `⚠️ Double-exposure risk on: ${names.join(', ')}. Check they don't share the same pivot currency before trading — reduce size or pick only one.`, color: 'var(--red)' };
-  }
-  if (attentions.length > 0) {
-    return { text: 'Generally acceptable, but watch the combination(s) marked ATTENTION — adjust position size to avoid concentration.', color: 'var(--orange)' };
-  }
-  if (hedges.length >= Math.ceil(combos.length / 2)) {
-    return { text: 'Strong natural diversification — these pairs offset each other, reducing overall drawdown in an adverse move.', color: 'var(--green)' };
-  }
-  return { text: 'Safe basket — all combinations are independent, you can trade them simultaneously without significant correlation risk.', color: 'var(--green)' };
-}
-
-// ── Rendering ─────────────────────────────────────────────────────────
-
-function corrPickerHtml() {
-  const visible = corrShowAllPairs ? CORR_ALL_PAIRS : CORR_ALL_PAIRS.slice(0, CORR_DEFAULT_COUNT);
-  const chips = visible.map((p) => {
-    const isSel = corrSelected.has(p.id);
-    const isDisabled = !isSel && corrSelected.size >= CORR_MAX_SELECT;
-    const cls = ['corr-chip', isSel ? 'corr-chip-selected' : '', isDisabled ? 'corr-chip-disabled' : ''].filter(Boolean).join(' ');
-    return `<button type="button" class="${cls}" data-pair="${p.id}" ${isDisabled ? 'disabled' : ''}>
-      <span class="corr-chip-label">${p.label}</span>
-      <span class="corr-chip-cat">${p.category}</span>
-    </button>`;
-  }).join('');
-
-  const selectedChips = [...corrSelected].map((id) => `<button type="button" class="corr-selected-chip" data-remove="${id}">${id} ×</button>`).join('');
-
-  const timeframeChips = CORR_TIMEFRAMES.map((t) => `
-    <button type="button" class="corr-tf-chip ${t.id === corrTimeframe ? 'corr-tf-selected' : ''}" data-tf="${t.id}">${t.label}</button>`).join('');
-
-  return `
-    <div class="corr-picker-grid">${chips}</div>
-    <button type="button" id="corrShowMoreBtn" class="corr-showmore">
-      ${corrShowAllPairs ? '▲ Hide extra pairs' : `▼ Show ${CORR_ALL_PAIRS.length - CORR_DEFAULT_COUNT} more pairs (crosses & minors)`}
-    </button>
-    <div class="corr-section-label">Timeframe</div>
-    <div class="corr-tf-grid">${timeframeChips}</div>
-    <div class="corr-selbar">
-      <div class="corr-selbar-left">
-        ${corrSelected.size === 0
-          ? `<span class="corr-selbar-empty">Select ${CORR_MIN_SELECT}-${CORR_MAX_SELECT} pairs to check</span>`
-          : `<span class="corr-selbar-count"><b>${corrSelected.size}</b> pair${corrSelected.size > 1 ? 's' : ''}</span><div class="corr-selected-chips">${selectedChips}</div><button type="button" id="corrClearBtn" class="corr-clear">Clear</button>`}
-      </div>
-    </div>`;
-}
-
-function corrResultHtml() {
-  if (corrSelected.size < CORR_MIN_SELECT) return '';
-  if (corrLoading) return '<div class="corr-loading">Checking correlation…</div>';
-  if (corrError) return `<div class="empty-state">${corrError}</div>`;
-  if (!corrCombos?.length) return '';
-
-  const combos = corrCombos.map((c) => ({ a: c.pairA, b: c.pairB, r: c.r, rTrend: c.rTrend, level: corrLevel(c.r) }));
-
-  const rows = combos.map((c) => `
-    <div class="corr-combo-card">
-      <div class="corr-r-row">
-        <span class="corr-r-pairs">${c.a} × ${c.b}</span>
-        <span class="corr-r-value" style="color:${CORR_LEVEL_COLOR[c.level]}">${c.r >= 0 ? '+' : ''}${c.r.toFixed(2)}</span>
-        <span class="corr-r-badge" style="color:${CORR_LEVEL_COLOR[c.level]}">${c.level}</span>
-      </div>
-      <div class="corr-advice">${corrAdvice(c.a, c.b, c.r, c.level)}</div>
-      ${typeof c.rTrend === 'number' ? `<div class="corr-trend">Trend correlation (price levels, myfxbook-style): <b>${c.rTrend >= 0 ? '+' : ''}${c.rTrend.toFixed(2)}</b> — often higher, inflated by a shared macro trend rather than real day-to-day co-movement.</div>` : ''}
-    </div>`).join('');
-
-  const verdict = combos.length > 1 ? corrGlobalVerdict(combos) : null;
-
-  return `
-    ${verdict ? `<div class="corr-verdict" style="border-color:${verdict.color};color:${verdict.color}">${verdict.text}</div>` : ''}
-    ${rows}`;
-}
-
-function renderCorrelation() {
-  try {
-    corrRenderBody();
-  } catch (err) {
-    console.error('renderCorrelation failed, hiding panel', err);
-    document.getElementById('corrBody').innerHTML = '<div class="empty-state">Data unavailable</div>';
-  }
-}
-
-function corrRenderBody() {
-  const body = document.getElementById('corrBody');
-  body.innerHTML = `
-    <div class="corr-intro">Pick 2 or 3 pairs and a timeframe to see how correlated they are, so you don't accidentally trade two or three pairs moving in the same direction at once. Two numbers are shown: the main one (returns-based, same method as TradingView/OANDA) is what matters for double-exposure risk; the trend one (price-level based, myfxbook-style) is shown alongside for reference — it reads higher during trending months, even between pairs that don't really move together day to day.</div>
-    ${corrPickerHtml()}
-    ${corrResultHtml()}
-    <div class="corr-footer">Pearson correlation, Yahoo Finance, fetched live on selection · 31-pair catalog</div>`;
-
-  corrBindPickerEvents();
-}
-
-async function corrFetchIfReady() {
-  if (corrSelected.size < CORR_MIN_SELECT) {
-    corrCombos = null;
-    corrError = null;
-    corrLoading = false;
-    corrRenderBody();
-    return;
-  }
-  const seq = ++corrFetchSeq;
-  corrLoading = true;
-  corrError = null;
-  corrRenderBody();
-  try {
-    const url = `${LIVE_CORR_URL}?pairs=${[...corrSelected].join(',')}&timeframe=${corrTimeframe}`;
-    const ck = 'corrCache|' + [...corrSelected].sort().join(',') + '|' + corrTimeframe; let cached = null;
-    try { const c = JSON.parse(localStorage.getItem(ck) || 'null'); if (c && Date.now() - c.t < 43200000) cached = c.b; } catch (e) { /* pas de cache */ } // cache 12 h : économie du quota Vercel
-    const res = cached ? { ok: true } : await fetch(url);
-    const body = cached || await res.json().catch(() => ({}));
-    if (!cached && res.ok) { try { localStorage.setItem(ck, JSON.stringify({ t: Date.now(), b: body })); } catch (e) { /* quota */ } }
-    if (seq !== corrFetchSeq) return; // a newer selection/timeframe change superseded this request
-    if (!res.ok) throw new Error(body.error || `HTTP ${res.status}`);
-    corrCombos = (body.combos || []).filter((c) => typeof c.r === 'number');
-  } catch (err) {
-    if (seq !== corrFetchSeq) return;
-    console.error('Live correlation fetch failed', err);
-    corrError = 'Live correlation unavailable right now — try again in a moment.';
-    corrCombos = null;
-  } finally {
-    if (seq === corrFetchSeq) corrLoading = false;
-    corrRenderBody();
-  }
-}
-
-function corrBindPickerEvents() {
-  const body = document.getElementById('corrBody');
-  body.querySelectorAll('.corr-chip').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const id = btn.dataset.pair;
-      if (corrSelected.has(id)) corrSelected.delete(id);
-      else if (corrSelected.size < CORR_MAX_SELECT) corrSelected.add(id);
-      corrFetchIfReady();
-    });
-  });
-  body.querySelectorAll('[data-remove]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      corrSelected.delete(btn.dataset.remove);
-      corrFetchIfReady();
-    });
-  });
-  body.querySelectorAll('.corr-tf-chip').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      corrTimeframe = btn.dataset.tf;
-      corrFetchIfReady();
-    });
-  });
-  document.getElementById('corrShowMoreBtn')?.addEventListener('click', () => {
-    corrShowAllPairs = !corrShowAllPairs;
-    corrRenderBody();
-  });
-  document.getElementById('corrClearBtn')?.addEventListener('click', () => {
-    corrSelected.clear();
-    corrFetchIfReady();
-  });
-}
-
-document.getElementById('corrToggle')?.addEventListener('click', (e) => {
-  const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
-  e.currentTarget.setAttribute('aria-expanded', String(!expanded));
-  document.getElementById('corrBody').classList.toggle('collapsed', expanded);
-});
-
 // ── Charts — pick one pair, get its Daily/4H/1H TradingView charts stacked ──
-// Same pair catalog as Live Correlation (CORR_ALL_PAIRS/CORR_DEFAULT_COUNT
-// above). Each chart is TradingView's script-embed "Advanced Chart" widget
+// Pair catalog: CORR_ALL_PAIRS above. Each chart is TradingView's script-embed "Advanced Chart" widget
 // (an iframe under the hood, not the TV.js container_id API that never
 // worked in this project — see feedback_tradingview_charts). Charts are
 // only ever created in response to a pair click, which can only happen
@@ -918,7 +503,7 @@ function findNextHighEvent() {
     : [];
 }
 
-const FOCUS_BODIES = [['currencyToggle', 'currencyGrid'], ['trendToggle', 'trendGrid'], ['marketNewsToggle', 'marketNewsBody']];
+const FOCUS_BODIES = [['marketNewsToggle', 'marketNewsBody']];
 
 function setFocusPanelsOpen(open) {
   for (const [toggleId, bodyId] of FOCUS_BODIES) {
@@ -938,8 +523,6 @@ function renderFocusViews() {
     btn.setAttribute('aria-pressed', String(focusMode));
   }
   if (focusActive()) setFocusPanelsOpen(true);
-  if (lastCurrencyData !== undefined) renderCurrencies(lastCurrencyData);
-  if (lastTrendData !== undefined) renderTrendMomentum(lastTrendData);
   renderEcoCalendar();
   renderEvents();
   renderNews();
@@ -1461,15 +1044,10 @@ function scheduleReleaseRefresh() { [60000, 300000, 600000].forEach((ms) => setT
 
 async function loadAll() {
   try {
-    const [marketRaw, ecoData, newsData] = await Promise.all([
-      fetchMarketRaw().catch((err) => { console.error(err); return null; }),
+    const [ecoData, newsData] = await Promise.all([
       loadJSON('./data/eco-calendar.json').catch(() => null),
       loadJSON('./data/market-news.json').catch(() => null),
     ]);
-
-    renderCurrencies(marketRaw ? computeCurrencyStrength(marketRaw) : null);
-    renderTrendMomentum(marketRaw ? computeTrendMomentum(marketRaw) : null);
-    renderCorrelation();
 
     currentEvents = prepareEvents(ecoData?.events);
     await applyLiveActuals();
@@ -1501,16 +1079,6 @@ document.getElementById('focusBtn')?.addEventListener('click', () => {
   focusMode = !focusMode;
   if (!focusMode) setFocusPanelsOpen(false);
   renderFocusViews();
-});
-document.getElementById('currencyToggle').addEventListener('click', (e) => {
-  const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
-  e.currentTarget.setAttribute('aria-expanded', String(!expanded));
-  document.getElementById('currencyGrid').classList.toggle('collapsed', expanded);
-});
-document.getElementById('trendToggle')?.addEventListener('click', (e) => {
-  const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
-  e.currentTarget.setAttribute('aria-expanded', String(!expanded));
-  document.getElementById('trendGrid').classList.toggle('collapsed', expanded);
 });
 document.getElementById('marketNewsToggle')?.addEventListener('click', (e) => {
   const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
@@ -2153,22 +1721,17 @@ const CANDLE_DAYFR = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];
 const CANDLE_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 let candleEcoEv = []; // news à fort impact (calendrier éco) : { country, title, _t, actual, forecast, previous }
 const candleEvHits = {}; // paire -> [{ x, y, r, list }] zones cliquables des pastilles (repère du graphique)
-let candleFocusMark = null; // repère de l'événement ALERTE ouvert dans CANDLE : { id, t } (trait bleu vertical + flèche)
 let candleF50 = {}; // { PAIR: { hi, lo, ... } } boîte 14H (niveaux Entry / 50 % / TP)
 // REPLAY (façon TradingView) : on rejoue les bougies du graphique affiché. rp.t = heure d'ouverture de la dernière barre visible ; tout ce qui est après est masqué
 const rp = { on: false, id: null, t: 0, pick: false, playing: false, timer: 0, spd: 0, qty: 1, slp: 0, tpp: 0, tw: true, wm: true, view: null, vkey: '', pos: null, done: [], msg: '' };
 const RP_SPEEDS = [[100, '10x', '10 màj par sec'], [143, '7x', '7 MàJ par seconde'], [200, '5x', '5 MàJ par seconde'], [333, '3x', '3 màj par sec'], [1000, '1x', '1 màj par sec'], [2000, '0.5x', '1 màj par 2 sec'], [3333, '0.3x', '1 màj par 3 sec'], [5000, '0.2x', '1 MàJ par 5 secondes'], [10000, '0.1x', '1 màj par 10 sec']]; // délai entre 2 bougies (mêmes vitesses que TradingView)
 try { const s = parseInt(localStorage.getItem('candleRpSpd3'), 10); if (s >= 0 && s < RP_SPEEDS.length) rp.spd = s; } catch (e) { /* pas de stockage */ }
-let candleXh = null; // réticule (croix pointillée) façon TradingView : { id, x, y } en pixels du graphique ; le ⊕ de l'étiquette de prix crée une alerte
+let candleXh = null; // réticule (croix pointillée) façon TradingView : { id, x, y } en pixels du graphique
 const XH_DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], XH_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 function candleXhTime(t) { // secondes UTC -> « Sat 07 Nov '26  16:39 » en UTC-10 (fuseau de l'utilisateur)
   const d = new Date((t - 36000) * 1000), p = (n) => String(n).padStart(2, '0');
   return `${XH_DAYS[d.getUTCDay()]} ${p(d.getUTCDate())} ${XH_MON[d.getUTCMonth()]} '${p(d.getUTCFullYear() % 100)}  ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}`;
 }
-let candleAl = [], candleAlAt = 0; // alertes de prix en attente (serveur) : { id, pair, price, dir, created }
-const candleAlHits = {};
-let candleAlDrag = null; // alerte en cours de déplacement : { aid, price, moved }
-let candlePrev = null; // niveau en cours de création (fiche « Price alert » ouverte) : { id, price } — ligne bleue d'aperçu qui reste visible tant que la fiche est ouverte
 function candleRpCount(full) { // nombre de barres dont l'ouverture <= rp.t (borne haute par dichotomie)
   let a = 0, b = full.length;
   while (a < b) { const m = (a + b) >> 1; if (full[m][0] <= rp.t) a = m + 1; else b = m; }
@@ -2275,24 +1838,8 @@ async function candleDeepLoad(id, h) {
       h.bars = (out[out.length - 1][0] < f2 ? out : out.filter((b) => b[0] < f2)).concat(h.bars);
       if (candleHistTf === '1' && !(cg.mode)) candleRedraw(id, candleViewOf(id));
     }
-  } catch (e) { return candleDeepLoadApi(id, h); }
+  } catch (e) { /* fichier indisponible : on garde les barres déjà chargées */ }
 }
-// Repli : historique profond par l'API Vercel (fichiers MT5 privés) : pages de 50 000 barres plus anciennes, ajoutées à GAUCHE des barres déjà chargées
-async function candleDeepLoadApi(id, h) {
-  h.deep = true; return; // désactivé (économie du quota Vercel)
-  try {
-    for (let k = 0; k < 10 && h.bars.length; k++) {
-      const r = await fetch(`https://ariinui-api.vercel.app/api/poh-candles?pair=${id}&tf=1&older=${h.bars[0][0]}&n=50000`, { signal: AbortSignal.timeout(30000) });
-      if (!r.ok) break;
-      const j = await r.json();
-      if (!j.bars || !j.bars.length) break;
-      h.bars = j.bars.concat(h.bars);
-      if (candleHistTf === '1' && !(cg.mode)) candleRedraw(id, candleViewOf(id));
-      if (!j.more) break;
-    }
-  } catch (e) { h.deep = false; /* nouvel essai au prochain chargement */ }
-}
-
 // Dimensions réelles de la zone graphique (plein écran) : le SVG est dessiné à l'échelle 1:1, sans déformation
 function candleDims() {
   const rpp = rp.on ? document.getElementById('rpBar') : null; // replay : barres du haut et du bas masquées, seule la barre d'icônes du replay occupe le bas
@@ -2778,13 +2325,6 @@ function candleSvg(day, dly, view, id) {
     if (candleXh && candleXh.id === id) { const j = Math.floor((edge - candleXh.x) / hs), i = hist.length - 1 - j * sg; if (candleXh.x <= edge && j >= 0 && i >= 0) xhT = candleXhTime(hist[i][0]); } // les barres vont vers la gauche depuis `edge` (dernière barre) ; pas d'heure au-dessus des POH ni du futur
     const jMin = Math.max(0, Math.floor((edge - (W - AX)) / hs) - 1), jMax = Math.min(Math.ceil(hist.length / sg) - 1, Math.ceil((edge + hs) / hs));
     const is1D = candleHistTf === '1D' || candleHistTf === '1W', tfMin = candleHistTf === '1W' ? 10080 : is1D ? 1440 : +candleHistTf, tfSec = tfMin * 60, kLbl = Math.max(1, Math.round(80 / hs));
-    if (candleFocusMark && candleFocusMark.id === id && !is1D) { // repère de l'événement ALERTE : dernière barre dont l'heure d'ouverture <= heure de l'événement
-      let a = 0, b = hist.length - 1;
-      while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= candleFocusMark.t) a = m; else b = m - 1; }
-      const fx = edge - (Math.floor((hist.length - 1 - a) / sg) + 0.5) * hs;
-      if (fx >= 0 && fx <= W - AX) evb += `<line x1="${fx.toFixed(1)}" x2="${fx.toFixed(1)}" y1="0" y2="${H - BOT - 30}" stroke="#5cc8ff" stroke-width="1" stroke-dasharray="4 4" stroke-opacity=".8"/>` +
-        `<path d="M${(fx - 7).toFixed(1)} ${H - BOT - 2} L${(fx + 7).toFixed(1)} ${H - BOT - 2} L${fx.toFixed(1)} ${H - BOT - 14} Z" fill="#5cc8ff"/>`;
-    }
     const tLast = hist[hist.length - 1][0], noClose = /^(BTC|ETH|SOL|XRP)/.test(id), xMax = W - AX, R = 12;
     const futStart = LEFT + xOff + step * units; // le futur commence à droite du bloc de la journée et se prolonge à l'infini
     const phase = (t) => ((t % 604800) + 604800) % 604800;
@@ -3069,7 +2609,7 @@ function candleSvg(day, dly, view, id) {
   const tag = `<line x1="0" x2="${W - AX}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="${lastCol}" stroke-width="0.7" stroke-dasharray="2 3"/>` +
     `<rect x="${W - AX + 1}" y="${(yl - 10).toFixed(1)}" width="${AX - 2}" height="20" fill="${lastCol}"/>` +
     `<text x="${W - AX + 3}" y="${(yl + 4).toFixed(1)}" class="pc-ax pc-pax" style="fill:#fff"${candleAxFit(fmt(lastC))}>${fmt(lastC)}</text>`;
-  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : candleAlSvg(id, y, W - AX, lo, hi, fmt)}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : fibL}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT) : ''}</svg>`;
+  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : fibL}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT) : ''}</svg>`;
 }
 
 // Sweep de la bougie daily précédente (même règle qu'Arii SNIPER) : D0 dépasse le haut de D1 et clôture dessous, ou casse son bas et clôture dessus
@@ -3089,13 +2629,8 @@ function candleSweep(dly, day) {
   return (lo ? '<span class="cd-sweep cd-sweep-lo">Sweep</span>' : '') + (hi ? '<span class="cd-sweep cd-sweep-hi">Sweep</span>' : '');
 }
 // Boutons Fibo / Sweep : affichent immédiatement les paires concernées (les deux actifs = les deux conditions)
-const candleF = { fibo: false, sweep: false, both: false, alert: false, bias: false, yellow: false }; // bias = paires dont le biais D1, H4 et H1 est aligné (5e bouton)
-// // both = Fibo ET Sweep (3e bouton « F+S ») ; alert = paires avec ligne bleue ou plan du tableau ALERTE (4e bouton)
-function candleHasAlert(id) { // ligne d'alerte de prix (bleue) OU plan (PTP/OCO) dans le tableau ALERTE
-  if (candleAl.some((a) => a.pair === id)) return true;
-  const f = alerteData && alerteData[id], q = f && f.pt;
-  return !!(q && (q.up || q.dn));
-}
+const candleF = { fibo: false, sweep: false, both: false, bias: false, yellow: false }; // bias = paires dont le biais D1, H4 et H1 est aligné (5e bouton)
+// // both = Fibo ET Sweep (3e bouton « F+S »)
 function candleInfo(id) {
   const dly = (candleDaily || {})[id], a = (dly || []).slice(-4);
   const days = ((candlePoh || {})[id] || []).filter((d) => Object.keys(d.c).length), day = days[days.length - 1];
@@ -3103,21 +2638,21 @@ function candleInfo(id) {
   const fibo = candleFibSame(dly);
   const sweep = !!(day && candleSweep(dly, day));
   const bi = candleBias(id, false);
-  return { fibo, sweep, both: fibo && sweep, alert: candleHasAlert(id), bias: bi.d !== 0 && bi.d === bi.h && bi.h === bi.u, yellow: candleYellowOf(id).length > 0 };
+  return { fibo, sweep, both: fibo && sweep, bias: bi.d !== 0 && bi.d === bi.h && bi.h === bi.u, yellow: candleYellowOf(id).length > 0 };
 }
 function candleFilterUpdate() {
   const ids = CANDLE_PAIRS.filter((p) => candlePoh && candlePoh[p.id]).map((p) => p.id);
-  const n = { fibo: 0, sweep: 0, both: 0, alert: 0, bias: 0, yellow: 0 };
-  for (const id of ids) { const i = candleInfo(id); if (i.fibo) n.fibo++; if (i.sweep) n.sweep++; if (i.both) n.both++; if (i.alert) n.alert++; if (i.bias) n.bias++; if (i.yellow) n.yellow++; }
+  const n = { fibo: 0, sweep: 0, both: 0, bias: 0, yellow: 0 };
+  for (const id of ids) { const i = candleInfo(id); if (i.fibo) n.fibo++; if (i.sweep) n.sweep++; if (i.both) n.both++; if (i.bias) n.bias++; if (i.yellow) n.yellow++; }
   const biasAll = ids.length && ids.every(candleBiasLoaded); // compteur « Bias » affiché seulement quand toutes les bougies sont chargées (sinon il serait faux)
   document.querySelectorAll('#candleStrip [data-f]').forEach((b) => {
     b.classList.toggle('on', candleF[b.dataset.f]);
-    b.textContent = b.dataset.f === 'bias' && !biasAll ? 'Bias' : `${{ fibo: 'Fibo', sweep: 'Sweep', both: 'F+S', alert: 'Alerts', bias: 'Bias', yellow: 'Yellow' }[b.dataset.f]} (${n[b.dataset.f]})`;
+    b.textContent = b.dataset.f === 'bias' && !biasAll ? 'Bias' : `${{ fibo: 'Fibo', sweep: 'Sweep', both: 'F+S', bias: 'Bias', yellow: 'Yellow' }[b.dataset.f]} (${n[b.dataset.f]})`;
   });
 }
 // ===== Zoom / déplacement façon TradingView (pincer à deux doigts, glisser), enregistré par paire =====
 const CANDLE_DEF = { yz: 1, yp: 0, xz: 1, xp: 0 }; // zoom prix, décalage prix (fraction de l'échelle de base), zoom bougies, décalage horizontal (fraction de la largeur)
-try { localStorage.removeItem('candleAlertsV1'); } catch (e) { /* nettoyage des anciennes alertes (fonction retirée) */ }
+try { for (const k of ['candleAlertsV1', 'alerteCacheV1', 'alertLogSeenV1', 'alertLogClearedV1', 'marketRawCache']) localStorage.removeItem(k); } catch (e) { /* nettoyage des fonctions retirées */ }
 const CANDLE_VIEW_LS = 'candleViewV2'; // UNE seule vue (zoom / centrage) partagée par tous les symboles, enregistrée dans le téléphone
 let candleViews = {};
 try { candleViews = JSON.parse(localStorage.getItem(CANDLE_VIEW_LS) || '{}') || {}; } catch (e) { candleViews = {}; }
@@ -3278,7 +2813,7 @@ function candleRender() {
   const list = document.getElementById('candleList');
   candleYellowLoad(); // relu au plus toutes les 2 min
   if (!candlePoh) { list.innerHTML = '<div class="charts-intro">POH candles unavailable right now.</div>'; return; }
-  const rows = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && (!candleF.fibo || candleInfo(p.id).fibo) && (!candleF.sweep || candleInfo(p.id).sweep) && (!candleF.both || candleInfo(p.id).both) && (!candleF.alert || candleInfo(p.id).alert) && (!candleF.bias || candleInfo(p.id).bias) && (!candleF.yellow || candleInfo(p.id).yellow))
+  const rows = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && (!candleF.fibo || candleInfo(p.id).fibo) && (!candleF.sweep || candleInfo(p.id).sweep) && (!candleF.both || candleInfo(p.id).both) && (!candleF.bias || candleInfo(p.id).bias) && (!candleF.yellow || candleInfo(p.id).yellow))
     .map((p) => ({ p, s: chartsCandles ? chartsScore(p.id) : { group: 2, move: 0 } }))
     .sort((x, y) => x.s.group - y.s.group || y.s.move - x.s.move);
   let date = '';
@@ -3315,20 +2850,6 @@ function candleGo(i) {
   l.scrollTo({ left: Math.max(0, Math.min(n - 1, i)) * l.clientWidth, behavior: 'smooth' });
 }
 function candleCurId() { return candleSlides()[candleIndex()]?.dataset.id || null; }
-// Filtre « Alerts » actif : la paire affichée s'ouvre sur le 1 min, centrée sur le repère bleu vertical de son plan (dernier 50 % du tableau ALERTE) ; sans plan, sur le prix de sa ligne bleue
-let candleAlFocusKey = '', candleAlFocusTimer = 0;
-function candleAlertFocusSoon() {
-  clearTimeout(candleAlFocusTimer);
-  candleAlFocusTimer = setTimeout(() => {
-    if (!candleF.alert || candleMini || rp.on) return;
-    if (alerteFocusBusy) { candleAlertFocusSoon(); return; }
-    const id = candleCurId(); if (!id) return;
-    const q = alerteData && alerteData[id] && alerteData[id].pt, t = q ? Math.max(q.up || 0, q.dn || 0) : 0, ln = candleAl.find((a) => a.pair === id), px = ln ? +ln.price : 0, key = id + '|' + t + '|' + px;
-    if (key === candleAlFocusKey || (!t && !(px > 0))) return;
-    candleAlFocusKey = key;
-    alerteFocus(id, t || 0, true, px);
-  }, 350);
-}
 function candleNavUpdate() {
   if (candleMini) { const c0 = document.getElementById('candleCount'); if (c0) c0.textContent = ''; return; } // liste défilante : ni compteur ni historique
   const lid = candleCurId();
@@ -3340,7 +2861,6 @@ function candleNavUpdate() {
   const c = document.getElementById('candleCount');
   if (c) c.textContent = n ? `${i + 1} / ${n}` : '';
   candleRpSync();
-  if (candleF.alert) candleAlertFocusSoon();
 }
 // Petit bouton ▾ de Fibo / Sweep : liste des noms des paires concernées ; un clic sur un nom la ferme et amène le carrousel à cette paire
 let candleNamesOpen = null; // 'fibo' | 'sweep' | 'both' | null
@@ -3365,7 +2885,7 @@ function candleNamesRender() {
 function candleGoTo(id) {
   if (candleMini) { const r = [...candleSlides()].find((x) => x.dataset.id === id); if (r) r.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
   let i = [...candleSlides()].findIndex((r) => r.dataset.id === id);
-  if (i < 0) { candleF.fibo = false; candleF.sweep = false; candleF.both = false; candleF.alert = false; candleF.bias = false; candleF.yellow = false; candleSelected = null; candleRender(); i = [...candleSlides()].findIndex((r) => r.dataset.id === id); } // la paire est masquée par un filtre : on l'enlève
+  if (i < 0) { candleF.fibo = false; candleF.sweep = false; candleF.both = false; candleF.bias = false; candleF.yellow = false; candleSelected = null; candleRender(); i = [...candleSlides()].findIndex((r) => r.dataset.id === id); } // la paire est masquée par un filtre : on l'enlève
   const l = document.getElementById('candleList');
   if (i >= 0) l.scrollTo({ left: i * l.clientWidth, behavior: 'smooth' });
 }
@@ -3398,18 +2918,14 @@ document.getElementById('candleStrip')?.addEventListener('click', (e) => {
   const b = e.target.closest('[data-f]');
   if (!b) return;
   document.getElementById('candleSetMenu').hidden = true; document.getElementById('candleSet')?.setAttribute('aria-expanded', 'false'); // le menu se referme après le choix
-  candleAlFocusKey = '';
   const was = candleF[b.dataset.f];
   candleF[b.dataset.f] = !was;
-  if (b.dataset.f === 'yellow') { candleF.fibo = candleF.sweep = candleF.both = candleF.alert = candleF.bias = false; } else candleF.yellow = false; // « Yellow » est seul
-  if (b.dataset.f === 'yellow') { /* déjà traité */ } else if (b.dataset.f === 'bias') { candleF.fibo = candleF.sweep = candleF.both = candleF.alert = false; if (candleF.bias) candlePoh && CANDLE_PAIRS.forEach((p) => { if (candlePoh[p.id]) candleBias(p.id, true); }); } else if (b.dataset.f === 'alert') { candleF.fibo = candleF.sweep = candleF.both = candleF.bias = false; } else { candleF.alert = false; candleF.bias = false; if (b.dataset.f === 'both') { candleF.fibo = false; candleF.sweep = false; } else candleF.both = false; } // « Alerts » est seul ; Fibo / Sweep / F+S l'annulent (et inversement) // « F+S » remplace Fibo+Sweep ; Fibo ou Sweep seul annule « F+S »
+  if (b.dataset.f === 'yellow') { candleF.fibo = candleF.sweep = candleF.both = candleF.bias = false; } else candleF.yellow = false; // « Yellow » est seul
+  if (b.dataset.f === 'bias') { candleF.fibo = candleF.sweep = candleF.both = false; if (candleF.bias) candlePoh && CANDLE_PAIRS.forEach((p) => { if (candlePoh[p.id]) candleBias(p.id, true); }); } else if (b.dataset.f !== 'yellow') { candleF.bias = false; if (b.dataset.f === 'both') { candleF.fibo = false; candleF.sweep = false; } else candleF.both = false; } // « Bias » est seul ; « F+S » remplace Fibo+Sweep ; Fibo ou Sweep seul annule « F+S »
   candleSelected = null;
   if (candlePoh) candleRender();
   document.getElementById('candleList').scrollLeft = 0;
   candleNavUpdate();
-  if (b.dataset.f === 'alert' && candleF.alert && !alerteData) { // plans du tableau ALERTE pas encore chargés : on les charge puis on réaffiche
-    Promise.all([alerteLoad(), candleAlFetch()]).then(() => { if (candleF.alert && candlePoh) { candleRender(); document.getElementById('candleList').scrollLeft = 0; candleNavUpdate(); } });
-  }
 });
 document.getElementById('candleClose')?.addEventListener('click', () => { const m = document.getElementById('candleSetMenu'); if (m) m.hidden = true; document.getElementById('candleSet')?.setAttribute('aria-expanded', 'false'); document.getElementById('candleToggle').click(); }); // bouton dans la roue ⚙
 function candleCleanApply() { // mode épuré : échelle de prix + rangée Fibo / Sweep / F+S masquées
@@ -3443,117 +2959,6 @@ function candleAim(id) {
   const v = { xz, xp, yz: candleClamp(g.baseRng / span, CANDLE_YZ[0], CANDLE_YZ[1]), yp: ((hi + lo) / 2 - g.cenB) / g.baseRng };
   candleViewSave(id, v);
   candleRedraw(id, v);
-}
-// ===== PANNEAU « ALERTS » (dans la roue ⚙) : comme TradingView — onglets Alerts / Log, « + », recherche, tri, modifier / supprimer, non-lus en surbrillance =====
-// Alerts = alertes de prix en attente (serveur) ; Log = alertes de prix déclenchées (serveur, 200 dernières) + signaux ALERTE (journal). Toucher une ligne ouvre le graphique de la paire au niveau de l'alerte.
-const AL_SEEN_LS = 'alertLogSeenV1', AL_CLR_LS = 'alertLogClearedV1', AL_SORTS = [['new', 'Newest first'], ['old', 'Oldest first'], ['pair', 'Symbol A–Z']];
-const alP = { tab: 'alerts', sort: 'new', q: '', log: [], loaded: false };
-const alLsGet = (k) => { try { return +localStorage.getItem(k) || 0; } catch (e) { return 0; } };
-const alLsSet = (k, v) => { try { localStorage.setItem(k, String(v)); } catch (e) { /* pas de stockage */ } };
-const alPairLbl = (id) => candleLbl(id);
-const alDec = (v) => (v >= 1000 ? 2 : v >= 100 ? 3 : 5);
-async function alLogFetch() {
-  try { const r = await fetch(`${ALERTE_API}/alerte?alog=1`, { cache: 'no-store', signal: AbortSignal.timeout(10000) }); if (r.ok) alP.log = (await r.json()).log || []; } catch (e) { /* on garde le dernier journal */ }
-  if (!alerteJournal) { try { const r = await fetch(`${ALERTE_API}/alerte?journal=1`, { cache: 'no-store', signal: AbortSignal.timeout(10000) }); if (r.ok) alerteJournal = (await r.json()).journal || {}; } catch (e) { /* signaux indisponibles */ } }
-  alP.loaded = true;
-  alBadgeUpdate();
-}
-function alLogItems() {
-  const cleared = alLsGet(AL_CLR_LS), items = [];
-  for (const x of alP.log) items.push({ t: x.t, pair: x.pair, price: x.price, title: `${alPairLbl(x.pair)} ${x.dir === 'above' ? 'Crossing up' : 'Crossing down'} ${(+x.price).toFixed(alDec(x.price))}`, sub: 'Price alert' });
-  for (const x of Object.values(alerteJournal || {})) if (x.t) items.push({ t: x.t, pair: x.pair, title: `${alPairLbl(x.pair)} · 50% ${x.sens} · ${x.side}`, sub: x.res === 1 ? 'TP reached' : x.res === 2 ? 'Stop hit' : 'Open' });
-  return items.filter((i) => i.t > cleared).sort((a, b) => b.t - a.t).slice(0, 150);
-}
-const alUnread = () => { const seen = alLsGet(AL_SEEN_LS); return alLogItems().filter((i) => i.t > seen).length; };
-function alBadgeUpdate() {
-  const el = document.getElementById('candleAlertsSub');
-  if (el) { const u = alUnread(), n = candleAl.length; el.textContent = `${n} active${u ? ` · ${u} new in log` : ''}`; }
-}
-function alExpiryTxt(a) {
-  if (!a.expires) return 'No expiry';
-  const d = a.expires - Math.floor(Date.now() / 1000);
-  return d <= 0 ? 'Expiring' : d < 3600 ? `Expires in ${Math.ceil(d / 60)} min` : d < 172800 ? `Expires in ${Math.round(d / 3600)} h` : `Expires in ${Math.round(d / 86400)} d`;
-}
-function alPanelRender() {
-  const box = document.getElementById('alPanel');
-  if (!box) return;
-  const q = alP.q.trim().toLowerCase();
-  const unread = alUnread(), act = alP.tab === 'alerts';
-  let list = '';
-  if (act) {
-    let rows = candleAl.filter((a) => !q || (alPairLbl(a.pair) + ' ' + a.pair + ' ' + a.price).toLowerCase().includes(q));
-    rows = rows.slice().sort((a, b) => alP.sort === 'old' ? a.created - b.created : alP.sort === 'pair' ? a.pair.localeCompare(b.pair) : b.created - a.created);
-    list = rows.length ? rows.map((a) => `<div class="alp-it" data-go="${a.pair}" data-px="${a.price}"><div class="alp-m"><div class="alp-t">${alPairLbl(a.pair)} ${a.dir === 'above' ? 'Crossing up' : 'Crossing down'} ${(+a.price).toFixed(alDec(a.price))}</div><div class="alp-s"><b>${a.pair}</b> · <span class="alp-on">Active</span> · ${alExpiryTxt(a)}</div></div><button type="button" class="alp-b" data-ed="${a.id}" aria-label="Edit">✎</button><button type="button" class="alp-b" data-del="${a.id}" aria-label="Delete">🗑</button></div>`).join('')
-      : `<div class="alp-empty">${candleAl.length ? 'No alert matches your search.' : 'No active alerts.<br>Long-press a chart, then tap ⊕ on the price axis, or use + above.'}</div>`;
-  } else {
-    const seen = alLsGet(AL_SEEN_LS), items = alLogItems().filter((i) => !q || i.title.toLowerCase().includes(q));
-    let day = '';
-    list = items.length ? items.map((i) => {
-      const d = new Date((i.t - 36000) * 1000), ds = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' }).toUpperCase();
-      const head = ds !== day ? `<div class="alp-day">${ds}</div>` : ''; day = ds;
-      return head + `<div class="alp-it ${i.t > seen ? 'new' : ''}" data-go="${i.pair}" data-px="${i.price || ''}"><div class="alp-m"><div class="alp-t">${alEsc(i.title)}</div><div class="alp-s"><b>${i.pair}</b> · ${alEsc(i.sub)} · ${alerteTime(i.t)}:${String(d.getUTCSeconds()).padStart(2, '0')}</div></div></div>`;
-    }).join('') : '<div class="alp-empty">The log is empty.</div>';
-  }
-  box.innerHTML = `<div class="alp-top"><div class="alp-tabs"><button type="button" data-tab="alerts" class="${act ? 'on' : ''}">Alerts ${candleAl.length ? `<i>${candleAl.length}</i>` : ''}</button><button type="button" data-tab="log" class="${act ? '' : 'on'}">Log ${unread ? `<i class="hot">${unread > 99 ? '99+' : unread}</i>` : ''}</button></div><button type="button" class="alp-x" data-close aria-label="Close">✕</button></div>` +
-    `<div class="alp-bar">${act ? `<button type="button" class="alp-b" data-add aria-label="New alert">＋</button>` : `<button type="button" class="alp-b" data-clear aria-label="Clear log" title="Clear log">🧹</button><button type="button" class="alp-b" data-read aria-label="Mark all as read" title="Mark all as read">✓✓</button>`}<input class="alp-q" type="search" placeholder="Search" value="${alEsc(alP.q)}" aria-label="Search">${act ? `<button type="button" class="alp-b alp-sort" data-sort title="Sort">⇅ <small>${AL_SORTS.find((s) => s[0] === alP.sort)[1]}</small></button>` : ''}</div>` +
-    `<div class="alp-list">${list}</div>`;
-  const qi = box.querySelector('.alp-q');
-  qi.addEventListener('input', () => { alP.q = qi.value; const pos = qi.selectionStart; alPanelRender(); const n = document.querySelector('#alPanel .alp-q'); n.focus(); n.setSelectionRange(pos, pos); });
-}
-async function alPanelOpen() {
-  const body = document.getElementById('candleBody');
-  if (!body || document.getElementById('alPanel')) return;
-  const box = document.createElement('div');
-  box.id = 'alPanel';
-  body.appendChild(box);
-  alP.tab = 'alerts'; alP.q = '';
-  alPanelRender();
-  box.addEventListener('click', (e) => {
-    const t = e.target;
-    const tab = t.closest('[data-tab]'), ed = t.closest('[data-ed]'), del = t.closest('[data-del]');
-    if (t.closest('[data-close]')) { box.remove(); alBadgeUpdate(); return; }
-    if (tab) { alP.tab = tab.dataset.tab; alP.q = ''; alPanelRender(); return; }
-    if (t.closest('[data-add]')) {
-      const id = candleCurId(); if (!id) return;
-      candleLiveLast(id).then((last) => { box.remove(); candleAlCreate(id, last == null ? candleLastPx(id) : last); });
-      return;
-    }
-    if (t.closest('[data-sort]')) { const i = AL_SORTS.findIndex((s) => s[0] === alP.sort); alP.sort = AL_SORTS[(i + 1) % AL_SORTS.length][0]; alPanelRender(); return; }
-    if (t.closest('[data-clear]')) { alLsSet(AL_CLR_LS, Math.floor(Date.now() / 1000)); alPanelRender(); return; }
-    if (t.closest('[data-read]')) { alLsSet(AL_SEEN_LS, Math.floor(Date.now() / 1000)); alPanelRender(); return; }
-    if (ed) {
-      const a = candleAl.find((x) => x.id === ed.dataset.ed); if (!a) return;
-      candleAlSheet(`Edit alert · ${alPairLbl(a.pair)}`, 'Change the price level.', a.price, 'Save', async (px) => {
-        if (!(px > 0)) throw new Error('Enter a valid price');
-        const last = await candleLiveLast(a.pair);
-        await candleAlPost({ lineMove: { id: a.id, price: px, dir: last === null || px >= last ? 'above' : 'below' } });
-        alPanelRender();
-      });
-      return;
-    }
-    if (del) {
-      const a = candleAl.find((x) => x.id === del.dataset.del); if (!a) return;
-      candleAlSheet(`Delete alert · ${alPairLbl(a.pair)}`, `${a.dir === 'above' ? 'Rises to' : 'Falls to'} ${(+a.price).toFixed(alDec(a.price))}`, null, 'Delete alert', async () => { await candleAlPost({ lineDelete: a.id }); alPanelRender(); });
-      return;
-    }
-    const it = t.closest('[data-go]');
-    if (it) { // ouvre le graphique de la paire, prix de l'alerte visible
-      const id = it.dataset.go, px = parseFloat(it.dataset.px);
-      box.remove(); alBadgeUpdate();
-      if (candleMini) { candleMini = false; try { localStorage.setItem('candleMini', '0'); } catch (err) { /* pas de stockage */ } candleMiniApply(); }
-      candleGoTo(id);
-      if (px > 0) setTimeout(() => candleShowPrice(id, px), 450);
-    }
-  });
-  await Promise.all([candleAlFetch(), alLogFetch()]);
-  if (document.getElementById('alPanel')) alPanelRender();
-}
-function candleShowPrice(id, price) { // rend visibles le dernier prix ET le niveau d'une alerte (zoom vertical seulement)
-  if (!candleDays[id]) return;
-  const g = candleGeo(id), v = candleViewOf(id), last = candleLastPx(id), hi = Math.max(price, last == null ? price : last), lo = Math.min(price, last == null ? price : last);
-  const span = Math.max(hi - lo, g.baseRng * 0.02) * 1.4, nv = Object.assign({}, v, { yz: candleClamp(g.baseRng / span, CANDLE_YZ[0], CANDLE_YZ[1]), yp: ((hi + lo) / 2 - g.cenB) / g.baseRng });
-  candleViewSave(id, nv);
-  candleRedraw(id, nv);
 }
 function candleSetMenuUpdate() {
   const m = document.getElementById('candleSetMenu');
@@ -3590,7 +2995,6 @@ candleSetMenuUpdate();
 document.getElementById('candleSet')?.addEventListener('click', (e) => {
   e.stopPropagation();
   const m = document.getElementById('candleSetMenu'), open = m.hidden;
-  if (open) { alBadgeUpdate(); if (!alP.loaded) alLogFetch(); }
   m.hidden = !open;
   e.currentTarget.setAttribute('aria-expanded', String(open));
 });
@@ -3630,8 +3034,6 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
   if (a.dataset.a === 'aim') {
     const id = candleCurId();
     if (id) candleAim(id);
-  } else if (a.dataset.a === 'alerts') {
-    alPanelOpen();
   } else if (a.dataset.a === 'plans' || a.dataset.a === 'zones') {
     if (a.dataset.a === 'plans') candlePlans = !candlePlans; else candleZones = !candleZones;
     try { localStorage.setItem('candlePlans', candlePlans ? '1' : '0'); localStorage.setItem('candleZones', candleZones ? '1' : '0'); } catch (err) { /* pas de stockage */ }
@@ -3695,16 +3097,9 @@ async function candleFetchStatic() { // repli quand Vercel est coupé : fichiers
   candleStaticAt = Date.now();
   return j;
 }
-async function candleFetchProxy() { // POH + D1 : fichiers GitHub (0 requête Vercel) ; Vercel seulement en secours si les fichiers sont introuvables
+async function candleFetchProxy() { // POH + D1 : fichiers GitHub
   let j = null;
   try { j = await candleFetchStatic(); } catch (e) { if (e.message === 'static-throttle') throw e; }
-  if (!j && false) { // secours Vercel désactivé (économie du quota)
-    try {
-      const res = await fetch('https://ariinui-api.vercel.app/api/poh-candles', { cache: 'no-store', signal: AbortSignal.timeout(15000) });
-      const v = res.ok ? await res.json() : null;
-      if (v && v.pairs && Object.keys(v.pairs).length) j = v;
-    } catch (e) { /* secours indisponible */ }
-  }
   if (!j) throw new Error('poh');
   return j;
 }
@@ -3820,27 +3215,8 @@ document.getElementById('candleToggle')?.addEventListener('click', (e) => {
   document.body.classList.toggle('cc-lock', !expanded);
   e.currentTarget.setAttribute('aria-expanded', String(!expanded));
   document.getElementById('candleBody').classList.toggle('collapsed', expanded);
-  if (!expanded) { candleLoad(); candleAlFetch(); if (!alerteData) alerteLoad().then(candleAlFilterSync); } // plans ALERTE chargés aussi : le compteur « Alerts » est juste dès l'ouverture
+  if (!expanded) candleLoad();
 });
-
-// Clic sur une notification : ouvre CANDLE sur la paire concernée (?pair=EURUSD au démarrage, ou message du service worker si l'appli est déjà ouverte)
-function candleOpenPair(id, tries = 0, yellow = false) {
-  id = String(id || '').toUpperCase();
-  if (id && !/^[A-Z0-9]{3,12}$/.test(id)) return;
-  if (focusMode) { focusMode = false; setFocusPanelsOpen(false); renderFocusViews(); } // le mode Focus masque la section CANDLE
-  const tg = document.getElementById('candleToggle');
-  if (tg && tg.getAttribute('aria-expanded') !== 'true') tg.click();
-  if (!candlePoh || !candleSlides().length) { if (tries < 60) setTimeout(() => candleOpenPair(id, tries + 1, yellow), 500); return; } // données pas encore chargées
-  if (rp.on) candleRpExit();
-  if (yellow) { // notification de plusieurs bougies jaunes : filtre « Yellow » actif, dès que sweeps.json est lu
-    candleYellowAt = 0;
-    candleYellowLoad().then(() => { candleF.fibo = candleF.sweep = candleF.both = candleF.alert = candleF.bias = false; candleF.yellow = true; candleSelected = null; candleRender(); document.getElementById('candleList').scrollLeft = 0; candleNavUpdate(); });
-    return;
-  }
-  candleGoTo(id);
-}
-if (navigator.serviceWorker) navigator.serviceWorker.addEventListener('message', (e) => { if (e.data && e.data.type === 'open-pair') candleOpenPair(e.data.pair, 0, !!e.data.yellow); });
-try { const sp = new URLSearchParams(location.search), q = sp.get('pair') || '', yl = sp.get('yellow') === '1'; if (q || yl) { history.replaceState(null, '', location.pathname); setTimeout(() => candleOpenPair(q, 0, yl), 0); } } catch (e) {}
 
 document.getElementById('candleViewReset')?.addEventListener('click', () => {
   const id = candleCurId();
@@ -3919,149 +3295,7 @@ function candleActCls(actual, forecast) {
 }
 function candleEvClose() { document.getElementById('candleEvSheet')?.remove(); }
 
-// ===== ALERTE : tableau Symbol | 50 % | Sens | Type | Result | Rpot, règle PAPER TRADING (FVG 1 min sur le 50 %) =====
-// 50 % = milieu entre l'entrée (bord de la boîte 14H) et le TP1 (bord ± R) : haut + R/2 ou bas - R/2. L'heure affichée (UTC-10) est celle de la 1re touche.
-const ALERTE_LS = 'alerteCacheV1';
-let alerteData = null; // { PAIR: { d, hi, lo, up, dn } }
-function alerteTime(t) { return new Date((t - 36000) * 1000).toISOString().slice(11, 16); }
-// Clic sur un symbole du tableau : ouvre CANDLE sur cette paire, en 1 min, centré sur la barre de l'événement (3e barre du FVG) avec un repère bleu
-let alerteFocusBusy = false;
-async function alerteFocus(id, t, keep, px) { // keep = on garde le filtre « Alerts » ; px = prix de la ligne bleue quand la paire n'a pas de plan (pas de repère vertical)
-  if (alerteFocusBusy || !id || (!t && !(px > 0))) return;
-  alerteFocusBusy = true;
-  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-  try {
-    if (rp.on) candleRpExit();
-    const tg = document.getElementById('candleToggle');
-    if (tg && tg.getAttribute('aria-expanded') !== 'true') tg.click();
-    if (candleMini) { candleMini = false; try { localStorage.setItem('candleMini', '0'); } catch (e) { /* pas de stockage */ } candleMiniApply(); }
-    const was1 = candleHistTf === '1';
-    candleHistTf = '1';
-    try { localStorage.setItem('candleHistTf', '1'); } catch (e) { /* pas de stockage */ }
-    if (window.candleHistSync) window.candleHistSync();
-    for (let k = 0; k < 40 && !(candlePoh && candleDays[id]); k++) await wait(250); // attente du chargement des POH
-    if (!keep) { candleF.fibo = candleF.sweep = candleF.both = candleF.alert = candleF.bias = candleF.yellow = false; candleSelected = null; }
-    candleFocusMark = t ? { id, t } : null;
-    if (!keep || !was1) {
-      candleRender();
-      const l = document.getElementById('candleList'), i = [...candleSlides()].findIndex((r) => r.dataset.id === id);
-      if (i >= 0) l.scrollLeft = i * l.clientWidth;
-      candleNavUpdate();
-    }
-    const key = id + '|1';
-    for (let k = 0; k < 80; k++) { // attente des barres 1 min (historique complet au 1er chargement)
-      candleHistEnsure(id);
-      const h = candleHistData[key];
-      if (h && h.bars.length && (!t || h.bars[0][0] <= t)) break;
-      await wait(250);
-    }
-    const h = candleHistData[key], bars = h && h.bars;
-    if (!bars || !bars.length) return;
-    if (!t) { candleShowPrice(id, px); return; } // ligne bleue horizontale seule : on cadre son prix sur le 1 min
-    let a = 0, b = bars.length - 1; // dernière barre dont l'ouverture <= t
-    while (a < b) { const m = (a + b + 1) >> 1; if (bars[m][0] <= t) a = m; else b = m - 1; }
-    // vue : la barre de l'événement au centre de la zone des prix, ~8 px par barre ; prix centré sur les barres autour de l'événement
-    const { W } = candleDims(), { AX, LEFT } = CANDLE_G, plotW0 = W - AX - LEFT, nCs = candleRightUnits();
-    const stepB = plotW0 * 0.5 / nCs, xz = candleClamp(24 / stepB, CANDLE_XZ[0], CANDLE_XZ[1]), hs0 = stepB / 3 * xz, j = bars.length - 1 - a;
-    const xp = ((W - AX) / 2 + (j + 0.5) * hs0 - LEFT - 0.5 * plotW0 * xz + 0.5 * stepB * xz) / (W - AX);
-    const near = bars.slice(Math.max(0, a - 40), a + 40);
-    let hi = -Infinity, lo = Infinity;
-    for (const x of near) { hi = Math.max(hi, x[2]); lo = Math.min(lo, x[3]); }
-    const g = candleGeo(id), span = Math.max(hi - lo, g.baseRng * 0.002) * 1.25;
-    const v = { xz, xp, yz: candleClamp(g.baseRng / span, CANDLE_YZ[0], CANDLE_YZ[1]), yp: ((hi + lo) / 2 - g.cenB) / g.baseRng };
-    candleViewSave(id, v);
-    candleRedraw(id, v);
-  } finally { alerteFocusBusy = false; }
-}
-let alerteJournal = null, alerteJournalAt = 0; // journal des signaux du serveur : sert seulement aux entrées « 50% » du journal du panneau Alerts
-const alEsc = (t) => String(t == null ? '' : t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-async function alerteLoad() { // plans 50 % (filtre « Alert » et lignes de CANDLE) : cache local d'abord, puis le proxy
-  if (!alerteData) {
-    try { const c = JSON.parse(localStorage.getItem(ALERTE_LS) || 'null'); if (c && c.f50) alerteData = c.f50; } catch (e) { /* pas de cache */ }
-  }
-  try {
-    const j = await candleFetchProxy();
-    alerteData = j.f50 || {};
-    try { localStorage.setItem(ALERTE_LS, JSON.stringify({ f50: alerteData })); } catch (e) { /* quota */ }
-  } catch (e) { /* on garde la dernière version */ }
-}
-document.getElementById('alerteToggle')?.addEventListener('click', (e) => {
-  const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
-  e.currentTarget.setAttribute('aria-expanded', String(!expanded));
-  document.getElementById('alerteBody').classList.toggle('collapsed', expanded);
-});
-
-// Notifications téléphone éteint : abonnement Web Push, envoyé au serveur qui envoie les notifications des bougies jaunes
-const ALERTE_API = 'https://ariinui-api.vercel.app/api';
-function alerteKey(b64) {
-  const p = '='.repeat((4 - (b64.length % 4)) % 4), raw = atob((b64 + p).replace(/-/g, '+').replace(/_/g, '/'));
-  return Uint8Array.from(raw, (c) => c.charCodeAt(0));
-}
-// Abonnement automatique : dès que les notifications sont autorisées, le téléphone s'abonne (ou se réabonne) tout seul. Rien ne désabonne.
-async function alerteSubscribe(reg) {
-  let sub = await reg.pushManager.getSubscription();
-  if (!sub) {
-    const kr = await fetch(`${ALERTE_API}/alerte?vapid=1`); // la clé publique est créée et servie par le serveur
-    const kj = kr.ok ? await kr.json() : null;
-    if (!kj || !kj.publicKey) throw new Error('vapid');
-    sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: alerteKey(kj.publicKey) });
-  }
-  const res = await fetch(`${ALERTE_API}/alerte`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ subscription: sub }) });
-  if (!res.ok) throw new Error('server');
-}
-async function alerteNotifState() {
-  const btn = document.getElementById('alerteNotif');
-  if (!btn) return;
-  if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) { btn.hidden = true; return; }
-  btn.hidden = false;
-  btn.classList.remove('on');
-  try {
-    if (Notification.permission === 'granted') {
-      await alerteSubscribe(await navigator.serviceWorker.ready); // déjà autorisé : abonnement silencieux, sans clic
-      btn.classList.add('on');
-      btn.textContent = '\ud83d\udd14 Notifications on';
-      btn.disabled = true;
-      return;
-    }
-  } catch (e) { /* on retombe sur l'état affiché ci-dessous */ }
-  btn.disabled = false;
-  btn.textContent = Notification.permission === 'denied'
-    ? '\ud83d\udd15 Notifications blocked \u2014 allow them in Chrome > Settings > Site settings > Notifications'
-    : '\ud83d\udd14 Enable notifications';
-}
-document.getElementById('alerteNotif')?.addEventListener('click', async () => { // sert seulement à AUTORISER ; jamais à désabonner
-  if (Notification.permission === 'denied') return;
-  try { if (Notification.permission !== 'granted') await Notification.requestPermission(); } catch (e) { /* refus */ }
-  alerteNotifState();
-});
-alerteNotifState();
-// Interrupteurs « Yellow » : réglages serveur (settings.json) — actifs par défaut ; mis à jour tout de suite, annulés si le serveur refuse
-function alerteSwitch(id, key, label) {
-  const btn = document.getElementById(id);
-  if (!btn) return;
-  const show = (on) => { try { localStorage.setItem('alSet|' + key, String(!!on)); } catch (e) { /* pas de cache */ } btn.classList.toggle('on', !!on); btn.setAttribute('aria-pressed', String(!!on)); btn.textContent = `${label}: ${on ? 'on' : 'off'}`; };
-  const load = async () => {
-    try { const c = localStorage.getItem('alSet|' + key); if (c !== null) { show(c === 'true'); return; } } catch (e) { /* pas de cache */ } // réglage mémorisé : aucun appel serveur (quota Vercel)
-    try { const r = await fetch(`${ALERTE_API}/alerte?settings=1`, { cache: 'no-store', signal: AbortSignal.timeout(10000) }); if (r.ok) { show((await r.json())[key] !== false); return; } } catch (e) { /* hors ligne */ }
-    btn.textContent = `${label}: unavailable (tap to retry)`;
-  };
-  btn.addEventListener('click', async () => {
-    if (btn.disabled) return;
-    if (!/: (on|off)$/.test(btn.textContent)) { load(); return; } // état inconnu : on relit d'abord
-    const was = btn.classList.contains('on'), now = !was;
-    show(now); btn.disabled = true;
-    try {
-      const r = await fetch(`${ALERTE_API}/alerte`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ setting: { [key]: now } }), signal: AbortSignal.timeout(15000) });
-      if (!r.ok) throw new Error('refus');
-      show((await r.json())[key] !== false);
-    } catch (e) { show(was); }
-    btn.disabled = false;
-  });
-  load();
-}
-alerteSwitch('alerteY60', 'y60', 'Yellow 1h');
-alerteSwitch('alerteY240', 'y240', 'Yellow 4h');
-alerteSwitch('alerteYD', 'yD', 'Yellow daily');
+function alerteTime(t) { return new Date((t - 36000) * 1000).toISOString().slice(11, 16); } // heure UTC-10 (axe du temps, infobulles)
 
 // Flèches ‹ › : POH seuls (—) / historique 1 min (1m) / historique 5 min (5m), sans molette
 (function candleHistCtl() {
@@ -4315,119 +3549,15 @@ function rpSetTf(tf) { // période du replay : mêmes boutons cachés ‹ › qu
 })();
 
 // ===== LIGNES D'ALERTE DE PRIX sur CANDLE : appui long sur le graphique = créer, toucher l'étiquette bleue = supprimer ; surveillées par le serveur (api/alerte), notification téléphone =====
-function candleXhSvg(c, W, H, AX, TOP, BOT, lo, rng, fmt, tm) { // croix en pointillé blanc + étiquette de prix avec ⊕ (axe de droite) + date/heure (axe du bas)
+function candleXhSvg(c, W, H, AX, TOP, BOT, lo, rng, fmt, tm) { // croix en pointillé blanc + étiquette de prix (axe de droite) + date/heure (axe du bas)
   const xr = W - AX, x = Math.min(xr, Math.max(0, c.x)), yy = Math.min(H - BOT, Math.max(TOP, c.y)), px = lo + (1 - (yy - TOP) / (H - TOP - BOT)) * rng, ln = 'stroke="#d1d4dc" stroke-opacity=".75" stroke-width="1" stroke-dasharray="4 4"';
   let o = `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="0" y2="${H - BOT}" ${ln}/><line x1="0" x2="${xr}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" ${ln}/>` +
-    `<rect x="${xr - 28}" y="${(yy - 11).toFixed(1)}" width="${AX + 27}" height="22" rx="3" fill="#2a2e39"/>` +
-    `<circle cx="${xr - 15}" cy="${yy.toFixed(1)}" r="9.5" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M${xr - 20} ${yy.toFixed(1)}h10M${xr - 15} ${(yy - 5).toFixed(1)}v10" stroke="#fff" stroke-width="1.4"/>` +
+    `<rect x="${xr + 1}" y="${(yy - 11).toFixed(1)}" width="${AX - 2}" height="22" rx="3" fill="#2a2e39"/>` +
     `<text x="${xr + 3}" y="${(yy + 4).toFixed(1)}" class="pc-ax pc-pax" style="fill:#fff"${candleAxFit(fmt(px))}>${fmt(px)}</text>`;
   if (tm) { const w = tm.length * 6.4 + 14, tx = Math.min(xr - w, Math.max(0, x - w / 2)); o += `<rect x="${tx.toFixed(1)}" y="${H - 21}" width="${w.toFixed(1)}" height="19" rx="3" fill="#2a2e39"/><text x="${(tx + w / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle" style="fill:#fff;font-size:11px;pointer-events:none">${tm}</text>`; }
   return o;
 }
-function candleAlSvg(id, y, xr, lo, hi, fmt) { // lignes bleues pointillées + étiquette (sens et prix) ; zones cliquables gardées pour la suppression
-  candleAlHits[id] = [];
-  if (!id) return '';
-  let s = '';
-  for (const a of candleAl) {
-    const price = candleAlDrag && candleAlDrag.aid === a.id ? candleAlDrag.price : a.price;
-    if (a.pair !== id || price < lo || price > hi) continue;
-    const yy = y(price), w = 118, x0 = xr - w - 6;
-    s += `<line x1="0" x2="${xr}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="#2f7bff" stroke-width="1" stroke-dasharray="6 4"/>` +
-      `<rect x="${x0}" y="${(yy - 10).toFixed(1)}" width="${w}" height="20" rx="4" fill="#2f7bff"/>` +
-      `<rect x="${x0 + w - 26}" y="${(yy - 10).toFixed(1)}" width="26" height="20" rx="4" fill="#1b4cc4"/>` +
-      `<text x="${x0 + 8}" y="${(yy + 4).toFixed(1)}" style="fill:#fff;font-size:11px;font-weight:700">${(candleAlDrag && candleAlDrag.aid === a.id ? candleAlDrag.price >= (candleLastPx(id) ?? 0) : a.dir === 'above') ? '▲' : '▼'} ${fmt(price)}</text>` +
-      `<text x="${x0 + w - 13}" y="${(yy + 4).toFixed(1)}" text-anchor="middle" style="fill:#fff;font-size:12px;font-weight:700">✕</text>`;
-    candleAlHits[id].push({ x: x0, y: yy - 10, w, h: 20, yc: yy, xr, aid: a.id });
-  }
-  if (candlePrev && candlePrev.id === id && candlePrev.price >= lo && candlePrev.price <= hi) { // aperçu du niveau en cours de création
-    const yy = y(candlePrev.price), w = 96, x0 = xr - w - 6;
-    s += `<line x1="0" x2="${xr}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="#2f7bff" stroke-width="1" stroke-dasharray="3 4" stroke-opacity=".9"/>` +
-      `<rect x="${x0}" y="${(yy - 10).toFixed(1)}" width="${w}" height="20" rx="4" fill="#2f7bff" fill-opacity=".85"/>` +
-      `<text x="${x0 + 8}" y="${(yy + 4).toFixed(1)}" style="fill:#fff;font-size:11px;font-weight:700">+ ${fmt(candlePrev.price)}</text>`;
-  }
-  return s;
-}
-function candlePriceAt(id, yPx) { // ordonnée (pixels du graphique) -> prix
-  const g = candleGeo(id), v = candleViewOf(id), rngV = g.baseRng / v.yz, lo = g.cenB + v.yp * g.baseRng - rngV / 2;
-  return lo + (1 - (yPx - CANDLE_G.TOP) / g.plotH) * rngV;
-}
-function candleLastPx(id) { // dernier prix connu de la paire
-  const h = candleHistData[id + '|' + candleHistTf];
-  if (h && h.bars.length) return h.bars[h.bars.length - 1][4];
-  const day = candleDays[id];
-  if (!day) return null;
-  for (let i = CANDLE_SLOTS.length - 1; i >= 0; i--) { const c = day.c[CANDLE_SLOTS[i][0]]; if (c) return c[3]; }
-  return null;
-}
-async function candleAlFetch() {
-  return; // alertes de prix désactivées côté serveur (économie du quota Vercel)
-  candleAlAt = Date.now();
-  try {
-    const r = await fetch(`${ALERTE_API}/alerte?lines=1`, { cache: 'no-store', signal: AbortSignal.timeout(10000) });
-    const j = r.ok ? await r.json() : null;
-    if (j && Array.isArray(j.lines)) { candleAl = j.lines; candleAlRedraw(); candleAlFilterSync(); }
-  } catch (e) { /* on garde la liste actuelle */ }
-}
-function candleAlFilterSync() { // la liste des lignes a changé : compteur « Alerts » à jour, et si le filtre est actif, paires retirées/ajoutées
-  if (!candlePoh) return;
-  candleFilterUpdate();
-  if (!candleF.alert || candleMini) return;
-  const want = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && candleHasAlert(p.id)).map((p) => p.id).sort().join(), have = [...candleSlides()].map((r) => r.dataset.id).sort().join();
-  if (want !== have) candleRender();
-}
-function candleAlRedraw() { const id = candleCurId(); if (id && !(rp.on && rp.id === id)) candleRedraw(id, candleViewOf(id)); }
-async function candleAlPost(body) {
-  const r = await fetch(`${ALERTE_API}/alerte`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(15000) });
-  const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(j.error || 'Server error');
-  if (Array.isArray(j.lines)) candleAl = j.lines;
-  candleAlAt = Date.now();
-  candleAlRedraw();
-  candleAlFilterSync();
-}
-function candleAlClose() { document.getElementById('candleAlSheet')?.remove(); if (candlePrev) { candlePrev = null; candleAlRedraw(); } }
-function candleAlSheet(title, sub, price, okLabel, onOk, withExpiry) { // petite fiche en bas : prix modifiable + Annuler / OK
-  candleAlClose();
-  const body = document.getElementById('candleBody');
-  if (!body) return;
-  const wrap = document.createElement('div');
-  wrap.id = 'candleAlSheet';
-  wrap.innerHTML = `<div class="ce-scrim"></div><div class="ca-sheet" role="dialog"><div class="ca-t"></div><div class="ca-d"></div>${price === null ? '' : '<input class="ca-px" type="number" step="any" inputmode="decimal">'}${withExpiry ? '<select class="ca-exp" aria-label="Expiration"><option value="0">Never expires</option><option value="86400">Expires in 1 day</option><option value="604800">Expires in 1 week</option><option value="2592000">Expires in 1 month</option></select>' : ''}<div class="ca-err" hidden></div><div class="ca-b"><button type="button" class="no">Cancel</button><button type="button" class="ok"></button></div></div>`;
-  wrap.querySelector('.ca-t').textContent = title;
-  wrap.querySelector('.ca-d').textContent = sub;
-  const inp = wrap.querySelector('.ca-px'), ok = wrap.querySelector('.ok'), err = wrap.querySelector('.ca-err');
-  if (inp) inp.value = price;
-  ok.textContent = okLabel;
-  body.appendChild(wrap);
-  const born = Date.now(); // au toucher, le « clic » qui suit le relâchement (⊕ ou ✕ sous le doigt) tombe sur la fiche toute neuve : on ignore les clics des 700 premières ms (sinon elle se refermait aussitôt)
-  wrap.querySelector('.ce-scrim').addEventListener('click', () => { if (Date.now() - born > 700) candleAlClose(); });
-  wrap.querySelector('.no').addEventListener('click', () => { if (Date.now() - born > 700) candleAlClose(); });
-  ok.addEventListener('click', async () => {
-    if (Date.now() - born < 700) return;
-    ok.disabled = true;
-    try { await onOk(inp ? parseFloat(inp.value) : null, wrap.querySelector('.ca-exp')?.value); candleAlClose(); } catch (e) { err.textContent = e.message || 'Error'; err.hidden = false; ok.disabled = false; }
-  });
-}
-async function candleLiveLast(id) { return candleLastPx(id); // plus d'appel serveur (économie du quota Vercel) ; ancien : dernier prix 1 min en direct (le dernier prix « POH » peut dater de plusieurs heures) ; repli : dernier prix connu
-  try {
-    const r = await fetch(`https://ariinui-api.vercel.app/api/poh-candles?pair=${id}&tf=1&since=${Math.floor(Date.now() / 1000) - 900}`, { cache: 'no-store', signal: AbortSignal.timeout(6000) });
-    const j = r.ok ? await r.json() : null;
-    if (j && j.bars && j.bars.length) return j.bars[j.bars.length - 1][4];
-  } catch (e) { /* repli */ }
-  return candleLastPx(id);
-}
-function candleAlCreate(id, price) {
-  const label = (CANDLE_PAIRS.find((p) => p.id === id) || { label: id }).label, dec = candleDec(price);
-  candleAlSheet(`Price alert · ${label}`, 'You will be notified (sound) when the price touches this level.', +price.toFixed(dec), 'Create alert', async (px, exp) => {
-    if (!(px > 0)) throw new Error('Enter a valid price');
-    const last = await candleLiveLast(id);
-    await candleAlPost({ line: { pair: id, price: px, dir: last === null || px >= last ? 'above' : 'below', ttl: Number(exp) || 0 } });
-  }, true);
-  candlePrev = { id, price: +price }; // la ligne reste visible pendant que la fiche est ouverte, et suit le prix saisi
-  candleAlRedraw();
-  document.querySelector('#candleAlSheet input')?.addEventListener('input', (e) => { const v = parseFloat(e.target.value); if (v > 0 && candlePrev) { candlePrev.price = v; candleAlRedraw(); } });
-}
-(function candleAlInit() {
+(function candleXhInit() { // réticule : appui long = l'afficher, glisser = le déplacer, tap = le masquer
   const list = document.getElementById('candleList');
   if (!list) return;
   let lp = null, xhDown = null; // xhDown : doigt posé alors que le réticule est affiché
@@ -4437,8 +3567,8 @@ function candleAlCreate(id, price) {
     const ch = e.target.closest('.cd-chart');
     if (!ch || (rp.on && rp.id === ch.dataset.pair) || (e.pointerType === 'mouse' && e.button !== 0) || cg.pts.size > 1) return;
     const rc = ch.getBoundingClientRect(), id = ch.dataset.pair, x0 = e.clientX, y0 = e.clientY;
-    if (y0 - rc.top > candleDims().H) return; // bande RSI : pas de réticule ni d'alerte de prix
-    lp = { x: x0, y: y0, timer: setTimeout(() => { // appui long immobile : création d'une alerte au prix touché
+    if (y0 - rc.top > candleDims().H) return; // bande RSI : pas de réticule
+    lp = { x: x0, y: y0, timer: setTimeout(() => { // appui long immobile
       lp = null;
       if (cg.pts.size !== 1 || Math.hypot(cg.pts.values().next().value.x - x0, cg.pts.values().next().value.y - y0) > 10) return;
       cg.swallow = Date.now() + 900;
@@ -4449,20 +3579,9 @@ function candleAlCreate(id, price) {
       candleRedraw(id, candleViewOf(id));
     }, 520) };
   });
-  const near = (id, px, py) => (candleAlHits[id] || []).find((h) => py >= h.yc - 14 && py <= h.yc + 14 && px >= 0 && px <= h.xr && !(px >= h.x + h.w - 26 - 6 && py >= h.y - 4 && py <= h.y + h.h + 4)); // ligne ou étiquette (hors bouton ✕)
-  list.addEventListener('pointerdown', (e) => { // toucher une ligne d'alerte : on la déplace au doigt (le graphique ne bouge pas)
+  list.addEventListener('pointerdown', (e) => { // réticule déjà affiché : glisser = le déplacer ; simple tap = le masquer
     const ch = e.target.closest('.cd-chart');
-    if (!ch || (rp.on && rp.id === ch.dataset.pair) || (e.pointerType === 'mouse' && e.button !== 0)) return;
-    if (cg.pts.size > 1) { candleAlDrag = null; return; }
-    const rc = ch.getBoundingClientRect(), hit = near(ch.dataset.pair, e.clientX - rc.left, e.clientY - rc.top), a = hit && candleAl.find((x) => x.id === hit.aid);
-    if (!a) return;
-    cancel();
-    cg.mode = 'alert';
-    candleAlDrag = { aid: a.id, price: a.price, moved: false, y0: e.clientY, id: ch.dataset.pair, rc };
-  });
-  list.addEventListener('pointerdown', (e) => { // réticule déjà affiché : toucher le ⊕ = créer l'alerte ; glisser = déplacer le réticule ; simple tap ailleurs = le masquer
-    const ch = e.target.closest('.cd-chart');
-    if (!candleXh || !ch || candleAlDrag || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    if (!candleXh || !ch || (e.pointerType === 'mouse' && e.button !== 0)) return;
     if (cg.pts.size > 1 || candleXh.id !== ch.dataset.pair) { candleXh = null; xhDown = null; candleRedraw(ch.dataset.pair, candleViewOf(ch.dataset.pair)); return; } // 2 doigts (zoom) ou autre paire : réticule retiré
     cancel();
     const rc = ch.getBoundingClientRect();
@@ -4471,58 +3590,23 @@ function candleAlCreate(id, price) {
     xhDown = { pid: e.pointerId, moved: false, x: e.clientX, y: e.clientY, rc, id: ch.dataset.pair };
   });
   list.addEventListener('pointermove', (e) => {
-    if (xhDown && candleXh && e.pointerId === xhDown.pid && !candleAlDrag) {
+    if (xhDown && candleXh && e.pointerId === xhDown.pid) {
       if (!xhDown.moved && Math.hypot(e.clientX - xhDown.x, e.clientY - xhDown.y) < 8) return;
       xhDown.moved = true;
       candleXh.x = e.clientX - xhDown.rc.left; candleXh.y = Math.min(candleDims().H - CANDLE_G.BOT, e.clientY - xhDown.rc.top);
       candleRedraw(xhDown.id, candleViewOf(xhDown.id));
       return;
     }
-    if (candleAlDrag) {
-      const d = candleAlDrag;
-      if (!d.moved && Math.abs(e.clientY - d.y0) < 4) return;
-      d.moved = true;
-      d.price = candlePriceAt(d.id, e.clientY - d.rc.top);
-      candleRedraw(d.id, candleViewOf(d.id));
-      return;
-    }
     if (lp && Math.hypot(e.clientX - lp.x, e.clientY - lp.y) > 10) cancel();
   });
-  const dragEnd = async (e) => {
-    cancel();
-    const d = candleAlDrag;
-    if (!d) return;
-    candleAlDrag = null;
-    if (e.type === 'pointercancel' || !d.moved) { candleRedraw(d.id, candleViewOf(d.id)); return; }
-    cg.swallow = Date.now() + 600;
-    const last = await candleLiveLast(d.id), dec = candleDec(d.price), price = +d.price.toFixed(dec);
-    try { await candleAlPost({ lineMove: { id: d.aid, price, dir: last === null || price >= last ? 'above' : 'below' } }); } catch (err) { candleRedraw(d.id, candleViewOf(d.id)); candleAlFetch(); }
-  };
   const xhEnd = (e) => {
+    cancel();
     const d = xhDown;
     if (!d || e.pointerId !== d.pid) return;
     xhDown = null;
     if (e.type === 'pointercancel' || !candleXh || d.moved) return; // glissé : le réticule reste où il est
-    const xr = candleDims().W - CANDLE_G.AX, rx = d.x - d.rc.left, ry = d.y - d.rc.top;
-    if (rx >= xr - 32 && Math.abs(ry - candleXh.y) <= 16) { // ⊕ : alerte au prix du réticule
-      const id = d.id, price = candlePriceAt(id, candleXh.y);
-      candleXh = null; candleRedraw(id, candleViewOf(id));
-      candleAlCreate(id, price);
-    } else { candleXh = null; candleRedraw(d.id, candleViewOf(d.id)); }
+    candleXh = null; candleRedraw(d.id, candleViewOf(d.id));
   };
   list.addEventListener('pointerup', xhEnd);
   list.addEventListener('pointercancel', xhEnd);
-  list.addEventListener('pointerup', dragEnd);
-  list.addEventListener('pointercancel', dragEnd);
-  window.addEventListener('pointerup', dragEnd); // filet : si le graphique est redessiné pendant le geste, le relâchement est quand même pris en compte
-  window.addEventListener('pointercancel', dragEnd);
-  list.addEventListener('click', (e) => { // toucher l'étiquette bleue = supprimer l'alerte
-    if (Date.now() < cg.swallow) return;
-    const ch = e.target.closest('.cd-chart');
-    if (!ch || (rp.on && rp.id === ch.dataset.pair)) return;
-    const rc = ch.getBoundingClientRect(), px = e.clientX - rc.left, py = e.clientY - rc.top;
-    const hit = (candleAlHits[ch.dataset.pair] || []).find((h) => px >= h.x + h.w - 26 - 6 && px <= h.x + h.w + 6 && py >= h.y - 6 && py <= h.y + h.h + 6); // seulement le bouton ✕
-    const a = hit && candleAl.find((x) => x.id === hit.aid);
-    if (a) candleAlSheet(`Alert · ${candleLbl(a.pair)}`, `${a.dir === 'above' ? 'Rises to' : 'Falls to'} ${a.price}`, null, 'Delete alert', () => candleAlPost({ lineDelete: a.id }));
-  });
 })();

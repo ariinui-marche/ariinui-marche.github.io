@@ -1,4 +1,4 @@
-const CACHE = 'ariinui-marche-shell-v260';
+const CACHE = 'ariinui-marche-shell-v261';
 const SHELL_PATHS = [
   '/',
   '/index.html',
@@ -29,7 +29,7 @@ self.addEventListener('activate', (event) => {
 });
 
 // Only serve the cached app shell offline — never intercept /data/*.json or the
-// live Vercel API, those must always hit the network (live market data).
+// calendar API, those must always hit the network (live data).
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   const isShellRequest = url.origin === self.location.origin && SHELL_PATHS.includes(url.pathname);
@@ -47,32 +47,4 @@ self.addEventListener('fetch', (event) => {
       })
       .catch(() => caches.match(event.request)),
   );
-});
-
-// Notifications push du module Alerte (envoyées par le serveur même application fermée / téléphone éteint puis rallumé)
-self.addEventListener('push', (event) => {
-  let d = {};
-  try { d = event.data ? event.data.json() : {}; } catch (e) { d = { body: event.data ? event.data.text() : '' }; }
-  event.waitUntil(self.registration.showNotification(d.title || 'Alerte', {
-    body: d.body || '',
-    tag: d.tag,
-    // pas d'`icon` : sinon Android affiche une 2e grande icône à droite et réduit la place du texte
-    badge: '/icons/badge-96.png',
-    vibrate: [300, 150, 300, 150, 600],
-    requireInteraction: true, // reste affichée tant qu'on ne la ferme pas
-    renotify: true, // une alerte de même étiquette re-sonne / re-vibre
-    silent: false,
-    timestamp: Date.now(),
-    data: { url: d.url || '/' },
-  }));
-});
-self.addEventListener('notificationclick', (event) => {
-  event.notification.close();
-  const url = (event.notification.data && event.notification.data.url) || '/';
-  const m = /[?&]pair=([A-Za-z0-9]+)/.exec(url);
-  const yl = /[?&]yellow=1/.test(url);
-  event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
-    for (const c of list) if ('focus' in c) { if (m || yl) c.postMessage({ type: 'open-pair', pair: m ? m[1] : '', yellow: yl }); return c.focus(); } // appli déjà ouverte : on lui dit quelle paire afficher
-    return self.clients.openWindow(url); // appli fermée : ouverte avec ?pair=...
-  }));
 });
