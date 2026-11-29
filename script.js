@@ -2296,7 +2296,8 @@ async function candleDeepLoadApi(id, h) {
 // Dimensions réelles de la zone graphique (plein écran) : le SVG est dessiné à l'échelle 1:1, sans déformation
 function candleDims() {
   const rpp = rp.on ? document.getElementById('rpBar') : null; // replay : barres du haut et du bas masquées, seule la barre d'icônes du replay occupe le bas
-  return { W: Math.max(300, Math.round(window.innerWidth)), H: Math.max(300, Math.round(window.innerHeight) - (rpp && rpp.offsetHeight ? rpp.offsetHeight : rp.on ? 58 : 46)) };
+  const base = Math.max(300, Math.round(window.innerHeight) - (rpp && rpp.offsetHeight ? rpp.offsetHeight : rp.on ? 58 : 46)), P = candleRsiPaneH(base);
+  return { W: Math.max(300, Math.round(window.innerWidth)), H: base - P, P }; // H = graphique des prix ; P = bande RSI en dessous (0 si masquée)
 }
 function candleNiceStep(rng, n) {
   const raw = rng / n, p = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / p;
@@ -2515,6 +2516,95 @@ function candleBbAt(bars, i) { // { m, u, l } à la barre i, ou null tant qu'il 
   const dev = CANDLE_BB_MULT * Math.sqrt(v / n);
   return { m, u: m + dev, l: m - dev };
 }
+// ===== RSI (copie de « RSI.txt », réglages par défaut) : RSI 14 de la clôture, moyenne SMA 14, niveaux 30 / 50 / 70, divergences régulières (pivots 5 / 5, écart 5 à 60), en 1h / 4h / D. Calcul dans le navigateur (aucun appel serveur). =====
+const CANDLE_RSI_LEN = 14, CANDLE_RSI_MA = 14, CANDLE_RSI_LB = 5, CANDLE_RSI_MIN = 5, CANDLE_RSI_MAX = 60, CANDLE_RSI_TF = { 60: 1, 240: 1, '1D': 1 };
+let candleRsi = true; // roue > « RSI » (enregistré)
+try { candleRsi = localStorage.getItem('candleRsi') !== '0'; } catch (e) { /* pas de stockage */ }
+function candleRsiCalc(bars) { // bars : [t, o, h, l, c] ; r / ma : NaN tant qu'il n'y a pas assez de barres
+  const n = bars.length, L = CANDLE_RSI_LEN, M = CANDLE_RSI_MA, K = CANDLE_RSI_LB;
+  const r = new Float64Array(n).fill(NaN), ma = new Float64Array(n).fill(NaN), bull = [], bear = [];
+  let up = 0, dn = 0;
+  for (let i = 1; i < n; i++) { // ta.rma : démarre sur la moyenne simple des 14 premières variations
+    const d = bars[i][4] - bars[i - 1][4], g = Math.max(d, 0), p = Math.max(-d, 0);
+    if (i <= L) { up += g / L; dn += p / L; if (i < L) continue; } else { up = (up * (L - 1) + g) / L; dn = (dn * (L - 1) + p) / L; }
+    r[i] = dn === 0 ? 100 : up === 0 ? 0 : 100 - 100 / (1 + up / dn);
+  }
+  for (let i = L + M - 1; i < n; i++) { let s = 0; for (let q = i - M + 1; q <= i; q++) s += r[q]; ma[i] = s / M; }
+  // divergences : le pivot (barre p) n'est connu que 5 barres plus tard (barre i = p + 5), comme dans le script.
+  // Particularité Pine v6 reproduite exprès (parité avec TradingView) : « A and _inRange(plFound[1]) » n'exécute le ta.barssince de _inRange que si A est vraie ;
+  // l'écart « 5 à 60 » se compte donc en barres où A est vraie, depuis la dernière d'entre elles qui suivait la confirmation d'un pivot (75 / 75 identiques à TradingView).
+  for (const [isLow, list] of [[true, bull], [false, bear]]) {
+    let p0 = -1, p1 = -1, count = -1, justFound = false; // p0 / p1 : dernier et avant-dernier pivots confirmés
+    for (let i = L + 2 * K; i < n; i++) {
+      const p = i - K;
+      let found = true;
+      for (let q = p - K; q <= p + K; q++) if (q !== p && !(isLow ? r[q] > r[p] : r[q] < r[p])) { found = false; break; }
+      if (found) { p1 = p0; p0 = p; }
+      if (p1 >= 0 && (isLow ? r[p] > r[p1] : r[p] < r[p1])) {
+        if (justFound) count = 0; else if (count >= 0) count++;
+        if (found && count >= CANDLE_RSI_MIN && count <= CANDLE_RSI_MAX && (isLow ? bars[p][3] < bars[p1][3] : bars[p][2] > bars[p1][2])) list.push({ i: p, from: p1 });
+      }
+      justFound = found;
+    }
+  }
+  return { r, ma, bull, bear };
+}
+const candleRsiCache = {};
+function candleRsiGet(key, bars) {
+  const a = bars[0], z = bars[bars.length - 1], k = bars.length + '|' + a[0] + '|' + z[0] + '|' + z[2] + '|' + z[3] + '|' + z[4], c = candleRsiCache[key];
+  return c && c.k === k ? c.v : (candleRsiCache[key] = { k, v: candleRsiCalc(bars) }).v;
+}
+// hauteur de la bande RSI sous le graphique (0 = pas de bande)
+const candleRsiPaneH = (base) => (candleRsi && CANDLE_RSI_TF[candleHistTf] && !rp.on && !candleMini ? Math.round(Math.min(190, Math.max(110, base * 0.2))) : 0);
+// bande RSI : placée sous le graphique des prix (y de H à H + P), mêmes abscisses que les bougies de l'historique
+function candleRsiSvg(id, hist, g) {
+  const { W, H, P, AX, edge, hs, sg, jMin, jMax } = g, xr = W - AX, uid = 'rsi-' + id, v = candleRsiGet(id + '|' + candleHistTf, hist), last = hist.length - 1;
+  let vlo = 28, vhi = 72;
+  for (let j = jMin; j <= jMax; j++) { const i = last - j * sg; if (i < 0 || i > last) continue; for (const s of [v.r[i], v.ma[i]]) { if (s < vlo) vlo = s; if (s > vhi) vhi = s; } }
+  vlo -= 4; vhi += 4;
+  const y = (s) => H + 4 + (1 - (s - vlo) / (vhi - vlo)) * (P - 8), f = (s) => s.toFixed(1);
+  const xOf = (k) => edge - (Math.floor((last - k) / sg) + 0.5) * hs;
+  const line = [], maPts = [];
+  for (let j = jMax; j >= jMin; j--) {
+    const i = last - j * sg;
+    if (i < 0 || i > last) continue;
+    const x = f(edge - (j + 0.5) * hs);
+    if (!Number.isNaN(v.r[i])) line.push([x, f(y(v.r[i]))]);
+    if (!Number.isNaN(v.ma[i])) maPts.push(x + ',' + f(y(v.ma[i])));
+  }
+  const grad = (name, a, b, col, oa, ob) => `<linearGradient id="${uid}-${name}" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${f(y(a))}" y2="${f(y(b))}"><stop offset="0" stop-color="${col}" stop-opacity="${oa}"/><stop offset="1" stop-color="${col}" stop-opacity="${ob}"/></linearGradient>`;
+  const clip = (name, top, bot) => `<clipPath id="${uid}-${name}"><rect x="0" y="${f(top)}" width="${xr}" height="${f(Math.max(0, bot - top))}"/></clipPath>`;
+  let s = `<defs>${clip('all', H, H + P)}${clip('ob', H, y(70))}${clip('os', y(30), H + P)}${grad('gu', 100, 70, '#4CAF50', 1, 0)}${grad('gd', 30, 0, '#F23645', 0, 1)}</defs>`;
+  s += `<line x1="0" x2="${W}" y1="${H + 0.5}" y2="${H + 0.5}" stroke="#2a2e39" stroke-width="1"/><g class="pc-rsi" clip-path="url(#${uid}-all)">`;
+  s += `<rect x="0" y="${f(y(70))}" width="${xr}" height="${f(y(30) - y(70))}" fill="#7E57C2" fill-opacity="0.1"/>`;
+  for (const [lv, op] of [[70, 1], [50, 0.5], [30, 1]]) s += `<line x1="0" x2="${xr}" y1="${f(y(lv))}" y2="${f(y(lv))}" stroke="#787B86" stroke-opacity="${op}" stroke-width="0.8" stroke-dasharray="4 4"/>`;
+  if (line.length > 1) {
+    const poly = line[0][0] + ',' + f(y(50)) + ' ' + line.map((p) => p.join(',')).join(' ') + ' ' + line[line.length - 1][0] + ',' + f(y(50));
+    s += `<polygon points="${poly}" fill="url(#${uid}-gu)" clip-path="url(#${uid}-ob)"/><polygon points="${poly}" fill="url(#${uid}-gd)" clip-path="url(#${uid}-os)"/>`;
+    if (maPts.length > 1) s += `<polyline class="pc-rsi-ma" points="${maPts.join(' ')}" fill="none" stroke="#FFEB3B" stroke-width="0.9" stroke-linejoin="round"/>`;
+    s += `<polyline class="pc-rsi-line" points="${line.map((p) => p.join(',')).join(' ')}" fill="none" stroke="#7E57C2" stroke-width="1.2" stroke-linejoin="round"/>`;
+  }
+  for (const [list, col, isBull] of [[v.bull, '#4CAF50', true], [v.bear, '#F23645', false]]) {
+    for (const d of list) {
+      const xa = xOf(d.from), xb = xOf(d.i), yb = y(v.r[d.i]);
+      if (xb < -20 || xa > xr + 20) continue;
+      const m = isBull ? 1 : -1, ly = Math.min(H + P - 13, Math.max(H + 1, isBull ? yb + 6 : yb - 18)); // étiquette sous le creux / au-dessus du sommet, gardée dans la bande
+      s += `<line class="pc-rsi-div" x1="${f(xa)}" y1="${f(y(v.r[d.from]))}" x2="${f(xb)}" y2="${f(yb)}" stroke="${col}" stroke-width="2"/>` +
+        `<path d="M${f(xb)} ${f(yb + m)}l-4 ${m * 6}h8z" fill="${col}"/><rect class="pc-rsi-lbl" x="${f(xb - 13)}" y="${f(ly)}" width="26" height="12" rx="2" fill="${col}"/>` +
+        `<text x="${f(xb)}" y="${f(ly + 9)}" text-anchor="middle" style="fill:#fff;font-size:8.5px;font-weight:700;pointer-events:none">${isBull ? 'Bull' : 'Bear'}</text>`;
+    }
+  }
+  s += '</g>';
+  const lr = v.r[last], lm = v.ma[last];
+  s += `<text class="pc-rsi-name" x="6" y="${H + 12}" style="font-size:10px;fill:#d1d4dc;pointer-events:none">RSI 14<tspan fill="#9575CD" dx="6">${Number.isNaN(lr) ? '' : lr.toFixed(2)}</tspan><tspan fill="#FFEB3B" dx="6">${Number.isNaN(lm) ? '' : lm.toFixed(2)}</tspan></text>`;
+  if (AX) {
+    const tags = [[lr, '#7E57C2', '#fff'], [lm, '#FFEB3B', '#0b0b0b']].filter((t) => !Number.isNaN(t[0])).map(([val, bg, fg]) => ({ y: Math.min(H + P - 7, Math.max(H + 7, y(val))), val, bg, fg }));
+    if (tags.length === 2 && Math.abs(tags[0].y - tags[1].y) < 13) { const dir = tags[1].y >= tags[0].y ? 1 : -1; tags[1].y = tags[0].y + 13 * dir; if (tags[1].y > H + P - 7 || tags[1].y < H + 7) tags[1].y = tags[0].y - 13 * dir; }
+    for (const lv of [70, 50, 30]) if (!tags.some((t) => Math.abs(t.y - y(lv)) < 11)) s += `<text x="${xr + 3}" y="${f(y(lv) + 3.5)}" class="pc-ax pc-pax">${lv}</text>`;
+    for (const t of tags) s += `<rect x="${xr + 1}" y="${f(t.y - 6.5)}" width="${AX - 2}" height="13" rx="2" fill="${t.bg}"/><text x="${f(xr + AX / 2)}" y="${f(t.y + 3.5)}" text-anchor="middle" style="fill:${t.fg};font-size:10px;font-weight:700;pointer-events:none">${t.val.toFixed(1)}</text>`;
+  }
+  return s;
+}
 // ===== Partie droite du graphique : jeux de bougies placés comme dans DTFX — 30m, 1h, 4h, journalier (de gauche à droite), les plus récentes à droite de chaque jeu, avec les bougies jaunes =====
 // Nombre de bougies réglable par jeu (roue ⚙, 1 à 20, 5 par défaut, mémorisé sur l'appareil). Données : fichiers GitHub UNIQUEMENT (aucun appel Vercel).
 const CANDLE_SETS = [['30', '30m', 1800], ['60', '1h', 3600], ['240', '4h', 14400], ['1D', 'D', 86400]];
@@ -2624,7 +2714,7 @@ function candleSvg(day, dly, view, id) {
   const units = candleRightUnits();
   const vals = cs.filter((x) => x.c);
   if (!vals.length && sets.length && !(id && rp.on && rp.id === id)) return ''; // sets vide = tous les jeux masqués : le graphique reste (lignes, historique)
-  const { W, H } = candleDims();
+  const { W, H, P } = candleDims();
   const { AX, TOP, BOT, LEFT } = CANDLE_G;
   const hist = id ? candleHistBars(id) : null;
   const RP = !!(id && rp.on && rp.id === id); // replay : POH, Fibo et PDH/PDL masqués (ils montreraient le futur)
@@ -2679,7 +2769,7 @@ function candleSvg(day, dly, view, id) {
     const x0 = LEFT + xOff + step * d1x.pos;
     fib = fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" stroke="#f5b642" stroke-opacity="0.5" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
   }
-  let hb = '', evb = '', sepSvg = '', xhT = '', zoneSvg = '';
+  let hb = '', evb = '', sepSvg = '', xhT = '', zoneSvg = '', rsiSvg = '';
   if (hist) {
     const hs0 = stepB / 3 * vw.xz, edge = LEFT + xOff - stepB * 0.5 * vw.xz; // hs0 = largeur d'une barre
     const sg = Math.max(1, Math.floor(1.2 / hs0)); // très dézoomé : bougies regroupées (comme TradingView), le graphique reste fluide quel que soit le zoom
@@ -2804,6 +2894,7 @@ function candleSvg(day, dly, view, id) {
         }
       }
     }
+    if (P && !RP) rsiSvg = candleRsiSvg(id, hist, { W, H, P, AX, edge, hs, sg, jMin, jMax });
     candlePlanHits[id] = [];
     if (!RP && candleZones && (candleHistTf === '60' || candleHistTf === '240')) { // IFVG / BPR 1h et 4h (Arii SNIPER) : bouton « Zones » de la roue
       const sz = candleSniperZones(hist, tfSec, Date.now() / 1000);
@@ -2977,7 +3068,7 @@ function candleSvg(day, dly, view, id) {
   const tag = `<line x1="0" x2="${W - AX}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="${lastCol}" stroke-width="0.7" stroke-dasharray="2 3"/>` +
     `<rect x="${W - AX + 1}" y="${(yl - 10).toFixed(1)}" width="${AX - 2}" height="20" fill="${lastCol}"/>` +
     `<text x="${W - AX + 3}" y="${(yl + 4).toFixed(1)}" class="pc-ax pc-pax" style="fill:#fff"${candleAxFit(fmt(lastC))}>${fmt(lastC)}</text>`;
-  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : candleAlSvg(id, y, W - AX, lo, hi, fmt)}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : fibL}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT) : ''}</svg>`;
+  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : candleAlSvg(id, y, W - AX, lo, hi, fmt)}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : fibL}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT) : ''}</svg>`;
 }
 
 // Sweep de la bougie daily précédente (même règle qu'Arii SNIPER) : D0 dépasse le haut de D1 et clôture dessous, ou casse son bas et clôture dessus
@@ -3475,6 +3566,8 @@ function candleSetMenuUpdate() {
   if (dtb) dtb.setAttribute('aria-checked', String(candleDtfx));
   const bbb = m.querySelector('[data-a="bb"]');
   if (bbb) bbb.setAttribute('aria-checked', String(candleBb));
+  const rsb = m.querySelector('[data-a="rsi"]');
+  if (rsb) rsb.setAttribute('aria-checked', String(candleRsi));
   if (ai) ai.disabled = candleMini;
 }
 let candleMiniBack = null; // { id, top } : paire ouverte depuis la liste « 4 candles » et position de défilement, pour y revenir exactement
@@ -3550,6 +3643,11 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
     candleSetMenuUpdate();
     const id = candleCurId();
     if (id) candleRedraw(id, candleViewOf(id));
+  } else if (a.dataset.a === 'rsi') {
+    candleRsi = !candleRsi;
+    try { localStorage.setItem('candleRsi', candleRsi ? '1' : '0'); } catch (err) { /* pas de stockage */ }
+    candleSetMenuUpdate();
+    if (candlePoh) candleRender(); // la hauteur de tous les graphiques change
   } else if (a.dataset.a === 'dtfx') {
     candleDtfx = !candleDtfx;
     try { localStorage.setItem('candleDtfx', candleDtfx ? '1' : '0'); } catch (err) { /* pas de stockage */ }
@@ -4338,6 +4436,7 @@ function candleAlCreate(id, price) {
     const ch = e.target.closest('.cd-chart');
     if (!ch || (rp.on && rp.id === ch.dataset.pair) || (e.pointerType === 'mouse' && e.button !== 0) || cg.pts.size > 1) return;
     const rc = ch.getBoundingClientRect(), id = ch.dataset.pair, x0 = e.clientX, y0 = e.clientY;
+    if (y0 - rc.top > candleDims().H) return; // bande RSI : pas de réticule ni d'alerte de prix
     lp = { x: x0, y: y0, timer: setTimeout(() => { // appui long immobile : création d'une alerte au prix touché
       lp = null;
       if (cg.pts.size !== 1 || Math.hypot(cg.pts.values().next().value.x - x0, cg.pts.values().next().value.y - y0) > 10) return;
@@ -4374,7 +4473,7 @@ function candleAlCreate(id, price) {
     if (xhDown && candleXh && e.pointerId === xhDown.pid && !candleAlDrag) {
       if (!xhDown.moved && Math.hypot(e.clientX - xhDown.x, e.clientY - xhDown.y) < 8) return;
       xhDown.moved = true;
-      candleXh.x = e.clientX - xhDown.rc.left; candleXh.y = e.clientY - xhDown.rc.top;
+      candleXh.x = e.clientX - xhDown.rc.left; candleXh.y = Math.min(candleDims().H - CANDLE_G.BOT, e.clientY - xhDown.rc.top);
       candleRedraw(xhDown.id, candleViewOf(xhDown.id));
       return;
     }
