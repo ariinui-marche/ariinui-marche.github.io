@@ -1466,14 +1466,6 @@ function candleSvg(day, dly, view, id) {
     return `<text class="pc-setname" x="${cx.toFixed(1)}" y="${Math.max(28, Math.min(H - BOT - 40, top - 18)).toFixed(1)}" text-anchor="middle" style="fill:#d1d4dc;font-size:10px;font-weight:700;pointer-events:none">${st.name}</text>`;
   }).join('');
   const axT = []; // étiquettes des lignes : affichées DANS l'échelle de prix à droite (nom de la ligne à la place du prix), centrées sur la ligne
-  let fib = '';
-  const fibT = []; // étiquettes Fibo : toujours au centre exact de leur ligne (jamais décalées), taille ajustée au zoom
-  const daily = cs.filter((x) => x.tf === '1D'), x0d = daily[daily.length - 1], d1x = daily[daily.length - 2] || x0d || { pos: 1.5 }; // jeu journalier masqué : les lignes partent du début de la partie droite
-  const fl = RP ? null : candleFibLevels(dly);
-  if (fl && d1x) {
-    const x0 = LEFT + xOff + step * d1x.pos;
-    fib = fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" stroke="#f5b642" stroke-opacity="0.5" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
-  }
   let hb = '', evb = '', sepSvg = '', xhT = '', zoneSvg = '', rsiSvg = '', xNow = Infinity; // xNow = centre de la bougie courante (dernière barre de l'historique)
   if (hist) {
     const hs0 = stepB / 3 * vw.xz, edge = LEFT + xOff - stepB * 0.5 * vw.xz; // hs0 = largeur d'une barre
@@ -1720,9 +1712,17 @@ function candleSvg(day, dly, view, id) {
     if (names && !is1D) for (const w of wdays) hb += `<text x="${w.x.toFixed(1)}" y="${H - BOT - 2 * R - 26}" text-anchor="middle" style="fill:#4a4a4a;font-size:11px;letter-spacing:1px;pointer-events:none">${names[w.d]}</text>`;
   }
   const yl = Math.min(H - BOT, Math.max(TOP - 20, y(lastC))); // l'étiquette du dernier prix reste visible sur le bord
+  if (!hist) xNow = LEFT + xOff + step * (Math.min(...cs.map((x) => x.pos)) - 0.5); // sans historique : les lignes partent juste avant le premier jeu et traversent tous les jeux
+  let fib = '';
+  const fibT = []; // étiquettes Fibo : toujours au centre exact de leur ligne (jamais décalées), taille ajustée au zoom
+  const daily = cs.filter((x) => x.tf === '1D'), x0d = daily[daily.length - 1], d1x = daily[daily.length - 2] || x0d || { pos: 1.5 }; // jeu journalier masqué : les lignes partent du début de la partie droite
+  const fl = RP ? null : candleFibLevels(dly);
+  if (fl && d1x) {
+    const x0 = Math.min(xNow, LEFT + xOff + step * d1x.pos); // comme PDH / PDL : jusqu'à la bougie courante, à travers tous les jeux
+    fib = fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" class="pc-fibline" stroke="${CANDLE_FIB_COL}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
+  }
   // PDH / PDL : plus haut / plus bas de D1, comme Arii SNIPER (jaune #F5B700 opacité 0,85, pointillé 1 px, étiquette à droite), depuis la bougie courante
   let pd = '';
-  if (!hist) xNow = LEFT + xOff + step * (Math.min(...cs.map((x) => x.pos)) - 0.5); // sans historique : les lignes partent juste avant le premier jeu et traversent tous les jeux
   const dr = (dly || []).slice(-2), pdD1 = dr.length === 2 ? { c: dr[0].slice(1, 5), pos: d1x.pos } : null, pdD0 = daily.length > 1 ? x0d : null;
   if (pdD1 && !RP) {
     const xs = Math.min(xNow, LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5));
@@ -1740,12 +1740,13 @@ function candleSvg(day, dly, view, id) {
       pd += `<line x1="${xs.toFixed(1)}" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="${c}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 3"/>`;
     }
   }
-  // taille des étiquettes Fibo : 16 px au maximum, réduite selon l'écart réel entre deux lignes. Écart trop petit pour les empiler (< 8 px) : 3 colonnes côte à côte, chacune toujours sur sa ligne.
+  // taille des étiquettes Fibo : 16 px au maximum, réduite selon l'écart réel entre deux lignes. Jamais décalées sur le graphique : écart trop petit (< 8 px, fort dézoom) ou chevauchement avec le dernier prix -> étiquette masquée (la ligne reste).
   const fibGap = fibT.length > 1 ? Math.min(...fibT.map((a) => a.y).sort((a, b) => a - b).map((v, i, l) => (i ? v - l[i - 1] : Infinity))) : Infinity;
-  const fibCol = fibGap < 8, fibH = fibCol ? 9 : Math.min(16, fibGap), fibFs = fibCol ? 6.5 : Math.max(6.5, fibH * 0.625);
+  const fibH = Math.min(16, fibGap), fibFs = Math.max(6.5, fibH * 0.625);
+  const fibShow = fibGap < 8 ? [] : fibT.filter((a) => Math.abs(a.y - yl) >= (fibH + 20) / 2);
   { // étiquettes de lignes : jamais l'une sur l'autre, ni sur l'étiquette du dernier prix ou le groupe Fibo (obstacles fixes), restent dans la zone du graphique
     const obs = [{ y: yl, p: true, h: 20 }];
-    if (fibT.length) { const ys = fibT.map((a) => a.y), y0 = Math.min(...ys) - fibH / 2, y1 = Math.max(...ys) + fibH / 2; obs.push({ y: (y0 + y1) / 2, p: true, h: y1 - y0 }); }
+    if (fibShow.length) { const ys = fibShow.map((a) => a.y), y0 = Math.min(...ys) - fibH / 2, y1 = Math.max(...ys) + fibH / 2; obs.push({ y: (y0 + y1) / 2, p: true, h: y1 - y0 }); }
     const it = axT.concat(obs).sort((a, b) => a.y - b.y), gap = (a, b) => ((a.h || 16) + (b.h || 16)) / 2 + 1, top = TOP + 8, bot = H - BOT - 8;
     for (let k = 0; k < 6; k++) {
       for (let n = 1; n < it.length; n++) if (!it[n].p && it[n].y < it[n - 1].y + gap(it[n - 1], it[n])) it[n].y = it[n - 1].y + gap(it[n - 1], it[n]);
@@ -1754,11 +1755,7 @@ function candleSvg(day, dly, view, id) {
     }
   }
   const axl = axT.map((a) => `<rect x="${W - AX + 1}" y="${(a.y - 8).toFixed(1)}" width="${AX - 2}" height="16" rx="3" fill="${a.c}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + 3.5).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:10px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
-  const fibL = fibT.map((a, i) => {
-    const onTag = Math.abs(a.y - yl) < (fibH + 20) / 2, w = fibCol ? (AX - 2) / fibT.length : AX - 2;
-    const x = onTag ? W - AX - (fibCol ? (fibT.length - i) * w : w) - 2 : W - AX + 1 + (fibCol ? i * w : 0);
-    return `<rect class="pc-fib" x="${x.toFixed(1)}" y="${(a.y - fibH / 2).toFixed(2)}" width="${(fibCol ? w - 0.6 : w).toFixed(1)}" height="${fibH.toFixed(2)}" rx="${Math.min(3, fibH / 4).toFixed(1)}" fill="#f5b642" fill-opacity=".92"/><text x="${(x + w / 2).toFixed(1)}" y="${(a.y + fibFs * 0.35).toFixed(2)}" text-anchor="middle" style="fill:#0b0b0b;font-size:${fibFs.toFixed(1)}px;font-weight:700;pointer-events:none">${a.t}</text>`;
-  }).join('');
+  const fibL = fibShow.map((a) => `<rect class="pc-fib" x="${(W - AX + 1).toFixed(1)}" y="${(a.y - fibH / 2).toFixed(2)}" width="${(AX - 2).toFixed(1)}" height="${fibH.toFixed(2)}" rx="${Math.min(3, fibH / 4).toFixed(1)}" fill="${CANDLE_FIB_COL}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + fibFs * 0.35).toFixed(2)}" text-anchor="middle" style="fill:#0b0b0b;font-size:${fibFs.toFixed(1)}px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
   const tag = `<line x1="0" x2="${W - AX}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="${lastCol}" stroke-width="0.7" stroke-dasharray="2 3"/>` +
     `<rect x="${W - AX + 1}" y="${(yl - 10).toFixed(1)}" width="${AX - 2}" height="20" fill="${lastCol}"/>` +
     `<text x="${W - AX + 3}" y="${(yl + 4).toFixed(1)}" class="pc-ax pc-pax" style="fill:#fff"${candleAxFit(fmt(lastC))}>${fmt(lastC)}</text>`;
@@ -1804,6 +1801,7 @@ function candleFilterUpdate() {
   });
 }
 // ===== Zoom / déplacement façon TradingView (pincer à deux doigts, glisser), enregistré par paire =====
+const CANDLE_FIB_COL = '#ff7a00'; // orange des lignes et étiquettes Fibo
 const CANDLE_DEF = { yz: 1, yp: 0, xz: 1, xp: 0 }; // zoom prix, décalage prix (fraction de l'échelle de base), zoom bougies, décalage horizontal (fraction de la largeur)
 try { for (const k of ['candleAlertsV1', 'alerteCacheV1', 'alertLogSeenV1', 'alertLogClearedV1', 'marketRawCache']) localStorage.removeItem(k); } catch (e) { /* nettoyage des fonctions retirées */ }
 const CANDLE_VIEW_LS = 'candleViewV2'; // UNE seule vue (zoom / centrage) partagée par tous les symboles, enregistrée dans le téléphone
