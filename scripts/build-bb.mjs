@@ -1,5 +1,6 @@
 // Filtre « Bollinger » : node scripts/build-bb.mjs  ->  <OUT>/bb.json
 // Boules et étoiles de sweep de la journée en cours dont la mèche porteuse dépasse la bande de Bollinger (SMA 20, 2 écarts-types) en 1h / 4h / daily.
+// ET dont le RSI 14 de la même bougie est aligné : sweep d'un bas = RSI sous 30 (zone rouge), sweep d'un haut = RSI au-dessus de 70 (zone verte).
 // 1h et 4h : étoiles 4H + boules daily, weekly, monthly ; daily : boules daily, weekly, monthly. Aucun appel Vercel : lit les fichiers de bougies déjà produits.
 // Mêmes règles que script.js (sweepMarks de cdx-plans.js, candlePeriodSweeps, candleDailySweeps, candleBbAt).
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -22,6 +23,17 @@ function bbAt(bars, i) {
   for (let q = i - 19; q <= i; q++) v += (bars[q][4] - m) ** 2;
   const dev = 2 * Math.sqrt(v / 20);
   return { u: m + dev, l: m - dev };
+}
+// RSI 14 (même calcul que candleRsiCalc de script.js, comme ta.rsi) : NaN tant qu'il n'y a pas assez de barres
+function rsiSeries(bars) {
+  const L = 14, r = new Float64Array(bars.length).fill(NaN);
+  let up = 0, dn = 0;
+  for (let i = 1; i < bars.length; i++) {
+    const d = bars[i][4] - bars[i - 1][4], g = Math.max(d, 0), p = Math.max(-d, 0);
+    if (i <= L) { up += g / L; dn += p / L; if (i < L) continue; } else { up = (up * (L - 1) + g) / L; dn = (dn * (L - 1) + p) / L; }
+    r[i] = dn === 0 ? 100 : up === 0 ? 0 : 100 - 100 / (1 + up / dn);
+  }
+  return r;
 }
 const barAt = (bars, t) => { let a = 0, b = bars.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (bars[m][0] <= t) a = m; else b = m - 1; } return a; };
 // weekly / monthly : les 2 premières périodes du fichier sont écartées
@@ -61,10 +73,11 @@ for (const pair of PAIRS) {
     // « at » = heure à laquelle le haut / bas balayé a été atteint (5 min, sinon 1h) : sert à l'affichage et au tri ; indispensable en daily, où t n'est que l'ouverture de la bougie
     const reached = (m, span) => { const f = (b) => b[0] >= m.t && b[0] < m.t + span && (m.hi ? b[2] >= m.p - m.p * 1e-9 : b[3] <= m.p + m.p * 1e-9), x = m5.find(f), y = h1.find(f); return y && (!x || x[0] >= y[0] + 3600) ? y[0] : x ? x[0] : m.t; };
     for (const [tf, bars, marks] of [['60', h1, intra1], ['240', h4, intra4], ['1D', daily, onDaily]]) {
+      const rsi = rsiSeries(bars);
       for (const m of marks) {
         if ((tf === '1D' ? Math.floor((m.t + 14400) / 86400) : dayKey(m.t)) !== today) continue;
-        const bb = bbAt(bars, barAt(bars, m.t));
-        if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) signals.push({ pair, tf, kind: m.k, t: m.t, at: reached(m, tf === '1D' ? 86400 : 3600), hi: m.hi, price: m.p, band: m.hi ? bb.u : bb.l, day: today });
+        const i = barAt(bars, m.t), bb = bbAt(bars, i), v = rsi[i]; // bande et RSI lus sur la bougie qui porte la boule / l'étoile
+        if (bb && (m.hi ? m.p > bb.u && v > 70 : m.p < bb.l && v < 30)) signals.push({ rsi: Math.round(v * 100) / 100, pair, tf, kind: m.k, t: m.t, at: reached(m, tf === '1D' ? 86400 : 3600), hi: m.hi, price: m.p, band: m.hi ? bb.u : bb.l, day: today });
       }
     }
   } catch (e) { fails.push(`${pair} : ${e.message}`); }

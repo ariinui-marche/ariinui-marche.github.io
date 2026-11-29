@@ -747,7 +747,7 @@ async function candleYellowLoad() {
     if (candlePoh && document.getElementById('candleList') && !rp.on && !cg.pts.size) { candleRender(); candleNavUpdate(); }
   } catch (e) { /* fichier indisponible : ni repère ni filtre */ }
 }
-// Filtre « Bollinger » : bb.json calculé par GitHub (scripts/build-bb.mjs, aucun appel Vercel) = boules / étoiles de sweep de la journée en cours dont la mèche dépasse la bande, en 1h / 4h / daily
+// Filtre « Bollinger » : bb.json calculé par GitHub (scripts/build-bb.mjs, aucun appel Vercel) = boules / étoiles de sweep de la journée en cours dont la mèche dépasse la bande ET dont le RSI de la même bougie est aligné (bas : < 30, haut : > 70), en 1h / 4h / daily
 const CANDLE_BBSIG_URL = 'https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/bb.json';
 let candleBbSig = null, candleBbSigAt = 0;
 function candleBbSigOf(id) {
