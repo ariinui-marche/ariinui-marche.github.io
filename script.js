@@ -2556,6 +2556,7 @@ function candleRsiGet(key, bars) {
 }
 // hauteur de la bande RSI sous le graphique (0 = pas de bande)
 const candleRsiPaneH = (base) => (candleRsi && CANDLE_RSI_TF[candleHistTf] && !rp.on && !candleMini ? Math.round(Math.min(190, Math.max(110, base * 0.2))) : 0);
+// couleurs des extrêmes RENFORCÉES à la demande (le script TradingView part de transparent à 70 / 30) : visibles dès le dépassement, presque pleines à 85 / 15
 // bande RSI : placée sous le graphique des prix (y de H à H + P), mêmes abscisses que les bougies de l'historique
 function candleRsiSvg(id, hist, g) {
   const { W, H, P, AX, edge, hs, sg, jMin, jMax } = g, xr = W - AX, uid = 'rsi-' + id, v = candleRsiGet(id + '|' + candleHistTf, hist), last = hist.length - 1;
@@ -2574,7 +2575,7 @@ function candleRsiSvg(id, hist, g) {
   }
   const grad = (name, a, b, col, oa, ob) => `<linearGradient id="${uid}-${name}" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${f(y(a))}" y2="${f(y(b))}"><stop offset="0" stop-color="${col}" stop-opacity="${oa}"/><stop offset="1" stop-color="${col}" stop-opacity="${ob}"/></linearGradient>`;
   const clip = (name, top, bot) => `<clipPath id="${uid}-${name}"><rect x="0" y="${f(top)}" width="${xr}" height="${f(Math.max(0, bot - top))}"/></clipPath>`;
-  let s = `<defs>${clip('all', H, H + P)}${clip('ob', H, y(70))}${clip('os', y(30), H + P)}${grad('gu', 100, 70, '#4CAF50', 1, 0)}${grad('gd', 30, 0, '#F23645', 0, 1)}</defs>`;
+  let s = `<defs>${clip('all', H, H + P)}${clip('ob', H, y(70))}${clip('os', y(30), H + P)}${grad('gu', 85, 70, '#4CAF50', 0.95, 0.45)}${grad('gd', 30, 15, '#F23645', 0.45, 0.95)}</defs>`;
   s += `<line x1="0" x2="${W}" y1="${H + 0.5}" y2="${H + 0.5}" stroke="#2a2e39" stroke-width="1"/><g class="pc-rsi" clip-path="url(#${uid}-all)">`;
   s += `<rect x="0" y="${f(y(70))}" width="${xr}" height="${f(y(30) - y(70))}" fill="#7E57C2" fill-opacity="0.1"/>`;
   for (const [lv, op] of [[70, 1], [50, 0.5], [30, 1]]) s += `<line x1="0" x2="${xr}" y1="${f(y(lv))}" y2="${f(y(lv))}" stroke="#787B86" stroke-opacity="${op}" stroke-width="0.8" stroke-dasharray="4 4"/>`;
