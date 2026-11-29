@@ -1631,13 +1631,13 @@ function candleSvg(day, dly, view, id) {
         hb += d;
       }
     }
-    if (!RP && candleZones && (candleHistTf === '60' || candleHistTf === '240')) { // boules et étoiles de sweep en 1h et 4h (bouton « Zones ») ; bougie en cours complétée par les 5 min GitHub
-      const is4 = candleHistTf === '240', h5 = candleHistData[id + (is4 ? '|60' : '|5')]; // 4h : calculé sur tout l'historique 1h (bien plus long que le fichier 5 min), sans les petites boules POH
+    if (!RP && candleZones && (candleHistTf === '60' || candleHistTf === '240')) { // boules et étoiles de sweep en 1h et 4h (bouton « Zones ») ; bougie en cours complétée par les 5 min GitHub ; petites boules POH retirées sur tous les timeframes
+      const is4 = candleHistTf === '240', h5 = candleHistData[id + (is4 ? '|60' : '|5')]; // 4h : calculé sur tout l'historique 1h (bien plus long que le fichier 5 min)
       const sb = is4 ? (h5 && h5.bars.length > 100 ? candleSweepBallsAll(id + '|4h', candleDtfxLive(id, '60', h5.bars)) : null)
         : h5 && h5.bars.length > 600 ? candleSweepBallsAll(id, h5.bars) : candleSweepBalls(candleDtfxLive(id, '60', hist)); // 1h : tout l'historique 5 min ; en attendant son arrivée : 2 derniers jours sur la 1h
       if (sb) {
         const xOfT = (t) => { let a = 0, b = hist.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= t) a = m; else b = m - 1; } return edge - (Math.floor((hist.length - 1 - a) / sg) + 0.5) * hs; };
-        for (const [list, rad, cHi, cLo, op] of [[is4 ? [] : sb.poh, 4, '#F23645', '#089981', 0.85], [sb.d, 6, '#FF8A80', '#00E676', 0.9]]) {
+        for (const [list, rad, cHi, cLo, op] of [[sb.d, 6, '#FF8A80', '#00E676', 0.9]]) {
           for (const m of list) {
             const x = xOfT(m.t), yy = y(m.p);
             if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
@@ -1681,16 +1681,14 @@ function candleSvg(day, dly, view, id) {
         for (const f of pls.zones.fvg) zr(f.ts, null, f.top, f.bot, CANDLE_PLAN_SESS[f.sid] || CANDLE_PLAN_SESS[0], 0.35, '', false);
         for (const g of pls.zones.ifv) zr(g.ts, null, g.ot, g.obt, g.hot ? '#f23645' : g.ib ? '#F9A825' : '#E65100', g.hot ? 0.4 : 0.14, 'IFVG', false);
         for (const g of pls.zones.bprs) zr(g.ts, g.te, g.ot, g.obt, g.bull ? '#00E676' : '#FF1744', 0.18, 'BPR', true);
-        if (pls.zones.sw) { // marqueurs de sweep (boules POH / daily, étoiles 4H) posés sur l'extrême balayé
+        if (pls.zones.sw) { // marqueurs de sweep (boules daily, étoiles 4H ; petites boules POH retirées) posés sur l'extrême balayé
           let mk = '';
           const put = (m, kind) => {
             const x = xOf(idxOf(m.t)), yy = y(m.p);
             if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) return;
-            if (kind === 'p') mk += `<circle cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="4" fill="${m.hi ? '#F23645' : '#089981'}" fill-opacity=".85"/>`;
-            else if (kind === 'd') mk += `<circle cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${m.hi ? '#FF8A80' : '#00E676'}" fill-opacity=".9"/>`;
+            if (kind === 'd') mk += `<circle cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${m.hi ? '#FF8A80' : '#00E676'}" fill-opacity=".9"/>`;
             else mk += `<text x="${x.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:15px;pointer-events:none">&#9733;</text>`;
           };
-          for (const m of pls.zones.sw.poh) put(m, 'p');
           for (const m of pls.zones.sw.d) put(m, 'd');
           for (const m of pls.zones.sw.h4) put(m, 'h');
           hb += mk;
