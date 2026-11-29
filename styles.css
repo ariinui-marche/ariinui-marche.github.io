@@ -129,62 +129,26 @@ main {
 
 .charts-intro { font-size: 12px; color: var(--text-dim); line-height: 1.4; margin-bottom: 12px; }
 /* Charts : liste une colonne, nom + bougies Daily (SVG) */
-.cd-list { display: flex; flex-direction: column; gap: 14px; }
+
 .cd-row { border: 1px solid var(--border, #2a2a2a); border-radius: 8px; background: #0f0f0f; overflow: hidden; }
 .cd-head, .cd-chart { display: block; width: 100%; background: none; border: 0; padding: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .cd-head { padding: 10px 14px 0; }
 .cd-name { font-size: 15px; font-weight: 700; letter-spacing: .5px; color: var(--text, #e5e5e5); }
 .cd-bull .cd-name { color: #26a69a; }
 .cd-bear .cd-name { color: #ef5350; }
-.cd-svg { display: block; width: 100%; height: 240px; }
 
 /* Bulles drapeau des annonces éco (style TradingView) sous le graphique */
-.cd-evstrip { --b: 17px; position: relative; height: calc(var(--rows) * (var(--b) + 3px) + 4px); margin: 0 0 4px; }
-.cd-plot { position: relative; }
-.cd-lines { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
-.cd-evline { position: absolute; top: 0; bottom: 0; width: 1px; background: repeating-linear-gradient(to bottom, #5a5e68 0 2px, transparent 2px 4px); }
-.cd-plot .cd-chart { position: relative; z-index: 1; }
-.cd-plot .cd-evstrip { z-index: 2; }
-.cd-bub { position: absolute; top: calc(var(--row) * (var(--b) + 3px) + 2px); transform: translateX(-50%); width: var(--b); height: var(--b); padding: 0; border-radius: 50%; background: #1a1a1a; border: 1.5px solid #ef5350; display: flex; align-items: center; justify-content: center; font-size: calc(var(--b) * .78); line-height: 1; cursor: pointer; overflow: hidden; }
-.cd-bub.cd-bub-med { border-color: #f0a030; }
-.cd-bub.cd-bub-on { background: #2a2a2a; box-shadow: 0 0 0 2px rgba(255,255,255,.25); }
-.cd-bub img.emoji { height: 1em; width: 1em; vertical-align: 0; margin: 0; }
-.cd-evcard { position: absolute; bottom: calc(100% + 6px); z-index: 5; background: #17181c; border: 1px solid #343741; border-radius: 8px; padding: 8px 10px; box-shadow: 0 6px 18px rgba(0,0,0,.55); font-size: 12px; line-height: 1.35; color: var(--text, #e5e5e5); }
-.cd-evhead { font-weight: 700; margin-bottom: 6px; }
-.cd-evhead img.emoji { height: 1.1em; width: 1.1em; }
-.cd-evrow { display: grid; grid-template-columns: 8px 38px 1fr; column-gap: 6px; align-items: baseline; padding: 3px 0; border-top: 1px solid #262830; }
-.cd-evdot { width: 8px; height: 8px; border-radius: 50%; background: #ef5350; align-self: center; }
-.cd-evdot.cd-bub-med { background: #f0a030; }
-.cd-evtime { color: #9aa0a6; font-variant-numeric: tabular-nums; }
-.cd-evnums { grid-column: 3; display: flex; gap: 10px; color: #9aa0a6; font-size: 11px; }
-.cd-evnums b { color: var(--text, #e5e5e5); font-weight: 600; }
-.cd-evmore { color: #9aa0a6; padding-top: 4px; border-top: 1px solid #262830; }
-@media (max-width: 480px) { .cd-evstrip { --b: 13px; } .cd-evcard { font-size: 11.5px; } }
-.cd-detail:not(:empty) { border-top: 1px solid var(--border, #2a2a2a); padding: 12px 16px 0; }
-.cd-detail .chart-block:last-child .tv-chart-widget { margin-bottom: 0; }
+
 /* Daily TradingView = même dimension que le graphique SVG de la liste */
-.cd-detail .chart-block:first-child .tv-chart-widget { height: 272px; margin: 0 -16px; } /* 240 + 32px de mention TradingView */
-.cd-detail .chart-block:first-child .chart-block-label { display: none; }
+ /* 240 + 32px de mention TradingView */
+
 /* Pas d'option « masquer l'échelle de prix » dans le widget : on pousse le widget
    64px hors du cadre, l'échelle de droite est rognée (overflow hidden) */
-.cd-detail .chart-block:first-child .tv-chart-widget { overflow: hidden; }
+
 /* Logo TradingView intégré (bas gauche du tracé) : widget décalé de 52px vers la gauche,
    la partie gauche (plus anciennes bougies) est rognée ; la mention « by TradingView » reste sous le graphique */
-.cd-detail .chart-block:first-child .tradingview-widget-container { width: calc(100% + 116px) !important; margin-left: -52px; }
-@media (max-width: 480px) { .cd-svg { height: 200px; } .cd-detail .chart-block:first-child .tv-chart-widget { height: 232px; } }
 
 .charts-grid { display: flex; flex-direction: column; gap: 20px; margin-top: 18px; }
-.chart-block-label {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--text-dim);
-  margin-bottom: 8px;
-}
-.tv-chart-widget { height: 420px; margin: 0 -16px; }
-.chart-block:last-child .tv-chart-widget { margin-bottom: -16px; }
-.tv-chart-widget .tradingview-widget-container,
-.tv-chart-widget .tradingview-widget-container__widget { height: 100%; }
 
 .tv-news-widget { height: 650px; margin: 0 -16px -16px; }
 .tv-news-widget .tradingview-widget-container,
@@ -768,8 +732,8 @@ footer {
   main { padding: 12px 8px; }
   .panel { padding: 12px 10px; }
   .tv-news-widget { height: 80vh; margin: 0 -10px -12px; }
-  .tv-chart-widget { height: 100vh; margin: 0 -18px; }
-  .chart-block:last-child .tv-chart-widget { margin-bottom: -12px; }
+  
+  
   .mini-calendar { padding: 10px 6px; margin-left: -4px; margin-right: -4px; }
   .cal-grid { gap: 2px; }
   .cal-day { font-size: 15px; }

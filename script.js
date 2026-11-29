@@ -30,7 +30,7 @@ function parseEmoji(el) {
   if (window.twemoji) twemoji.parse(el, { folder: 'svg', ext: '.svg' });
 }
 
-// Liste des symboles (utilisée par Charts et CANDLE)
+// Liste des symboles (CANDLE)
 const CORR_ALL_PAIRS = [
   { id: 'EURUSD', label: 'EUR/USD', category: 'Major' },
   { id: 'GBPUSD', label: 'GBP/USD', category: 'Major' },
@@ -71,150 +71,14 @@ const CANDLE_PAIRS = CORR_ALL_PAIRS.concat(CANDLE_EXTRA);
 const candleLbl = (id) => (CANDLE_PAIRS.find((p) => p.id === id) || { label: id }).label;
 const CANDLE_IDX_CCY = { US30: 'USD', USTEC: 'USD', US500: 'USD', DE40: 'EUR', UK100: 'GBP', JP225: 'JPY' }; // devise des news affichées sur les indices
 const candleDec = (v) => (v >= 1000 ? 2 : v >= 20 ? 3 : 5); // décimales affichées
-// ── Charts — pick one pair, get its Daily/4H/1H TradingView charts stacked ──
-// Pair catalog: CORR_ALL_PAIRS above. Each chart is TradingView's script-embed "Advanced Chart" widget
-// (an iframe under the hood, not the TV.js container_id API that never
-// worked in this project — see feedback_tradingview_charts). Charts are
-// only ever created in response to a pair click, which can only happen
-// once this panel is already open and visible, so there's no risk of the
-// 0×0-on-hidden-container issue the lazy-loaded TradingView News widget has.
-
-function tvSymbolFor(id) {
-  if (id === 'XAUUSD') return 'OANDA:XAUUSD';
-  if (id === 'BTCUSD') return 'COINBASE:BTCUSD';
-  if (id === 'ETHUSD') return 'COINBASE:ETHUSD';
-  return `FX:${id}`;
-}
-
-const CHART_TIMEFRAMES = [
-  { interval: 'D', label: 'Daily' },
-];
-
-function chartBlockHtml(symbol, label) {
-  const symbolPath = symbol.replace(':', '-');
-  return `
-    <div class="chart-block">
-      <div class="chart-block-label">${label}</div>
-      <div class="tv-chart-widget">
-        <div class="tradingview-widget-container" style="height:100%;width:100%">
-          <div class="tradingview-widget-container__widget" style="height:calc(100% - 32px);width:100%"></div>
-          <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/${symbolPath}/" rel="noopener nofollow" target="_blank"><span class="blue-text">${symbol} chart</span></a><span class="trademark"> by TradingView</span></div>
-        </div>
-      </div>
-    </div>`;
-}
-
-// Liste unique, une colonne : nom du symbole + bougies Daily dessinées en SVG
-// (données data/daily-candles.json, mises à jour par GitHub Actions). Triées à
-// l'ouverture du panneau : 2 dernières bougies clôturées (hier + avant-hier)
-// haussières → baissières → autres. Un clic ouvre les graphiques TradingView.
-
-let chartsSelectedPair = null;
-let chartsCandles = null;
-let chartsEco = []; // événements High + Medium du calendrier éco (lignes verticales + bulles)
-
-// Clé de jour FX (identique à scripts/fetch-candles.mjs) : la journée bascule à 17h New York,
-// la bougie est étiquetée par minuit UTC de sa date.
-const CHARTS_NY = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hourCycle: 'h23',
-  year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit' });
-function chartsDayKey(tsSec) {
-  const p = Object.fromEntries(CHARTS_NY.formatToParts(new Date(tsSec * 1000)).map((x) => [x.type, x.value]));
-  return Math.floor(Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour + 7) / 86400000) * 86400;
-}
-
-// Index des annonces High + Medium par « devise|jour FX » (lignes verticales + bulles drapeau).
+// ── Utilitaires repris de l'ancienne section Charts (supprimée) : devises des news de CANDLE et tri des symboles ──
+let chartsCandles = null; // bougies journalières (data/daily-candles.json)
 const CHARTS_MAJORS = ['USD', 'EUR', 'GBP', 'JPY', 'AUD', 'NZD', 'CAD', 'CHF'];
-let chartsEcoIndex = new Map();
-function chartsBuildEcoIndex() {
-  chartsEcoIndex = new Map();
-  for (const e of chartsEco) {
-    const k = `${e.country}|${chartsDayKey(new Date(e.date).getTime() / 1000)}`;
-    if (!chartsEcoIndex.has(k)) chartsEcoIndex.set(k, []);
-    chartsEcoIndex.get(k).push(e);
-  }
-}
+
 // Devises d'une paire qui comptent (XAU / BTC / ETH : seulement USD)
 function chartsPairCcys(pairId) {
   if (CANDLE_IDX_CCY[pairId]) return [CANDLE_IDX_CCY[pairId]];
   return [pairId.slice(0, 3), pairId.slice(3, 6)].filter((c) => CHARTS_MAJORS.includes(c));
-}
-// Jours (clés de bougie) où une annonce High/Medium d'une des devises de la paire a eu lieu
-function chartsEcoDays(pairId) {
-  const days = new Set();
-  for (const c of chartsPairCcys(pairId)) {
-    for (const k of chartsEcoIndex.keys()) if (k.startsWith(c + '|')) days.add(+k.slice(4));
-  }
-  return days;
-}
-
-// Lignes verticales pointillées des jours d'annonces (derrière les bougies, jusqu'aux bulles).
-// Un seul élément par jour ; sa position est calée sur un pixel entier (chartsSnapLines) pour un trait net.
-function chartsLinesHtml(series, pairId) {
-  const closed = chartsClosed(series).slice(-30);
-  const days = chartsEcoDays(pairId);
-  const W = 600, PAD = 8, step = (W - 2 * PAD) / closed.length;
-  const spans = closed.map((c, i) => days.has(c[0])
-    ? `<span class="cd-evline" data-pct="${((PAD + step * (i + 0.5)) / W * 100).toFixed(3)}"></span>` : '').join('');
-  return `<div class="cd-lines">${spans}</div>`;
-}
-function chartsSnapLines() {
-  document.querySelectorAll('.cd-lines').forEach((box) => {
-    const w = box.clientWidth;
-    box.querySelectorAll('.cd-evline').forEach((l) => { l.style.left = Math.round(+l.dataset.pct / 100 * w) + 'px'; });
-  });
-}
-let chartsSnapTimer = null;
-window.addEventListener('resize', () => { clearTimeout(chartsSnapTimer); chartsSnapTimer = setTimeout(chartsSnapLines, 120); });
-
-// Bandeau de bulles drapeau sous le graphique (style TradingView) : une rangée par devise,
-// bulle rouge = High, orange = Medium. Clic / toucher = infobulle avec les annonces du jour.
-function chartsEvStrip(series, pairId) {
-  const closed = chartsClosed(series).slice(-30);
-  const ccys = chartsPairCcys(pairId);
-  if (!closed.length || !ccys.length) return '';
-  const W = 600, PAD = 8, step = (W - 2 * PAD) / closed.length;
-  let bubbles = '';
-  ccys.forEach((ccy, row) => {
-    closed.forEach((c, i) => {
-      const evs = chartsEcoIndex.get(`${ccy}|${c[0]}`);
-      if (!evs) return;
-      const high = evs.some((e) => e.impact === 'High');
-      const left = ((PAD + step * (i + 0.5)) / W * 100).toFixed(2);
-      bubbles += `<button type="button" class="cd-bub ${high ? 'cd-bub-high' : 'cd-bub-med'}" style="left:${left}%;--row:${row}" data-ccy="${ccy}" data-key="${c[0]}" aria-label="${ccy} announcements">${COUNTRY_FLAGS[ccy] || ''}</button>`;
-    });
-  });
-  return `<div class="cd-evstrip" style="--rows:${ccys.length}">${bubbles}</div>`;
-}
-
-const chartsEsc = (t) => String(t).replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
-
-function chartsShowEvCard(bub) {
-  const strip = bub.closest('.cd-evstrip');
-  const had = strip.querySelector('.cd-evcard');
-  strip.parentElement.parentElement.querySelectorAll('.cd-evcard').forEach((c) => c.remove());
-  document.querySelectorAll('.cd-bub-on').forEach((b) => b.classList.remove('cd-bub-on'));
-  if (had && had.dataset.for === bub.dataset.ccy + bub.dataset.key) return; // 2e clic = fermer
-  const evs = (chartsEcoIndex.get(`${bub.dataset.ccy}|${bub.dataset.key}`) || []).slice()
-    .sort((a, b) => (b.impact === 'High') - (a.impact === 'High') || new Date(a.date) - new Date(b.date));
-  const day = new Date(+bub.dataset.key * 1000).toLocaleDateString('en-GB', { weekday: 'short', day: '2-digit', month: 'short', timeZone: 'UTC' });
-  const val = (l, v) => (v ? `<span>${l} <b>${chartsEsc(v)}</b></span>` : '');
-  const rows = evs.slice(0, 8).map((e) => {
-    const t = new Date(e.date).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
-    const nums = val('A', e.actual) + val('F', e.forecast) + val('P', e.previous);
-    return `<div class="cd-evrow"><span class="cd-evdot ${e.impact === 'High' ? 'cd-bub-high' : 'cd-bub-med'}"></span><span class="cd-evtime">${t}</span><span class="cd-evtitle">${chartsEsc(e.title)}</span>${nums ? `<div class="cd-evnums">${nums}</div>` : ''}</div>`;
-  }).join('');
-  const more = evs.length > 8 ? `<div class="cd-evmore">+${evs.length - 8} more</div>` : '';
-  const card = document.createElement('div');
-  card.className = 'cd-evcard';
-  card.dataset.for = bub.dataset.ccy + bub.dataset.key;
-  card.innerHTML = `<div class="cd-evhead">${COUNTRY_FLAGS[bub.dataset.ccy] || ''} ${bub.dataset.ccy} · ${day}</div>${rows}${more}`;
-  strip.appendChild(card);
-  if (window.twemoji) twemoji.parse(card, { folder: 'svg', ext: '.svg' });
-  const w = strip.clientWidth, cw = Math.min(260, w - 16);
-  card.style.width = cw + 'px';
-  const center = bub.offsetLeft;
-  card.style.left = Math.max(8, Math.min(center - cw / 2, w - cw - 8)) + 'px';
-  bub.classList.add('cd-bub-on');
 }
 
 function chartsClosed(series) {
@@ -235,128 +99,6 @@ function chartsScore(id) {
   const group = bull(a) && bull(b) ? 0 : bear(a) && bear(b) ? 1 : 2;
   return { group, move: Math.abs((b[4] - a[1]) / a[1]) };
 }
-
-function chartsSvg(series, pairId) {
-  const closed = chartsClosed(series).slice(-30);
-  if (!closed.length) return '';
-  const W = 600, H = 240, PAD = 8;
-  const hi = Math.max(...closed.map((c) => c[2]));
-  const lo = Math.min(...closed.map((c) => c[3]));
-  const rng = hi - lo || 1;
-  const y = (v) => (PAD + (1 - (v - lo) / rng) * (H - 2 * PAD)).toFixed(1);
-  const step = (W - 2 * PAD) / closed.length;
-  const bw = Math.max(2, step * 0.72);
-  return `<svg class="cd-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">` +
-    closed.map((c, i) => {
-      const x = PAD + step * (i + 0.5);
-      const up = c[4] >= c[1];
-      const col = up ? '#26a69a' : '#ef5350';
-      const top = y(Math.max(c[1], c[4]));
-      const h = Math.max(1, Math.abs(y(c[1]) - y(c[4])));
-      return `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(c[2])}" y2="${y(c[3])}" stroke="${col}" stroke-width="1.6"/>` +
-        `<rect x="${(x - bw / 2).toFixed(1)}" y="${top}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" fill="${col}"/>`;
-    }).join('') + '</svg>';
-}
-
-function chartsRenderList() {
-  const list = document.getElementById('chartsList');
-  if (!chartsCandles) {
-    list.innerHTML = '<div class="charts-intro">Daily candles unavailable right now.</div>';
-    return;
-  }
-  const rows = CORR_ALL_PAIRS
-    .filter((p) => chartsCandles[p.id])
-    .map((p) => ({ p, s: chartsScore(p.id) }))
-    .sort((x, y) => x.s.group - y.s.group || y.s.move - x.s.move);
-  const keep = candleIndex();
-  list.innerHTML = rows.map(({ p, s }) => {
-    const open = chartsSelectedPair === p.id;
-    const cls = s.group === 0 ? 'cd-bull' : s.group === 1 ? 'cd-bear' : '';
-    return `<div class="cd-row ${cls}">
-      <button type="button" class="cd-head" data-pair="${p.id}" aria-expanded="${open}">
-        <span class="cd-name">${p.label}</span>
-      </button>
-      <div class="cd-plot">
-        ${chartsLinesHtml(chartsCandles[p.id], p.id)}
-        <button type="button" class="cd-chart" data-pair="${p.id}" aria-label="${p.label} detail">${chartsSvg(chartsCandles[p.id], p.id)}</button>
-        ${chartsEvStrip(chartsCandles[p.id], p.id)}
-      </div>
-      <div class="cd-detail" id="cd-detail-${p.id}"></div>
-    </div>`;
-  }).join('');
-  if (window.twemoji) twemoji.parse(list, { folder: 'svg', ext: '.svg' });
-  chartsSnapLines();
-  if (chartsSelectedPair) chartsOpenDetail(chartsSelectedPair);
-}
-
-function chartsOpenDetail(id, interval = 'D', boxPrefix = 'cd-detail-') {
-  const box = document.getElementById(`${boxPrefix}${id}`);
-  if (!box) return;
-  const symbol = tvSymbolFor(id);
-  box.innerHTML = CHART_TIMEFRAMES.map((tf) => chartBlockHtml(symbol, tf.label)).join('');
-  // <script> inséré via innerHTML ne s'exécute jamais : créer chaque script à la main.
-  box.querySelectorAll('.tradingview-widget-container').forEach((container, i) => {
-    const script = document.createElement('script');
-    script.type = 'text/javascript';
-    script.async = true;
-    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
-    script.text = JSON.stringify({
-      allow_symbol_change: false, calendar: false, details: false, hide_side_toolbar: true,
-      hide_top_toolbar: i === 0, hide_legend: i === 0, hide_volume: true, hotlist: false,
-      // Daily : graphique nu (ni barre du haut, ni légende, ni volume), comme la miniature SVG
-      disabled_features: ['volume_force_overlay', 'create_volume_indicator_by_default'],
-      interval, locale: 'en', save_image: false, style: '1',
-      symbol, theme: 'dark', timezone: 'Etc/UTC', backgroundColor: '#0F0F0F',
-      gridColor: 'rgba(242, 242, 242, 0.2)', watchlist: [], withdateranges: false,
-      compareSymbols: [], support_host: 'https://www.tradingview.com', studies: [], autosize: true,
-    });
-    container.appendChild(script);
-  });
-}
-
-async function chartsLoad() {
-  try {
-    const res = await fetch('./data/daily-candles.json', { cache: 'no-store' });
-    if (!res.ok) throw new Error(res.status);
-    chartsCandles = (await res.json()).pairs;
-  } catch (e) {
-    if (!chartsCandles) chartsCandles = null;
-  }
-  try {
-    const r = await fetch('./data/eco-calendar.json', { cache: 'no-store' });
-    const d = r.ok ? await r.json() : null;
-    chartsEco = ((d && d.events) || []).filter((e) => (e.impact === 'High' || e.impact === 'Medium') && e.date);
-    chartsBuildEcoIndex();
-  } catch (e) { /* lignes éco facultatives */ }
-  chartsRenderList();
-}
-
-document.getElementById('chartsList').addEventListener('click', (e) => {
-  const bub = e.target.closest('.cd-bub');
-  if (bub) { e.stopPropagation(); chartsShowEvCard(bub); return; }
-  if (!e.target.closest('.cd-evcard')) {
-    document.querySelectorAll('.cd-evcard').forEach((c) => c.remove());
-    document.querySelectorAll('.cd-bub-on').forEach((b) => b.classList.remove('cd-bub-on'));
-  }
-  const btn = e.target.closest('[data-pair]');
-  if (!btn) return;
-  const id = btn.dataset.pair;
-  const wasOpen = chartsSelectedPair === id;
-  if (chartsSelectedPair) {
-    const prev = document.getElementById(`cd-detail-${chartsSelectedPair}`);
-    if (prev) prev.innerHTML = '';
-  }
-  chartsSelectedPair = wasOpen ? null : id;
-  if (!wasOpen) chartsOpenDetail(id);
-});
-
-document.getElementById('chartsToggle')?.addEventListener('click', (e) => {
-  const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
-  e.currentTarget.setAttribute('aria-expanded', String(!expanded));
-  document.getElementById('chartsBody').classList.toggle('collapsed', expanded);
-  if (!expanded) chartsLoad(); // à chaque ouverture : tri recalculé
-});
-
 
 let currentEvents = [];
 const currentImpactFilters = new Set(); // vide = All
