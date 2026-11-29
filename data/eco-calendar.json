@@ -1,5 +1,9 @@
 {
-  "timestamp": "2026-11-28T23:40:00.284Z",
+  "timestamp": "2026-11-29T02:02:25.682Z",
+  "ffWeek": {
+    "start": "2026-11-22T00:00:00-05:00",
+    "end": "2026-11-29T05:00:00.000Z"
+  },
   "events": [
     {
       "title": "Bank Holiday",
@@ -14519,15 +14523,6 @@
       "actual": "53.7"
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-11-24T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-4.3%",
-      "actual": ""
-    },
-    {
       "title": "German ifo Business Climate",
       "country": "EUR",
       "date": "2026-11-24T04:00:00-05:00",
@@ -14697,15 +14692,6 @@
       "forecast": "0.2%",
       "previous": "0.2%",
       "actual": "0.1%"
-    },
-    {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-11-25T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-4.3%",
-      "actual": ""
     },
     {
       "title": "UBS Economic Expectations",
@@ -15059,256 +15045,494 @@
       "actual": "0.9%"
     },
     {
-      "title": "GDP m/m",
+      "title": "GDP Growth Rate Annualized",
       "country": "CAD",
-      "date": "2026-11-30T07:30:00-04:00",
+      "date": "2026-11-30T13:30:00.000Z",
       "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
+      "forecast": "1.5%",
+      "previous": "3.3%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "GDP q/q",
+      "title": "GDP Growth Rate QoQ",
+      "country": "CAD",
+      "date": "2026-11-30T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.8%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Inflation Rate YoY Flash",
+      "country": "EUR",
+      "date": "2026-12-01T10:00:00.000Z",
+      "impact": "High",
+      "forecast": "3.9%",
+      "previous": "4%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "ISM Manufacturing PMI",
+      "country": "USD",
+      "date": "2026-12-01T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "55",
+      "previous": "55.5",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "JOLTs Job Openings",
+      "country": "USD",
+      "date": "2026-12-01T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "7.5M",
+      "previous": "7.523M",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "GDP Growth Rate QoQ",
       "country": "AUD",
-      "date": "2026-12-01T18:30:00-04:00",
+      "date": "2026-12-02T00:30:00.000Z",
       "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
+      "forecast": "0.5%",
+      "previous": "0.4%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "Employment Change",
-      "country": "CAD",
-      "date": "2026-12-04T07:30:00-04:00",
+      "title": "Consumer Confidence",
+      "country": "JPY",
+      "date": "2026-12-02T05:00:00.000Z",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "actual": ""
+      "previous": "35",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Balance of Trade",
+      "country": "AUD",
+      "date": "2026-12-03T00:30:00.000Z",
+      "impact": "High",
+      "forecast": "A$1.561B",
+      "previous": "A$2.826B",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "ISM Services PMI",
+      "country": "USD",
+      "date": "2026-12-03T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "54.6",
+      "previous": "54.5",
+      "actual": "",
+      "src": "tv"
     },
     {
       "title": "Unemployment Rate",
       "country": "CAD",
-      "date": "2026-12-04T07:30:00-04:00",
+      "date": "2026-12-04T13:30:00.000Z",
       "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
+      "forecast": "6.6%",
+      "previous": "6.7%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "Average Hourly Earnings m/m",
+      "title": "Non Farm Payrolls",
       "country": "USD",
-      "date": "2026-12-04T07:30:00-04:00",
+      "date": "2026-12-04T13:30:00.000Z",
       "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "Non-Farm Employment Change",
-      "country": "USD",
-      "date": "2026-12-04T07:30:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
+      "forecast": "90K",
+      "previous": "165K",
+      "actual": "",
+      "src": "tv"
     },
     {
       "title": "Unemployment Rate",
       "country": "USD",
-      "date": "2026-12-04T07:30:00-04:00",
+      "date": "2026-12-04T13:30:00.000Z",
       "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "Official Cash Rate",
-      "country": "NZD",
-      "date": "2026-12-08T19:00:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "RBNZ Monetary Policy Statement",
-      "country": "NZD",
-      "date": "2026-12-08T19:00:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "RBNZ Rate Statement",
-      "country": "NZD",
-      "date": "2026-12-08T19:00:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "RBNZ Press Conference",
-      "country": "NZD",
-      "date": "2026-12-08T20:00:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "BOC Rate Statement",
+      "title": "Ivey PMI",
       "country": "CAD",
-      "date": "2026-12-09T09:45:00-04:00",
+      "date": "2026-12-04T15:00:00.000Z",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "actual": ""
+      "previous": "56.4",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "Overnight Rate",
+      "title": "Ivey PMI s.a",
       "country": "CAD",
-      "date": "2026-12-09T09:45:00-04:00",
+      "date": "2026-12-04T15:00:00.000Z",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "actual": ""
+      "previous": "58.3",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "BOC Press Conference",
+      "title": "Michigan Consumer Sentiment Prel",
+      "country": "USD",
+      "date": "2026-12-04T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "52.5",
+      "previous": "51",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "NAB Business Confidence",
+      "country": "AUD",
+      "date": "2026-12-08T00:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "-15",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "RBA Interest Rate Decision",
+      "country": "AUD",
+      "date": "2026-12-08T03:30:00.000Z",
+      "impact": "High",
+      "forecast": "4.85%",
+      "previous": "4.85%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Interest Rate",
       "country": "CAD",
-      "date": "2026-12-09T10:30:00-04:00",
+      "date": "2026-12-09T14:45:00.000Z",
       "impact": "High",
       "forecast": "",
       "previous": "",
-      "actual": ""
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "Federal Funds Rate",
+      "title": "Existing Home Sales",
       "country": "USD",
-      "date": "2026-12-09T14:00:00-04:00",
+      "date": "2026-12-09T15:00:00.000Z",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "actual": ""
+      "previous": "3.75M",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "FOMC Economic Projections",
+      "title": "Interest Rate",
       "country": "USD",
-      "date": "2026-12-09T14:00:00-04:00",
+      "date": "2026-12-09T19:00:00.000Z",
       "impact": "High",
       "forecast": "",
       "previous": "",
-      "actual": ""
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "FOMC Statement",
+      "title": "Core Inflation Rate MoM",
       "country": "USD",
-      "date": "2026-12-09T14:00:00-04:00",
+      "date": "2026-12-10T13:30:00.000Z",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "actual": ""
+      "previous": "0.3%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "FOMC Press Conference",
+      "title": "Core Inflation Rate YoY",
       "country": "USD",
-      "date": "2026-12-09T14:30:00-04:00",
+      "date": "2026-12-10T13:30:00.000Z",
       "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
+      "forecast": "2.7%",
+      "previous": "2.6%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "SNB Monetary Policy Assessment",
-      "country": "CHF",
-      "date": "2026-12-10T03:30:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "SNB Policy Rate",
-      "country": "CHF",
-      "date": "2026-12-10T03:30:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "SNB Press Conference",
-      "country": "CHF",
-      "date": "2026-12-10T04:00:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "Core CPI m/m",
+      "title": "Inflation Rate MoM",
       "country": "USD",
-      "date": "2026-12-10T08:30:00-04:00",
+      "date": "2026-12-10T13:30:00.000Z",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "actual": ""
+      "previous": "0.4%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "Core CPI y/y",
+      "title": "Inflation Rate YoY",
       "country": "USD",
-      "date": "2026-12-10T08:30:00-04:00",
+      "date": "2026-12-10T13:30:00.000Z",
       "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
+      "forecast": "3.9%",
+      "previous": "3.7%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "CPI m/m",
-      "country": "USD",
-      "date": "2026-12-10T08:30:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "CPI y/y",
-      "country": "USD",
-      "date": "2026-12-10T08:30:00-04:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "GDP m/m",
+      "title": "GDP MoM",
       "country": "GBP",
-      "date": "2026-12-11T02:00:00-04:00",
+      "date": "2026-12-11T07:00:00.000Z",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "actual": ""
+      "previous": "0.2%",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "Core PPI m/m",
-      "country": "USD",
-      "date": "2026-12-15T08:30:00-04:00",
+      "title": "Tankan Large Manufacturers Index",
+      "country": "JPY",
+      "date": "2026-12-13T23:50:00.000Z",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "actual": ""
+      "previous": "24",
+      "actual": "",
+      "src": "tv"
     },
     {
-      "title": "PPI m/m",
+      "title": "Core Inflation Rate MoM s.a",
+      "country": "CAD",
+      "date": "2026-12-14T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.1%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Inflation Rate YoY",
+      "country": "CAD",
+      "date": "2026-12-14T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "3.1%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Unemployment Rate",
+      "country": "GBP",
+      "date": "2026-12-15T07:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "4.6%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "PPI MoM",
       "country": "USD",
-      "date": "2026-12-15T08:30:00-04:00",
+      "date": "2026-12-15T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.3%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Balance of Trade",
+      "country": "JPY",
+      "date": "2026-12-15T23:50:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "-480.7B ¥",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Core Inflation Rate MoM",
+      "country": "GBP",
+      "date": "2026-12-16T07:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.3%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Inflation Rate YoY",
+      "country": "GBP",
+      "date": "2026-12-16T07:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "3.6%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "S&P Global Manufacturing PMI Flash",
+      "country": "GBP",
+      "date": "2026-12-16T09:30:00.000Z",
       "impact": "High",
       "forecast": "",
       "previous": "",
-      "actual": ""
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "S&P Global Services PMI Flash",
+      "country": "GBP",
+      "date": "2026-12-16T09:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Retail Sales MoM",
+      "country": "USD",
+      "date": "2026-12-16T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.2%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Interest Rate",
+      "country": "GBP",
+      "date": "2026-12-17T12:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "4%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Deposit Facility Rate",
+      "country": "EUR",
+      "date": "2026-12-17T13:15:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "ECB Interest Rate Decision",
+      "country": "EUR",
+      "date": "2026-12-17T13:15:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Housing Starts",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "1.309M",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Building Permits Prel",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "1.295M",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Inflation Rate YoY",
+      "country": "JPY",
+      "date": "2026-12-17T23:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "2.3%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Interest Rate",
+      "country": "JPY",
+      "date": "2026-12-18T02:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Retail Sales MoM",
+      "country": "GBP",
+      "date": "2026-12-18T07:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.7%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Personal Spending MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.3%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Core PCE Price Index MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.3%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Personal Income MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.7%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "GDP Growth Rate QoQ Final",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "2.2%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Durable Goods Orders MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.2%",
+      "actual": "",
+      "src": "tv"
     }
   ]
 }
