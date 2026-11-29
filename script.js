@@ -747,6 +747,34 @@ async function candleYellowLoad() {
     if (candlePoh && document.getElementById('candleList') && !rp.on && !cg.pts.size) { candleRender(); candleNavUpdate(); }
   } catch (e) { /* fichier indisponible : ni repère ni filtre */ }
 }
+// Filtre « Bollinger » : bb.json calculé par GitHub (scripts/build-bb.mjs, aucun appel Vercel) = boules / étoiles de sweep de la journée en cours dont la mèche dépasse la bande, en 1h / 4h / daily
+const CANDLE_BBSIG_URL = 'https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/bb.json';
+let candleBbSig = null, candleBbSigAt = 0;
+function candleBbSigOf(id) {
+  const now = Date.now() / 1000; // fichier resté sans mise à jour : un signal de plus de 4 jours n'est plus « de la journée »
+  return ((candleBbSig && candleBbSig.signals) || []).filter((x) => x.pair === id && CANDLE_YEL_TF[x.tf] && now - x.t < 4 * 86400);
+}
+function candleBbBadge(id) { // UN seul repère : unité de temps puis sens (sweep d'un haut = ▼, d'un bas = ▲)
+  const sig = candleBbSigOf(id);
+  if (!sig.length) return '';
+  const txt = Object.keys(CANDLE_YEL_TF).sort((p, q) => CANDLE_YEL_TF[p][1] - CANDLE_YEL_TF[q][1]).map((tf) => {
+    const l = sig.filter((x) => x.tf === tf);
+    return l.length ? `${CANDLE_YEL_TF[tf][0]} ${l.some((x) => !x.hi) ? '▲' : ''}${l.some((x) => x.hi) ? '▼' : ''}` : '';
+  }).filter(Boolean).join(' · ');
+  return `<span class="cd-yel cd-bbsig">BB ${txt}</span>`;
+}
+async function candleBbSigLoad() {
+  if (Date.now() - candleBbSigAt < 120000) return;
+  candleBbSigAt = Date.now();
+  try {
+    const r = await fetch(CANDLE_BBSIG_URL, { signal: AbortSignal.timeout(12000) });
+    if (!r.ok) return;
+    const j = await r.json();
+    if (!j || !Array.isArray(j.signals) || (candleBbSig && candleBbSig.updated === j.updated)) return;
+    candleBbSig = j;
+    if (candlePoh && document.getElementById('candleList') && !rp.on && !cg.pts.size) { candleRender(); candleNavUpdate(); }
+  } catch (e) { /* fichier indisponible : ni repère ni filtre */ }
+}
 // ===== IFVG et BPR des graphiques 1h / 4h : règles et réglages par défaut d'Arii SNIPER (indépendant du moteur CDX SW des 1 min / 5 min) =====
 // FVG source >= 0,2 ATR14 ; IFVG = clôture à travers le FVG dans les 30 barres avec corps >= 0,3 ATR ; BPR = recouvrement > 0,1 ATR avec un FVG opposé de 10 barres au plus ;
 // 5 zones de chaque au maximum ; 7 derniers jours ; zone atteinte en clôture = grisée et réduite ; clôture au-delà du bord lointain = supprimée. Création sur bougie clôturée seulement.
@@ -1209,6 +1237,17 @@ function candlePeriodSweeps(id, bars) {
   candlePerSweepCache[id] = { bars, k, v };
   return v;
 }
+// Boules du graphique daily : calculées sur les bougies daily elles-mêmes (grosse boule = le haut / bas de la veille est balayé ; W / M comme ailleurs). La barre daily ouvre vers 21h-23h UTC : +2 h de plus pour tomber sur sa journée.
+const candleDailySweepCache = {};
+function candleDailySweeps(id, bars) {
+  if (!window.CDXP || !bars || bars.length < 60) return null;
+  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4], c = candleDailySweepCache[id];
+  if (c && c.bars === bars && c.k === k) return c.v;
+  const run = (key) => { const k0 = key(bars[0][0]), f = bars.find((b) => key(b[0]) >= k0 + 2); return f ? window.CDXP.sweepMarks(bars, 0, f[0], key, false) : []; };
+  const v = { d: window.CDXP.sweepMarks(bars, 0, bars[2][0], (t) => t, false), w: run((t) => candleWeekKey(t + 7200)), m: run((t) => candleMonthKey(t + 7200)) };
+  candleDailySweepCache[id] = { bars, k, v };
+  return v;
+}
 function candleDtfxGet(key, bars) {
   const a = bars[0], z = bars[bars.length - 1], p = bars[bars.length - 2] || z, k = bars.length + '|' + a[0] + '|' + p[2] + '|' + p[3] + '|' + p[4] + '|' + z[0] + '|' + z[2] + '|' + z[3] + '|' + z[4], c = candleDtfxCache[key];
   return c && c.k === k ? c.v : (candleDtfxCache[key] = { k, v: candleDtfxCalc(bars) }).v;
@@ -1630,6 +1669,15 @@ function candleSvg(day, dly, view, id) {
         for (const [f, c, dash] of [[0.3, '#FFFF00', '5 4'], [0.5, '#FFFFFF', ''], [0.7, '#FFFF00', '5 4']]) zoneSvg += `<line class="pc-dtfx-fib" x1="${Math.max(-2, xs).toFixed(1)}" x2="${Math.min(xEnd, xMax + 2).toFixed(1)}" y1="${y(lv(f)).toFixed(1)}" y2="${y(lv(f)).toFixed(1)}" stroke="${c}" stroke-width="0.9"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
       }
     }
+    const dsw = !RP && candleZones && candleHistTf === '1D' ? candleDailySweeps(id, hist) : null;
+    if (dsw) { // grosses boules daily sur le graphique daily (bouton « Zones »)
+      for (const m of dsw.d) {
+        let a = 0, b = hist.length - 1; while (a < b) { const mid = (a + b + 1) >> 1; if (hist[mid][0] <= m.t) a = mid; else b = mid - 1; }
+        const x = edge - (Math.floor((hist.length - 1 - a) / sg) + 0.5) * hs, yy = y(m.p);
+        if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
+        hb += `<circle class="pc-ball" cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${m.hi ? '#FF8A80' : '#00E676'}" fill-opacity="0.9"/>`;
+      }
+    }
     if (!RP && candleZones && (candleHistTf === '60' || candleHistTf === '240')) { // boules et étoiles de sweep en 1h et 4h (bouton « Zones ») ; bougie en cours complétée par les 5 min GitHub ; petites boules POH retirées sur tous les timeframes
       const is4 = candleHistTf === '240', h5 = candleHistData[id + (is4 ? '|60' : '|5')]; // 4h : calculé sur tout l'historique 1h (bien plus long que le fichier 5 min)
       const sb = is4 ? (h5 && h5.bars.length > 100 ? candleSweepBallsAll(id + '|4h', candleDtfxLive(id, '60', h5.bars)) : null)
@@ -1650,14 +1698,14 @@ function candleSvg(day, dly, view, id) {
         }
       }
     }
-    if (!RP && candleZones && ['1', '5', '60', '240'].includes(candleHistTf)) { // boules de sweep weekly (verte, « W ») et monthly (bleue, « M »), bouton « Zones » ; écartées de la mèche pour laisser voir les boules daily
-      const h1 = candleHistData[id + '|60'], ps = h1 && h1.bars.length ? candlePeriodSweeps(id, candleDtfxLive(id, '60', h1.bars)) : null;
+    if (!RP && candleZones && ['1', '5', '60', '240', '1D'].includes(candleHistTf)) { // boules de sweep weekly (verte, « W ») et monthly (bleue, « M »), bouton « Zones » ; écartées de la mèche pour laisser voir les boules daily
+      const h1 = candleHistData[id + '|60'], ps = candleHistTf === '1D' ? dsw : h1 && h1.bars.length ? candlePeriodSweeps(id, candleDtfxLive(id, '60', h1.bars)) : null;
       if (ps) {
         const idxAt = (t) => { let a = 0, b = hist.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= t) a = m; else b = m - 1; } return a; };
         const used = {};
         for (const [list, col, lab] of [[ps.w, '#22c55e', 'W'], [ps.m, '#3b82f6', 'M']]) {
           for (const m of list) {
-            if (m.t + 3600 <= hist[0][0]) continue; // plus ancien que les bougies affichées
+            if (m.t + (is1D ? 1 : 3600) <= hist[0][0]) continue; // plus ancien que les bougies affichées
             let q = idxAt(m.t);
             if (tfMin < 60) { // 1 min / 5 min : la bougie de l'extrême dans l'heure du sweep
               for (let i = q; i < hist.length && hist[i][0] < m.t + 3600; i++) if (hist[i][0] >= m.t - 60 && (hist[q][0] < m.t - 60 || (m.hi ? hist[i][2] > hist[q][2] : hist[i][3] < hist[q][3]))) q = i;
@@ -1814,7 +1862,7 @@ function candleSweep(dly, day) {
   return (lo ? '<span class="cd-sweep cd-sweep-lo">Sweep</span>' : '') + (hi ? '<span class="cd-sweep cd-sweep-hi">Sweep</span>' : '');
 }
 // Boutons Fibo / Sweep : affichent immédiatement les paires concernées (les deux actifs = les deux conditions)
-const candleF = { fibo: false, sweep: false, both: false, bias: false, yellow: false }; // bias = paires dont le biais D1, H4 et H1 est aligné (5e bouton)
+const candleF = { fibo: false, sweep: false, both: false, bias: false, yellow: false, boll: false }; // bias = paires dont le biais D1, H4 et H1 est aligné (5e bouton)
 // // both = Fibo ET Sweep (3e bouton « F+S »)
 function candleInfo(id) {
   const dly = (candleDaily || {})[id], a = (dly || []).slice(-4);
@@ -1823,16 +1871,16 @@ function candleInfo(id) {
   const fibo = candleFibSame(dly);
   const sweep = !!(day && candleSweep(dly, day));
   const bi = candleBias(id, false);
-  return { fibo, sweep, both: fibo && sweep, bias: bi.d !== 0 && bi.d === bi.h && bi.h === bi.u, yellow: candleYellowOf(id).length > 0 };
+  return { fibo, sweep, both: fibo && sweep, bias: bi.d !== 0 && bi.d === bi.h && bi.h === bi.u, yellow: candleYellowOf(id).length > 0, boll: candleBbSigOf(id).length > 0 };
 }
 function candleFilterUpdate() {
   const ids = CANDLE_PAIRS.filter((p) => candlePoh && candlePoh[p.id]).map((p) => p.id);
-  const n = { fibo: 0, sweep: 0, both: 0, bias: 0, yellow: 0 };
-  for (const id of ids) { const i = candleInfo(id); if (i.fibo) n.fibo++; if (i.sweep) n.sweep++; if (i.both) n.both++; if (i.bias) n.bias++; if (i.yellow) n.yellow++; }
+  const n = { fibo: 0, sweep: 0, both: 0, bias: 0, yellow: 0, boll: 0 };
+  for (const id of ids) { const i = candleInfo(id); if (i.fibo) n.fibo++; if (i.sweep) n.sweep++; if (i.both) n.both++; if (i.bias) n.bias++; if (i.yellow) n.yellow++; if (i.boll) n.boll++; }
   const biasAll = ids.length && ids.every(candleBiasLoaded); // compteur « Bias » affiché seulement quand toutes les bougies sont chargées (sinon il serait faux)
   document.querySelectorAll('#candleStrip [data-f]').forEach((b) => {
     b.classList.toggle('on', candleF[b.dataset.f]);
-    b.textContent = b.dataset.f === 'bias' && !biasAll ? 'Bias' : `${{ fibo: 'Fibo', sweep: 'Sweep', both: 'F+S', bias: 'Bias', yellow: 'Yellow' }[b.dataset.f]} (${n[b.dataset.f]})`;
+    b.textContent = b.dataset.f === 'bias' && !biasAll ? 'Bias' : `${{ fibo: 'Fibo', sweep: 'Sweep', both: 'F+S', bias: 'Bias', yellow: 'Yellow', boll: 'Bollinger' }[b.dataset.f]} (${n[b.dataset.f]})`;
   });
 }
 // ===== Zoom / déplacement façon TradingView (pincer à deux doigts, glisser), enregistré par paire =====
@@ -1997,9 +2045,10 @@ function candleMiniSvg(day, W) { // 4 bougies d'origine : 14h, 15-17h, 22h, 02h 
 }
 function candleRender() {
   const list = document.getElementById('candleList');
+  candleBbSigLoad();
   candleYellowLoad(); // relu au plus toutes les 2 min
   if (!candlePoh) { list.innerHTML = '<div class="charts-intro">POH candles unavailable right now.</div>'; return; }
-  const rows = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && (!candleF.fibo || candleInfo(p.id).fibo) && (!candleF.sweep || candleInfo(p.id).sweep) && (!candleF.both || candleInfo(p.id).both) && (!candleF.bias || candleInfo(p.id).bias) && (!candleF.yellow || candleInfo(p.id).yellow))
+  const rows = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && (!candleF.fibo || candleInfo(p.id).fibo) && (!candleF.sweep || candleInfo(p.id).sweep) && (!candleF.both || candleInfo(p.id).both) && (!candleF.bias || candleInfo(p.id).bias) && (!candleF.yellow || candleInfo(p.id).yellow) && (!candleF.boll || candleInfo(p.id).boll))
     .map((p) => ({ p, s: chartsCandles ? chartsScore(p.id) : { group: 2, move: 0 } }))
     .sort((x, y) => x.s.group - y.s.group || y.s.move - x.s.move);
   let date = '';
@@ -2012,8 +2061,8 @@ function candleRender() {
     date = day.d;
     candleDays[p.id] = day;
     const cls = s.group === 0 ? 'cd-bull' : s.group === 1 ? 'cd-bear' : '';
-    if (candleMini) return `<div class="cd-row cd-mini ${cls}" data-id="${p.id}"><div class="cd-mhead"><span class="cd-name">${p.label}</span>${candleYellowBadge(p.id)}${candleSweep((candleDaily || {})[p.id], day)}</div><div class="cd-mchart">${candleMiniSvg(day, Wm)}</div></div>`;
-    return `<div class="cd-row ${cls}" data-id="${p.id}"><button type="button" class="cd-head"><span class="cd-name">${p.label}</span>${candleYellowBadge(p.id)}${candleSweep((candleDaily || {})[p.id], day)}</button><button type="button" class="cd-chart" data-pair="${p.id}" aria-label="${p.label} 1h chart">${candleSvg(day, (candleDaily || {})[p.id], candleViewOf(p.id), p.id)}</button></div>`;
+    if (candleMini) return `<div class="cd-row cd-mini ${cls}" data-id="${p.id}"><div class="cd-mhead"><span class="cd-name">${p.label}</span>${candleYellowBadge(p.id)}${candleBbBadge(p.id)}${candleSweep((candleDaily || {})[p.id], day)}</div><div class="cd-mchart">${candleMiniSvg(day, Wm)}</div></div>`;
+    return `<div class="cd-row ${cls}" data-id="${p.id}"><button type="button" class="cd-head"><span class="cd-name">${p.label}</span>${candleYellowBadge(p.id)}${candleBbBadge(p.id)}${candleSweep((candleDaily || {})[p.id], day)}</button><button type="button" class="cd-chart" data-pair="${p.id}" aria-label="${p.label} 1h chart">${candleSvg(day, (candleDaily || {})[p.id], candleViewOf(p.id), p.id)}</button></div>`;
   }).join('');
   const ki = keepId ? [...candleSlides()].findIndex((r) => r.dataset.id === keepId) : -1;
   list.scrollLeft = (ki >= 0 ? ki : keep) * list.clientWidth;
@@ -2071,7 +2120,7 @@ function candleNamesRender() {
 function candleGoTo(id) {
   if (candleMini) { const r = [...candleSlides()].find((x) => x.dataset.id === id); if (r) r.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
   let i = [...candleSlides()].findIndex((r) => r.dataset.id === id);
-  if (i < 0) { candleF.fibo = false; candleF.sweep = false; candleF.both = false; candleF.bias = false; candleF.yellow = false; candleSelected = null; candleRender(); i = [...candleSlides()].findIndex((r) => r.dataset.id === id); } // la paire est masquée par un filtre : on l'enlève
+  if (i < 0) { candleF.fibo = false; candleF.sweep = false; candleF.both = false; candleF.bias = false; candleF.yellow = false; candleF.boll = false; candleSelected = null; candleRender(); i = [...candleSlides()].findIndex((r) => r.dataset.id === id); } // la paire est masquée par un filtre : on l'enlève
   const l = document.getElementById('candleList');
   if (i >= 0) l.scrollTo({ left: i * l.clientWidth, behavior: 'smooth' });
 }
@@ -2106,8 +2155,9 @@ document.getElementById('candleStrip')?.addEventListener('click', (e) => {
   document.getElementById('candleSetMenu').hidden = true; document.getElementById('candleSet')?.setAttribute('aria-expanded', 'false'); // le menu se referme après le choix
   const was = candleF[b.dataset.f];
   candleF[b.dataset.f] = !was;
-  if (b.dataset.f === 'yellow') { candleF.fibo = candleF.sweep = candleF.both = candleF.bias = false; } else candleF.yellow = false; // « Yellow » est seul
-  if (b.dataset.f === 'bias') { candleF.fibo = candleF.sweep = candleF.both = false; if (candleF.bias) candlePoh && CANDLE_PAIRS.forEach((p) => { if (candlePoh[p.id]) candleBias(p.id, true); }); } else if (b.dataset.f !== 'yellow') { candleF.bias = false; if (b.dataset.f === 'both') { candleF.fibo = false; candleF.sweep = false; } else candleF.both = false; } // « Bias » est seul ; « F+S » remplace Fibo+Sweep ; Fibo ou Sweep seul annule « F+S »
+  const solo = b.dataset.f === 'yellow' || b.dataset.f === 'boll';
+  if (solo) { candleF.fibo = candleF.sweep = candleF.both = candleF.bias = false; candleF[b.dataset.f === 'yellow' ? 'boll' : 'yellow'] = false; } else candleF.yellow = candleF.boll = false; // « Yellow » et « Bollinger » s'utilisent seuls
+  if (b.dataset.f === 'bias') { candleF.fibo = candleF.sweep = candleF.both = false; if (candleF.bias) candlePoh && CANDLE_PAIRS.forEach((p) => { if (candlePoh[p.id]) candleBias(p.id, true); }); } else if (!solo) { candleF.bias = false; if (b.dataset.f === 'both') { candleF.fibo = false; candleF.sweep = false; } else candleF.both = false; } // « Bias » est seul ; « F+S » remplace Fibo+Sweep ; Fibo ou Sweep seul annule « F+S »
   candleSelected = null;
   if (candlePoh) candleRender();
   document.getElementById('candleList').scrollLeft = 0;

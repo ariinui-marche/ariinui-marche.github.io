@@ -846,3 +846,5 @@ body.cc-lock { overflow: hidden; }
 .cc-setmenu .cc-count-row button.cc-eye { border: 0; background: none; color: #00a3e0; }
 .cc-count-row.off .cc-eye { color: #787b86 !important; }
 .cc-count-row.off span, .cc-count-row.off b { color: #787b86; }
+
+.cd-bbsig { background: #2196f3; color: #fff; }

@@ -29,6 +29,8 @@ jobs:
         continue-on-error: true
       - run: OUT=out node scripts/fetch-static-candles.mjs ALL 60
       - run: OUT=out node scripts/fetch-static-candles.mjs ALL 240
+      - run: OUT=out node scripts/build-bb.mjs      # filtre Bollinger : out/bb.json (après les bougies 1h / 4h fraîches)
+        continue-on-error: true
       - name: Publier sur candle-data (commit unique écrasé, le dépôt ne grossit pas)
         working-directory: out
         run: |

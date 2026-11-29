@@ -1,0 +1,73 @@
+// Filtre « Bollinger » : node scripts/build-bb.mjs  ->  <OUT>/bb.json
+// Boules et étoiles de sweep de la journée en cours dont la mèche porteuse dépasse la bande de Bollinger (SMA 20, 2 écarts-types) en 1h / 4h / daily.
+// 1h et 4h : étoiles 4H + boules daily, weekly, monthly ; daily : boules daily, weekly, monthly. Aucun appel Vercel : lit les fichiers de bougies déjà produits.
+// Mêmes règles que script.js (sweepMarks de cdx-plans.js, candlePeriodSweeps, candleDailySweeps, candleBbAt).
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const load = (file, name) => { const m = { exports: {} }; new Function('module', readFileSync(new URL('../' + file, import.meta.url), 'utf8'))(m); if (!m.exports[name]) throw new Error(file + ' : ' + name + ' absent'); return m.exports; };
+const { sweepMarks } = load('cdx-plans.js', 'sweepMarks');
+const { brokerKeys } = load('cdx-engine.js', 'brokerKeys');
+
+const PAIRS = 'EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ');
+const OUT = process.env.OUT || 'out';
+const dayKey = (t) => Math.floor((t + 7200) / 86400); // journée de trading UTC+2, comme le reste du site
+const weekKey = (t) => Math.floor((dayKey(t) + 3) / 7);
+const monthKey = (t) => { const d = new Date((t + 7200) * 1000); return d.getUTCFullYear() * 12 + d.getUTCMonth(); };
+
+function bbAt(bars, i) {
+  if (i < 19) return null;
+  let sum = 0, v = 0;
+  for (let q = i - 19; q <= i; q++) sum += bars[q][4];
+  const m = sum / 20;
+  for (let q = i - 19; q <= i; q++) v += (bars[q][4] - m) ** 2;
+  const dev = 2 * Math.sqrt(v / 20);
+  return { u: m + dev, l: m - dev };
+}
+const barAt = (bars, t) => { let a = 0, b = bars.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (bars[m][0] <= t) a = m; else b = m - 1; } return a; };
+// weekly / monthly : les 2 premières périodes du fichier sont écartées
+const periodMarks = (bars, key) => { const k0 = key(bars[0][0]), f = bars.find((b) => key(b[0]) >= k0 + 2); return f ? sweepMarks(bars, 0, f[0], key, false) : []; };
+
+// complète le fichier daily (mis à jour toutes les 4 h) avec les barres 1h : même principe que candleDtfxMerge
+function completeDaily(daily, h1) {
+  const last = daily[daily.length - 1], day = brokerKeys.d1, lastK = day(last[0]); // journée du courtier (UTC+2 / +3 l'été)
+  const out = daily.slice();
+  for (const b of h1) {
+    const k = day(b[0]);
+    if (b[0] < last[0] || k < lastK) continue;
+    const g = out[out.length - 1];
+    if (day(g[0]) === k) out[out.length - 1] = [g[0], g[1], Math.max(g[2], b[2]), Math.min(g[3], b[3]), b[4]];
+    else out.push([b[0], b[1], b[2], b[3], b[4]]);
+  }
+  return out;
+}
+
+const read = (file) => JSON.parse(readFileSync(file, 'utf8')).bars;
+const signals = [], fails = [];
+for (const pair of PAIRS) {
+  try {
+    const h1 = read(`${OUT}/60/${pair}.json`), h4 = read(`${OUT}/240/${pair}.json`), daily = completeDaily(read(`data/candles/1D/${pair}.json`), h1);
+    const today = dayKey(h1[h1.length - 1][0]); // journée de la dernière barre reçue (le week-end : le vendredi)
+    const from = h1[0][0] + 2 * 86400;
+    // comme le graphique : en 1h, étoiles 4H et boules daily calculées sur les 5 min ; en 4h, sur les 1h ; weekly / monthly toujours sur les 1h
+    const stars = (b, f) => [...sweepMarks(b, 0, f, brokerKeys.h4, false).map((m) => ({ ...m, k: '4H' })), ...sweepMarks(b, 0, f, brokerKeys.d1, false).map((m) => ({ ...m, k: 'D' }))];
+    const periods = [...periodMarks(h1, weekKey).map((m) => ({ ...m, k: 'W' })), ...periodMarks(h1, monthKey).map((m) => ({ ...m, k: 'M' }))];
+    const m5 = read(`${OUT}/5/${pair}.json`);
+    const intra1 = [...stars(m5, m5[0][0] + 2 * 86400), ...periods], intra4 = [...stars(h1, from), ...periods];
+    const onDaily = [
+      ...sweepMarks(daily, 0, daily[2][0], (t) => t, false).map((m) => ({ ...m, k: 'D' })),
+      ...periodMarks(daily, (t) => weekKey(t + 7200)).map((m) => ({ ...m, k: 'W' })),
+      ...periodMarks(daily, (t) => monthKey(t + 7200)).map((m) => ({ ...m, k: 'M' })),
+    ];
+    for (const [tf, bars, marks] of [['60', h1, intra1], ['240', h4, intra4], ['1D', daily, onDaily]]) {
+      for (const m of marks) {
+        if ((tf === '1D' ? Math.floor((m.t + 14400) / 86400) : dayKey(m.t)) !== today) continue;
+        const bb = bbAt(bars, barAt(bars, m.t));
+        if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) signals.push({ pair, tf, kind: m.k, t: m.t, hi: m.hi, price: m.p, band: m.hi ? bb.u : bb.l, day: today });
+      }
+    }
+  } catch (e) { fails.push(`${pair} : ${e.message}`); }
+}
+if (fails.length) console.error('ECHECS', fails.join(' | '));
+console.log(`signaux Bollinger : ${signals.length}`, signals.map((s) => `${s.pair} ${s.tf} ${s.kind} ${s.hi ? 'haut' : 'bas'}`).join(', '));
+if (fails.length === PAIRS.length) process.exitCode = 1;
+else writeFileSync(`${OUT}/bb.json`, JSON.stringify({ updated: new Date().toISOString(), signals }));
