@@ -1631,11 +1631,13 @@ function candleSvg(day, dly, view, id) {
         hb += d;
       }
     }
-    if (!RP && candleZones && candleHistTf === '60') { // boules et étoiles de sweep en 1h (bouton « Zones ») ; bougie en cours complétée par les 5 min GitHub
-      const h5 = candleHistData[id + '|5'], sb = h5 && h5.bars.length > 600 ? candleSweepBallsAll(id, h5.bars) : candleSweepBalls(candleDtfxLive(id, '60', hist)); // tout l'historique 5 min ; en attendant son arrivée : 2 derniers jours sur la 1h
+    if (!RP && candleZones && (candleHistTf === '60' || candleHistTf === '240')) { // boules et étoiles de sweep en 1h et 4h (bouton « Zones ») ; bougie en cours complétée par les 5 min GitHub
+      const is4 = candleHistTf === '240', h5 = candleHistData[id + (is4 ? '|60' : '|5')]; // 4h : calculé sur tout l'historique 1h (bien plus long que le fichier 5 min), sans les petites boules POH
+      const sb = is4 ? (h5 && h5.bars.length > 100 ? candleSweepBallsAll(id + '|4h', candleDtfxLive(id, '60', h5.bars)) : null)
+        : h5 && h5.bars.length > 600 ? candleSweepBallsAll(id, h5.bars) : candleSweepBalls(candleDtfxLive(id, '60', hist)); // 1h : tout l'historique 5 min ; en attendant son arrivée : 2 derniers jours sur la 1h
       if (sb) {
         const xOfT = (t) => { let a = 0, b = hist.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= t) a = m; else b = m - 1; } return edge - (Math.floor((hist.length - 1 - a) / sg) + 0.5) * hs; };
-        for (const [list, rad, cHi, cLo, op] of [[sb.poh, 4, '#F23645', '#089981', 0.85], [sb.d, 6, '#FF8A80', '#00E676', 0.9]]) {
+        for (const [list, rad, cHi, cLo, op] of [[is4 ? [] : sb.poh, 4, '#F23645', '#089981', 0.85], [sb.d, 6, '#FF8A80', '#00E676', 0.9]]) {
           for (const m of list) {
             const x = xOfT(m.t), yy = y(m.p);
             if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
