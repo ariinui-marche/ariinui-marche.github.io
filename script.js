@@ -1610,7 +1610,7 @@ function candleSvg(day, dly, view, id) {
         }
       }
     }
-    if (!RP && candleDtfx && CANDLE_DTFX_TF[candleHistTf]) { // DTFX Samurai : zones, Fibo 0,3 / 0,5 / 0,7 prolongés jusqu'à la dernière barre, points de structure
+    if (!RP && candleDtfx && CANDLE_DTFX_TF[candleHistTf]) { // DTFX Samurai : zones, Fibo 0,3 / 0,5 / 0,7 prolongés jusqu'à la dernière barre (points de structure gris retirés à la demande)
       const dx = candleDtfxGet(id + '|' + candleHistTf, candleDtfxLive(id, candleHistTf, hist)), xOf = (k) => edge - (Math.floor((hist.length - 1 - Math.min(k, hist.length - 1)) / sg) + 0.5) * hs, xEnd = xOf(hist.length - 1); // bougie ajoutée par les 5 min : dessinée sur la dernière barre affichée
       const zBox = (xa, xb, top, bot, col) => {
         if (xb < 0 || xa > xMax) return;
@@ -1623,12 +1623,6 @@ function candleSvg(day, dly, view, id) {
         zBox(xOf(z.left), xEnd, lv(0.3), lv(0.7), col);
         if (xEnd < 0 || xs > xMax) continue;
         for (const [f, c, dash] of [[0.3, '#FFFF00', '5 4'], [0.5, '#FFFFFF', ''], [0.7, '#FFFF00', '5 4']]) zoneSvg += `<line class="pc-dtfx-fib" x1="${Math.max(-2, xs).toFixed(1)}" x2="${Math.min(xEnd, xMax + 2).toFixed(1)}" y1="${y(lv(f)).toFixed(1)}" y2="${y(lv(f)).toFixed(1)}" stroke="${c}" stroke-width="0.9"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
-      }
-      if (sg === 1) { // points de structure comme le Pine (masqués seulement quand les bougies sont regroupées, très dézoomé)
-        const rad = Math.max(0.8, Math.min(2.2, hs0 * 0.36)).toFixed(1);
-        let d = '';
-        for (let j = jMin; j <= jMax; j++) { const i = hist.length - 1 - j, m = i >= 0 ? dx.dots[i] : 0; if (m) d += `<circle class="pc-dtfx-dot" cx="${(edge - (j + 0.5) * hs).toFixed(1)}" cy="${(m > 0 ? y(hist[i][2]) - 5 : y(hist[i][3]) + 5).toFixed(1)}" r="${rad}" fill="#808080"/>`; }
-        hb += d;
       }
     }
     if (!RP && candleZones && (candleHistTf === '60' || candleHistTf === '240')) { // boules et étoiles de sweep en 1h et 4h (bouton « Zones ») ; bougie en cours complétée par les 5 min GitHub ; petites boules POH retirées sur tous les timeframes
