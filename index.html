@@ -46,7 +46,7 @@
 
     <section class="panel focus-hide">
       <h2 class="panel-toggle" id="candleToggle" aria-expanded="false" aria-controls="candleBody">
-        CANDLE
+        CHARTS
         <span class="chevron">▾</span>
       </h2>
       <div id="candleBody" class="charts-body collapsed">
@@ -79,77 +79,11 @@
       </div>
     </section>
 
-    <section class="panel">
-      <h2 class="panel-toggle" id="marketNewsToggle" aria-expanded="false" aria-controls="marketNewsBody">
-        Market News
-        <span class="chevron">▾</span>
-      </h2>
-      <div id="marketNewsBody" class="market-news-body collapsed">
-        <div class="filters" id="newsFilters">
-          <button class="filter-btn active" data-ccy="all">All</button>
-          <button class="filter-btn" data-ccy="EUR">EUR</button>
-          <button class="filter-btn" data-ccy="USD">USD</button>
-          <button class="filter-btn" data-ccy="GBP">GBP</button>
-          <button class="filter-btn" data-ccy="JPY">JPY</button>
-          <button class="filter-btn" data-ccy="CHF">CHF</button>
-          <button class="filter-btn" data-ccy="AUD">AUD</button>
-          <button class="filter-btn" data-ccy="CAD">CAD</button>
-          <button class="filter-btn" data-ccy="NZD">NZD</button>
-          <button class="filter-btn" data-ccy="XAU">Gold</button>
-          <button class="filter-btn" data-ccy="BTC">BTC</button>
-          <button class="filter-btn" data-ccy="ETH">ETH</button>
-          <button class="filter-btn" data-ccy="OIL">Oil</button>
-        </div>
-        <div class="filters" id="newsTagFilters">
-          <button class="filter-btn active" data-tag="all">All topics</button>
-          <button class="filter-btn" data-tag="macro">macro</button>
-          <button class="filter-btn" data-tag="regulatory">regulatory</button>
-          <button class="filter-btn" data-tag="risk">risk</button>
-          <button class="filter-btn" data-tag="legal">legal</button>
-          <button class="filter-btn" data-tag="people">people</button>
-        </div>
-        <div id="newsList" class="eco-list"></div>
-      </div>
-    </section>
-
-    <section class="panel focus-hide">
-      <h2 class="panel-toggle" id="tvNewsToggle" aria-expanded="false" aria-controls="tvNewsBody">
-        TradingView News
-        <span class="chevron">▾</span>
-      </h2>
-      <div id="tvNewsBody" class="tv-news-body collapsed">
-        <div class="tv-news-widget" id="tvNewsWidget"></div>
-      </div>
-    </section>
-
-    <section class="panel focus-hide">
-      <h2 class="panel-toggle" id="ebooksToggle" aria-expanded="false" aria-controls="ebooksBody">
-        Ebook Library
-        <span class="chevron">▾</span>
-      </h2>
-      <div id="ebooksBody" class="ebooks-body collapsed">
-        <div id="ebooksShelf" class="ebooks-shelf"></div>
-      </div>
-    </section>
   </main>
 
   <footer>
-    <span>Economic Calendar: ForexFactory · Market News: FXStreet, Investing.com, BeInCrypto, Reuters, Google News + official central banks (BoE, Fed, ECB, BoJ, RBA, BoC, SNB) — refreshed every 5 min · TradingView News: Top Stories widget</span>
+    <span>Economic Calendar: ForexFactory</span>
   </footer>
-
-  <div id="ebookReader" class="ebook-reader">
-    <div class="ebook-reader-bar">
-      <button id="ebookReaderToc" class="ebook-reader-toc" aria-label="Chapters" hidden>☰</button>
-      <span id="ebookReaderTitle" class="ebook-reader-title"></span>
-      <button id="ebookReaderClose" class="ebook-reader-close" aria-label="Close">✕</button>
-    </div>
-    <div id="ebookReaderBody" class="ebook-reader-body"></div>
-  </div>
-
-  <div id="ebookImageViewer" class="ebook-image-viewer">
-    <button id="ebookImageViewerClose" class="ebook-image-viewer-close" aria-label="Close">✕</button>
-    <img id="ebookImageViewerImg" alt="">
-  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/twemoji@14.0.2/dist/twemoji.min.js" crossorigin="anonymous"></script>
   <script src="./cdx-engine.js"></script>

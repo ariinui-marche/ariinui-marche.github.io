@@ -1,13 +1,3 @@
-// Sources officielles dédiées à une seule devise par nature
-const SOURCE_CURRENCY = {
-  'Bank of England': 'GBP',
-  'Federal Reserve': 'USD',
-  'European Central Bank': 'EUR',
-  'Bank of Japan': 'JPY',
-  'Reserve Bank of Australia': 'AUD',
-  'Bank of Canada': 'CAD',
-  'Swiss National Bank': 'CHF',
-};
 
 // ── Focus devise : la devise du prochain event High pilote la page ──
 let focusMode = true; // toujours activé à l'ouverture ; l'interrupteur ne vaut que pour la session en cours
@@ -245,15 +235,6 @@ function findNextHighEvent() {
     : [];
 }
 
-const FOCUS_BODIES = [['marketNewsToggle', 'marketNewsBody']];
-
-function setFocusPanelsOpen(open) {
-  for (const [toggleId, bodyId] of FOCUS_BODIES) {
-    document.getElementById(toggleId)?.setAttribute('aria-expanded', String(open));
-    document.getElementById(bodyId)?.classList.toggle('collapsed', !open);
-  }
-}
-
 // Ré-applique le focus partout (changement de devise, interrupteur, chargement).
 function renderFocusViews() {
   document.body.classList.toggle('focus-on', focusActive());
@@ -264,10 +245,8 @@ function renderFocusViews() {
     btn.textContent = focusActive() ? `Focus · ${focusCcys.join('/')}` : (focusMode ? 'Focus' : 'Focus off');
     btn.setAttribute('aria-pressed', String(focusMode));
   }
-  if (focusActive()) setFocusPanelsOpen(true);
   renderEcoCalendar();
   renderEvents();
-  renderNews();
   renderFocusBar();
 }
 
@@ -278,9 +257,8 @@ function renderFocusBar() {
   if (!focusActive()) { el.innerHTML = ''; return; }
   const inWeek = (e) => { const d = new Date(e.date); return !isNaN(d) && isThisWeek(d); };
   const evCount = currentEvents.filter((e) => e.impact === 'High' && focusCcys.includes(e.country) && inWeek(e)).length;
-  const newsCount = currentNews.filter((n) => n.currencies.some((c) => focusCcys.includes(c))).length;
   el.innerHTML = `<span class="fb-tag">Focus</span><span class="fb-ccy">${focusCcys.join(' / ')}</span>` +
-    `<span class="fb-stat"><b>${evCount}</b> High cette semaine</span><span class="fb-stat"><b>${newsCount}</b> news</span>`;
+    `<span class="fb-stat"><b>${evCount}</b> High cette semaine</span>`;
 }
 
 // ── Tableau ECO (type terminal) : tous les événements des devises en Focus ──
@@ -524,134 +502,6 @@ function actualVsForecast(actual, forecast) {
   return 'neutral';
 }
 
-// ── News Marché (FXStreet + Investing.com) ──────────────────────────────────
-
-const CCY_ALIASES = {
-  EUR: ['EUR', 'Euro'],
-  USD: ['USD', 'US Dollar', 'Greenback'],
-  GBP: ['GBP', 'Pound', 'Sterling', 'Cable'],
-  JPY: ['JPY', 'Yen'],
-  CHF: ['CHF', 'Franc'],
-  AUD: ['AUD', 'Aussie'],
-  CAD: ['CAD', 'Loonie'],
-  NZD: ['NZD', 'Kiwi'],
-  XAU: ['XAU', 'Gold'],
-  BTC: ['BTC', 'Bitcoin', 'Crypto', 'Cryptocurrency'],
-  ETH: ['ETH', 'Ethereum'],
-  OIL: ['Oil', 'Crude', 'WTI', 'Brent'],
-};
-
-function detectCurrencies(text) {
-  const found = new Set();
-  // Paires collées ou avec slash (AUDUSD / AUD/USD) — priorité, très fiable dans les titres forex
-  for (const m of text.matchAll(/\b([A-Z]{3})\/?([A-Z]{3})\b/g)) {
-    if (CCY_ALIASES[m[1]]) found.add(m[1]);
-    if (CCY_ALIASES[m[2]]) found.add(m[2]);
-  }
-  // Alias mots (Gold, Bitcoin, Aussie, etc.) + codes isolés
-  for (const [ccy, aliases] of Object.entries(CCY_ALIASES)) {
-    for (const alias of aliases) {
-      const re = new RegExp(`\\b${alias}\\b`, alias === alias.toUpperCase() ? '' : 'i');
-      if (re.test(text)) { found.add(ccy); break; }
-    }
-  }
-  return [...found];
-}
-
-// Heuristique par mots-clés — pas une vraie analyse sémantique. Compte les mots
-// haussiers/baissiers dans le titre, prend le camp dominant. Ne distingue pas
-// quel actif précis bénéficie/pâtit dans un titre mentionnant plusieurs actifs
-// en sens opposés (ex. "Gold rallies on weaker dollar") — limite assumée.
-const BULLISH_RE = /\b(rise|rises|rising|rose|rall(?:y|ies|ied|ying)|gain(?:s|ed|ing)?|strengthen(?:s|ed|ing)?|surge(?:s|d)?|climb(?:s|ed|ing)?|advance(?:s|d)?|jump(?:s|ed)?|rebound(?:s|ed)?|soar(?:s|ed|ing)?|higher|bulls?|bullish|outperform(?:s)?|boost(?:s|ed)?|extends? gains|hits? (?:a )?(?:new )?high|record high|strong|firmer)\b/i;
-const BEARISH_RE = /\b(fall(?:s|ing)?|fell|drop(?:s|ped|ping)?|declin(?:es|ed|ing)?|weaken(?:s|ed|ing)?|slide(?:s|d)?|sliding|tumbl(?:es|ed|ing)|sink(?:s|ing)?|sank|retreat(?:s|ed|ing)?|soft(?:er)?|lower|bears?|bearish|underperform(?:s)?|slump(?:s|ed)?|plung(?:es|ed|ing)|extends? losses|hits? (?:a )?(?:new )?low|record low|weak)\b/i;
-
-function detectSentiment(text) {
-  const pos = (text.match(new RegExp(BULLISH_RE, 'gi')) || []).length;
-  const neg = (text.match(new RegExp(BEARISH_RE, 'gi')) || []).length;
-  if (pos > neg) return 'pos';
-  if (neg > pos) return 'neg';
-  return 'neutral';
-}
-
-// Tags des news — regex reprises telles quelles de KEYWORDS (trader-news/news.py) du repo MIT
-// https://github.com/Jakeschincariol/day-trader-skill (commit 3d0f4ef, © Jake Schincariol).
-// Seules les catégories utiles au forex / XAU / BTC sont gardées (earnings, analyst, deal,
-// capital, halt = actions, écartées). Appliquées en insensible à la casse, comme dans le repo.
-const NEWS_TAGS = [
-  ['legal', /\blawsuit\b|\bsued\b|\bprobe\b|\binvestigation\b|\bSEC charges\b|\bantitrust\b|\bjudge\b|\bcourt\b/i],
-  ['people', /\bCEO\b|\bCFO\b|\bresign|\bsteps down\b|\bappoint/i],
-  ['risk', /\brecall\b|\bbankrupt|\bdefault\b|\bdelist|\bhack|\bbreach\b|\boutage\b/i],
-  ['regulatory', /\bFDA\b|\bapproval\b|\bapproves\b|\bclinical\b|\bFTC\b|\bDOJ\b/i],
-  ['macro', /\bFed\b|\bFOMC\b|\bCPI\b|\binflation\b|\bjobs report\b|\bpayrolls\b|\btariffs?\b|\bfutures\b/i],
-];
-
-// AJOUTS ARII (pas dans le repo) : vocabulaire forex / XAU / BTC, car les regex du repo
-// ci-dessus sont écrites pour les actions et ne matchent presque aucune news forex.
-// Fusionnés avec la regex du repo de la même catégorie (OU logique).
-const NEWS_TAGS_FOREX = {
-  macro: /\brates?\b|\brate (?:decision|hike|cut)s?\b|\bhike[sd]?\b|\bhawkish\b|\bdovish\b|\bcentral bank\b|\bBoE\b|\bBank of England\b|\bECB\b|\bBoJ\b|\bBank of Japan\b|\bRBA\b|\bRBNZ\b|\bBoC\b|\bBank of Canada\b|\bSNB\b|\bFederal Reserve\b|\bPowell\b|\bLagarde\b|\bBailey\b|\bUeda\b|\bGDP\b|\bPCE\b|\bPPI\b|\bNFP\b|\bunemployment\b|\bemployment\b|\bjobless\b|\bretail sales\b|\bPMI\b|\bmonetary policy\b|\bgilts?\b|\bTreasur(?:y|ies)\b|\bintervention\b/i,
-  regulatory: /\bSEC\b|\bCFTC\b|\bETF\b|\bspot ETF\b|\bregulat(?:ion|ors?|ory)\b|\bMiCA\b|\bstablecoin\b|\bFCA\b|\bsanctions?\b|\bbill\b|\blegislation\b/i,
-  risk: /\bwar\b|\bconflict\b|\bcrash\b|\bsell-?off\b|\bturmoil\b|\bcrisis\b|\bexploit\b|\bliquidation[s]?\b|\bshutdown\b|\bgeopolitical\b|\bsafe[- ]haven\b|\bvolatil(?:e|ity)\b/i,
-  legal: /\bruling\b|\bsentenc(?:e|ed|ing)\b|\btrial\b|\bcharged\b|\bsettlement\b|\blegal\b|\bappeal\b/i,
-  people: /\bgovernor\b|\bchair(?:man|woman)?\b|\bpresident\b|\bnominat(?:e|es|ed|ion)\b|\bsuccessor\b|\bdeputy\b|\bTrump\b|\bspeaks?\b|\bspeech\b/i,
-};
-
-function detectNewsTags(text) {
-  return NEWS_TAGS.filter(([tag, re]) => re.test(text) || NEWS_TAGS_FOREX[tag].test(text)).map(([tag]) => tag);
-}
-
-let currentNews = [];
-let currentNewsTag = 'all';
-
-function loadStoredNewsFilter() {
-  try {
-    return localStorage.getItem('newsFilterCcy') || 'all';
-  } catch {
-    return 'all';
-  }
-}
-
-function saveNewsFilter(ccy) {
-  try {
-    localStorage.setItem('newsFilterCcy', ccy);
-  } catch {
-    // localStorage unavailable (private browsing, storage blocked...) — not blocking
-  }
-}
-
-let currentNewsFilter = loadStoredNewsFilter();
-
-function renderNews() {
-  const list = document.getElementById('newsList');
-  const byCcy = focusActive()
-    ? currentNews.filter((n) => n.currencies.some((c) => focusCcys.includes(c)))
-    : currentNewsFilter === 'all'
-      ? currentNews
-      : currentNews.filter((n) => n.currencies.includes(currentNewsFilter));
-  const filtered = currentNewsTag === 'all' ? byCcy : byCcy.filter((n) => n.tags.includes(currentNewsTag));
-
-  if (!filtered.length) {
-    list.innerHTML = '<div class="empty-state">Aucune news</div>';
-    return;
-  }
-
-  list.innerHTML = filtered.map((n) => {
-    const d = new Date(n.pubDate);
-    const time = isNaN(d) ? '' : d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
-    const dateLabel = isNaN(d) ? '' : d.toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit' });
-    const sentiment = detectSentiment(n.title);
-    return `
-      <a class="news-item" href="${n.link}" target="_blank" rel="noopener noreferrer">
-        <div class="news-meta">
-          <span class="news-source">${n.source}</span>
-          <span class="news-time">${dateLabel} ${time}</span>
-        </div>
-        <div class="news-title news-title-${sentiment}">${n.title}</div>
-        ${n.tags.length ? `<div class="news-tags">${n.tags.map((t) => `<span class="ntag-badge">${t}</span>`).join('')}</div>` : ''}
-      </a>`;
-  }).join('');
-}
-
 // Tous les discours (Speaks / Testifies / Speech) visant une devise précise passent en High,
 // quel que soit le classement ForexFactory. Affichage seulement : les données brutes ne changent pas.
 const SPEECH_RE = /\b(speaks|testifies|speech)\b/i;
@@ -786,10 +636,7 @@ function scheduleReleaseRefresh() { [60000, 300000, 600000].forEach((ms) => setT
 
 async function loadAll() {
   try {
-    const [ecoData, newsData] = await Promise.all([
-      loadJSON('./data/eco-calendar.json').catch(() => null),
-      loadJSON('./data/market-news.json').catch(() => null),
-    ]);
+    const ecoData = await loadJSON('./data/eco-calendar.json').catch(() => null);
 
     currentEvents = prepareEvents(ecoData?.events);
     await applyLiveActuals();
@@ -799,18 +646,6 @@ async function loadAll() {
     renderEvents();
     updateLivePlayer();
 
-    currentNews = (newsData?.items || [])
-      .map((n) => {
-        const currencies = detectCurrencies(n.title + ' ' + n.description);
-        // Sources 100% dédiées à une devise par nature — tag forcé même sans
-        // mot-clé explicite dans le titre (ex. un communiqué Fed technique
-        // qui ne mentionne jamais littéralement "USD"/"dollar")
-        const forcedCcy = SOURCE_CURRENCY[n.source];
-        if (forcedCcy && !currencies.includes(forcedCcy)) currencies.push(forcedCcy);
-        return { ...n, currencies, tags: detectNewsTags(n.title) };
-      })
-      .sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
-    renderNews();
     renderFocusViews();
   } catch (err) {
     console.error(err);
@@ -819,49 +654,7 @@ async function loadAll() {
 
 document.getElementById('focusBtn')?.addEventListener('click', () => {
   focusMode = !focusMode;
-  if (!focusMode) setFocusPanelsOpen(false);
   renderFocusViews();
-});
-document.getElementById('marketNewsToggle')?.addEventListener('click', (e) => {
-  const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
-  e.currentTarget.setAttribute('aria-expanded', String(!expanded));
-  document.getElementById('marketNewsBody').classList.toggle('collapsed', expanded);
-});
-
-// TradingView's embed script measures the container's rendered size once on
-// load — injecting it while the panel sits under display:none (collapsed by
-// default) would freeze the widget at 0×0 forever. Load it lazily, the first
-// time the panel is actually opened.
-let tvNewsLoaded = false;
-function loadTvNewsWidget() {
-  if (tvNewsLoaded) return;
-  tvNewsLoaded = true;
-  const container = document.getElementById('tvNewsWidget');
-  container.innerHTML = `
-    <div class="tradingview-widget-container">
-      <div class="tradingview-widget-container__widget"></div>
-      <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/news/top-providers/tradingview/" rel="noopener nofollow" target="_blank"><span class="blue-text">Top stories</span></a><span class="trademark"> by TradingView</span></div>
-    </div>`;
-  const script = document.createElement('script');
-  script.type = 'text/javascript';
-  script.async = true;
-  script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-timeline.js';
-  script.text = JSON.stringify({
-    displayMode: 'regular',
-    feedMode: 'all_symbols',
-    colorTheme: 'dark',
-    isTransparent: false,
-    locale: 'en',
-    width: '100%',
-    height: '100%',
-  });
-  container.querySelector('.tradingview-widget-container').appendChild(script);
-}
-document.getElementById('tvNewsToggle')?.addEventListener('click', (e) => {
-  const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
-  e.currentTarget.setAttribute('aria-expanded', String(!expanded));
-  document.getElementById('tvNewsBody').classList.toggle('collapsed', expanded);
-  if (expanded === false) loadTvNewsWidget();
 });
 document.getElementById('impactFilters').addEventListener('click', (e) => {
   const btn = e.target.closest('.filter-btn');
@@ -881,391 +674,8 @@ document.getElementById('impactFilters').addEventListener('click', (e) => {
   renderEcoCalendar();
   renderEvents();
 });
-document.getElementById('newsFilters').addEventListener('click', (e) => {
-  const btn = e.target.closest('.filter-btn');
-  if (!btn) return;
-  e.currentTarget.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
-  btn.classList.add('active');
-  currentNewsFilter = btn.dataset.ccy;
-  saveNewsFilter(currentNewsFilter);
-  renderNews();
-});
-
-document.getElementById('newsTagFilters').addEventListener('click', (e) => {
-  const btn = e.target.closest('.filter-btn');
-  if (!btn) return;
-  e.currentTarget.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
-  btn.classList.add('active');
-  currentNewsTag = btn.dataset.tag;
-  renderNews();
-});
-
-// Restaure le filtre devise persisté (localStorage) sur l'état visuel des boutons
-{
-  const newsFiltersEl = document.getElementById('newsFilters');
-  newsFiltersEl.querySelectorAll('.filter-btn').forEach((b) => {
-    b.classList.toggle('active', b.dataset.ccy === currentNewsFilter);
-  });
-}
 
 loadAll();
-
-// Ebook Library — books are pre-split into per-chapter HTML fragments
-// (ebooks/<id>/chapters/*.html + a chapters.json manifest) and injected
-// straight into this page's own DOM (not an iframe), so reading flows
-// vertically like a normal page — and so the browser's native page
-// translate can actually reach the text, the way it does on ariinui.github.io.
-let ebooksCache = [];
-let currentBook = null;
-let currentChapters = [];
-let currentChapterIndex = null;
-let ebookScrollSaveTimer = null;
-let ebookLastScrollTop = 0;
-const EBOOK_COVER_COLORS = ['#f5b642', '#22c55e', '#3b82f6', '#8b5cf6', '#ef4444', '#06b6d4'];
-
-function ebookCoverColor(str) {
-  let hash = 0;
-  for (let i = 0; i < str.length; i++) hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
-  return EBOOK_COVER_COLORS[hash % EBOOK_COVER_COLORS.length];
-}
-
-function renderEbookShelf() {
-  const container = document.getElementById('ebooksShelf');
-  if (!ebooksCache.length) {
-    container.innerHTML = '<div class="empty-state">No ebooks yet.</div>';
-    return;
-  }
-  container.innerHTML = ebooksCache.map((b) => `
-    <button class="ebook-card" data-id="${b.id}">
-      ${b.cover
-        ? `<img class="ebook-cover" src="${b.cover}" alt="">`
-        : `<span class="ebook-cover" style="background:${ebookCoverColor(b.title)}">${b.title}</span>`}
-      <span class="ebook-title">${b.title}</span>
-      <span class="ebook-author">${b.author || ''}</span>
-    </button>`).join('');
-}
-
-async function loadEbooks() {
-  try {
-    const data = await loadJSON('./data/ebooks.json');
-    ebooksCache = data?.books || [];
-  } catch (err) {
-    console.error(err);
-    ebooksCache = [];
-  }
-  renderEbookShelf();
-}
-
-function loadEbookProgress(bookId) {
-  try {
-    const all = JSON.parse(localStorage.getItem('ebookProgress') || '{}');
-    return all[bookId] || null;
-  } catch (err) {
-    return null;
-  }
-}
-
-function saveEbookProgress(bookId, chapterIdx, paragraphIndex) {
-  try {
-    const all = JSON.parse(localStorage.getItem('ebookProgress') || '{}');
-    all[bookId] = { chapterIdx, paragraphIndex };
-    localStorage.setItem('ebookProgress', JSON.stringify(all));
-  } catch (err) {
-    // localStorage unavailable (private browsing, storage blocked...) — not blocking
-  }
-}
-
-function ebookBaseDir(book) {
-  return book.chapters.replace(/\/chapters\.json$/, '');
-}
-
-function waitForEbookImages(container) {
-  const imgs = [...container.querySelectorAll('img')];
-  return Promise.all(imgs.map((img) => (img.complete ? Promise.resolve() : new Promise((resolve) => {
-    img.addEventListener('load', resolve, { once: true });
-    img.addEventListener('error', resolve, { once: true });
-  }))));
-}
-
-// Resuming by raw scroll fraction drifts (image loading order/layout shifts
-// change scrollHeight between save and restore) — anchor to the actual
-// paragraph/image element at the top of the viewport instead, so "come back
-// exactly where I stopped" means the same content, not just a similar %.
-function ebookTopVisibleIndex(container) {
-  const wrapper = container.firstElementChild;
-  if (!wrapper) return 0;
-  const children = wrapper.children;
-  const containerTop = container.getBoundingClientRect().top;
-  for (let i = 0; i < children.length; i++) {
-    if (children[i].getBoundingClientRect().bottom > containerTop + 1) return i;
-  }
-  return Math.max(0, children.length - 1);
-}
-
-function ebookScrollToIndex(container, index) {
-  const wrapper = container.firstElementChild;
-  if (!wrapper || !wrapper.children.length) return;
-  const target = wrapper.children[Math.min(Math.max(index, 0), wrapper.children.length - 1)];
-  const containerRect = container.getBoundingClientRect();
-  const targetRect = target.getBoundingClientRect();
-  container.scrollTop += targetRect.top - containerRect.top;
-}
-
-function showChapterList() {
-  currentChapterIndex = null;
-  document.getElementById('ebookReaderToc').hidden = true;
-  document.getElementById('ebookReaderTitle').textContent = currentBook.title;
-  const body = document.getElementById('ebookReaderBody');
-  body.innerHTML = `<ol class="ebook-chapter-list">${currentChapters.map((c, i) => `
-    <li><button class="ebook-chapter-item" data-idx="${i}">${c.title}</button></li>`).join('')}</ol>`;
-  body.scrollTop = 0;
-}
-
-async function openChapter(idx, paragraphIndex) {
-  if (!currentBook || idx < 0 || idx >= currentChapters.length) return;
-  currentChapterIndex = idx;
-  const chapter = currentChapters[idx];
-  const book = currentBook;
-  const body = document.getElementById('ebookReaderBody');
-  document.getElementById('ebookReaderToc').hidden = false;
-  document.getElementById('ebookReaderTitle').textContent = `${book.title} — ${chapter.title}`;
-  body.innerHTML = '<div class="ebook-reader-loading">Loading…</div>';
-  document.querySelector('.ebook-reader-bar').classList.remove('ebook-reader-bar-hidden');
-  ebookLastScrollTop = 0;
-
-  const chapterUrl = new URL(`${ebookBaseDir(book)}/chapters/${chapter.id}.html`, location.href);
-
-  try {
-    const html = await fetch(chapterUrl).then((r) => r.text());
-    // Chapter fragments use paths relative to their own chapters/ folder
-    // (e.g. "../images/x.webp") — resolve them against the chapter's own
-    // URL before injecting into this page.
-    const doc = new DOMParser().parseFromString(html, 'text/html');
-    doc.querySelectorAll('img[src]').forEach((img) => {
-      img.src = new URL(img.getAttribute('src'), chapterUrl).href;
-    });
-    // Source books (Calibre exports) mark their chapter title inconsistently
-    // — sometimes a plain bold <p>, sometimes an <h2> — but it's always the
-    // very first element inside the chapter's wrapping <div> (the exact split
-    // point). Check that element directly instead of assuming a specific tag,
-    // so every chapter's title gets centered/styled the same way instead of
-    // only some of them.
-    const firstEl = doc.body.firstElementChild?.firstElementChild;
-    if (firstEl && /^chapter\s+\d+:/i.test(firstEl.textContent.trim())) {
-      firstEl.classList.add('ebook-chapter-heading');
-    }
-    const nav = `
-      <div class="ebook-chapter-nav">
-        <button class="ebook-nav-prev"${idx === 0 ? ' disabled' : ''}>‹ Previous</button>
-        <button class="ebook-nav-next"${idx === currentChapters.length - 1 ? ' disabled' : ''}>Next ›</button>
-      </div>`;
-    body.innerHTML = doc.body.innerHTML + nav;
-  } catch (err) {
-    console.error(err);
-    body.innerHTML = '<div class="empty-state">Could not load this chapter.</div>';
-    return;
-  }
-
-  body.scrollTop = 0;
-  await waitForEbookImages(body);
-  if (paragraphIndex) ebookScrollToIndex(body, paragraphIndex);
-}
-
-async function openEbookReader(book) {
-  currentBook = book;
-  currentChapters = [];
-  currentChapterIndex = null;
-  const reader = document.getElementById('ebookReader');
-  const body = document.getElementById('ebookReaderBody');
-  document.getElementById('ebookReaderTitle').textContent = book.title;
-  document.getElementById('ebookReaderToc').hidden = true;
-  body.innerHTML = '<div class="ebook-reader-loading">Loading…</div>';
-  reader.classList.add('open');
-  document.body.style.overflow = 'hidden';
-
-  if (!book.chapters) {
-    body.innerHTML = '<div class="empty-state">This ebook has no readable content yet.</div>';
-    return;
-  }
-
-  try {
-    const manifest = await loadJSON(book.chapters);
-    currentChapters = manifest?.chapters || [];
-  } catch (err) {
-    console.error(err);
-    body.innerHTML = '<div class="empty-state">Could not load this ebook.</div>';
-    return;
-  }
-
-  const progress = loadEbookProgress(book.id);
-  if (progress && currentChapters[progress.chapterIdx]) {
-    openChapter(progress.chapterIdx, progress.paragraphIndex);
-  } else if (currentChapters.length === 1) {
-    // A single-chapter book has no real table of contents to show — open
-    // straight into it instead of a list with one button.
-    openChapter(0);
-  } else {
-    showChapterList();
-  }
-}
-
-// A "gallery" book has no chapters/prose — just categorized screenshots.
-// Reuses the same fullscreen reader shell (bar + close + image viewer) since
-// the body's <img> click delegation already opens any tapped image, no new
-// wiring needed beyond rendering the category sections themselves.
-async function openGallery(book) {
-  currentBook = book;
-  currentChapters = [];
-  currentChapterIndex = null;
-  const reader = document.getElementById('ebookReader');
-  const body = document.getElementById('ebookReaderBody');
-  document.getElementById('ebookReaderTitle').textContent = book.title;
-  document.getElementById('ebookReaderToc').hidden = true;
-  body.innerHTML = '<div class="ebook-reader-loading">Loading…</div>';
-  reader.classList.add('open');
-  document.body.style.overflow = 'hidden';
-  document.querySelector('.ebook-reader-bar').classList.remove('ebook-reader-bar-hidden');
-
-  try {
-    const galleryUrl = new URL(book.gallery, location.href);
-    const data = await loadJSON(book.gallery);
-    const categories = data?.categories || [];
-    body.innerHTML = categories.map((cat) => `
-      <section class="ebook-gallery-section">
-        <h3 class="ebook-gallery-title">${cat.title}</h3>
-        <div class="ebook-gallery-grid">
-          ${cat.images.map((src) => `<img loading="lazy" src="${new URL(src, galleryUrl).href}" alt="">`).join('')}
-        </div>
-      </section>`).join('') || '<div class="empty-state">No photos yet.</div>';
-  } catch (err) {
-    console.error(err);
-    body.innerHTML = '<div class="empty-state">Could not load this gallery.</div>';
-    return;
-  }
-  body.scrollTop = 0;
-}
-
-function closeEbookReader() {
-  saveEbookProgressNow();
-  const reader = document.getElementById('ebookReader');
-  reader.classList.remove('open');
-  document.getElementById('ebookReaderBody').innerHTML = '';
-  document.getElementById('ebookReaderToc').hidden = true;
-  document.body.style.overflow = '';
-  currentBook = null;
-  currentChapters = [];
-  currentChapterIndex = null;
-}
-
-// Individual chart screenshots are landscape-formatted — tapping one opens
-// it in its own fullscreen viewer (separate from the reading view, which
-// stays mounted underneath at its scroll position). Fullscreen + Screen
-// Orientation Lock actually rotate the device on Android Chrome; browsers
-// that refuse them (notably iOS Safari) silently fail here and fall back to
-// the CSS `.force-landscape` rotate-the-box trick defined in styles.css.
-function openEbookImage(src) {
-  const viewer = document.getElementById('ebookImageViewer');
-  document.getElementById('ebookImageViewerImg').src = src;
-  viewer.classList.add('open');
-  if (currentBook?.landscape && window.matchMedia('(max-width: 900px)').matches) {
-    viewer.classList.add('force-landscape');
-    viewer.requestFullscreen().then(() => screen.orientation.lock('landscape')).catch(() => {});
-  }
-}
-
-function closeEbookImage() {
-  const viewer = document.getElementById('ebookImageViewer');
-  viewer.classList.remove('open', 'force-landscape');
-  document.getElementById('ebookImageViewerImg').src = '';
-  if (screen.orientation?.unlock) screen.orientation.unlock();
-  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-}
-
-document.getElementById('ebooksShelf').addEventListener('click', (e) => {
-  const card = e.target.closest('.ebook-card');
-  if (!card) return;
-  const book = ebooksCache.find((b) => b.id === card.dataset.id);
-  if (!book) return;
-  if (book.type === 'gallery') openGallery(book); else openEbookReader(book);
-});
-document.getElementById('ebookReaderClose').addEventListener('click', closeEbookReader);
-document.getElementById('ebookReaderToc').addEventListener('click', showChapterList);
-document.getElementById('ebookReaderBody').addEventListener('click', (e) => {
-  const chapterBtn = e.target.closest('.ebook-chapter-item');
-  if (chapterBtn) {
-    openChapter(Number(chapterBtn.dataset.idx));
-    return;
-  }
-  const prevBtn = e.target.closest('.ebook-nav-prev');
-  if (prevBtn && !prevBtn.disabled) {
-    openChapter(currentChapterIndex - 1);
-    return;
-  }
-  const nextBtn = e.target.closest('.ebook-nav-next');
-  if (nextBtn && !nextBtn.disabled) {
-    openChapter(currentChapterIndex + 1);
-    return;
-  }
-  const img = e.target.closest('img');
-  if (img) openEbookImage(img.currentSrc || img.src);
-});
-document.getElementById('ebookReaderBody').addEventListener('scroll', (e) => {
-  const body = e.currentTarget;
-
-  // Hide the title bar while advancing through the text (content scrolling
-  // up), bring it back when scrolling back up toward earlier content —
-  // standard reader behavior (Kindle/Medium-style), frees screen space
-  // while reading. Always shown near the very top so it's never hidden
-  // right when a chapter opens.
-  const bar = document.querySelector('.ebook-reader-bar');
-  const delta = body.scrollTop - ebookLastScrollTop;
-  if (body.scrollTop < 40) {
-    bar.classList.remove('ebook-reader-bar-hidden');
-  } else if (delta > 5) {
-    bar.classList.add('ebook-reader-bar-hidden');
-  } else if (delta < -5) {
-    bar.classList.remove('ebook-reader-bar-hidden');
-  }
-  ebookLastScrollTop = body.scrollTop;
-
-  if (!currentBook || currentChapterIndex == null) return;
-  const bookId = currentBook.id;
-  const idx = currentChapterIndex;
-  clearTimeout(ebookScrollSaveTimer);
-  ebookScrollSaveTimer = setTimeout(() => {
-    saveEbookProgress(bookId, idx, ebookTopVisibleIndex(body));
-  }, 300);
-});
-
-// Leaving the page/app (switching apps, closing the tab) can happen before
-// the debounced scroll save above fires — save immediately in that case so
-// resuming later always lands on the exact paragraph, not a slightly stale one.
-function saveEbookProgressNow() {
-  if (!currentBook || currentChapterIndex == null) return;
-  clearTimeout(ebookScrollSaveTimer);
-  saveEbookProgress(currentBook.id, currentChapterIndex, ebookTopVisibleIndex(document.getElementById('ebookReaderBody')));
-}
-document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'hidden') saveEbookProgressNow();
-});
-window.addEventListener('pagehide', saveEbookProgressNow);
-
-document.getElementById('ebookImageViewerClose').addEventListener('click', closeEbookImage);
-document.addEventListener('keydown', (e) => {
-  if (e.key !== 'Escape') return;
-  if (document.getElementById('ebookImageViewer').classList.contains('open')) {
-    closeEbookImage();
-  } else {
-    closeEbookReader();
-  }
-});
-document.getElementById('ebooksToggle')?.addEventListener('click', (e) => {
-  const expanded = e.currentTarget.getAttribute('aria-expanded') === 'true';
-  e.currentTarget.setAttribute('aria-expanded', String(!expanded));
-  document.getElementById('ebooksBody').classList.toggle('collapsed', expanded);
-});
-
-loadEbooks();
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
