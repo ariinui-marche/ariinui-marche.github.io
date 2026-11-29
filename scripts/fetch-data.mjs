@@ -27,6 +27,16 @@ function eventKey(e) {
   return `${e.title}|${e.country}|${e.date.slice(0, 10)}`;
 }
 
+// Bornes de la semaine couverte par le flux : dimanche 00:00 (décalage du 1er événement) + 7 jours.
+function ffWeekRange(raw) {
+  const first = raw.map((e) => e.date).filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b))[0];
+  if (!first) return null;
+  const day = new Date(`${first.slice(0, 10)}T00:00:00Z`);
+  day.setUTCDate(day.getUTCDate() - day.getUTCDay());
+  const start = `${day.toISOString().slice(0, 10)}T00:00:00${first.slice(19)}`;
+  return { start, end: new Date(Date.parse(start) + 7 * 86400000).toISOString() };
+}
+
 async function fetchEcoCalendar() {
   const [res, previousEvents] = await Promise.all([
     fetch('https://nfs.faireconomy.media/ff_calendar_thisweek.json', {
@@ -58,7 +68,18 @@ async function fetchEcoCalendar() {
     merged.set(key, fresh);
   }
 
-  return [...merged.values()].sort((a, b) => new Date(a.date) - new Date(b.date));
+  // Le flux officiel fait foi sur SA semaine (dimanche → samedi) : on y retire tout événement
+  // absent du flux (annonce provisoire TradingView, ancienne annonce déplacée) pour éviter les doublons.
+  const ffWeek = ffWeekRange(raw);
+  if (ffWeek && raw.length >= 10) {
+    const feedKeys = new Set(raw.map((e) => eventKey(e)));
+    for (const [key, e] of merged) {
+      const t = Date.parse(e.date);
+      if (t >= Date.parse(ffWeek.start) && t < Date.parse(ffWeek.end) && !feedKeys.has(key)) merged.delete(key);
+    }
+  }
+
+  return { events: [...merged.values()].sort((a, b) => new Date(a.date) - new Date(b.date)), ffWeek };
 }
 
 function decodeEntities(s) {
@@ -199,9 +220,9 @@ async function main() {
   await mkdir('data', { recursive: true });
   const timestamp = new Date().toISOString();
 
-  const [events, news] = await Promise.all([fetchEcoCalendar(), fetchMarketNews()]);
+  const [{ events, ffWeek }, news] = await Promise.all([fetchEcoCalendar(), fetchMarketNews()]);
 
-  await writeFile('data/eco-calendar.json', JSON.stringify({ timestamp, events }, null, 2));
+  await writeFile('data/eco-calendar.json', JSON.stringify({ timestamp, ffWeek, events }, null, 2));
   console.log(`eco-calendar.json written (${events.length} events)`);
 
   await writeFile('data/market-news.json', JSON.stringify({ timestamp, items: news }, null, 2));
