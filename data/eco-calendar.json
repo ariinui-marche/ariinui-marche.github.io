@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T20:56:50.169Z",
+  "timestamp": "2026-11-30T02:21:50.559Z",
   "ffWeek": {
     "start": "2026-11-29T00:00:00-05:00",
     "end": "2026-12-06T05:00:00.000Z"
@@ -15069,7 +15069,7 @@
       "impact": "Low",
       "forecast": "2.0%",
       "previous": "2.2%",
-      "actual": ""
+      "actual": "-1.6%"
     },
     {
       "title": "Retail Sales y/y",
@@ -15078,7 +15078,7 @@
       "impact": "Low",
       "forecast": "2.7%",
       "previous": "2.3%",
-      "actual": ""
+      "actual": "3.6%"
     },
     {
       "title": "MI Inflation Gauge m/m",
@@ -15087,7 +15087,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "0.5%",
-      "actual": ""
+      "actual": "-0.3%"
     },
     {
       "title": "ANZ Business Confidence",
@@ -15096,7 +15096,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "52.5",
-      "actual": ""
+      "actual": "57.0"
     },
     {
       "title": "Company Operating Profits q/q",
@@ -15105,7 +15105,7 @@
       "impact": "Low",
       "forecast": "1.4%",
       "previous": "1.8%",
-      "actual": ""
+      "actual": "1.5%"
     },
     {
       "title": "Household Spending m/m",
@@ -15114,7 +15114,7 @@
       "impact": "Low",
       "forecast": "0.3%",
       "previous": "0.6%",
-      "actual": ""
+      "actual": "0.1%"
     },
     {
       "title": "Private Sector Credit m/m",
@@ -15123,7 +15123,7 @@
       "impact": "Low",
       "forecast": "0.5%",
       "previous": "0.6%",
-      "actual": ""
+      "actual": "0.4%"
     },
     {
       "title": "BOJ Gov Ueda Speaks",
@@ -15141,7 +15141,7 @@
       "impact": "Low",
       "forecast": "49.4",
       "previous": "49.3",
-      "actual": ""
+      "actual": "49.4"
     },
     {
       "title": "Non-Manufacturing PMI",
@@ -15150,7 +15150,7 @@
       "impact": "Low",
       "forecast": "49.6",
       "previous": "49.7",
-      "actual": ""
+      "actual": "49.7"
     },
     {
       "title": "Housing Starts y/y",
