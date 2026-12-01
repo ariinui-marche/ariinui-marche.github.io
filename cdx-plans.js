@@ -27,7 +27,9 @@ function compute(bs, m1, tf, extra) { // extra : options du moteur en plus (ex. 
   let plans = [], zones = null;
   try {
     const bars = bs, px = lb[4], digits = px >= 1000 ? 2 : px >= 20 ? 3 : 5;
-    const out = CDX.run(bs, digits, Object.assign({ tfMin: +tf, m1, atr1: m1 ? CDX.atrSeries(m1) : null }, CDX.brokerKeys, extra || {}));
+    const deriv = !!(extra && extra.feed === 'deriv'); // « Direct Deriv » : périodes et dessins comme sur TradingView DERIV
+    const K = Object.assign({}, CDX.brokerKeys, deriv ? (extra.session === 'fx' ? CDX.derivFxKeys : CDX.derivKeys) : null);
+    const out = CDX.run(bs, digits, Object.assign({ tfMin: +tf, m1, atr1: m1 ? CDX.atrSeries(m1) : null }, K, extra || {}));
     const tMin = t0 + 7 * 86400; // les 7 premiers jours de la fenêtre servent à chauffer le moteur (niveaux de session, sweeps)
     const tm = (k) => bs[Math.max(0, Math.min(bs.length - 1, k))][0], zi = out.zones;
     zones = { ifv: zi.ifv.map((g) => ({ ib: g.ib, hot: g.hot, ts: tm(g.left), ot: g.ot, obt: g.obt })), bprs: zi.bprs.map((g) => ({ bull: g.bull, ts: tm(g.left), te: tm(g.cr + 2), ot: g.ot, obt: g.obt })), fvg: [] };
@@ -40,13 +42,18 @@ function compute(bs, m1, tf, extra) { // extra : options du moteur en plus (ex. 
         let mit = false;
         for (let k = i + 1; k < n && !mit; k++) mit = bu ? bars[k][3] <= b2[2] : bars[k][2] >= b2[3];
         if (mit) continue;
-        zones.fvg.push({ ts: b2[0], top: bu ? bi[3] : b2[3], bot: bu ? b2[2] : bi[2], sid: CDX.sidOf(CDX.hourLoc(bars[i - 1][0])) });
+        zones.fvg.push({ ts: b2[0], top: bu ? bi[3] : b2[3], bot: bu ? b2[2] : bi[2], sid: CDX.sidOf(CDX.hourLoc(bars[i - 1][0])), hit: deriv && out.jaune.includes(i - 2) });
       }
       if (zones.fvg.length > 300) zones.fvg.splice(0, zones.fvg.length - 300);
       let j0 = n; while (j0 > 0 && bars[j0][0] >= prevU - 2 * 86400) j0--; // marqueurs de sweep : POH (●), daily (●), 4H (★)
-      zones.sw = { poh: sweepMarks(bars, j0, prevU, CDX.pohIx, true), d: sweepMarks(bars, j0, prevU, CDX.brokerKeys.d1, false), h4: sweepMarks(bars, j0, prevU, CDX.brokerKeys.h4, false) };
+      zones.sw = { poh: sweepMarks(bars, j0, prevU, CDX.pohIx, true), d: sweepMarks(bars, j0, prevU, K.d1, false), h4: sweepMarks(bars, j0, prevU, K.h4, false) };
+      if (deriv) { // tout l'historique chargé, weekly et monthly compris, et les débuts de journée pour les séparateurs
+        zones.sw = { poh: sweepMarks(bars, 0, 0, CDX.pohIx, true), d: sweepMarks(bars, 0, 0, K.d1, false), h4: sweepMarks(bars, 0, 0, K.h4, false), w: sweepMarks(bars, 0, 0, K.w1, false), mn: sweepMarks(bars, 0, 0, K.mn1, false) };
+        zones.days = [];
+        for (let i = 1; i < bars.length; i++) { const d = K.d1(bars[i][0]); if (d !== K.d1(bars[i - 1][0])) zones.days.push({ t: bars[i][0], wd: (d + 4) % 7 }); }
+      }
     }
-    plans = out.filter((p) => (p.vis || p.end === null) && p.t >= tMin).map((p) => ({ ts: bs[p.i][0], te: p.ie !== undefined ? bs[p.ie][0] : null, lg: p.lg, e: p.e, s: p.s, pic: p.pic, vis: p.vis, sid: p.sid, kind: p.kind, end: p.end, info: p.info || {}, pips: Math.abs(p.e - p.s) / CDX.pipOf(digits), dec: digits === 2 ? 2 : digits === 3 ? 3 : 5, tf }));
+    plans = out.filter((p) => (p.vis || p.end === null) && p.t >= tMin).map((p) => ({ t0: p.t, dx: p.dx, ts: bs[p.i][0], te: p.ie !== undefined ? bs[p.ie][0] : null, lg: p.lg, e: p.e, s: p.s, pic: p.pic, vis: p.vis, sid: p.sid, kind: p.kind, end: p.end, info: p.info || {}, pips: Math.abs(p.e - p.s) / CDX.pipOf(digits), dec: digits === 2 ? 2 : digits === 3 ? 3 : 5, tf }));
   } catch (err) { plans = []; }
   return { plans, zones };
 }

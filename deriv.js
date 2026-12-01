@@ -3,10 +3,12 @@
 // Les prix restent en mémoire seulement (les conditions de l'API Deriv limitent leur stockage).
 (() => {
   const URL_WS = 'wss://api.derivws.com/trading/v1/options/ws/public';
-  const SYMS = { frxEURUSD: { label: 'EURUSD', dec: 5 }, frxXAUUSD: { label: 'XAUUSD', dec: 2 } };
+  const SYMS = { frxEURUSD: { label: 'EURUSD', dec: 5, session: 'fx' }, frxXAUUSD: { label: 'XAUUSD', dec: 2, session: 'metal' } };
   const HIST = 5000, MAX_BARS = 45000, HIST_DAYS = 21, MAX_PAGES = 60, MAX_EMPTY = 10; // seul le flux 1 min est lu ; le 5 min en est déduit
   const UP = '#00a3e0', DN = '#ffffff'; // mêmes couleurs que CHARTS
-  const SESS_COL = { 0: '#787b86', 1: '#2962ff', 2: '#f23645', 3: '#089981', 4: '#f5b642' }; // comme CHARTS : hors session, Asia, London, NY AM, NY Lunch
+  const SESS_COL = { 0: '#787b86', 1: '#2962ff', 2: '#ff5252', 3: '#089981', 4: '#ffeb3b' }; // comme le Pine : hors session, Asia, London, NY AM, NY Lunch
+  const RISK_COL = '#ff4d6d', RISK_USD = 10; // réglage TradingView : montant fixe 10 $
+  const DAY_NAMES = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
   const TZ = -10 * 3600; // UTC-10
   const AXIS_W = 62, TIME_H = 20;
   const STALE_MS = 15000, DEAD_MS = 45000;
@@ -28,7 +30,7 @@
   let market = 'wait';           // wait | live | closed | error
   let errText = '';
   const view = { span: 90, off: -4 }; // off = bougies cachées à droite (négatif = marge vide)
-  let raf = 0;
+  let raf = 0, hits = [], down = null;
 
   const isOpen = () => !body.classList.contains('collapsed');
   const wanted = () => isOpen() && !document.hidden && !document.body.classList.contains('focus-on');
@@ -197,10 +199,10 @@
       m1 = pack(bars, 0, n);
     }
     cdxWant = key; cdxSeq += 1;
-    worker.postMessage({ ck: cdxId(), key, seq: cdxSeq, bs, m1, tf: String(tf), opts: { bbMult } }, m1 ? [bs.buffer, m1.buffer] : [bs.buffer]);
+    worker.postMessage({ ck: cdxId(), key, seq: cdxSeq, bs, m1, tf: String(tf), opts: { feed: 'deriv', session: SYMS[sym].session, bbMult, winDays: 4 } }, m1 ? [bs.buffer, m1.buffer] : [bs.buffer]);
   }
 
-  function cdxReset() { cdx = null; cdxKey = ''; cdxWant = ''; cdxSeq += 1; cdxErr = false; }
+  function cdxReset() { const tip = $('derivTip'); if (tip) tip.hidden = true; cdx = null; cdxKey = ''; cdxWant = ''; cdxSeq += 1; cdxErr = false; }
 
   function cdxText() {
     if (!cdxOn) return 'CDX SW off';
@@ -208,54 +210,118 @@
     const days = bars.length ? Math.round((now() - bars[0].t) / 86400) : 0;
     if (!histDone) return 'CDX SW: loading history (' + days + ' d)';
     if (!cdx) return 'CDX SW: calculating';
-    return 'CDX SW: ' + cdx.plans.length + ' plans · ' + days + ' d of Deriv history';
+    return 'CDX SW: ' + cdx.plans.filter((p) => p.vis).length + ' plans on the last 4 days (as on TradingView) · ' + days + ' d loaded';
   }
 
-  // zones : mêmes couleurs que CHARTS (FVG de session, IFVG, BPR)
+  // Dessins repris de l'indicateur Pine : FVG de session, plans (boîte de risque + gain), sweeps, journées.
+  const rgba = (hex, a) => 'rgba(' + parseInt(hex.slice(1, 3), 16) + ',' + parseInt(hex.slice(3, 5), 16) + ',' + parseInt(hex.slice(5, 7), 16) + ',' + a + ')';
+  const frame = (g, x0, y0, w, h, col, fill, line) => {
+    g.fillStyle = rgba(col, fill); g.fillRect(x0, y0, w, h);
+    if (line) { g.strokeStyle = rgba(col, line); g.lineWidth = 1; g.strokeRect(x0 + 0.5, y0 + 0.5, Math.max(0, w - 1), Math.max(0, h - 1)); }
+  };
+  const lotText = (p) => {
+    const perLot = Math.abs(p.e - p.s) * (sym === 'frxXAUUSD' ? 100 : 100000); // f_lot du Pine
+    return perLot > 0 ? String(Math.round(RISK_USD / perLot * 100) / 100) : '-';
+  };
+  const isZap = (p) => p.dx || /daily|weekly/.test((p.info && p.info.sw) || '');
+
+  function drawDays(g, days, k) { // séparateurs de journée et noms des jours
+    g.lineWidth = 1;
+    for (let n = 0; n < days.length; n++) {
+      const a = k.x(k.idxOf(days[n].t)) - k.step / 2, b = n + 1 < days.length ? k.x(k.idxOf(days[n + 1].t)) - k.step / 2 : k.lastX + k.step / 2;
+      if (days[n].t < k.first || b < 0 || a > k.plotW) continue;
+      g.strokeStyle = '#4a4a4a'; g.setLineDash([1, 3]); g.beginPath(); g.moveTo(Math.round(a) + 0.5, 0); g.lineTo(Math.round(a) + 0.5, k.plotH); g.stroke(); g.setLineDash([]);
+      const left = Math.max(0, a), right = Math.min(k.plotW, b);
+      if (right - left > 60) { g.fillStyle = '#6b6b6b'; g.textAlign = 'center'; g.fillText(DAY_NAMES[days[n].wd], (left + right) / 2, k.plotH - 8); }
+    }
+  }
+
   function drawZones(g, z, k) {
-    const zone = (ts, te, v1, v2, col, op, label) => {
-      const xa = k.x(k.idxOf(ts)) - k.step / 2, xb = (te === null ? k.lastX : k.x(k.idxOf(te))) + k.step / 2;
-      if (xb < 0 || xa > k.plotW) return;
-      const yt = k.y(Math.max(v1, v2)), ht = Math.max(1, k.y(Math.min(v1, v2)) - yt), x0 = Math.max(0, xa), w = Math.max(1, Math.min(xb, k.plotW) - x0);
-      g.globalAlpha = op; g.fillStyle = col; g.fillRect(x0, yt, w, ht); g.globalAlpha = 1;
-      if (label && ht >= 14 && w >= 28) { g.fillStyle = col; g.textAlign = 'right'; g.fillText(label, x0 + w - 3, yt + ht / 2); }
-    };
-    for (const f of z.fvg) zone(f.ts, null, f.top, f.bot, SESS_COL[f.sid] || SESS_COL[0], 0.35, '');
-    for (const o of z.ifv) zone(o.ts, null, o.ot, o.obt, o.hot ? '#f23645' : o.ib ? '#F9A825' : '#E65100', o.hot ? 0.4 : 0.14, 'IFVG');
-    for (const o of z.bprs) zone(o.ts, o.te, o.ot, o.obt, o.bull ? '#00E676' : '#FF1744', 0.18, 'BPR');
+    for (const f of z.fvg) {
+      if (f.ts < k.first) continue;
+      const xa = k.x(k.idxOf(f.ts)) - k.step / 2;
+      if (xa > k.plotW) continue;
+      const yt = k.y(f.top), x0 = Math.max(0, xa);
+      frame(g, x0, yt, k.plotW - x0, Math.max(1, k.y(f.bot) - yt), SESS_COL[f.sid] || SESS_COL[0], f.hit ? 0.45 : 0.35, 0);
+    }
+  }
+
+  function planSpan(p, k) { // de la bougie du milieu à la fin du plan ; plan en cours : jusqu'à la bougie courante (10 bougies au moins)
+    const i0 = k.idxOf(p.t0), x0 = k.x(i0) - k.step / 2;
+    const x1 = p.te === null ? Math.max(k.lastX, k.x(i0 + 10)) : k.x(k.idxOf(p.te));
+    return [x0, x1 + k.step / 2];
   }
 
   function drawPlans(g, plans, k) {
-    for (const p of plans) {
-      const xs = k.x(k.idxOf(p.ts)) - k.step / 2, xe = (p.te === null ? k.lastX : k.x(k.idxOf(p.te))) + k.step / 2;
+    const shownPlans = plans.filter((p) => p.vis && p.t0 >= k.first); // comme le Pine : un plan n'apparaît qu'après 0,5R
+    const own = shownPlans.filter((p) => p.te === null).sort((a, b) => b.t0 - a.t0)[0];
+    for (const p of shownPlans) {
+      const [xs, xe] = planSpan(p, k);
       if (xe < 0 || xs > k.plotW) continue;
-      const x0 = Math.max(0, xs), w = Math.max(2, Math.min(xe, k.plotW) - x0), R = Math.abs(p.e - p.s);
-      const yE = k.y(p.e), yS = k.y(p.s), yT = k.y(p.vis ? p.e + (p.lg ? 1 : -1) * R * Math.min(p.pic, 4) : p.e);
-      const col = SESS_COL[p.sid] || SESS_COL[0];
-      g.fillStyle = col;
-      g.globalAlpha = 0.14; g.fillRect(x0, Math.min(yE, yS), w, Math.max(1, Math.abs(yS - yE)));
-      if (p.vis) { g.globalAlpha = 0.42; g.fillRect(x0, Math.min(yE, yT), w, Math.max(1, Math.abs(yT - yE))); }
-      g.globalAlpha = 1;
-      g.fillStyle = '#d1d4dc'; g.fillRect(x0, yE - 0.5, w, 1);
-      g.strokeStyle = col; g.lineWidth = 1; g.setLineDash([3, 3]); g.beginPath(); g.moveTo(x0, yS); g.lineTo(x0 + w, yS); g.stroke(); g.setLineDash([]);
-      if (w >= 46) {
-        g.fillStyle = p.sid === 1 ? '#6c8cff' : col; g.textAlign = 'left';
-        g.fillText((p.lg ? 'BUY' : 'SELL') + (p.vis ? ' ' + Math.min(p.pic, 99).toFixed(1) + 'R' : ''), x0 + 4, Math.min(yE, yS, yT) - 7);
+      const R = Math.abs(p.e - p.s), x0 = Math.max(-2, xs), w = Math.max(2, Math.min(xe, k.plotW + 2) - x0);
+      const yE = k.y(p.e), yS = k.y(p.s), yT = k.y(p.e + (p.lg ? 1 : -1) * R * p.pic);
+      frame(g, x0, Math.min(yE, yS), w, Math.max(1, Math.abs(yS - yE)), RISK_COL, 0.15, 0.45);
+      frame(g, x0, Math.min(yE, yT), w, Math.max(1, Math.abs(yT - yE)), SESS_COL[p.sid] || SESS_COL[0], 0.15, 0.45);
+      const txt = (isZap(p) ? '⚡ ' : '') + 'LOT ' + lotText(p);
+      if (Math.abs(yS - yE) >= 11 && w >= g.measureText(txt).width + 6) { g.fillStyle = 'rgba(255,255,255,0.75)'; g.textAlign = 'center'; g.fillText(txt, x0 + w / 2, (yE + yS) / 2); }
+      const lab = '+' + p.pic.toFixed(2) + 'R';
+      g.fillStyle = '#35c6ff'; g.textAlign = 'left';
+      g.fillText(lab, Math.min(x0 + w + 3, k.plotW - g.measureText(lab).width - 2), yT);
+      hits.push({ x0, x1: x0 + w, y0: Math.min(yE, yS, yT), y1: Math.max(yE, yS, yT), p });
+      if (p !== own) continue;
+      for (let n = 0; n <= 5; n++) { // repères SL / ENTRY / 1R à 4R du plan en cours
+        const v = n === 0 ? p.s : n === 1 ? p.e : p.e + (p.lg ? 1 : -1) * (n - 1) * R, yy = Math.round(k.y(v)) + 0.5;
+        const col = n === 0 ? RISK_COL : n === 1 ? '#ffffff' : '#00d68f';
+        g.strokeStyle = col; g.lineWidth = 1; g.beginPath(); g.moveTo(x0, yy); g.lineTo(x0 + w, yy); g.stroke();
+        const t = n === 0 ? (isZap(p) ? '⚡' : 'SL') : n === 1 ? 'ENTRY' : (n - 1) + 'R';
+        g.fillStyle = col; g.textAlign = 'left'; g.fillText(t, Math.min(x0 + w + 3, k.plotW - g.measureText(t).width - 2), yy - (n === 1 ? 6 : 0));
       }
     }
   }
 
-  // boules daily et étoiles 4H (petites boules POH retirées, comme CHARTS)
+  // sweeps : POH (petites boules), daily, 4H (étoiles), weekly (grosses boules), monthly (losanges)
   function drawSweeps(g, sw, k) {
-    const mark = (m, star) => {
-      const xx = k.x(k.idxOf(m.t)), yy = k.y(m.p);
-      if (m.t < k.first || xx < -10 || xx > k.plotW + 10) return;
-      g.fillStyle = m.hi ? '#FF8A80' : '#00E676';
-      if (star) { g.save(); g.font = '15px sans-serif'; g.textAlign = 'center'; g.fillText('★', xx, yy); g.restore(); }
-      else { g.beginPath(); g.arc(xx, yy, 6, 0, Math.PI * 2); g.fill(); }
+    const put = (list, hiCol, loCol, shape, r) => {
+      for (const m of list || []) {
+        if (m.t < k.first) continue;
+        const xx = k.x(k.idxOf(m.t));
+        if (xx < -10 || xx > k.plotW + 10) continue;
+        const yy = k.y(m.p) + (m.hi ? -r : r);
+        g.fillStyle = m.hi ? hiCol : loCol;
+        if (shape === 'star') { g.save(); g.font = '15px sans-serif'; g.textAlign = 'center'; g.fillText('★', xx, yy); g.restore(); continue; }
+        g.beginPath();
+        if (shape === 'dia') { g.moveTo(xx, yy - r); g.lineTo(xx + r, yy); g.lineTo(xx, yy + r); g.lineTo(xx - r, yy); g.closePath(); }
+        else g.arc(xx, yy, r, 0, Math.PI * 2);
+        g.fill();
+      }
     };
-    for (const m of sw.d) mark(m, false);
-    for (const m of sw.h4) mark(m, true);
+    put(sw.poh, 'rgba(242,54,69,0.75)', 'rgba(8,153,129,0.75)', 'dot', 3);
+    put(sw.d, '#FF8A80', '#00E676', 'dot', 4.5);
+    put(sw.h4, '#FF8A80', '#00E676', 'star', 7);
+    put(sw.w, '#FF9800', '#2979FF', 'dot', 6);
+    put(sw.mn, '#FF9800', '#2979FF', 'dia', 8);
+  }
+
+  // détail d'un plan au toucher (équivalent de l'infobulle du Pine)
+  function showTip(px, py) {
+    const tip = $('derivTip');
+    if (!tip) return;
+    const hit = hits.slice().reverse().find((h) => px >= h.x0 && px <= h.x1 && py >= h.y0 - 6 && py <= h.y1 + 6);
+    if (!hit || !tip.hidden) { tip.hidden = true; return; }
+    const p = hit.p, dec = SYMS[sym].dec, i = p.info || {};
+    const how = p.end === 'stop' ? '🛑 stop touché' : p.end === '07h' ? '🟢 arrêté à 07h' : p.end === 'contraire' ? '🟢 arrêté (plan contraire)' : '🟢 en cours';
+    const conf = (i.conf || []).join(' · ');
+    const src = p.kind === 'rouge' ? 'IFVG rouge 1m (direct)' : p.kind === 'pz' ? 'Sweep + ' + conf : 'FVG jaune' + (conf ? ' · ' + conf : '');
+    tip.textContent = [
+      (p.lg ? '📈 LONG' : '📉 SHORT') + '  ·  ' + SYMS[sym].label + '  ·  ' + how,
+      'ENTRÉE  ' + p.e.toFixed(dec),
+      '🟥 STOP  ' + p.s.toFixed(dec) + '  ·  ' + p.pips.toFixed(1) + ' pips',
+      'LOT  ' + lotText(p) + '  ·  risque $' + RISK_USD.toFixed(2),
+      '🔝 PIC  ' + p.pic.toFixed(2) + 'R',
+      (i.levels || []).length ? '📍 LIGNE  ' + i.levels.join(' · ') : '',
+      '🧩 SOURCE  ' + src + (i.sw ? ' · dernier sweep : ' + i.swSide + ' ' + i.sw + ' (il y a ' + i.swAge + ' bougies)' : ''),
+    ].filter(Boolean).join('\n');
+    tip.hidden = false;
   }
 
   function render() {
@@ -314,7 +380,8 @@
 
     g.save();
     g.beginPath(); g.rect(0, 0, plotW, plotH); g.clip();
-    if (overlay) { drawZones(g, overlay.zones, kit); drawPlans(g, overlay.plans, kit); }
+    kit.plotH = plotH; hits = [];
+    if (overlay) { drawDays(g, overlay.zones.days || [], kit); drawZones(g, overlay.zones, kit); drawPlans(g, overlay.plans, kit); }
     const bw = Math.max(1, Math.floor(step * 0.7));
     for (let i = i0; i <= i1; i++) {
       const b = data[i], xx = x(i), col = b.c >= b.o ? UP : DN;
@@ -341,16 +408,6 @@
     g.fillStyle = col === DN ? '#0b0e14' : '#ffffff'; g.textAlign = 'left';
     g.fillText(last.c.toFixed(dec), plotW + 5, top + 8);
     if (showCd) g.fillText(pad(Math.floor(left / 60)) + ':' + pad(left % 60), plotW + 5, top + 22);
-    // entrée et stop des plans encore actifs, sur l'échelle
-    if (overlay) for (const p of overlay.plans) {
-      if (p.end !== null) continue;
-      for (const [v, tag, bg] of [[p.e, 'E ', '#d1d4dc'], [p.s, 'SL ', SESS_COL[p.sid] || SESS_COL[0]]]) {
-        const yy = y(v);
-        if (yy < 8 || yy > plotH - 8 || (yy > top - 8 && yy < top + boxH + 8)) continue;
-        g.fillStyle = bg; g.fillRect(plotW + 1, yy - 8, AXIS_W - 1, 16);
-        g.fillStyle = bg === '#d1d4dc' || bg === '#f5b642' ? '#0b0e14' : '#ffffff'; g.fillText(tag + v.toFixed(dec), plotW + 3, yy);
-      }
-    }
   }
 
   // ── gestes : glisser, pincer, molette, double toucher = recadrer ──
@@ -363,6 +420,7 @@
   const spread = () => { const [a, b] = [...pts.values()]; return Math.abs(a.x - b.x) || 1; };
   cv.addEventListener('pointerdown', (e) => {
     cv.setPointerCapture(e.pointerId);
+    down = pts.size ? null : { x: e.clientX, y: e.clientY };
     pts.set(e.pointerId, { x: e.clientX });
     if (pts.size === 1) {
       if (e.timeStamp - lastTap < 300) { view.span = 90; view.off = -4; draw(); }
@@ -372,12 +430,13 @@
   cv.addEventListener('pointermove', (e) => {
     const p = pts.get(e.pointerId);
     if (!p) return;
+    if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 6) { down = null; const tip = $('derivTip'); if (tip) tip.hidden = true; }
     if (pts.size === 1) { view.off += (e.clientX - p.x) / ((cv.clientWidth - AXIS_W) / view.span); p.x = e.clientX; }
     else { const before = spread(); p.x = e.clientX; view.span *= before / spread(); }
     clampView(); draw();
   });
   const release = (e) => pts.delete(e.pointerId);
-  cv.addEventListener('pointerup', release);
+  cv.addEventListener('pointerup', (e) => { if (down) { const b = cv.getBoundingClientRect(); showTip(e.clientX - b.left, e.clientY - b.top); down = null; } release(e); });
   cv.addEventListener('pointercancel', release);
   cv.addEventListener('wheel', (e) => { e.preventDefault(); view.span *= e.deltaY > 0 ? 1.15 : 1 / 1.15; clampView(); draw(); }, { passive: false });
 

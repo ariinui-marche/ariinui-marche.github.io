@@ -170,8 +170,9 @@ function keepLast(a, n) { if (a.length > n) a.splice(0, a.length - n); }
 // Champ ajoute par rapport au Python (affichage seulement) : plan.ie = index de la barre de fin (absent tant que le plan est actif).
 // opts : { tfMin, slPips, fvgMinPips, minRiskPips, swWinBase, d1, h4, w1, mn1, trace, m1, atr1, swInval, ifvgLog }
 function run(bars, digits, opts) {
-  const o_ = Object.assign({ tfMin: 1, slPips: 1.0, fvgMinPips: 2.0, minRiskPips: 3.0, swWinBase: 20, trace: null, m1: null, atr1: null, swInval: 0, ifvgLog: null, bbMult: 0 }, opts || {});
-  const { tfMin, slPips, fvgMinPips, minRiskPips, d1, h4, w1, mn1, trace, m1, atr1, swInval, ifvgLog, bbMult } = o_;
+  const o_ = Object.assign({ tfMin: 1, slPips: 1.0, fvgMinPips: 2.0, minRiskPips: 3.0, swWinBase: 20, trace: null, m1: null, atr1: null, swInval: 0, ifvgLog: null, bbMult: 0, winDays: 0, rejects: null }, opts || {});
+  const { tfMin, slPips, fvgMinPips, minRiskPips, d1, h4, w1, mn1, trace, m1, atr1, swInval, ifvgLog, bbMult, winDays, rejects } = o_;
+  const winFrom = winDays > 0 && bars.length ? bars[bars.length - 1][0] - winDays * 86400 : -Infinity;   // in_win du Pine : aucun plan avant
   let bbUb = null, bbLb = null;   // filtre Bollinger du Pine (bb_ub / bb_lb) ; bbMult = 0 : filtre desactive
   const pip = pipOf(digits);
   const swWin = o_.swWinBase * (tfMin === 1 ? 5 : 1);
@@ -193,6 +194,7 @@ function run(bars, digits, opts) {
   let k3 = null, o3 = null, h3 = null, l3 = null, c3 = null;
   const ifv = []; const bprs = []; const cfDays = []; let jm = 0;
   let created = false;
+  const jaune = [];   // FVG « jaunes » (chevauchent un niveau) : index de la 1re bougie (affichage seulement)
   const n = bars.length;
 
   for (let i = 0; i < n; i++) {
@@ -390,6 +392,7 @@ function run(bars, digits, opts) {
     }
 
     const attempt = (isl, midx, entry, midH, midT, kind, left, info) => {
+      if (t < winFrom) return false;
       plUsed.push(left);
       if (plUsed.length > 60) plUsed.shift();
       const stop = isl ? midx - slPips * pip : midx + slPips * pip;
@@ -425,10 +428,17 @@ function run(bars, digits, opts) {
           act.mfav = act.lg ? Math.max(act.mfav, h) : Math.min(act.mfav, l);
           fl.push(act);
         }
-        act = { lg: isl, e: entry, s: stop, mfav: entry, t: midT, i, sid, vis: false, end: null, dx, kind, info: Object.assign({ sw: swNm, swAge: swBar !== null ? i - swBar : null }, info || {}) };   // info : confluences (affichage seulement)
+        act = { lg: isl, e: entry, s: stop, mfav: entry, t: midT, i, sid, vis: false, end: null, dx, kind, info: Object.assign({ sw: swNm, swAge: swBar !== null ? i - swBar : null }, winDays > 0 ? { swSide: swDir === 1 ? 'bas' : 'haut' } : null, info || {}) };   // info : confluences (affichage seulement)
         plans.push(act);
         created = true;
         return true;
+      }
+      if (rejects && ((isl && stop < entry) || (!isl && stop > entry)) && !(ntm && !dx)) { // memes motifs que l etiquette « ✗ » du Pine
+        const sd = isl ? 1 : -1, bbLast = isl ? bbLb : bbUb;
+        const why = [(midH === 22 || midH === 14 || midH === 2) && !dx ? 'heure interdite' : '',
+          !dx && swDir !== sd ? 'sweep absent/contraire' : '', !dx && swDir === sd && (swBar === null || i - swBar > swWin) ? 'sweep trop ancien' : '',
+          sw4Blk && !dx ? 'après sweep 4H seul' : '', bbMult > 0 && !(swBar !== null && bbLast !== null && bbLast >= Math.min(swBar, i - 2)) ? 'Bollinger' : ''].filter(Boolean).join(' ');
+        if (why) rejects.push({ i, lg: isl, why });
       }
       return false;
     };
@@ -453,6 +463,7 @@ function run(bars, digits, opts) {
         const lvHit = []; lv.forEach((v, q) => { if (bot <= v && v <= top && lvHit.length < 3) lvHit.push(lvn[q]); });
         if (hit && (b1[2] - b1[3]) < fvgMinPips * pip) hit = false;
         if (hit) {
+          jaune.push(i - 2);
           let dom = true; const conf = [];
           if (mode5) {
             const fl_ = i - 2;
@@ -532,6 +543,7 @@ function run(bars, digits, opts) {
     const r = Math.abs(p.e - p.s);
     p.pic = r ? Math.abs(p.mfav - p.e) / r : 0.0;
   }
+  plans.jaune = jaune;
   plans.zones = { ifv, bprs };   // IFVG / BPR encore valides a la fin (affichage seulement ; indices de barres)
   return plans;
 }
@@ -569,7 +581,19 @@ function atrSeries(bars) {
   return out;
 }
 
-const API = { run, usDst, brokerKeys, atrSeries, pipOf, hourLoc, sidOf, pohIx };
+// Periodes du flux Deriv telles que TradingView les decoupe (seances DERIV:XAUUSD et DERIV:EURUSD, fuseau New York) :
+// or : jour ouvert a 18:05 (18:10 le lundi) ; forex : jour ouvert a 17:10. Blocs de 4 h depuis l ouverture.
+function makeDerivKeys(openHour, monMin, dayMin) {
+  const day = (t) => { const x = t + (usDst(t) ? -4 : -5) * 3600 + (24 - openHour) * 3600; const d = fdiv(x, 86400); return { d, since: x - d * 86400 - (pmod(d + 4, 7) === 1 ? monMin : dayMin) * 60 }; };
+  return {
+    d1: (t) => day(t).d,
+    h4: (t) => { const x = day(t); return x.d * 6 + fdiv(x.since, 14400); },
+    w1: (t) => fdiv(day(t).d + 3, 7),
+    mn1: (t) => { const z = new Date(day(t).d * 86400000); return z.getUTCFullYear() * 12 + (z.getUTCMonth() + 1); },
+  };
+}
+const derivKeys = makeDerivKeys(18, 10, 5), derivFxKeys = makeDerivKeys(17, 10, 10);
+const API = { run, derivKeys, derivFxKeys, usDst, brokerKeys, atrSeries, pipOf, hourLoc, sidOf, pohIx };
 if (typeof module !== 'undefined' && module.exports) module.exports = API;
 else if (typeof window !== 'undefined') window.CDX = API;
 })();
