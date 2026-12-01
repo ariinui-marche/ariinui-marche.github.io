@@ -86,12 +86,18 @@
       </h2>
       <div id="derivBody" class="charts-body collapsed">
         <div class="dv-bar">
-          <button type="button" class="filter-btn active" data-sym="frxEURUSD">EURUSD</button>
-          <button type="button" class="filter-btn" data-sym="frxXAUUSD">XAUUSD</button>
-          <span class="dv-tf">1m</span>
+          <button type="button" class="filter-btn active" data-sym="frxXAUUSD">XAUUSD</button>
+          <button type="button" class="filter-btn" data-sym="frxEURUSD">EURUSD</button>
           <span id="derivStatus" class="dv-status idle">Connecting…</span>
         </div>
+        <div class="dv-bar">
+          <button type="button" class="filter-btn active" data-tf="1">1m</button>
+          <button type="button" class="filter-btn" data-tf="5">5m</button>
+          <button type="button" class="filter-btn active dv-right" id="derivCdx">CDX SW</button>
+          <button type="button" class="filter-btn active" id="derivBb">BB 2.0</button>
+        </div>
         <canvas id="derivCanvas" class="dv-canvas"></canvas>
+        <div id="derivCdxInfo" class="dv-note"></div>
         <div class="dv-note">Test &middot; live Deriv prices, not IC &middot; UTC-10</div>
       </div>
     </section>

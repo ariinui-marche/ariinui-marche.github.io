@@ -6,6 +6,6 @@ const unpack = (f) => { const n = f.length / 5, a = new Array(n); for (let i = 0
 self.onmessage = (e) => {
   const m = e.data;
   let res;
-  try { res = self.CDXP.compute(unpack(m.bs), m.m1 ? unpack(m.m1) : null, m.tf); } catch (err) { res = { plans: [], zones: null }; }
+  try { res = self.CDXP.compute(unpack(m.bs), m.m1 ? unpack(m.m1) : null, m.tf, m.opts); } catch (err) { res = { plans: [], zones: null }; }
   self.postMessage({ ck: m.ck, key: m.key, seq: m.seq, res });
 };

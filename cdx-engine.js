@@ -170,8 +170,9 @@ function keepLast(a, n) { if (a.length > n) a.splice(0, a.length - n); }
 // Champ ajoute par rapport au Python (affichage seulement) : plan.ie = index de la barre de fin (absent tant que le plan est actif).
 // opts : { tfMin, slPips, fvgMinPips, minRiskPips, swWinBase, d1, h4, w1, mn1, trace, m1, atr1, swInval, ifvgLog }
 function run(bars, digits, opts) {
-  const o_ = Object.assign({ tfMin: 1, slPips: 1.0, fvgMinPips: 2.0, minRiskPips: 3.0, swWinBase: 20, trace: null, m1: null, atr1: null, swInval: 0, ifvgLog: null }, opts || {});
-  const { tfMin, slPips, fvgMinPips, minRiskPips, d1, h4, w1, mn1, trace, m1, atr1, swInval, ifvgLog } = o_;
+  const o_ = Object.assign({ tfMin: 1, slPips: 1.0, fvgMinPips: 2.0, minRiskPips: 3.0, swWinBase: 20, trace: null, m1: null, atr1: null, swInval: 0, ifvgLog: null, bbMult: 0 }, opts || {});
+  const { tfMin, slPips, fvgMinPips, minRiskPips, d1, h4, w1, mn1, trace, m1, atr1, swInval, ifvgLog, bbMult } = o_;
+  let bbUb = null, bbLb = null;   // filtre Bollinger du Pine (bb_ub / bb_lb) ; bbMult = 0 : filtre desactive
   const pip = pipOf(digits);
   const swWin = o_.swWinBase * (tfMin === 1 ? 5 : 1);
   const KZNAME = { 1: 'Asia', 2: 'London', 3: 'NY AM', 4: 'NY Lunch' };
@@ -197,6 +198,13 @@ function run(bars, digits, opts) {
   for (let i = 0; i < n; i++) {
     const [t, o, h, l, c] = bars[i];
     const hl = hourLoc(t);
+    if (bbMult > 0 && i >= 19) {   // Bollinger 20 (SMA, ecart-type de population comme ta.stdev) : derniere meche sur chaque bande
+      let s = 0; for (let q = i - 19; q <= i; q++) s += bars[q][4];
+      const mid = s / 20; let v = 0; for (let q = i - 19; q <= i; q++) v += (bars[q][4] - mid) * (bars[q][4] - mid);
+      const dev = bbMult * Math.sqrt(v / 20);
+      if (h >= mid + dev) bbUb = i;
+      if (l <= mid - dev) bbLb = i;
+    }
     // ---------- jour de trading : PDH/PDL
     const kd0 = tdkey(t);
     if (ddKey !== kd0) { pdh = ddH; pdl = ddL; ddKey = kd0; ddH = h; ddL = l; }
@@ -389,6 +397,10 @@ function run(bars, digits, opts) {
       const ntm = 7 <= hl && hl < 14;
       let ok = (isl && stop < entry) || (!isl && stop > entry);
       ok = ok && !(ntm && !dx);
+      if (bbMult > 0) { // bande extreme touchee depuis le dernier sweep (ou par les 3 bougies du plan) : achat = basse, vente = haute
+        const bbLast = isl ? bbLb : bbUb;
+        ok = ok && swBar !== null && bbLast !== null && bbLast >= Math.min(swBar, i - 2);
+      }
       ok = ok && !((midH === 22 || midH === 14 || midH === 2) && !dx);
       ok = ok && (dx || (swDir === (isl ? 1 : -1) && swBar !== null && i - swBar <= swWin));
       if (swInval > 0 && ok && !dx && swBar !== null) {

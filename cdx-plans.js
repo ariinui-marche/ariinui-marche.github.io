@@ -22,12 +22,12 @@ function sweepMarks(bars, i0, prevU, keyOf, isPoh) { // règle de l'EA MT5 / Pin
   return out;
 }
 // bs : fenêtre des dernières barres du timeframe (30 000 en 1 min, 15 000 en 5 min) ; m1 : barres 1 min couvrant cette fenêtre (mode 5 min) sinon null
-function compute(bs, m1, tf) {
+function compute(bs, m1, tf, extra) { // extra : options du moteur en plus (ex. { bbMult: 2 }) ; absent pour CHARTS
   const CDX = root.CDX, lb = bs[bs.length - 1], t0 = bs[0][0];
   let plans = [], zones = null;
   try {
     const bars = bs, px = lb[4], digits = px >= 1000 ? 2 : px >= 20 ? 3 : 5;
-    const out = CDX.run(bs, digits, Object.assign({ tfMin: +tf, m1, atr1: m1 ? CDX.atrSeries(m1) : null }, CDX.brokerKeys));
+    const out = CDX.run(bs, digits, Object.assign({ tfMin: +tf, m1, atr1: m1 ? CDX.atrSeries(m1) : null }, CDX.brokerKeys, extra || {}));
     const tMin = t0 + 7 * 86400; // les 7 premiers jours de la fenêtre servent à chauffer le moteur (niveaux de session, sweeps)
     const tm = (k) => bs[Math.max(0, Math.min(bs.length - 1, k))][0], zi = out.zones;
     zones = { ifv: zi.ifv.map((g) => ({ ib: g.ib, hot: g.hot, ts: tm(g.left), ot: g.ot, obt: g.obt })), bprs: zi.bprs.map((g) => ({ bull: g.bull, ts: tm(g.left), te: tm(g.cr + 2), ot: g.ot, obt: g.obt })), fvg: [] };

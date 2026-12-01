@@ -851,7 +851,7 @@ body.cc-lock { overflow: hidden; }
 
 /* Direct Deriv (essai) */
 .dv-bar { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
-.dv-tf { font-size: 12px; color: var(--text-dim); }
+.dv-bar .dv-right { margin-left: auto; }
 .dv-status { margin-left: auto; font-size: 12px; color: var(--text-dim); text-align: right; }
 .dv-status::before { content: "● "; }
 .dv-status.ok { color: var(--green); }
