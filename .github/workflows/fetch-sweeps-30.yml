@@ -1,0 +1,38 @@
+name: Bougies jaunes (rafraîchissement 30 min)
+
+on:
+  schedule:
+    - cron: '33 * * * *'   # juste après la clôture de la barre 30 min de la demi-heure (l'autre passage est à :03 dans fetch-static-candles-hourly)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: candle-data
+  cancel-in-progress: false
+
+jobs:
+  sweeps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: candle-data
+          path: out
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-package-lock ws
+      - run: OUT=out node scripts/build-sweeps.mjs   # bougies jaunes 30 min / 1h / 4h / daily : out/sweeps.json
+      - name: Publier sur candle-data (commit unique écrasé)
+        working-directory: out
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet && exit 0
+          git checkout --orphan tmp
+          git commit -qm "Bougies jaunes $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push -f origin tmp:candle-data
