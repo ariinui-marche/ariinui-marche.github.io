@@ -26,9 +26,9 @@ function compute(bs, m1, tf, extra) { // extra : options du moteur en plus (ex. 
   const CDX = root.CDX, lb = bs[bs.length - 1], t0 = bs[0][0];
   let plans = [], zones = null;
   try {
-    const bars = bs, px = lb[4], digits = px >= 1000 ? 2 : px >= 20 ? 3 : 5;
+    const bars = bs, px = lb[4], digits = (extra && extra.digits) || (px >= 1000 ? 2 : px >= 20 ? 3 : 5); // extra.digits : précision du symbole (taille du pip)
     const deriv = !!(extra && extra.feed === 'deriv'); // « Direct Deriv » : périodes et dessins comme sur TradingView DERIV
-    const K = Object.assign({}, CDX.brokerKeys, deriv ? (extra.session === 'fx' ? CDX.derivFxKeys : CDX.derivKeys) : null);
+    const K = Object.assign({}, CDX.brokerKeys, deriv ? (extra.session === 'fx' ? CDX.derivFxKeys : extra.session === 'crypto' ? CDX.derivCryptoKeys : CDX.derivKeys) : null);
     const out = CDX.run(bs, digits, Object.assign({ tfMin: +tf, m1, atr1: m1 ? CDX.atrSeries(m1) : null }, K, extra || {}));
     const tMin = t0 + 7 * 86400; // les 7 premiers jours de la fenêtre servent à chauffer le moteur (niveaux de session, sweeps)
     const tm = (k) => bs[Math.max(0, Math.min(bs.length - 1, k))][0], zi = out.zones;

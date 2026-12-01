@@ -592,8 +592,9 @@ function makeDerivKeys(openHour, monMin, dayMin) {
     mn1: (t) => { const z = new Date(day(t).d * 86400000); return z.getUTCFullYear() * 12 + (z.getUTCMonth() + 1); },
   };
 }
-const derivKeys = makeDerivKeys(18, 10, 5), derivFxKeys = makeDerivKeys(17, 10, 10);
-const API = { run, derivKeys, derivFxKeys, usDst, brokerKeys, atrSeries, pipOf, hourLoc, sidOf, pohIx };
+// cryptos : jour ouvert a 17:00 New York, tous les jours
+const derivKeys = makeDerivKeys(18, 10, 5), derivFxKeys = makeDerivKeys(17, 10, 10), derivCryptoKeys = makeDerivKeys(17, 0, 0);
+const API = { run, derivKeys, derivFxKeys, derivCryptoKeys, usDst, brokerKeys, atrSeries, pipOf, hourLoc, sidOf, pohIx };
 if (typeof module !== 'undefined' && module.exports) module.exports = API;
 else if (typeof window !== 'undefined') window.CDX = API;
 })();

@@ -1,18 +1,34 @@
-// Source Deriv en direct pour CHARTS en 1 min et 5 min (essai : XAUUSD uniquement).
+// Source Deriv en direct pour CHARTS en 1 min et 5 min : forex, métaux et cryptos disponibles chez Deriv.
+// Les indices restent sur IC : le flux API de Deriv ne les cote qu'une partie de la journée (la bougie 14h locale manque).
 // CHARTS garde son propre dessin : ce module lui fournit seulement les données (bougies de gauche, jeux de droite, journées pour Fibo et PD/PW/PM),
 // le compte à rebours et les repères Arii CDX SW. Aucun appel Vercel ; les prix restent en mémoire.
 // Utilise les fonctions et réglages de script.js (chargé avant).
 (() => {
   const URL_WS = 'wss://api.derivws.com/trading/v1/options/ws/public';
-  const SYMS = { XAUUSD: { d: 'frxXAUUSD', session: 'metal', perLot: 100 } }; // essai sur l'or seulement (session 'fx' prête pour le forex)
-  const HIST = 5000, HIST_DAYS = 22, MAX_PAGES = 60, MAX_EMPTY = 10, MAX_BARS = 45000;
+  // digits = précision du symbole sur TradingView DERIV (taille du pip du Pine) ; session = découpage des journées et des blocs 4h
+  const SYMS = {};
+  const add = (ids, prefix, session, digits) => ids.split(' ').forEach((id) => { SYMS[id] = { d: prefix + id, session, digits }; });
+  add('EURUSD GBPUSD AUDUSD NZDUSD USDCAD USDCHF EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDCAD AUDCHF AUDNZD', 'frx', 'fx', 5);
+  add('USDJPY EURJPY GBPJPY AUDJPY NZDJPY', 'frx', 'fx', 3);
+  add('XAUUSD', 'frx', 'metal', 2);
+  add('XAGUSD', 'frx', 'metal', 3);
+  add('BTCUSD', 'cry', 'crypto', 3);
+  add('ETHUSD', 'cry', 'crypto', 5);
+  // valeur d'un mouvement de 1.00 pour 1 lot (règle f_lot du Pine)
+  const perLotOf = (id, move, price) => (id === 'XAUUSD' ? move * 100 : id === 'BTCUSD' ? move : id.endsWith('USD') ? move * 100000 : id.startsWith('USD') ? move * 100000 / price : move * 10 ** SYMS[id].digits);
+  const HIST = 5000, HIST_DAYS = 22, MAX_PAGES = 60, MAX_EMPTY = 10, MAX_BARS = 45000, KEEP = 4, DWELL_MS = 1200; // 4 symboles gardés en mémoire ; connexion après 1,2 s sur le symbole (balayage rapide = aucune demande)
   const BB_MULT = 2, WIN_DAYS = 4, RISK_USD = 10;
   const SESS_COL = { 0: '#787b86', 1: '#2962ff', 2: '#ff5252', 3: '#089981', 4: '#ffeb3b' };
   const RISK_COL = '#ff4d6d';
   if (!window.CDX || typeof candleRedraw !== 'function') return;
 
   const store = {};   // id -> { m1: [[t,o,h,l,c]], h1: [[..]], done, ver, cache: {}, cdx: {} }
-  const dataOf = (id) => store[id] || (store[id] = { m1: [], h1: [], done: false, ver: 0, cache: {}, cdx: {} });
+  const dataOf = (id) => {
+    const s = store[id] || (store[id] = { m1: [], h1: [], done: false, ver: 0, cache: {}, cdx: {} });
+    s.used = Date.now();
+    Object.keys(store).sort((a, b) => store[b].used - store[a].used).slice(KEEP).forEach((k) => { delete store[k]; });
+    return s;
+  };
   let ws = null, wsId = null, lastMsg = 0, openedAt = 0, retry = 0, retryAt = 0, skew = 0;
   let live = false, closed = false, dirty = false, lastDraw = 0;
   let worker = null, seq = 0, pending = null;
@@ -56,6 +72,8 @@
       let m; try { m = JSON.parse(ev.data); } catch (e) { return; }
       lastMsg = Date.now();
       if (m.error) {
+        if (m.req_id === 3) return; // complément 1h indisponible
+        if (m.req_id > 10 && /rate/i.test(m.error.code + ' ' + m.error.message)) { setTimeout(() => { if (ws === sock) more(); }, 10000); return; } // trop de demandes : même page dans 10 s
         if (m.req_id > 10) { s.done = true; touch(s); } // plus d'historique ancien
         else if (/closed/i.test(m.error.code + ' ' + m.error.message)) { closed = true; latest(false); }
         else { disconnect(); retryAt = Date.now() + 15000; }
@@ -64,7 +82,11 @@
       if (m.msg_type === 'time') skew = m.time - Date.now() / 1000;
       else if (m.msg_type === 'candles' && Array.isArray(m.candles)) {
         const got = m.candles.map(conv);
-        if (m.req_id === 2) s.h1 = got;
+        if (m.req_id === 2) {
+          s.h1 = got;
+          // en fin de mois (surtout cryptos, 24h/24) : une page de plus pour couvrir tout le mois précédent
+          if (got.length && got[0][0] > now() - 70 * 86400) send({ ticks_history: sym, style: 'candles', granularity: 3600, count: HIST, end: String(got[0][0] - 1), req_id: 3 });
+        } else if (m.req_id === 3) { const old = got.filter((b) => !s.h1.length || b[0] < s.h1[0][0]); s.h1 = old.concat(s.h1); }
         else if (m.req_id > 10) {
           if (m.req_id !== oldReq) return;
           const add = s.m1.length ? got.filter((b) => b[0] < s.m1[0][0]) : got;
@@ -96,7 +118,7 @@
   }
 
   // ── séries dérivées des bougies 1 min ──
-  const keysOf = (id) => (SYMS[id].session === 'fx' ? CDX.derivFxKeys : CDX.derivKeys);
+  const keysOf = (id) => (SYMS[id].session === 'fx' ? CDX.derivFxKeys : SYMS[id].session === 'crypto' ? CDX.derivCryptoKeys : CDX.derivKeys);
 
   function group(bars, keyOf, timeOf) {
     const out = [];
@@ -168,7 +190,7 @@
     let m1 = null;
     if (tf === 5) { const stop = list[end - 1][0] + 300; let n = s.m1.length; while (n > 0 && s.m1[n - 1][0] >= stop) n -= 1; m1 = candlePack(s.m1.slice(0, n)); }
     seq += 1; pending = { id, tf, key, seq };
-    worker.postMessage({ ck: id + '|' + tf, key, seq, bs, m1, tf: String(tf), opts: { feed: 'deriv', session: SYMS[id].session, bbMult: BB_MULT, winDays: WIN_DAYS } }, m1 ? [bs.buffer, m1.buffer] : [bs.buffer]);
+    worker.postMessage({ ck: id + '|' + tf, key, seq, bs, m1, tf: String(tf), opts: { feed: 'deriv', session: SYMS[id].session, digits: SYMS[id].digits, bbMult: BB_MULT, winDays: WIN_DAYS } }, m1 ? [bs.buffer, m1.buffer] : [bs.buffer]);
   }
 
   // repères dessinés dans le repère de CHARTS : { zones (derrière les bougies), marks (devant), hits (plans cliquables) }
@@ -200,7 +222,7 @@
       const R = Math.abs(p.e - p.s), x0 = Math.max(-2, xs), w = Math.max(2, Math.min(xe, xMax + 2) - x0);
       const yE = y(p.e), yS = y(p.s), yT = y(p.e + (p.lg ? 1 : -1) * R * p.pic);
       out.zones += rect(x0, Math.min(yE, yS), w, Math.abs(yS - yE), RISK_COL, 0.15, 0.45) + rect(x0, Math.min(yE, yT), w, Math.abs(yT - yE), SESS_COL[p.sid] || SESS_COL[0], 0.15, 0.45);
-      const perLot = R * SYMS[id].perLot, zap = p.dx || /daily|weekly/.test((p.info && p.info.sw) || '');
+      const perLot = perLotOf(id, R, hist[hist.length - 1][4]), zap = p.dx || /daily|weekly/.test((p.info && p.info.sw) || '');
       const lot = (zap ? '⚡ ' : '') + 'LOT ' + (perLot > 0 ? Math.round(RISK_USD / perLot * 100) / 100 : '-');
       if (Math.abs(yS - yE) >= 11 && w >= lot.length * 6) out.marks += text(x0 + w / 2, (yE + yS) / 2 + 3.5, lot, 'rgba(255,255,255,0.75)', 'middle');
       out.marks += text(Math.min(x0 + w, xMax) - 2, yT - 3, '+' + p.pic.toFixed(2) + 'R', '#35c6ff', 'end');
@@ -260,7 +282,7 @@
     return SYMS[id] ? id : null;
   }
 
-  let wasId = null, lastBadge = '';
+  let wasId = null, lastBadge = '', seenId = null, seenAt = 0;
   function tick() {
     const id = wantedId();
     if (!id) {
@@ -268,7 +290,8 @@
       if (wasId) { const left = wasId; wasId = null; if (SYMS[left] && !cg.mode && !cg.pts.size) candleRedraw(left, candleViewOf(left)); }
       return;
     }
-    if (wsId !== id) { if (Date.now() >= retryAt || (wsId && wsId !== id)) connect(id); }
+    if (id !== seenId) { seenId = id; seenAt = Date.now(); retryAt = 0; if (ws && wsId !== id) disconnect(); }
+    if (wsId !== id) { if (Date.now() - seenAt >= DWELL_MS && Date.now() >= retryAt) connect(id); }
     else if (!closed && Date.now() - Math.max(lastMsg, openedAt) > 45000) connect(id);
     else if (closed && Date.now() - openedAt > 60000) connect(id);
     wasId = id;
