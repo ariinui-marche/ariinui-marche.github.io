@@ -555,10 +555,18 @@ let ecoFresh = false; // vrai seulement pendant les relectures programmées apr�
 async function ecoFetch(url, opts) { // relais Vercel mis en cache 5 min (économie du quota) sauf relecture après une news
   const k = 'ecoC|' + url;
   if (!ecoFresh) { try { const c = JSON.parse(localStorage.getItem(k) || 'null'); if (c && Date.now() - c.t < 300000) return new Response(c.x, { status: 200 }); } catch (e) { /* pas de cache */ } }
-  const r = await fetch(url, opts);
-  if (r.ok) { try { localStorage.setItem(k, JSON.stringify({ t: Date.now(), x: await r.clone().text() })); } catch (e) { /* quota */ } }
+  const f = ecoFails[k];
+  if (f && Date.now() < f.until) return new Response('', { status: 503 }); // service en erreur : on n'insiste pas (quota Vercel)
+  const failed = () => { const n = (f ? f.n : 0) + 1; ecoFails[k] = { n, until: Date.now() + Math.min(60000 * 2 ** (n - 1), 600000) }; }; // 1, 2, 4, 8 puis 10 min
+  let r;
+  try { r = await fetch(url, opts); } catch (e) { failed(); throw e; }
+  if (r.ok) { delete ecoFails[k]; try { localStorage.setItem(k, JSON.stringify({ t: Date.now(), x: await r.clone().text() })); } catch (e) { /* quota */ } } else failed();
   return r;
 }
+const ecoFails = {}; // adresse -> { n : échecs de suite, until : pas de nouvelle demande avant }
+// Discours, communiqués, conférences de presse : ni prévision ni valeur précédente, donc aucun résultat chiffré à attendre
+const ecoWantsActual = (e) => !!(e.forecast || e.previous);
+const ecoGroupWaits = () => currentEvents.filter(inNextGroup).some((e) => ecoWantsActual(e) && !e.actual);
 async function applyRelayActuals() {
   try {
     // Timeout court : sans relais (ou si Chrome attend l'autorisation réseau local), ne jamais bloquer l'affichage.
@@ -621,17 +629,16 @@ async function pollLiveActuals() {
   clearTimeout(livePollTimer);
   if (!nextHighEvent) return;
   const t0 = new Date(nextHighEvent.date).getTime();
-  if (Date.now() > t0 + HOLD_MS) return;
+  if (Date.now() > t0 + HOLD_MS || !ecoGroupWaits()) return;
   if (await applyLiveActuals()) { renderCountdownStatic(); renderEcoCalendar(); renderEvents(); }
-  const missing = currentEvents.filter(inNextGroup).some((e) => !e.actual);
-  if (missing) livePollTimer = setTimeout(pollLiveActuals, 15000);
+  if (ecoGroupWaits()) livePollTimer = setTimeout(pollLiveActuals, 15000);
 }
 
 // Pas de polling : rafraîchissements ponctuels déclenchés par un événement précis
 // (sortie du High, retour sur l'app) pour voir l'actual dès qu'il est publié.
 let lastEcoRefresh = Date.now();
 function refreshEcoTracked() { lastEcoRefresh = Date.now(); return refreshEco(); }
-function scheduleReleaseRefresh() { [60000, 300000, 600000].forEach((ms) => setTimeout(() => { ecoFresh = true; Promise.resolve(refreshEcoTracked()).finally(() => { ecoFresh = false; }); }, ms)); }
+function scheduleReleaseRefresh() { if (!currentEvents.filter(inNextGroup).some(ecoWantsActual)) return; [60000, 300000, 600000].forEach((ms) => setTimeout(() => { ecoFresh = true; Promise.resolve(refreshEcoTracked()).finally(() => { ecoFresh = false; }); }, ms)); }
 // plus de relecture du calendrier/actuals à chaque retour sur l'onglet (économie du quota Vercel)
 
 async function loadAll() {
