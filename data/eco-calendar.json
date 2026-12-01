@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T00:25:21.792Z",
+  "timestamp": "2026-12-01T16:20:34.525Z",
   "ffWeek": {
     "start": "2026-11-29T00:00:00-05:00",
     "end": "2026-12-06T05:00:00.000Z"
@@ -15312,7 +15312,7 @@
       "impact": "Low",
       "forecast": "-3.8%",
       "previous": "5.1%",
-      "actual": ""
+      "actual": "-1.1%"
     },
     {
       "title": "Current Account",
@@ -15321,7 +15321,7 @@
       "impact": "Low",
       "forecast": "-25.5B",
       "previous": "-27.2B",
-      "actual": ""
+      "actual": "-37.7B"
     },
     {
       "title": "Final Manufacturing PMI",
@@ -15330,7 +15330,7 @@
       "impact": "Low",
       "forecast": "53.7",
       "previous": "53.7",
-      "actual": ""
+      "actual": "53.6"
     },
     {
       "title": "RatingDog Manufacturing PMI",
@@ -15339,7 +15339,7 @@
       "impact": "Low",
       "forecast": "51.4",
       "previous": "52.0",
-      "actual": ""
+      "actual": "51.6"
     },
     {
       "title": "Commodity Prices y/y",
@@ -15348,7 +15348,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "12.5%",
-      "actual": ""
+      "actual": "8.1%"
     },
     {
       "title": "Nationwide HPI m/m",
@@ -15357,7 +15357,7 @@
       "impact": "Low",
       "forecast": "-0.2%",
       "previous": "0.0%",
-      "actual": ""
+      "actual": "-0.2%"
     },
     {
       "title": "Retail Sales y/y",
@@ -15366,7 +15366,7 @@
       "impact": "Low",
       "forecast": "1.8%",
       "previous": "1.6%",
-      "actual": ""
+      "actual": "3.8%"
     },
     {
       "title": "RBA Gov Bullock Speaks",
@@ -15384,7 +15384,7 @@
       "impact": "Low",
       "forecast": "52.5",
       "previous": "52.2",
-      "actual": ""
+      "actual": "52.3"
     },
     {
       "title": "Manufacturing PMI",
@@ -15393,7 +15393,7 @@
       "impact": "Low",
       "forecast": "56.2",
       "previous": "56.7",
-      "actual": ""
+      "actual": "56.7"
     },
     {
       "title": "Italian Manufacturing PMI",
@@ -15402,7 +15402,7 @@
       "impact": "Low",
       "forecast": "50.0",
       "previous": "49.4",
-      "actual": ""
+      "actual": "50.6"
     },
     {
       "title": "French Final Manufacturing PMI",
@@ -15411,7 +15411,7 @@
       "impact": "Low",
       "forecast": "47.9",
       "previous": "47.9",
-      "actual": ""
+      "actual": "47.6"
     },
     {
       "title": "German Final Manufacturing PMI",
@@ -15420,7 +15420,7 @@
       "impact": "Low",
       "forecast": "55.0",
       "previous": "55.0",
-      "actual": ""
+      "actual": "55.1"
     },
     {
       "title": "MPC Member Pill Speaks",
@@ -15438,7 +15438,7 @@
       "impact": "Low",
       "forecast": "52.9",
       "previous": "52.9",
-      "actual": ""
+      "actual": "53.0"
     },
     {
       "title": "Final Manufacturing PMI",
@@ -15447,7 +15447,7 @@
       "impact": "Low",
       "forecast": "52.7",
       "previous": "52.7",
-      "actual": ""
+      "actual": "53.0"
     },
     {
       "title": "Core CPI Flash Estimate y/y",
@@ -15456,7 +15456,7 @@
       "impact": "Medium",
       "forecast": "2.6%",
       "previous": "2.5%",
-      "actual": ""
+      "actual": "2.4%"
     },
     {
       "title": "CPI Flash Estimate y/y",
@@ -15465,7 +15465,7 @@
       "impact": "Medium",
       "forecast": "3.8%",
       "previous": "4.0%",
-      "actual": ""
+      "actual": "3.7%"
     },
     {
       "title": "MPC Member Breeden Speaks",
@@ -15477,13 +15477,22 @@
       "actual": ""
     },
     {
+      "title": "GDT Price Index",
+      "country": "NZD",
+      "date": "2026-12-01T09:13:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.0%",
+      "actual": "-3.6%"
+    },
+    {
       "title": "Manufacturing PMI",
       "country": "CAD",
       "date": "2026-12-01T09:30:00-05:00",
       "impact": "Low",
       "forecast": "",
       "previous": "49.6",
-      "actual": ""
+      "actual": "50.1"
     },
     {
       "title": "Final Manufacturing PMI",
@@ -15492,7 +15501,7 @@
       "impact": "Low",
       "forecast": "54.5",
       "previous": "54.5",
-      "actual": ""
+      "actual": "53.8"
     },
     {
       "title": "ISM Manufacturing PMI",
@@ -15501,7 +15510,7 @@
       "impact": "Medium",
       "forecast": "55.0",
       "previous": "55.5",
-      "actual": ""
+      "actual": "55.4"
     },
     {
       "title": "JOLTS Job Openings",
@@ -15510,7 +15519,7 @@
       "impact": "Medium",
       "forecast": "7.44M",
       "previous": "7.52M",
-      "actual": ""
+      "actual": "7.74M"
     },
     {
       "title": "Construction Spending m/m",
@@ -15519,7 +15528,7 @@
       "impact": "Low",
       "forecast": "0.7%",
       "previous": "-1.9%",
-      "actual": ""
+      "actual": "1.7%"
     },
     {
       "title": "FOMC Member Bowman Speaks",
@@ -15537,16 +15546,16 @@
       "impact": "Low",
       "forecast": "71.4",
       "previous": "75.2",
-      "actual": ""
+      "actual": "70.2"
     },
     {
       "title": "RCM/TIPP Economic Optimism",
       "country": "USD",
-      "date": "2026-12-01T10:10:00-05:00",
+      "date": "2026-12-01T10:02:00-05:00",
       "impact": "Low",
       "forecast": "49.3",
       "previous": "48.5",
-      "actual": ""
+      "actual": "45.4"
     },
     {
       "title": "Omdia Total Vehicle Sales",
@@ -15555,15 +15564,6 @@
       "impact": "Low",
       "forecast": "15.8M",
       "previous": "15.5M",
-      "actual": ""
-    },
-    {
-      "title": "GDT Price Index",
-      "country": "NZD",
-      "date": "2026-12-01T10:50:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.0%",
       "actual": ""
     },
     {
@@ -15697,7 +15697,7 @@
       "country": "USD",
       "date": "2026-12-02T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "0.3M",
       "previous": "1.1M",
       "actual": ""
     },
