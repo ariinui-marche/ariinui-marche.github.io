@@ -778,8 +778,8 @@ function candleBbBadge(id) { // UN seul repère : unité de temps puis sens (swe
 }
 // Filtre « Sweep + plan 1 min » : plan-filter.json calculé par GitHub (scripts/build-plan-filter.mjs, aucun appel Vercel) = paires dont une boule / étoile hors bande Bollinger ou une bougie jaune de la journée UTC-10 a été suivie (ou accompagnée) d'un plan 1 min dans le sens du retournement.
 // Lecture par l'API contents de GitHub (cache 60 s) plutôt que raw.githubusercontent (cache 300 s) pour gagner jusqu'à 4 min ; repli sur raw si l'API refuse (limite 60 requêtes / h / IP).
-const CANDLE_SP_RAW = 'https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/plan-filter.json';
-const CANDLE_SP_API = 'https://api.github.com/repos/ariinui-marche/ariinui-marche.github.io/contents/plan-filter.json?ref=candle-data';
+const CANDLE_SP_RAW = 'https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/plan-filter/plan-filter.json';
+const CANDLE_SP_API = 'https://api.github.com/repos/ariinui-marche/ariinui-marche.github.io/contents/plan-filter.json?ref=plan-filter';
 let candleSp = null, candleSpAt = 0;
 function candleSpOf(id) {
   const ds = Math.floor((Date.now() / 1000 - 36000) / 86400) * 86400 + 36000; // le fichier peut dater d'avant minuit UTC-10 : on ne garde que la journée actuelle

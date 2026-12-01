@@ -2,7 +2,7 @@
 // Une paire est retenue quand, dans la journée UTC-10 en cours, une boule / étoile de sweep SORTIE de la bande de Bollinger (SMA 20, 2 écarts-types, sans RSI)
 // ou une bougie jaune (1h, 4h, 1D) a eu un plan Arii CDX SW de 1 min formé PENDANT la bougie du sweep ou APRÈS, dans le sens du retournement
 // (sweep d'un bas = plan d'achat, sweep d'un haut = plan de vente). Calcul sur GitHub (aucun appel Vercel) avec le même moteur que le site (cdx-engine.js / cdx-plans.js).
-// Variables : OUT (dossier des bougies, défaut 'out'), PAIRS (liste de paires séparées par des espaces, pour les essais).
+// Variables : OUT (dossier des bougies, défaut 'out'), OUTFILE (fichier écrit), PAIRS (liste de paires séparées par des espaces, pour les essais).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const load = (file, name) => { const m = { exports: {} }; new Function('module', readFileSync(new URL('../' + file, import.meta.url), 'utf8'))(m); if (!m.exports[name]) throw new Error(file + ' : ' + name + ' absent'); return m.exports; };
@@ -13,7 +13,7 @@ const { brokerKeys } = CDX;
 
 const ALL = 'EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ');
 const PAIRS = process.env.PAIRS ? process.env.PAIRS.split(' ') : ALL;
-const OUT = process.env.OUT || 'out';
+const OUT = process.env.OUT || 'out', OUTFILE = process.env.OUTFILE || `${OUT}/plan-filter.json`; // OUTFILE : fichier écrit (le workflow le publie sur sa propre branche, jamais sur candle-data)
 const SEC = { 60: 3600, 240: 14400, '1D': 86400 };
 const now = Math.floor(Date.now() / 1000);
 const dayStart = Math.floor((now - 36000) / 86400) * 86400 + 36000; // minuit UTC-10 : début de la journée en cours
@@ -95,4 +95,4 @@ for (const pair of PAIRS) {
 if (fails.length) console.error('ECHECS', fails.join(' | '));
 console.log(`paires ${PAIRS.length} | avec plans ${withPlans} | signaux ${signals.length}`, signals.map((s) => `${s.pair} ${s.tf} ${s.kind} ${s.hi ? 'haut' : 'bas'}`).join(', '));
 if (fails.length === PAIRS.length) process.exitCode = 1;
-else writeFileSync(`${OUT}/plan-filter.json`, JSON.stringify({ updated: new Date().toISOString(), dayStart, signals }));
+else writeFileSync(OUTFILE, JSON.stringify({ updated: new Date().toISOString(), dayStart, signals }));

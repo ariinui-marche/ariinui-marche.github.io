@@ -1,38 +1,53 @@
 name: Filtre Sweep + plan 1 min
 
+# Déclenché chaque minute par cron-job.org (appel workflow_dispatch) ; le passage planifié ci-dessous n'est qu'un secours si ce déclencheur externe s'arrête.
+# Isolé du reste du site : groupe d'exécution PROPRE (il n'annule jamais la mise à jour des bougies), lecture seule de candle-data,
+# écriture UNIQUEMENT sur la branche « plan-filter » (un seul petit fichier). Aucun appel Vercel.
 on:
   schedule:
-    - cron: '3-58/5 * * * *'   # toutes les 5 min (minimum de GitHub), décalé de 3 min : juste après la mise à jour des fichiers 1 min / 5 min (:00, :05, ...) et hors de la minute :00 la plus chargée
+    - cron: '3-58/5 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: candle-data
-  cancel-in-progress: false
+  group: plan-filter
+  cancel-in-progress: true   # un calcul plus ancien n'a plus d'intérêt : le plus récent gagne
 
 jobs:
   plan-filter:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /scripts/
+            /cdx-engine.js
+            /cdx-plans.js
+            /data/candles/1D/
+          sparse-checkout-cone-mode: false
       - uses: actions/checkout@v4
         with:
           ref: candle-data
           path: out
+          sparse-checkout: |
+            /1/
+            /5/
+            /60/
+            /240/
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: OUT=out node scripts/build-plan-filter.mjs   # out/plan-filter.json (aucune dépendance, aucun appel Vercel)
-      - name: Publier sur candle-data (commit unique écrasé, le dépôt ne grossit pas)
-        working-directory: out
+      - run: OUT=out OUTFILE=plan-filter.json node scripts/build-plan-filter.mjs
+      - name: Publier sur la branche plan-filter (commit unique écrasé, un seul fichier)
         run: |
+          mkdir pub && cp plan-filter.json pub/ && cd pub
+          git init -q -b plan-filter
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --staged --quiet && exit 0
-          git checkout --orphan tmp
+          git add plan-filter.json
           git commit -qm "Filtre Sweep+Plan $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push -f origin tmp:candle-data
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" plan-filter:plan-filter
