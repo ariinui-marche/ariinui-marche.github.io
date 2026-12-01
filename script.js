@@ -1476,13 +1476,38 @@ function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu 
   }
   return bars.filter((b) => b[0] + sec <= rpCut);
 }
+// Boules / étoiles de sweep des jeux de bougies : seules celles dont l'extrême balayé sort de la bande de Bollinger (SMA 20, 2 écarts-types) de la bougie du jeu qui le porte (sans condition de RSI). Calcul dans le navigateur, aucun appel serveur.
+const candleSetSwCache = {};
+function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
+  if (rpCut || !window.CDXP || !window.CDX || !bars || bars.length < 22) return null;
+  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4], ck = id + '|' + tf, c = candleSetSwCache[ck];
+  if (c && c.k === k) return c.by;
+  const K = window.CDV && window.CDV.keys && candleDv(id) ? window.CDV.keys(id) : window.CDX.brokerKeys;
+  const SM = window.CDXP.sweepMarks, sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
+  const per = (b, key) => { const k0 = key(b[0][0]), f = b.find((x) => key(x[0]) >= k0 + 2); return f ? SM(b, 0, f[0], key, false) : []; };
+  const src = tf === '240' ? candleTfBars(id, '60', 3600, dly, 0) || bars : bars, marks = [];
+  const add = (list, kind) => { for (const m of list || []) marks.push({ t: m.t, p: m.p, hi: m.hi, kind }); };
+  try {
+    if (tf === '1D') { add(SM(bars, 0, bars[2][0], (t) => t, false), 'D'); add(per(bars, (t) => candleWeekKey(t + 7200)), 'W'); add(per(bars, (t) => candleMonthKey(t + 7200)), 'M'); }
+    else { add(sm(src, K.d1), 'D'); add(sm(src, K.h4), '4H'); if (tf === '60' || tf === '240') { add(per(src, candleWeekKey), 'W'); add(per(src, candleMonthKey), 'M'); } }
+  } catch (e) { return null; }
+  const by = {};
+  for (const m of marks) {
+    let a = 0, b = bars.length - 1; while (a < b) { const q = (a + b + 1) >> 1; if (bars[q][0] <= m.t) a = q; else b = q - 1; }
+    if (m.t >= bars[a][0] + sec) continue; // trou dans les barres du jeu
+    const bb = candleBbAt(bars, a);
+    if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m);
+  }
+  candleSetSwCache[ck] = { k, by };
+  return by;
+}
 function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [o,h,l,c], yl: niveau balayé ou null }] }]
   const now = Date.now() / 1000;
   return candleSetsOn().map(([tf, name, sec]) => {
-    const n = candleSetN[tf], bars = id ? candleTfBars(id, tf, sec, dly, rpCut) : [], items = [];
+    const n = candleSetN[tf], bars = id ? candleTfBars(id, tf, sec, dly, rpCut) : [], items = [], swBy = id && candleZones ? candleSetSweeps(id, tf, sec, bars, dly, rpCut) : null;
     for (let j = 0; j < n; j++) {
       const i = bars.length - n + j, b = i >= 0 ? bars[i] : null;
-      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b) : null } : null);
+      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b) : null, sw: swBy && swBy[b[0]] || null } : null);
     }
     return { tf, name, items };
   });
@@ -1495,7 +1520,7 @@ function candleSetsCandles(sets) { // positions (en unités) : un espace entre l
       let dn = '';
       if (x && st.tf === '1D') dn = CANDLE_DAYFR[new Date((x.t + 7200) * 1000).getUTCDay()];
       if (x && st.tf === '60') { const hr = new Date((x.t - 36000) * 1000).getUTCHours(); if ([12, 14, 17, 22, 2, 7].includes(hr)) dn = String(hr).padStart(2, '0') + 'h'; } // heures UTC-10 des anciens POH
-      out.push({ set: g, first: j === 0, dn, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, tf: st.tf });
+      out.push({ set: g, first: j === 0, dn, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, tf: st.tf });
       cur += 1;
     });
     cur += CANDLE_SET_GAP;
@@ -1552,6 +1577,7 @@ function candleSvg(day, dly, view, id) {
     return (vis && lf >= 3.5 && x.dn ? `<text x="${cx.toFixed(1)}" y="${Math.min(H - 6 * lf / 11, Math.max(1.3 * lf, y(h) - 0.55 * lf)).toFixed(1)}" text-anchor="middle" class="pc-lbl" style="fill:${col};font-size:${lf.toFixed(1)}px">${x.dn}</text>` : '') +
       `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${y(h).toFixed(1)}" y2="${y(l).toFixed(1)}" stroke="${col}" stroke-width="0.9"/>` +
       (yel && !x.first ? `<line class="pc-yline" x1="${(cx - step).toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${y(x.yl).toFixed(1)}" y2="${y(x.yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>` : '') +
+      (x.sw && !RP ? x.sw.map((m, q) => { const yy = y(m.p) + (m.kind === 'W' || m.kind === 'M' ? (m.hi ? -1 : 1) * (12 + q * 4) : 0), cc = m.hi ? '#FF8A80' : '#00E676'; return m.kind === '4H' ? `<text class="pc-star" x="${cx.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${cc};font-size:15px;pointer-events:none">&#9733;</text>` : m.kind === 'D' ? `<circle class="pc-ball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${cc}" fill-opacity="0.9"/>` : `<circle class="pc-pball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="7" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 3).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${m.kind}</text>`; }).join('') : '') +
       `<rect class="pc-set pc-s${x.tf}${yel ? ' pc-yel' : ''}" x="${(cx - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${ht.toFixed(1)}" fill="${c >= o && !yel ? '#0b0b0b' : col}" stroke="${col}" stroke-width="0.9"/>`;
   }).join('') + sets.map((st, g) => { // nom de chaque jeu au-dessus de sa bougie la plus haute
     const own = cs.filter((x) => x.set === g), v = own.filter((x) => x.c);

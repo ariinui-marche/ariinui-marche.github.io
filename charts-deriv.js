@@ -310,5 +310,5 @@
   document.addEventListener('visibilitychange', () => { retryAt = 0; tick(); });
   window.addEventListener('online', () => { retryAt = 0; disconnect(); });
 
-  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge };
+  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge, keys: keysOf };
 })();
