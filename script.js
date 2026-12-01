@@ -1063,6 +1063,32 @@ function candleFibLevels(dly) {
   const d1 = a[a.length - 2], up = d1[4] >= d1[1], r = d1[2] - d1[3]; // [t, o, h, l, c]
   return [[0.382, '38'], [0.5, '50'], [0.618, '61']].map(([p, t]) => ({ t, v: up ? d1[3] + p * r : d1[2] - p * r }));
 }
+// Bandes Fibo colorées (zones 38-50 et 50-61) : état de chaque zone calculé sur les barres de la journée D0, bougie par bougie (calcul dans le navigateur, aucun appel serveur).
+// Prix venu du haut, touche la zone puis ressort par le haut = bleu ; venu du bas, ressort par le bas = rouge ; zone traversée de part en part = gris. Couleur gardée jusqu'à la fin de la journée Fibo.
+function candleFibBands(fl, dly, hist) {
+  if (!fl || fl.length < 3 || !dly || !dly.length || !hist || !hist.length) return [];
+  const t0 = dly[dly.length - 1][0], bars = hist.filter((b) => b[0] >= t0);
+  if (!bars.length) return [];
+  const out = [];
+  for (const [va, vb] of [[fl[0].v, fl[1].v], [fl[1].v, fl[2].v]]) {
+    const zl = Math.min(va, vb), zh = Math.max(va, vb);
+    let origin = bars[0][1] > zh ? 'a' : bars[0][1] < zl ? 'b' : null, touched = false, col = null;
+    for (const b of bars) {
+      const h = b[2], l = b[3], c = b[4];
+      if (origin === 'a') {
+        if (l <= zh) touched = true;
+        if (touched && c > zh) { col = 'up'; touched = false; } // revenu au-dessus : rebond haussier
+        else if (c < zl) { col = 'x'; origin = 'b'; touched = false; } // sorti par le bas : zone traversée
+      } else if (origin === 'b') {
+        if (h >= zl) touched = true;
+        if (touched && c < zl) { col = 'dn'; touched = false; } // revenu en dessous : rebond baissier
+        else if (c > zh) { col = 'x'; origin = 'a'; touched = false; } // sorti par le haut : zone traversée
+      } else { origin = c > zh ? 'a' : c < zl ? 'b' : null; } // la journée a commencé dans la zone : l'origine est le côté d'où le prix sort
+    }
+    if (col) out.push({ zl, zh, col });
+  }
+  return out;
+}
 // Filtre « F+S » : D2 et D1 dans le même sens (règle inchangée)
 function candleFibSame(dly) {
   const a = (dly || []).slice(-4);
@@ -1822,7 +1848,9 @@ function candleSvg(day, dly, view, id) {
   const fl = RP ? null : candleFibLevels(dly);
   if (fl && d1x) {
     const x0 = Math.min(xNow, LEFT + xOff + step * d1x.pos); // comme PDH / PDL : jusqu'à la bougie courante, à travers tous les jeux
-    fib = fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" class="pc-fibline" stroke="${CANDLE_FIB_COL}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
+    const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }; // bleu / rouge / gris, opacité 50 %
+    fib = candleFibBands(fl, dly, hist).map((z) => `<rect x="${x0.toFixed(1)}" y="${y(z.zh).toFixed(1)}" width="${Math.max(0, W - AX - x0).toFixed(1)}" height="${Math.max(0, y(z.zl) - y(z.zh)).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.5" pointer-events="none"/>`).join('');
+    fib += fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" class="pc-fibline" stroke="${CANDLE_FIB_COL}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
   }
   // PDH / PDL : plus haut / plus bas de D1, comme Arii SNIPER (jaune #F5B700 opacité 0,85, pointillé 1 px, étiquette à droite), depuis la bougie courante
   let pd = '';
