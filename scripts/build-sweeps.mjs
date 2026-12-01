@@ -5,9 +5,10 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import WebSocket from 'ws';
 
 const PAIRS = 'EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ');
-const TFS = { 60: 3600, 240: 14400, '1D': 86400 };
+const TFS = { 30: 1800, 60: 3600, 240: 14400, '1D': 86400 };
+const NBARS = { 30: 70, 60: 40, 240: 16, '1D': 8 }; // assez de barres pour couvrir la journée UTC-10 en cours (+ la barre d'avant)
 
-function fetchAll(tf) { // une seule connexion pour les 31 paires
+function fetchAll(tf, nb) { // une seule connexion pour les 31 paires
   return new Promise((resolve) => {
     const ws = new WebSocket('wss://data.tradingview.com/socket.io/websocket', { headers: { Origin: 'https://www.tradingview.com' } });
     const send = (m, p) => { const j = JSON.stringify({ m, p }); ws.send(`~m~${j.length}~m~${j}`); };
@@ -20,7 +21,7 @@ function fetchAll(tf) { // une seule connexion pour les 31 paires
       PAIRS.forEach((p, i) => {
         send('chart_create_session', [`cs_${i}`, '']);
         send('resolve_symbol', [`cs_${i}`, `sym_${i}`, `={"symbol":"IC:${p}","adjustment":"splits"}`]);
-        send('create_series', [`cs_${i}`, `sds_${i}`, `s${i}`, `sym_${i}`, tf, 6, '']);
+        send('create_series', [`cs_${i}`, `sds_${i}`, `s${i}`, `sym_${i}`, tf, nb, '']);
       });
     });
     ws.on('message', (d) => {
@@ -47,21 +48,26 @@ function sweepLevel(prev, b) {
   return null;
 }
 
-const now = Math.floor(Date.now() / 1000), signals = [], read = {};
+const now = Math.floor(Date.now() / 1000), signals = [], day = [], read = {};
+const dayStart = Math.floor((now - 36000) / 86400) * 86400 + 36000; // minuit UTC-10 : début de la journée en cours
 for (const [tf, sec] of Object.entries(TFS)) {
-  let all = await fetchAll(tf);
-  if (Object.keys(all).length < PAIRS.length) all = { ...(await fetchAll(tf)), ...all }; // 1 nouvel essai
+  let all = await fetchAll(tf, NBARS[tf]);
+  if (Object.keys(all).length < PAIRS.length) all = { ...(await fetchAll(tf, NBARS[tf])), ...all }; // 1 nouvel essai
   read[tf] = Object.keys(all).length;
   for (const pair of PAIRS) {
     const closed = (all[pair] || []).filter((b) => b.every((v) => v != null) && b[0] + sec <= now);
     if (closed.length < 2) continue;
     const prev = closed[closed.length - 2], b = closed[closed.length - 1], level = sweepLevel(prev, b);
     if (level !== null) signals.push({ pair, tf, t: b[0], close: b[0] + sec, bull: b[4] > b[1], level });
+    for (let i = 1; i < closed.length; i++) { // toutes les bougies jaunes CLÔTURÉES depuis le début de la journée UTC-10 (filtre « Yellow »)
+      const q = closed[i], lv = sweepLevel(closed[i - 1], q);
+      if (lv !== null && q[0] + sec > dayStart) day.push({ pair, tf, t: q[0], close: q[0] + sec, bull: q[4] > q[1], level: lv });
+    }
   }
 }
 console.log('paires lues :', JSON.stringify(read), '| signaux :', signals.map((s) => `${s.pair} ${s.tf} ${s.bull ? 'haussier' : 'baissier'}`).join(', ') || 'aucun');
 if (!Object.values(read).some((n) => n)) { process.exitCode = 1; } else {
   const OUT = process.env.OUT || 'data';
   mkdirSync(OUT, { recursive: true });
-  writeFileSync(`${OUT}/sweeps.json`, JSON.stringify({ updated: new Date().toISOString(), read, signals }));
+  writeFileSync(`${OUT}/sweeps.json`, JSON.stringify({ updated: new Date().toISOString(), read, signals, day }));
 }
