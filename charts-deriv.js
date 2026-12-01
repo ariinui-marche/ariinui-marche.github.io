@@ -260,7 +260,8 @@
   function countdown(id) {
     const list = bars(id), last = list[list.length - 1], tf = tfNow();
     if (!last || !isLive(id)) return '';
-    const left = Math.ceil(last[0] + tf * 60 - now());
+    let left = Math.ceil(last[0] + tf * 60 - now());
+    if (left < 0 && left >= -2) left = 0; else if (left > tf * 60 && left <= tf * 60 + 2) left = tf * 60; // horloge à ~1 s près : le chrono ne disparaît pas au changement de bougie
     if (left < 0 || left > tf * 60) return '';
     return String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0');
   }
