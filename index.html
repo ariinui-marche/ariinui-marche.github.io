@@ -79,6 +79,23 @@
       </div>
     </section>
 
+    <section class="panel focus-hide">
+      <h2 class="panel-toggle" id="derivToggle" aria-expanded="false" aria-controls="derivBody">
+        Direct Deriv
+        <span class="chevron">▾</span>
+      </h2>
+      <div id="derivBody" class="charts-body collapsed">
+        <div class="dv-bar">
+          <button type="button" class="filter-btn active" data-sym="frxEURUSD">EURUSD</button>
+          <button type="button" class="filter-btn" data-sym="frxXAUUSD">XAUUSD</button>
+          <span class="dv-tf">1m</span>
+          <span id="derivStatus" class="dv-status idle">Connecting…</span>
+        </div>
+        <canvas id="derivCanvas" class="dv-canvas"></canvas>
+        <div class="dv-note">Test &middot; live Deriv prices, not IC &middot; UTC-10</div>
+      </div>
+    </section>
+
   </main>
 
   <footer>
@@ -89,5 +106,6 @@
   <script src="./cdx-engine.js"></script>
   <script src="./cdx-plans.js"></script>
   <script src="./script.js"></script>
+  <script src="./deriv.js"></script>
 </body>
 </html>
