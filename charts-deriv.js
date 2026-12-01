@@ -1,0 +1,288 @@
+// Source Deriv en direct pour CHARTS en 1 min et 5 min (essai : XAUUSD uniquement).
+// CHARTS garde son propre dessin : ce module lui fournit seulement les données (bougies de gauche, jeux de droite, journées pour Fibo et PD/PW/PM),
+// le compte à rebours et les repères Arii CDX SW. Aucun appel Vercel ; les prix restent en mémoire.
+// Utilise les fonctions et réglages de script.js (chargé avant).
+(() => {
+  const URL_WS = 'wss://api.derivws.com/trading/v1/options/ws/public';
+  const SYMS = { XAUUSD: { d: 'frxXAUUSD', session: 'metal', perLot: 100 } }; // essai sur l'or seulement (session 'fx' prête pour le forex)
+  const HIST = 5000, HIST_DAYS = 22, MAX_PAGES = 60, MAX_EMPTY = 10, MAX_BARS = 45000;
+  const BB_MULT = 2, WIN_DAYS = 4, RISK_USD = 10;
+  const SESS_COL = { 0: '#787b86', 1: '#2962ff', 2: '#ff5252', 3: '#089981', 4: '#ffeb3b' };
+  const RISK_COL = '#ff4d6d';
+  if (!window.CDX || typeof candleRedraw !== 'function') return;
+
+  const store = {};   // id -> { m1: [[t,o,h,l,c]], h1: [[..]], done, ver, cache: {}, cdx: {} }
+  const dataOf = (id) => store[id] || (store[id] = { m1: [], h1: [], done: false, ver: 0, cache: {}, cdx: {} });
+  let ws = null, wsId = null, lastMsg = 0, openedAt = 0, retry = 0, retryAt = 0, skew = 0;
+  let live = false, closed = false, dirty = false, lastDraw = 0;
+  let worker = null, seq = 0, pending = null;
+
+  const now = () => Date.now() / 1000 + skew;
+  const tfNow = () => (candleHistTf === '1' || candleHistTf === '5' ? +candleHistTf : 0);
+  const active = (id) => !!(SYMS[id] && tfNow() && !rp.on && store[id] && store[id].done && store[id].h1.length);
+  const touch = (s) => { s.ver += 1; s.cache = {}; dirty = true; };
+  const conv = (c) => [+c.epoch, +c.open, +c.high, +c.low, +c.close];
+
+  // ── connexion ──
+  function disconnect() {
+    const old = ws; ws = null; wsId = null; live = false;
+    if (old) { try { old.close(); } catch (e) { /* déjà fermée */ } }
+  }
+
+  function connect(id) {
+    disconnect();
+    let sock;
+    try { sock = new WebSocket(URL_WS); } catch (e) { retryAt = Date.now() + 5000; return; }
+    ws = sock; wsId = id; lastMsg = openedAt = Date.now(); closed = false;
+    const s = dataOf(id), sym = SYMS[id].d;
+    let reqId = 10, oldReq = 0, pages = 0, empties = 0, cursor = 0;
+    const send = (o) => sock.send(JSON.stringify(o));
+    const latest = (subscribe) => send(Object.assign({ ticks_history: sym, style: 'candles', granularity: 60, count: HIST, end: 'latest', req_id: 1 }, subscribe ? { subscribe: 1 } : {}));
+    const more = () => { // pages 1 min plus anciennes, une à la fois
+      if (!s.m1.length) return;
+      if (!s.done && pages < MAX_PAGES && empties < MAX_EMPTY && s.m1[0][0] > now() - HIST_DAYS * 86400) {
+        oldReq = ++reqId; pages += 1;
+        send({ ticks_history: sym, style: 'candles', granularity: 60, count: HIST, end: String(cursor), req_id: oldReq });
+      } else s.done = true;
+    };
+    sock.onopen = () => {
+      if (ws !== sock) return;
+      send({ time: 1 });
+      send({ ticks_history: sym, style: 'candles', granularity: 3600, count: HIST, end: 'latest', req_id: 2 }); // 1h : journées plus anciennes (PWH/PWL, PMH/PML, jeu D)
+      latest(true);
+    };
+    sock.onmessage = (ev) => {
+      if (ws !== sock) return;
+      let m; try { m = JSON.parse(ev.data); } catch (e) { return; }
+      lastMsg = Date.now();
+      if (m.error) {
+        if (m.req_id > 10) { s.done = true; touch(s); } // plus d'historique ancien
+        else if (/closed/i.test(m.error.code + ' ' + m.error.message)) { closed = true; latest(false); }
+        else { disconnect(); retryAt = Date.now() + 15000; }
+        return;
+      }
+      if (m.msg_type === 'time') skew = m.time - Date.now() / 1000;
+      else if (m.msg_type === 'candles' && Array.isArray(m.candles)) {
+        const got = m.candles.map(conv);
+        if (m.req_id === 2) s.h1 = got;
+        else if (m.req_id > 10) {
+          if (m.req_id !== oldReq) return;
+          const add = s.m1.length ? got.filter((b) => b[0] < s.m1[0][0]) : got;
+          // Deriv ne renvoie rien quand « end » tombe marché fermé : on recule d'une demi-journée
+          if (add.length) { s.m1 = add.concat(s.m1); cursor = s.m1[0][0] - 1; empties = 0; } else { cursor -= 43200; empties += 1; }
+          more();
+        } else if (got.length) { // dernières bougies : raccordées à la mémoire si elles se chevauchent (aucun trou)
+          if (s.m1.length && got[0][0] <= s.m1[s.m1.length - 1][0] && got[0][0] >= s.m1[0][0]) s.m1 = s.m1.filter((b) => b[0] < got[0][0]).concat(got);
+          else { s.m1 = got; s.done = false; }
+          retry = 0; pages = 0; empties = 0; cursor = s.m1[0][0] - 1; more();
+        }
+        touch(s);
+      } else if (m.msg_type === 'ohlc' && m.ohlc) {
+        const k = m.ohlc, b = [+k.open_time, +k.open, +k.high, +k.low, +k.close];
+        if (!Number.isFinite(b[0]) || !Number.isFinite(b[4])) return;
+        const last = s.m1[s.m1.length - 1];
+        if (last && b[0] === last[0]) s.m1[s.m1.length - 1] = b;
+        else if (!last || b[0] > last[0]) { s.m1.push(b); if (s.m1.length > MAX_BARS) s.m1.shift(); }
+        live = true;
+        touch(s);
+      }
+    };
+    sock.onclose = () => {
+      if (ws !== sock) return;
+      ws = null; wsId = null; live = false; retry += 1;
+      retryAt = Date.now() + (closed ? 60000 : Math.min(1000 * 2 ** (retry - 1), 15000));
+      dirty = true;
+    };
+  }
+
+  // ── séries dérivées des bougies 1 min ──
+  const keysOf = (id) => (SYMS[id].session === 'fx' ? CDX.derivFxKeys : CDX.derivKeys);
+
+  function group(bars, keyOf, timeOf) {
+    const out = [];
+    let key = null;
+    for (const b of bars) {
+      const k = keyOf(b[0]);
+      if (k !== key) { key = k; out.push([timeOf ? timeOf(k, b[0]) : b[0], b[1], b[2], b[3], b[4]]); }
+      else { const g = out[out.length - 1]; g[2] = Math.max(g[2], b[2]); g[3] = Math.min(g[3], b[3]); g[4] = b[4]; }
+    }
+    return out;
+  }
+  const grid = (bars, sec) => group(bars, (t) => Math.floor(t / sec), (k) => k * sec);
+
+  function cached(id, name, make) {
+    const c = store[id].cache;
+    return c[name] || (c[name] = make());
+  }
+
+  // bougies d'un jeu de droite : 30 min et 1h calées sur l'heure, 4h et journée sur la séance du symbole (comme TradingView DERIV)
+  function tfBars(id, tf) {
+    const s = store[id];
+    if (tf === '1D') return daily(id);
+    return cached(id, 'set' + tf, () => {
+      if (tf === '30') return grid(s.m1, 1800);
+      if (tf === '60') return grid(s.m1, 3600);
+      return group(s.m1, keysOf(id).h4);
+    });
+  }
+
+  // journées de séance : exactes (1 min) sur la période chargée, complétées avant par les bougies 1h.
+  // Heure donnée à chaque journée : date de séance à 01:00 UTC+2, pour les règles semaine / mois de CHARTS.
+  function daily(id) {
+    const s = store[id];
+    return cached(id, 'day', () => {
+      const K = keysOf(id), at = (d) => d * 86400 - 3600, key = (t) => K.d1(t);
+      const fine = group(s.m1, key, at), coarse = group(s.h1, key, at);
+      const exactFrom = fine.length > 1 ? fine[1][0] : Infinity; // la 1re journée 1 min est incomplète
+      return coarse.filter((b) => b[0] < exactFrom).concat(fine.filter((b) => b[0] >= exactFrom));
+    });
+  }
+
+  function bars(id) {
+    return tfNow() === 5 ? cached(id, 'm5', () => grid(store[id].m1, 300)) : store[id].m1;
+  }
+
+  // ── Arii CDX SW (bougies clôturées seulement) ──
+  function runCdx(id) {
+    const s = store[id], tf = tfNow(), list = bars(id);
+    let end = list.length;
+    if (end && list[end - 1][0] + tf * 60 > now()) end -= 1;
+    if (end < 300 || pending) return;
+    const key = list[end - 1][0] + '|' + list[0][0];
+    const cur = s.cdx[tf];
+    if (cur && cur.key === key) return;
+    if (!worker) {
+      try {
+        worker = new Worker('./cdx-worker.js');
+        worker.onmessage = (e) => {
+          const p = pending;
+          if (!p || e.data.seq !== p.seq) return;
+          pending = null;
+          store[p.id].cdx[p.tf] = { key: p.key, plans: e.data.res.plans || [], zones: e.data.res.zones };
+          dirty = true;
+        };
+        worker.onerror = () => { pending = null; worker = null; };
+      } catch (e) { return; }
+    }
+    const bs = candlePack(list.slice(Math.max(0, end - 30000), end));
+    let m1 = null;
+    if (tf === 5) { const stop = list[end - 1][0] + 300; let n = s.m1.length; while (n > 0 && s.m1[n - 1][0] >= stop) n -= 1; m1 = candlePack(s.m1.slice(0, n)); }
+    seq += 1; pending = { id, tf, key, seq };
+    worker.postMessage({ ck: id + '|' + tf, key, seq, bs, m1, tf: String(tf), opts: { feed: 'deriv', session: SYMS[id].session, bbMult: BB_MULT, winDays: WIN_DAYS } }, m1 ? [bs.buffer, m1.buffer] : [bs.buffer]);
+  }
+
+  // repères dessinés dans le repère de CHARTS : { zones (derrière les bougies), marks (devant), hits (plans cliquables) }
+  function overlay(id, k) {
+    const { y, hist, edge, hs, sg, xMax, H, TOP } = k, res = store[id].cdx[tfNow()];
+    const out = { zones: '', marks: '', hits: [] };
+    if (!res || !res.zones || !hist.length) return out;
+    const f = (v) => v.toFixed(1);
+    const idxOf = (t) => { let a = 0, b = hist.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= t) a = m; else b = m - 1; } return a; };
+    const xAt = (i) => edge - (Math.floor((hist.length - 1 - i) / sg) + 0.5) * hs;
+    const first = hist[0][0], xLast = xAt(hist.length - 1), xNowEnd = Math.min(xMax, xLast + hs / 2); // comme CHARTS : tout s'arrête à la bougie courante, jamais sur les jeux de droite
+    const rect = (x0, y0, w, h, col, fill, line) => `<rect x="${f(x0)}" y="${f(y0)}" width="${f(w)}" height="${f(Math.max(1, h))}" fill="${col}" fill-opacity="${fill}"${line ? ` stroke="${col}" stroke-opacity="${line}" stroke-width="1"` : ''}/>`;
+    const text = (x, yy, s, col, anchor) => `<text x="${f(x)}" y="${f(yy)}" text-anchor="${anchor || 'start'}" style="fill:${col};font-size:10px;pointer-events:none">${s}</text>`;
+
+    for (const z of res.zones.fvg) {
+      if (z.ts < first) continue;
+      const xa = xAt(idxOf(z.ts)) - hs / 2, yt = y(z.top), yb = y(z.bot);
+      if (xa > xMax || yb < TOP - 40 || yt > H || xNowEnd <= 0) continue;
+      const x0 = Math.max(-2, xa);
+      out.zones += rect(x0, yt, Math.max(1, xNowEnd - x0), yb - yt, SESS_COL[z.sid] || SESS_COL[0], z.hit ? 0.45 : 0.35, 0);
+    }
+
+    const shown = res.plans.filter((p) => p.vis && p.t0 >= first); // comme le Pine : un plan apparaît après 0,5R
+    const own = shown.filter((p) => p.te === null).sort((a, b) => b.t0 - a.t0)[0];
+    for (const p of shown) {
+      const i0 = idxOf(p.t0), xs = xAt(i0) - hs / 2;
+      const xe = (p.te === null ? xLast : xAt(idxOf(p.te))) + hs / 2;
+      if (xe < 0 || xs > xMax) continue;
+      const R = Math.abs(p.e - p.s), x0 = Math.max(-2, xs), w = Math.max(2, Math.min(xe, xMax + 2) - x0);
+      const yE = y(p.e), yS = y(p.s), yT = y(p.e + (p.lg ? 1 : -1) * R * p.pic);
+      out.zones += rect(x0, Math.min(yE, yS), w, Math.abs(yS - yE), RISK_COL, 0.15, 0.45) + rect(x0, Math.min(yE, yT), w, Math.abs(yT - yE), SESS_COL[p.sid] || SESS_COL[0], 0.15, 0.45);
+      const perLot = R * SYMS[id].perLot, zap = p.dx || /daily|weekly/.test((p.info && p.info.sw) || '');
+      const lot = (zap ? '⚡ ' : '') + 'LOT ' + (perLot > 0 ? Math.round(RISK_USD / perLot * 100) / 100 : '-');
+      if (Math.abs(yS - yE) >= 11 && w >= lot.length * 6) out.marks += text(x0 + w / 2, (yE + yS) / 2 + 3.5, lot, 'rgba(255,255,255,0.75)', 'middle');
+      out.marks += text(Math.min(x0 + w, xMax) - 2, yT - 3, '+' + p.pic.toFixed(2) + 'R', '#35c6ff', 'end');
+      out.hits.push({ x0, x1: x0 + w, y0: Math.min(yE, yS, yT), y1: Math.max(yE, yS, yT), p });
+      if (p !== own) continue;
+      for (let n = 0; n <= 5; n++) { // repères SL / ENTRY / 1R à 4R du plan en cours
+        const v = n === 0 ? p.s : n === 1 ? p.e : p.e + (p.lg ? 1 : -1) * (n - 1) * R, yy = y(v);
+        const col = n === 0 ? RISK_COL : n === 1 ? '#ffffff' : '#00d68f';
+        out.marks += `<line x1="${f(x0)}" x2="${f(x0 + w)}" y1="${f(yy)}" y2="${f(yy)}" stroke="${col}" stroke-width="1"/>` + text(Math.min(x0 + w, xMax) - 2, yy + (n === 0 ? 11 : -3), n === 0 ? (zap ? '⚡ SL' : 'SL') : n === 1 ? 'ENTRY' : (n - 1) + 'R', col, 'end');
+      }
+    }
+
+    const sw = res.zones.sw;
+    const put = (list, hiCol, loCol, shape, r, op) => {
+      for (const m of list || []) {
+        if (m.t < first) continue;
+        const x = xAt(idxOf(m.t));
+        if (x < -10 || x > xMax + 10) continue;
+        const yy = y(m.p) + (m.hi ? -r : r), col = m.hi ? hiCol : loCol;
+        if (yy < TOP - 20 || yy > H) continue;
+        if (shape === 'star') out.marks += `<text class="pc-star" x="${f(x)}" y="${f(yy + 5)}" text-anchor="middle" style="fill:${col};font-size:15px;pointer-events:none">&#9733;</text>`;
+        else if (shape === 'dia') out.marks += `<path d="M${f(x)} ${f(yy - r)}L${f(x + r)} ${f(yy)}L${f(x)} ${f(yy + r)}L${f(x - r)} ${f(yy)}Z" fill="${col}"/>`;
+        else out.marks += `<circle class="pc-ball" cx="${f(x)}" cy="${f(yy)}" r="${r}" fill="${col}" fill-opacity="${op}"/>`;
+      }
+    };
+    put(sw.poh, '#f23645', '#089981', 'dot', 3, 0.75);
+    put(sw.d, '#FF8A80', '#00E676', 'dot', 4.5, 1);
+    put(sw.h4, '#FF8A80', '#00E676', 'star', 7, 1);
+    put(sw.w, '#FF9800', '#2979FF', 'dot', 6, 1);
+    put(sw.mn, '#FF9800', '#2979FF', 'dia', 8, 1);
+    return out;
+  }
+
+  // compte à rebours de la bougie en cours, masqué si le direct est arrêté
+  function countdown(id) {
+    const list = bars(id), last = list[list.length - 1], tf = tfNow();
+    if (!last || !isLive(id)) return '';
+    const left = Math.ceil(last[0] + tf * 60 - now());
+    if (left < 0 || left > tf * 60) return '';
+    return String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0');
+  }
+  const isLive = (id) => !!ws && wsId === id && live && Date.now() - lastMsg < 15000;
+
+  // source affichée sous le nom du symbole
+  function badge(id) {
+    if (!SYMS[id] || !tfNow() || rp.on) return null;
+    if (!active(id)) return { text: 'IC · loading Deriv…', color: '#8b93a3' };
+    if (isLive(id)) return { text: 'Deriv ● Live', color: '#22c55e' };
+    return { text: closed ? 'Deriv · market closed' : 'Deriv · no update', color: '#f59e0b' };
+  }
+
+  // ── pilotage : connexion seulement quand le graphique 1 / 5 min d'un symbole couvert est à l'écran ──
+  function wantedId() {
+    const body = document.getElementById('candleBody');
+    if (!body || body.classList.contains('collapsed') || document.hidden || document.body.classList.contains('focus-on') || rp.on || !tfNow()) return null;
+    const id = candleCurId();
+    return SYMS[id] ? id : null;
+  }
+
+  let wasId = null, lastBadge = '';
+  function tick() {
+    const id = wantedId();
+    if (!id) {
+      if (ws) disconnect();
+      if (wasId) { const left = wasId; wasId = null; if (SYMS[left] && !cg.mode && !cg.pts.size) candleRedraw(left, candleViewOf(left)); }
+      return;
+    }
+    if (wsId !== id) { if (Date.now() >= retryAt || (wsId && wsId !== id)) connect(id); }
+    else if (!closed && Date.now() - Math.max(lastMsg, openedAt) > 45000) connect(id);
+    else if (closed && Date.now() - openedAt > 60000) connect(id);
+    wasId = id;
+    if (active(id)) runCdx(id);
+    // redessin : au plus une fois par seconde, jamais pendant un geste (rien ne bouge sous le doigt)
+    const b = badge(id), label = b ? b.text : '';
+    if ((dirty || label !== lastBadge || active(id)) && Date.now() - lastDraw >= 950 && !cg.mode && !cg.pts.size) {
+      dirty = false; lastBadge = label; lastDraw = Date.now();
+      candleRedraw(id, candleViewOf(id));
+    }
+  }
+  setInterval(tick, 250);
+  document.addEventListener('visibilitychange', () => { retryAt = 0; tick(); });
+  window.addEventListener('online', () => { retryAt = 0; disconnect(); });
+
+  window.CDV = { active, bars, tfBars, daily, overlay, countdown, badge };
+})();

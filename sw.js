@@ -1,10 +1,11 @@
-const CACHE = 'ariinui-marche-shell-v278';
+const CACHE = 'ariinui-marche-shell-v279';
 const SHELL_PATHS = [
   '/',
   '/index.html',
   '/styles.css',
   '/script.js',
   '/deriv.js',
+  '/charts-deriv.js',
   '/cdx-engine.js',
   '/cdx-plans.js',
   '/cdx-worker.js',

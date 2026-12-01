@@ -966,8 +966,11 @@ function candleRpPoh(id) { // replay : POH et bougies D3..D0 recalculés à part
   rp.poh = out;
   return out;
 }
+// « Deriv » en direct (charts-deriv.js) : en 1 / 5 min sur les symboles couverts, CHARTS lit ses données chez Deriv ; son dessin ne change pas
+const candleDv = (id) => !!(window.CDV && window.CDV.active(id));
 function candleHistBars(id) {
   if (candleHistTf === '0') return null;
+  if (candleDv(id)) return window.CDV.bars(id);
   const h = candleHistData[id + '|' + candleHistTf];
   if (!h || !h.bars.length) return null;
   return rp.on && rp.id === id ? candleRpBars(h.bars, id) : h.bars;
@@ -1402,6 +1405,7 @@ function candleAgg(bars, sec, off) { // barres fines -> barres de "sec" secondes
   return agg;
 }
 function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu ; replay : seules les barres closes avant la position (jamais le futur)
+  if (!rpCut && candleDv(id)) return window.CDV.tfBars(id, tf);
   const H = (k) => { const h = candleHistData[id + '|' + k]; return h && h.bars.length ? h.bars : null; };
   const m = candleDay5[id], m5 = !rpCut && m && m.bars.length ? m.bars : null;
   let bars;
@@ -1467,6 +1471,8 @@ const candleScaleDay = (day, cs) => Object.assign({}, day, { c: Object.assign({}
 function candleSvg(day, dly, view, id) {
   const rpx = candleRpPoh(id); // replay : POH / daily calculés à la position du replay
   if (rpx) { day = rpx.day; dly = rpx.dly; }
+  const dv = !rpx && candleDv(id);
+  if (dv) { day = Object.assign({}, day, { c: {} }); dly = window.CDV.daily(id).slice(-4); }
   const sets = candleSetsOf(id, dly, rpx ? rp.t + (+candleHistTf || 1) * 60 : 0);
   const cs = candleSetsCandles(sets);
   const units = candleRightUnits();
@@ -1493,7 +1499,7 @@ function candleSvg(day, dly, view, id) {
   const step = stepB * vw.xz, xOff = vw.xp * (W - AX) + split * plotW0 * vw.xz; // zoom horizontal + décalage
   const hl = RP ? hist[hist.length - 1] : null;
   // dernier prix : indépendant des jeux affichés (5 min récentes, sinon dernière journalière)
-  const m5l = !RP && candleDay5[id] && candleDay5[id].bars.length ? candleDay5[id].bars[candleDay5[id].bars.length - 1] : null, d0l = (dly || [])[(dly || []).length - 1];
+  const m5l = !RP && !dv && candleDay5[id] && candleDay5[id].bars.length ? candleDay5[id].bars[candleDay5[id].bars.length - 1] : null, d0l = (dly || [])[(dly || []).length - 1];
   const live = m5l && (!d0l || m5l[0] >= d0l[0]) ? m5l : d0l;
   const last = RP ? { c: [hl[1], hl[2], hl[3], hl[4]] } : [...cs].reverse().find((x) => x.c) || (live ? { c: live.slice(1, 5) } : null);
   if (!last) return '';
@@ -1699,7 +1705,7 @@ function candleSvg(day, dly, view, id) {
         }
       }
     }
-    if (!RP && candleZones && ['1', '5', '60', '240', '1D'].includes(candleHistTf)) { // boules de sweep weekly (verte, « W ») et monthly (bleue, « M »), bouton « Zones » ; écartées de la mèche pour laisser voir les boules daily
+    if (!RP && !dv && candleZones && ['1', '5', '60', '240', '1D'].includes(candleHistTf)) { // boules de sweep weekly (verte, « W ») et monthly (bleue, « M »), bouton « Zones » ; écartées de la mèche pour laisser voir les boules daily
       const h1 = candleHistData[id + '|60'], ps = candleHistTf === '1D' ? dsw : h1 && h1.bars.length ? candlePeriodSweeps(id, candleDtfxLive(id, '60', h1.bars)) : null;
       if (ps) {
         const idxAt = (t) => { let a = 0, b = hist.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= t) a = m; else b = m - 1; } return a; };
@@ -1734,7 +1740,11 @@ function candleSvg(day, dly, view, id) {
         for (const [pts, col] of [[mid, '#2962FF'], [up, '#F23645'], [low, '#089981']]) hb += `<polyline class="pc-bb" points="${pts.join(' ')}" fill="none" stroke="${col}" stroke-width="0.9" stroke-linejoin="round"/>`;
       }
     }
-    if (!RP && !is1D && (candleHistTf === '1' || candleHistTf === '5')) { // plans Arii CDX SW : boîte de risque (entrée -> stop) + boîte de gain jusqu'au pic en R, couleur de la session
+    if (dv && candleZones) { // Arii CDX SW calculé sur les bougies Deriv, dessiné comme sur TradingView (bouton « Zones »)
+      const ov = window.CDV.overlay(id, { y, hist, edge, hs, sg, xMax: W - AX, H, TOP });
+      zoneSvg += ov.zones; hb += ov.marks; candlePlanHits[id] = ov.hits;
+    }
+    if (!dv && !RP && !is1D && (candleHistTf === '1' || candleHistTf === '5')) { // plans Arii CDX SW : boîte de risque (entrée -> stop) + boîte de gain jusqu'au pic en R, couleur de la session
       const pls = candlePlansGet(id, candleHistTf, hist);
       const idxOf = (t) => { let a = 0, b = hist.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= t) a = m; else b = m - 1; } return a; };
       const xOf = (k) => edge - (Math.floor((hist.length - 1 - k) / sg) + 0.5) * hs;
@@ -1817,7 +1827,7 @@ function candleSvg(day, dly, view, id) {
     }
   }
   if (pdD1 && !RP) { // PWH/PWL (vert) et PMH/PML (bleu) : même style et même départ que PDH/PDL, seulement s'ils sont dans l'échelle
-    const xs = Math.min(xNow, LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5)), h1d = id ? candleHistData[id + '|1D'] : null, d0b = (dly || [])[(dly || []).length - 1];
+    const xs = Math.min(xNow, LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5)), h1d = dv ? { bars: window.CDV.daily(id) } : id ? candleHistData[id + '|1D'] : null, d0b = (dly || [])[(dly || []).length - 1];
     for (const [v, t, c] of candlePeriodLevels(h1d && h1d.bars, d0b && d0b[0])) {
       if (v < lo || v > hi) continue;
       axT.push({ y: y(v), t, c });
@@ -1840,10 +1850,14 @@ function candleSvg(day, dly, view, id) {
   }
   const axl = axT.map((a) => `<rect x="${W - AX + 1}" y="${(a.y - 8).toFixed(1)}" width="${AX - 2}" height="16" rx="3" fill="${a.c}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + 3.5).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:10px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
   const fibL = fibShow.map((a) => `<rect class="pc-fib" x="${(W - AX + 1).toFixed(1)}" y="${(a.y - fibH / 2).toFixed(2)}" width="${(AX - 2).toFixed(1)}" height="${fibH.toFixed(2)}" rx="${Math.min(3, fibH / 4).toFixed(1)}" fill="${CANDLE_FIB_COL}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + fibFs * 0.35).toFixed(2)}" text-anchor="middle" style="fill:#0b0b0b;font-size:${fibFs.toFixed(1)}px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
+  const cdTxt = dv ? window.CDV.countdown(id) : '';
+  const cdTag = cdTxt ? `<rect class="pc-cd" x="${W - AX + 1}" y="${(yl + 10).toFixed(1)}" width="${AX - 2}" height="14" fill="${lastCol}"/><text class="pc-cdt" x="${W - AX + 3}" y="${(yl + 20).toFixed(1)}" style="fill:#fff;font-size:10px">${cdTxt}</text>` : '';
+  const src = !RP && id && window.CDV ? window.CDV.badge(id) : null;
+  const srcTag = src ? `<text class="pc-src" x="12" y="61" style="fill:${src.color};font-size:10px;font-weight:700;pointer-events:none">${src.text}</text>` : '';
   const tag = `<line x1="0" x2="${W - AX}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="${lastCol}" stroke-width="0.7" stroke-dasharray="2 3"/>` +
     `<rect x="${W - AX + 1}" y="${(yl - 10).toFixed(1)}" width="${AX - 2}" height="20" fill="${lastCol}"/>` +
     `<text x="${W - AX + 3}" y="${(yl + 4).toFixed(1)}" class="pc-ax pc-pax" style="fill:#fff"${candleAxFit(fmt(lastC))}>${fmt(lastC)}</text>`;
-  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : fibL}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT, P) : ''}</svg>`;
+  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : cdTag}${RP ? '' : fibL}${srcTag}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT, P) : ''}</svg>`;
 }
 
 // Sweep de la bougie daily précédente (même règle qu'Arii SNIPER) : D0 dépasse le haut de D1 et clôture dessous, ou casse son bas et clôture dessus
@@ -1913,7 +1927,8 @@ function candleRedraw(id, v) {
 const cg = { pts: new Map(), id: null, mode: null, v0: null, start: null, cur: null, dx: 0, swallow: 0, moved: false, rect: null };
 function candleGeo(id) {
   const { W, H } = candleDims(), { AX, TOP, BOT } = CANDLE_G;
-  const rpx = candleRpPoh(id), dl = rpx ? rpx.dly : (candleDaily || {})[id], gd = rpx ? rpx.day : candleDays[id];
+  const rpx = candleRpPoh(id), dvg = !rpx && candleDv(id);
+  const dl = rpx ? rpx.dly : dvg ? window.CDV.daily(id).slice(-4) : (candleDaily || {})[id], gd = rpx ? rpx.day : dvg ? Object.assign({}, candleDays[id], { c: {} }) : candleDays[id];
   const sc = candleScale(dl, candleScaleDay(gd, candleSetsCandles(candleSetsOf(id, dl, rpx ? rp.t + (+candleHistTf || 1) * 60 : 0))), candleHistBars(id)) || { hi: 1, lo: 0 };
   return { plotW: W - AX, plotH: H - TOP - BOT, baseRng: sc.hi - sc.lo, cenB: (sc.hi + sc.lo) / 2 };
 }
