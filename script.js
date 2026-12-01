@@ -1520,7 +1520,13 @@ function candleSetsCandles(sets) { // positions (en unités) : un espace entre l
       let dn = '';
       if (x && st.tf === '1D') dn = CANDLE_DAYFR[new Date((x.t + 7200) * 1000).getUTCDay()];
       if (x && st.tf === '60') { const hr = new Date((x.t - 36000) * 1000).getUTCHours(); if ([12, 14, 17, 22, 2, 7].includes(hr)) dn = String(hr).padStart(2, '0') + 'h'; } // heures UTC-10 des anciens POH
-      out.push({ set: g, first: j === 0, dn, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, tf: st.tf });
+      let dnUp = 0;
+      if (x && st.tf !== '1D' && ((x.sw && x.sw.length) || (x.yl !== null && x.yl !== undefined))) { // bougie de sweep (jaune) ou portant une boule / étoile : son heure (UTC-10) en libellé : 22h30 en 30 min, 03h en 1h, 04h en 4h
+        const d = new Date((x.t - 36000) * 1000), hh = String(d.getUTCHours()).padStart(2, '0');
+        dn = st.tf === '30' ? hh + 'h' + String(Math.floor(d.getUTCMinutes() / 30) * 30).padStart(2, '0') : hh + 'h';
+        if (x.sw && x.sw.length) dnUp = x.sw.some((m) => m.hi) ? (x.sw.some((m) => m.hi && (m.kind === 'W' || m.kind === 'M')) ? 24 : 11) : 0; // au-dessus de la boule / étoile posée sur le haut
+      }
+      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, tf: st.tf });
       cur += 1;
     });
     cur += CANDLE_SET_GAP;
@@ -1573,8 +1579,8 @@ function candleSvg(day, dly, view, id) {
     if (yel) col = CANDLE_YEL;
     const top = y(Math.max(o, c)), ht = Math.max(1, Math.abs(y(o) - y(c)));
     const vis = h >= lo && l <= hi; // la bougie touche la zone affichée
-    const lf = Math.min(44, 11 * step / stepB, 0.95 * step * (x.tf === '60' ? 2 : 1) / (0.62 * Math.max(2, String(x.dn).length))); // libellé jamais plus large que sa place
-    return (vis && lf >= 3.5 && x.dn ? `<text x="${cx.toFixed(1)}" y="${Math.min(H - 6 * lf / 11, Math.max(1.3 * lf, y(h) - 0.55 * lf)).toFixed(1)}" text-anchor="middle" class="pc-lbl" style="fill:${col};font-size:${lf.toFixed(1)}px">${x.dn}</text>` : '') +
+    const lf = Math.min(44, 11 * step / stepB, 0.95 * step * (x.tf !== '1D' ? 2 : 1) / (0.62 * Math.max(2, String(x.dn).length))); // libellé jamais plus large que sa place
+    return (vis && lf >= 3.5 && x.dn ? `<text x="${cx.toFixed(1)}" y="${Math.min(H - 6 * lf / 11, Math.max(1.3 * lf, y(h) - 0.55 * lf - (x.dnUp || 0))).toFixed(1)}" text-anchor="middle" class="pc-lbl" style="fill:${col};font-size:${lf.toFixed(1)}px">${x.dn}</text>` : '') +
       `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${y(h).toFixed(1)}" y2="${y(l).toFixed(1)}" stroke="${col}" stroke-width="0.9"/>` +
       (yel && !x.first ? `<line class="pc-yline" x1="${(cx - step).toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${y(x.yl).toFixed(1)}" y2="${y(x.yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>` : '') +
       (x.sw && !RP ? x.sw.map((m, q) => { const yy = y(m.p) + (m.kind === 'W' || m.kind === 'M' ? (m.hi ? -1 : 1) * (12 + q * 4) : 0), cc = m.hi ? '#FF8A80' : '#00E676'; return m.kind === '4H' ? `<text class="pc-star" x="${cx.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${cc};font-size:15px;pointer-events:none">&#9733;</text>` : m.kind === 'D' ? `<circle class="pc-ball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${cc}" fill-opacity="0.9"/>` : `<circle class="pc-pball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="7" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 3).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${m.kind}</text>`; }).join('') : '') +
