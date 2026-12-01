@@ -10,7 +10,8 @@
   const RISK_COL = '#ff4d6d', RISK_USD = 10; // réglage TradingView : montant fixe 10 $
   const DAY_NAMES = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
   const TZ = -10 * 3600; // UTC-10
-  const AXIS_W = 62, TIME_H = 20;
+  const TIME_H = 20, AXIS_FONT = '9px -apple-system, Segoe UI, Roboto, sans-serif'; // échelle des prix : largeur au plus juste
+  let axisW = 36;
   const STALE_MS = 15000, DEAD_MS = 45000;
 
   const $ = (id) => document.getElementById(id);
@@ -345,14 +346,17 @@
     if (!bars.length) { g.fillStyle = '#8b93a3'; g.textAlign = 'center'; g.fillText(s.text, W / 2, H / 2); return; }
 
     const data = shown(), GRAN = tf * 60;
-    const plotW = W - AXIS_W, plotH = H - TIME_H, step = plotW / view.span;
+    const dec = SYMS[sym].dec;
+    g.font = AXIS_FONT;
+    axisW = Math.ceil(g.measureText(data[data.length - 1].c.toFixed(dec)).width) + 3; // 1 px de chaque côté + le trait
+    g.font = '10px -apple-system, Segoe UI, Roboto, sans-serif';
+    const plotW = W - axisW, plotH = H - TIME_H, step = plotW / view.span;
     const right = data.length - view.off;       // index (exclusif) au bord droit
     const x = (i) => plotW - (right - i - 0.5) * step;
     const i0 = Math.max(0, Math.floor(right - view.span)), i1 = Math.min(data.length - 1, Math.ceil(right));
     let lo = Infinity, hi = -Infinity;
     for (let i = i0; i <= i1; i++) { lo = Math.min(lo, data[i].l); hi = Math.max(hi, data[i].h); }
     if (!(hi >= lo)) return;
-    const dec = SYMS[sym].dec;
     const mar = Math.max((hi - lo) * 0.08, 5 * 10 ** -dec);
     lo -= mar; hi += mar;
     const y = (p) => (hi - p) / (hi - lo) * plotH;
@@ -363,8 +367,9 @@
     for (let p = Math.ceil(lo / ps) * ps; p < hi; p += ps) {
       const yy = Math.round(y(p)) + 0.5;
       g.beginPath(); g.moveTo(0, yy); g.lineTo(plotW, yy); g.stroke();
-      if (yy >= 6) { g.fillStyle = '#8b93a3'; g.fillText(p.toFixed(dec), plotW + 5, yy); } // jamais à moitié coupé en haut
+      if (yy >= 6) { g.font = AXIS_FONT; g.fillStyle = '#8b93a3'; g.fillText(p.toFixed(dec), plotW + 2, yy); } // jamais à moitié coupé en haut
     }
+    g.font = '10px -apple-system, Segoe UI, Roboto, sans-serif';
     const every = [1, 5, 10, 15, 30, 60, 120, 240, 480].find((m) => m >= tf && (m / tf) * step >= 56) || 960;
     g.textAlign = 'center';
     for (let i = i0; i <= i1; i++) {
@@ -404,10 +409,11 @@
     const showCd = s.cls === 'ok' && left >= 0 && left <= GRAN;
     const boxH = showCd ? 30 : 16;
     const top = Math.max(0, Math.min(plotH - boxH, yl - 8));
-    g.fillStyle = col; g.fillRect(plotW + 1, top, AXIS_W - 1, boxH);
+    g.font = AXIS_FONT;
+    g.fillStyle = col; g.fillRect(plotW + 1, top, axisW - 1, boxH);
     g.fillStyle = col === DN ? '#0b0e14' : '#ffffff'; g.textAlign = 'left';
-    g.fillText(last.c.toFixed(dec), plotW + 5, top + 8);
-    if (showCd) g.fillText(pad(Math.floor(left / 60)) + ':' + pad(left % 60), plotW + 5, top + 22);
+    g.fillText(last.c.toFixed(dec), plotW + 2, top + 8);
+    if (showCd) g.fillText(pad(Math.floor(left / 60)) + ':' + pad(left % 60), plotW + 2, top + 22);
   }
 
   // ── gestes : glisser, pincer, molette, double toucher = recadrer ──
@@ -431,7 +437,7 @@
     const p = pts.get(e.pointerId);
     if (!p) return;
     if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 6) { down = null; const tip = $('derivTip'); if (tip) tip.hidden = true; }
-    if (pts.size === 1) { view.off += (e.clientX - p.x) / ((cv.clientWidth - AXIS_W) / view.span); p.x = e.clientX; }
+    if (pts.size === 1) { view.off += (e.clientX - p.x) / ((cv.clientWidth - axisW) / view.span); p.x = e.clientX; }
     else { const before = spread(); p.x = e.clientX; view.span *= before / spread(); }
     clampView(); draw();
   });
