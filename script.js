@@ -733,7 +733,7 @@ function candleYellowLevel(prev, b) { // barres [t,o,h,l,c] ; renvoie le niveau 
 }
 // Liste et filtre : petit fichier calculé par GitHub (scripts/build-sweeps.mjs, aucun appel Vercel) = signaux de la dernière bougie clôturée de chaque paire
 const CANDLE_YEL_URL = 'https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/sweeps.json';
-const CANDLE_YEL_TF = { 30: ['30m', 1800], 60: ['1h', 3600], 240: ['4h', 14400], '1D': ['D', 86400] };
+const CANDLE_YEL_TF = { 60: ['1h', 3600], 240: ['4h', 14400], '1D': ['D', 86400] };
 let candleYel = null, candleYelAt = 0;
 function candleYellowOf(id) { // signaux encore actuels (la bougie suivante n'a pas encore clôturé, 15 min de marge pour la mise à jour du fichier)
   const now = Date.now() / 1000;

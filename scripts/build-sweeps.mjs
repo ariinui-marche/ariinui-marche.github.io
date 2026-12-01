@@ -5,8 +5,8 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import WebSocket from 'ws';
 
 const PAIRS = 'EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ');
-const TFS = { 30: 1800, 60: 3600, 240: 14400, '1D': 86400 };
-const NBARS = { 30: 70, 60: 40, 240: 16, '1D': 8 }; // assez de barres pour couvrir la journée UTC-10 en cours (+ la barre d'avant)
+const TFS = { 60: 3600, 240: 14400, '1D': 86400 };
+const NBARS = { 60: 40, 240: 16, '1D': 8 }; // assez de barres pour couvrir la journée UTC-10 en cours (+ la barre d'avant)
 
 function fetchAll(tf, nb) { // une seule connexion pour les 31 paires
   return new Promise((resolve) => {
