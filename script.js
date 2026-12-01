@@ -978,6 +978,7 @@ function candleHistBars(id) {
 const CANDLE_STATIC = new Set('EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ').flatMap((p) => [p + '|1D', p + '|1W', p + '|60', p + '|240', p + '|5', p + '|1'])); // couples paire|timeframe servis par data/candles/<tf>/<paire>.json (workflow fetch-static-candles.yml)
 function candleHistEnsure(id, tfx) { // charge (au plus toutes les 25 s) les bougies de la paire affichée, puis redessine EN PLACE
   if (!id || (candleHistTf === '0' && !tfx)) return;
+  if (!tfx && window.CDV && window.CDV.holdIC(id)) return; // 1 / 5 min en direct Deriv : fichiers IC inutiles (repris en secours si Deriv ne répond pas)
   if (!tfx && (candlePlans || candleZones) && candleHistTf === '5') candleHistEnsure(id, '1'); // plans en 5 min : confirmation sur les barres 1 min
   if (!tfx && candleZones && candleHistTf === '60') candleHistEnsure(id, '5'); // boules de sweep en 1h
   const tf = tfx || candleHistTf, key = id + '|' + tf, h = candleHistData[key] || (candleHistData[key] = { bars: [], at: 0, busy: false });
@@ -997,7 +998,7 @@ function candleHistEnsure(id, tfx) { // charge (au plus toutes les 25 s) les bou
     .then((j) => {
       if (j && j.bars && j.bars.length) { h.bars = since && !j.full ? h.bars.filter((b) => b[0] < since).concat(j.bars) : j.bars; h.upd = Date.parse(j.updated) || 0; }
       if ((tf === candleHistTf || tf === '1D' || tf === '1W' || tf === '240' || tf === '60' || rp.on || (candleZones && tf === '5' && candleHistTf === '60') || ((candlePlans || candleZones) && tf === '1' && candleHistTf === '5')) && !(cg.mode)) candleRedraw(id, candleViewOf(id));
-      if (!since && tf === '1' && (id === 'EURUSD' || id === 'XAUUSD') && h.bars.length && !h.deep) candleDeepLoad(id, h); // historique profond MT5 1 min : EURUSD 250 000, XAUUSD 500 000 barres
+      if (!since && tf === '1' && (id === 'EURUSD' || id === 'XAUUSD') && h.bars.length && !h.deep && !(window.CDV && window.CDV.covers(id))) candleDeepLoad(id, h); // historique profond MT5 1 min : EURUSD 250 000, XAUUSD 500 000 barres
     })
     .catch(() => { /* on garde ce qui est affiché */ })
     .finally(() => { h.busy = false; h.at = Date.now(); });
@@ -1385,6 +1386,7 @@ function candleDayEnsure(id) { // charge les 1h, 4h, 1D et les 5 min récentes d
   candleHistEnsure(id, '240');
   candleHistEnsure(id, '1D'); // jeu journalier + PWH/PWL et PMH/PML (au plus toutes les 5 min)
   if (candleZones && candleHistTf === '60') candleHistEnsure(id, '5'); // boules de sweep en 1h : calculées sur les 5 min (fichier GitHub)
+  if (window.CDV && window.CDV.holdIC(id)) return; // jeux de droite fournis par Deriv
   const m = candleDay5[id] || (candleDay5[id] = { bars: [], at: 0, busy: false });
   if (m.busy || Date.now() - m.at < 55000) return;
   m.busy = true;

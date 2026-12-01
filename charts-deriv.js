@@ -16,7 +16,7 @@
   add('ETHUSD', 'cry', 'crypto', 5);
   // valeur d'un mouvement de 1.00 pour 1 lot (règle f_lot du Pine)
   const perLotOf = (id, move, price) => (id === 'XAUUSD' ? move * 100 : id === 'BTCUSD' ? move : id.endsWith('USD') ? move * 100000 : id.startsWith('USD') ? move * 100000 / price : move * 10 ** SYMS[id].digits);
-  const HIST = 5000, HIST_DAYS = 22, MAX_PAGES = 60, MAX_EMPTY = 10, MAX_BARS = 45000, KEEP = 4, DWELL_MS = 1200; // 4 symboles gardés en mémoire ; connexion après 1,2 s sur le symbole (balayage rapide = aucune demande)
+  const HIST = 5000, HIST_DAYS = 22, MAX_PAGES = 60, MAX_EMPTY = 10, MAX_BARS = 45000, KEEP = 3, DWELL_MS = 800, IC_WAIT_MS = 8000; // 3 symboles gardés en mémoire ; connexion après 0,8 s sur le symbole (balayage rapide = aucune demande) ; IC en secours après 8 s
   const BB_MULT = 2, WIN_DAYS = 4, RISK_USD = 10;
   const SESS_COL = { 0: '#787b86', 1: '#2962ff', 2: '#ff5252', 3: '#089981', 4: '#ffeb3b' };
   const RISK_COL = '#ff4d6d';
@@ -35,7 +35,7 @@
 
   const now = () => Date.now() / 1000 + skew;
   const tfNow = () => (candleHistTf === '1' || candleHistTf === '5' ? +candleHistTf : 0);
-  const active = (id) => !!(SYMS[id] && tfNow() && !rp.on && store[id] && store[id].done && store[id].h1.length);
+  const active = (id) => !!(SYMS[id] && tfNow() && !rp.on && store[id] && store[id].m1.length && store[id].h1.length);
   const touch = (s) => { s.ver += 1; s.cache = {}; dirty = true; };
   const conv = (c) => [+c.epoch, +c.open, +c.high, +c.low, +c.close];
 
@@ -169,7 +169,7 @@
     const s = store[id], tf = tfNow(), list = bars(id);
     let end = list.length;
     if (end && list[end - 1][0] + tf * 60 > now()) end -= 1;
-    if (end < 300 || pending) return;
+    if (!s.done || end < 300 || pending) return; // calcul seulement sur l'historique complet
     const key = list[end - 1][0] + '|' + list[0][0];
     const cur = s.cdx[tf];
     if (cur && cur.key === key) return;
@@ -270,7 +270,7 @@
   function badge(id) {
     if (!SYMS[id] || !tfNow() || rp.on) return null;
     if (!active(id)) return { text: 'IC · loading Deriv…', color: '#8b93a3' };
-    if (isLive(id)) return { text: 'Deriv ● Live', color: '#22c55e' };
+    if (isLive(id)) return { text: store[id].done ? 'Deriv ● Live' : 'Deriv ● Live · loading history…', color: '#22c55e' };
     return { text: closed ? 'Deriv · market closed' : 'Deriv · no update', color: '#f59e0b' };
   }
 
@@ -283,6 +283,7 @@
   }
 
   let wasId = null, lastBadge = '', seenId = null, seenAt = 0;
+  const holdIC = (id) => !!(SYMS[id] && tfNow() && !rp.on && (active(id) || id !== seenId || Date.now() - seenAt < IC_WAIT_MS));
   function tick() {
     const id = wantedId();
     if (!id) {
@@ -296,6 +297,7 @@
     else if (closed && Date.now() - openedAt > 60000) connect(id);
     wasId = id;
     if (active(id)) runCdx(id);
+    else if (Date.now() - seenAt >= IC_WAIT_MS) { candleHistEnsure(id); candleDayEnsure(id); } // secours IC (lecture limitée par ces fonctions)
     // redessin : au plus une fois par seconde, jamais pendant un geste (rien ne bouge sous le doigt)
     const b = badge(id), label = b ? b.text : '';
     if ((dirty || label !== lastBadge || active(id)) && Date.now() - lastDraw >= 950 && !cg.mode && !cg.pts.size) {
@@ -307,5 +309,5 @@
   document.addEventListener('visibilitychange', () => { retryAt = 0; tick(); });
   window.addEventListener('online', () => { retryAt = 0; disconnect(); });
 
-  window.CDV = { active, bars, tfBars, daily, overlay, countdown, badge };
+  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge };
 })();
