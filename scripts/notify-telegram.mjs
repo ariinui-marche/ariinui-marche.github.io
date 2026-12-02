@@ -15,16 +15,22 @@ const hhmm = (t) => new Date((t - 36000) * 1000).toISOString().slice(11, 16); //
 const SEC = { 60: 3600, 240: 14400, '1D': 86400 };
 const dm = (t) => new Date((t - 36000) * 1000).toISOString().slice(8, 10) + '/' + new Date((t - 36000) * 1000).toISOString().slice(5, 7);
 // bougie concernée (ouverture -> clôture, heure UTC-10) : indispensable car les alertes peuvent arriver en retard
-const candle = (tf, t0) => { const t = Math.floor(t0 / 3600) * 3600, e = t + SEC[tf], same = dm(t) === dm(e); return `bougie ${same ? '' : dm(t) + ' '}${hhmm(t)}→${same ? '' : dm(e) + ' '}${hhmm(e)}`; };
+const candle = (tf, t0) => { const t = Math.floor(t0 / 3600) * 3600, e = t + SEC[tf], same = dm(t) === dm(e); return `Bougie ${TF[tf]} : ${same ? '' : dm(t) + ' '}${hhmm(t)} → ${same ? '' : dm(e) + ' '}${hhmm(e)} (UTC-10)`; };
+const liq = (x) => `${x.hi ? 'Haut' : 'Bas'} ${x.kind}`; // liquidité balayée : haut ou bas du sweep D / 4H / W / M
 const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas = ▲
 
 // toutes les marques actuelles : clé de dédoublonnage -> { pair, text, ts }
 const cur = new Map();
 const add = (key, pair, text, ts) => { if (!cur.has(key)) cur.set(key, { pair, text, ts }); };
-if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf]) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow ${TF[x.tf]}${arrow(!x.bull)} · ${candle(x.tf, x.t)}`, x.close);
+if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf]) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow : ${x.bull ? 'sweep du bas précédent, clôture haussière' : 'sweep du haut précédent, clôture baissière'}
+${candle(x.tf, x.t)}`, x.close);
 // boules W et M incluses dans les alertes (demande de l'utilisateur, 2026-12-02)
-if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf]) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB ${x.kind}${arrow(x.hi)} ${TF[x.tf]} · ${candle(x.tf, x.t)} · atteint ${hhmm(x.at || x.t)}`, x.at || x.t);
-if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf]) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI ${x.kind}${arrow(x.hi)} ${TF[x.tf]} · ${candle(x.tf, x.t)} · atteint ${hhmm(x.at || x.t)}`, x.at || x.t);
+if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf]) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB : ${liq(x)} balayé hors bande de Bollinger
+${candle(x.tf, x.t)}
+Niveau atteint à ${hhmm(x.at || x.t)}`, x.at || x.t);
+if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf]) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI : ${liq(x)} balayé hors bande de Bollinger, RSI ${x.hi ? '> 70' : '< 30'}
+${candle(x.tf, x.t)}
+Niveau atteint à ${hhmm(x.at || x.t)}`, x.at || x.t);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
   if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
@@ -67,7 +73,7 @@ async function send(text) { // true si Telegram a accepté le message ; jamais d
 let n = 0, ok = 0;
 const overflow = [];
 for (const [pair, items] of byPair) {
-  const text = `🔔 ${pair}\n` + items.sort((a, b) => a.ts - b.ts).map((i) => `• ${i.text}`).join('\n');
+  const text = `${pair}\n\n` + items.sort((a, b) => a.ts - b.ts).map((i) => i.text).join('\n\n');
   if (n >= MAX_MSG) { overflow.push(pair); if (canSend) for (const i of items) sent[i.k] = now; continue; } // au-delà du plafond : un seul message de synthèse
   n++;
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
@@ -75,7 +81,7 @@ for (const [pair, items] of byPair) {
   if (await send(text)) { ok++; for (const i of items) sent[i.k] = now; }
   await sleep(1100); // limite de Telegram : environ 1 message par seconde et par conversation
 }
-if (overflow.length && canSend) await send(`🔔 + ${overflow.length} autres paires : ${overflow.join(', ')}`);
+if (overflow.length && canSend) await send(`+ ${overflow.length} autres paires : ${overflow.join(', ')}`);
 else if (overflow.length) console.log(`+ ${overflow.length} autres paires : ${overflow.join(', ')}`);
 
 for (const k of Object.keys(sent)) if (sent[k] < now - KEEP && !cur.has(k)) delete sent[k]; // l'état ne grossit pas
