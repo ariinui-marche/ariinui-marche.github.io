@@ -1,4 +1,4 @@
-const CACHE = 'ariinui-marche-shell-v297';
+const CACHE = 'ariinui-marche-shell-v298';
 const SHELL_PATHS = [
   '/',
   '/index.html',

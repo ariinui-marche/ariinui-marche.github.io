@@ -1,4 +1,5 @@
-// Source Deriv en direct pour CHARTS en 1 min et 5 min : forex, métaux et cryptos disponibles chez Deriv.
+// Source en direct pour CHARTS : Deriv (forex, métaux, BTC, ETH), croisées calculées depuis Deriv (CADJPY CHFJPY CADCHF NZDCAD NZDCHF), Binance (SOL, XRP).
+// 1 / 5 min : tout en direct ; 1h / 4h / 1D / 1W : historique IC + dernières bougies refaites en direct (IC seul si le direct s'arrête).
 // Les indices restent sur IC : le flux API de Deriv ne les cote qu'une partie de la journée (la bougie 14h locale manque).
 // CHARTS garde son propre dessin : ce module lui fournit seulement les données (bougies de gauche, jeux de droite, journées pour Fibo et PD/PW/PM),
 // le compte à rebours et les repères Arii CDX SW. Aucun appel Vercel ; les prix restent en mémoire.
@@ -7,15 +8,26 @@
   const URL_WS = 'wss://api.derivws.com/trading/v1/options/ws/public';
   // digits = précision du symbole sur TradingView DERIV (taille du pip du Pine) ; session = découpage des journées et des blocs 4h
   const SYMS = {};
-  const add = (ids, prefix, session, digits) => ids.split(' ').forEach((id) => { SYMS[id] = { d: prefix + id, session, digits }; });
+  const add = (ids, prefix, session, digits) => ids.split(' ').forEach((id) => { SYMS[id] = { d: prefix + id, session, digits, src: 'Deriv' }; });
   add('EURUSD GBPUSD AUDUSD NZDUSD USDCAD USDCHF EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDCAD AUDCHF AUDNZD', 'frx', 'fx', 5);
   add('USDJPY EURJPY GBPJPY AUDJPY NZDJPY', 'frx', 'fx', 3);
   add('XAUUSD', 'frx', 'metal', 2);
   add('XAGUSD', 'frx', 'metal', 3);
   add('BTCUSD', 'cry', 'crypto', 3);
   add('ETHUSD', 'cry', 'crypto', 5);
+  // croisées absentes de Deriv : calculées en direct à partir de deux paires Deriv (a ÷ b ou a × b)
+  const cross = (id, a, b, op, digits) => { SYMS[id] = { legs: ['frx' + a, 'frx' + b], op, session: 'fx', digits, src: 'Deriv calc' }; };
+  cross('CADJPY', 'USDJPY', 'USDCAD', 'div', 3);
+  cross('CHFJPY', 'USDJPY', 'USDCHF', 'div', 3);
+  cross('CADCHF', 'USDCHF', 'USDCAD', 'div', 5);
+  cross('NZDCAD', 'NZDUSD', 'USDCAD', 'mul', 5);
+  cross('NZDCHF', 'NZDUSD', 'USDCHF', 'mul', 5);
+  // cryptos absentes de Deriv : flux public gratuit Binance (paires USDT, sans clé)
+  SYMS.SOLUSD = { bn: 'SOLUSDT', session: 'crypto', digits: 2, src: 'Binance' };
+  SYMS.XRPUSD = { bn: 'XRPUSDT', session: 'crypto', digits: 4, src: 'Binance' };
+  const BN_REST = 'https://data-api.binance.vision/api/v3/klines', BN_WS = 'wss://data-stream.binance.vision/ws/';
   // valeur d'un mouvement de 1.00 pour 1 lot (règle f_lot du Pine)
-  const perLotOf = (id, move, price) => (id === 'XAUUSD' ? move * 100 : id === 'BTCUSD' ? move : id.endsWith('USD') ? move * 100000 : id.startsWith('USD') ? move * 100000 / price : move * 10 ** SYMS[id].digits);
+  const perLotOf = (id, move, price) => (id === 'XAUUSD' ? move * 100 : id === 'BTCUSD' || SYMS[id].bn ? move : id.endsWith('USD') ? move * 100000 : id.startsWith('USD') ? move * 100000 / price : move * 10 ** SYMS[id].digits);
   const HIST = 5000, HIST_DAYS = 22, MAX_PAGES = 60, MAX_EMPTY = 10, MAX_BARS = 45000, KEEP = 3, DWELL_MS = 800, IC_WAIT_MS = 8000; // 3 symboles gardés en mémoire ; connexion après 0,8 s sur le symbole (balayage rapide = aucune demande) ; IC en secours après 8 s
   const BB_MULT = 2, WIN_DAYS = 4, RISK_USD = 10;
   const SESS_COL = { 0: '#787b86', 1: '#2962ff', 2: '#ff5252', 3: '#089981', 4: '#ffeb3b' };
@@ -35,6 +47,7 @@
 
   const now = () => Date.now() / 1000 + skew;
   const tfNow = () => (candleHistTf === '1' || candleHistTf === '5' ? +candleHistTf : 0);
+  const tfOk = () => tfNow() || candleHistTf === '60' || candleHistTf === '240' || candleHistTf === '1D' || candleHistTf === '1W'; // 1h / 4h / 1D / 1W : historique IC + dernières bougies en direct
   const active = (id) => !!(SYMS[id] && tfNow() && !rp.on && store[id] && store[id].m1.length && store[id].h1.length);
   const touch = (s) => { s.ver += 1; s.cache = {}; dirty = true; };
   const conv = (c) => [+c.epoch, +c.open, +c.high, +c.low, +c.close];
@@ -44,77 +57,174 @@
     const old = ws; ws = null; wsId = null; live = false;
     if (old) { try { old.close(); } catch (e) { /* déjà fermée */ } }
   }
+  const connect = (id) => (SYMS[id].bn ? connectBinance(id) : connectDeriv(id));
+  const onClose = (sock) => () => {
+    if (ws !== sock) return;
+    ws = null; wsId = null; live = false; retry += 1;
+    retryAt = Date.now() + (closed ? 60000 : Math.min(1000 * 2 ** (retry - 1), 15000));
+    dirty = true;
+  };
 
-  function connect(id) {
+  // séries du symbole à partir de ses jambes Deriv (1 jambe = la paire elle-même ; 2 jambes = croisée calculée, refaite dans tick)
+  function merge(id) {
+    const s = store[id];
+    if (!s || !s.legs) return;
+    if (s.legs.length === 1) { const L = s.legs[0]; s.m1 = L.m1; s.h1 = L.h1; s.done = L.done; touch(s); } else { s.stale = true; dirty = true; }
+  }
+  // croisée : ouverture / clôture exactes ; mèches estimées avec le milieu de la bougie de l'autre jambe (approximation)
+  function combine(a, b, op) {
+    const out = [];
+    let i = 0, j = 0, pa = null, pb = null;
+    while (i < a.length || j < b.length) {
+      const ta = i < a.length ? a[i][0] : Infinity, tb = j < b.length ? b[j][0] : Infinity, t = Math.min(ta, tb);
+      if (ta === t) pa = a[i++]; else if (pa) pa = [t, pa[4], pa[4], pa[4], pa[4]];
+      if (tb === t) pb = b[j++]; else if (pb) pb = [t, pb[4], pb[4], pb[4], pb[4]];
+      if (!pa || !pb) continue;
+      const x = pa, y = pb, xm = (x[1] + x[4]) / 2, ym = (y[1] + y[4]) / 2;
+      if (op === 'div') {
+        const o = x[1] / y[1], c = x[4] / y[4];
+        out.push([t, o, Math.max(o, c, x[2] / ym, xm / y[3]), Math.min(o, c, x[3] / ym, xm / y[2]), c]);
+      } else {
+        const o = x[1] * y[1], c = x[4] * y[4];
+        out.push([t, o, Math.max(o, c, x[2] * ym, xm * y[2]), Math.min(o, c, x[3] * ym, xm * y[3]), c]);
+      }
+    }
+    return out;
+  }
+  function rebuild(id) {
+    const s = store[id], [A, B] = s.legs, op = SYMS[id].op;
+    const p = 10 ** SYMS[id].digits, rd = (list) => list.map((b) => [b[0], Math.round(b[1] * p) / p, Math.round(b[2] * p) / p, Math.round(b[3] * p) / p, Math.round(b[4] * p) / p]);
+    s.m1 = rd(combine(A.m1, B.m1, op)); s.h1 = rd(combine(A.h1, B.h1, op)); s.done = A.done && B.done; s.stale = false; touch(s);
+  }
+
+  function connectDeriv(id) {
     disconnect();
     let sock;
     try { sock = new WebSocket(URL_WS); } catch (e) { retryAt = Date.now() + 5000; return; }
     ws = sock; wsId = id; lastMsg = openedAt = Date.now(); closed = false;
-    const s = dataOf(id), sym = SYMS[id].d;
-    let reqId = 10, oldReq = 0, pages = 0, empties = 0, cursor = 0;
+    const s = dataOf(id), syms = SYMS[id].legs || [SYMS[id].d];
+    if (!s.legs) s.legs = syms.map((sym) => ({ sym, m1: [], h1: [], done: false }));
+    const B = 100000; // req_id = n° de jambe × B + n° de demande
+    const st = s.legs.map(() => ({ reqId: 10, oldReq: 0, pages: 0, empties: 0, cursor: 0 }));
     const send = (o) => sock.send(JSON.stringify(o));
-    const latest = (subscribe) => send(Object.assign({ ticks_history: sym, style: 'candles', granularity: 60, count: HIST, end: 'latest', req_id: 1 }, subscribe ? { subscribe: 1 } : {}));
-    const more = () => { // pages 1 min plus anciennes, une à la fois
-      if (!s.m1.length) return;
-      if (!s.done && pages < MAX_PAGES && empties < MAX_EMPTY && s.m1[0][0] > now() - HIST_DAYS * 86400) {
-        oldReq = ++reqId; pages += 1;
-        send({ ticks_history: sym, style: 'candles', granularity: 60, count: HIST, end: String(cursor), req_id: oldReq });
-      } else s.done = true;
+    const latest = (li, subscribe) => send(Object.assign({ ticks_history: s.legs[li].sym, style: 'candles', granularity: 60, count: HIST, end: 'latest', req_id: li * B + 1 }, subscribe ? { subscribe: 1 } : {}));
+    const more = (li) => { // pages 1 min plus anciennes, une à la fois
+      const L = s.legs[li], q = st[li];
+      if (!L.m1.length) return;
+      if (!L.done && q.pages < MAX_PAGES && q.empties < MAX_EMPTY && L.m1[0][0] > now() - HIST_DAYS * 86400) {
+        q.reqId += 1; q.oldReq = li * B + q.reqId; q.pages += 1;
+        send({ ticks_history: L.sym, style: 'candles', granularity: 60, count: HIST, end: String(q.cursor), req_id: q.oldReq });
+      } else L.done = true;
     };
     sock.onopen = () => {
       if (ws !== sock) return;
       send({ time: 1 });
-      send({ ticks_history: sym, style: 'candles', granularity: 3600, count: HIST, end: 'latest', req_id: 2 }); // 1h : journées plus anciennes (PWH/PWL, PMH/PML, jeu D)
-      latest(true);
+      s.legs.forEach((L, li) => {
+        send({ ticks_history: L.sym, style: 'candles', granularity: 3600, count: HIST, end: 'latest', req_id: li * B + 2 }); // 1h : journées plus anciennes (PWH/PWL, PMH/PML, jeu D)
+        latest(li, true);
+      });
     };
     sock.onmessage = (ev) => {
       if (ws !== sock) return;
       let m; try { m = JSON.parse(ev.data); } catch (e) { return; }
       lastMsg = Date.now();
+      const rid = +m.req_id || 0, li = Math.floor(rid / B), r = rid % B, L = s.legs[li], q = st[li];
       if (m.error) {
-        if (m.req_id === 3) return; // complément 1h indisponible
-        if (m.req_id > 10 && /rate/i.test(m.error.code + ' ' + m.error.message)) { setTimeout(() => { if (ws === sock) more(); }, 10000); return; } // trop de demandes : même page dans 10 s
-        if (m.req_id > 10) { s.done = true; touch(s); } // plus d'historique ancien
-        else if (/closed/i.test(m.error.code + ' ' + m.error.message)) { closed = true; latest(false); }
+        if (!L || r === 3) return; // complément 1h indisponible
+        const why = m.error.code + ' ' + m.error.message;
+        if (r > 10 && /rate/i.test(why)) { setTimeout(() => { if (ws === sock) more(li); }, 10000); return; } // trop de demandes : même page dans 10 s
+        if (r > 10) { L.done = true; merge(id); } // plus d'historique ancien
+        else if (/closed/i.test(why)) { closed = true; latest(li, false); }
         else { disconnect(); retryAt = Date.now() + 15000; }
         return;
       }
       if (m.msg_type === 'time') skew = m.time - Date.now() / 1000;
-      else if (m.msg_type === 'candles' && Array.isArray(m.candles)) {
+      else if (m.msg_type === 'candles' && Array.isArray(m.candles) && L) {
         const got = m.candles.map(conv);
-        if (m.req_id === 2) {
-          s.h1 = got;
+        if (r === 2) {
+          L.h1 = got;
           // en fin de mois (surtout cryptos, 24h/24) : une page de plus pour couvrir tout le mois précédent
-          if (got.length && got[0][0] > now() - 70 * 86400) send({ ticks_history: sym, style: 'candles', granularity: 3600, count: HIST, end: String(got[0][0] - 1), req_id: 3 });
-        } else if (m.req_id === 3) { const old = got.filter((b) => !s.h1.length || b[0] < s.h1[0][0]); s.h1 = old.concat(s.h1); }
-        else if (m.req_id > 10) {
-          if (m.req_id !== oldReq) return;
-          const add = s.m1.length ? got.filter((b) => b[0] < s.m1[0][0]) : got;
+          if (got.length && got[0][0] > now() - 70 * 86400) send({ ticks_history: L.sym, style: 'candles', granularity: 3600, count: HIST, end: String(got[0][0] - 1), req_id: li * B + 3 });
+        } else if (r === 3) { const old = got.filter((b) => !L.h1.length || b[0] < L.h1[0][0]); L.h1 = old.concat(L.h1); }
+        else if (r > 10) {
+          if (rid !== q.oldReq) return;
+          const add = L.m1.length ? got.filter((b) => b[0] < L.m1[0][0]) : got;
           // Deriv ne renvoie rien quand « end » tombe marché fermé : on recule d'une demi-journée
-          if (add.length) { s.m1 = add.concat(s.m1); cursor = s.m1[0][0] - 1; empties = 0; } else { cursor -= 43200; empties += 1; }
-          more();
+          if (add.length) { L.m1 = add.concat(L.m1); q.cursor = L.m1[0][0] - 1; q.empties = 0; } else { q.cursor -= 43200; q.empties += 1; }
+          more(li);
         } else if (got.length) { // dernières bougies : raccordées à la mémoire si elles se chevauchent (aucun trou)
-          if (s.m1.length && got[0][0] <= s.m1[s.m1.length - 1][0] && got[0][0] >= s.m1[0][0]) s.m1 = s.m1.filter((b) => b[0] < got[0][0]).concat(got);
-          else { s.m1 = got; s.done = false; }
-          retry = 0; pages = 0; empties = 0; cursor = s.m1[0][0] - 1; more();
+          if (L.m1.length && got[0][0] <= L.m1[L.m1.length - 1][0] && got[0][0] >= L.m1[0][0]) L.m1 = L.m1.filter((b) => b[0] < got[0][0]).concat(got);
+          else { L.m1 = got; L.done = false; }
+          retry = 0; q.pages = 0; q.empties = 0; q.cursor = L.m1[0][0] - 1; more(li);
         }
-        touch(s);
+        merge(id);
       } else if (m.msg_type === 'ohlc' && m.ohlc) {
-        const k = m.ohlc, b = [+k.open_time, +k.open, +k.high, +k.low, +k.close];
-        if (!Number.isFinite(b[0]) || !Number.isFinite(b[4])) return;
-        const last = s.m1[s.m1.length - 1];
-        if (last && b[0] === last[0]) s.m1[s.m1.length - 1] = b;
-        else if (!last || b[0] > last[0]) { s.m1.push(b); if (s.m1.length > MAX_BARS) s.m1.shift(); }
+        const k = m.ohlc, Lo = s.legs.find((x) => x.sym === k.symbol) || (s.legs.length === 1 ? s.legs[0] : null), b = [+k.open_time, +k.open, +k.high, +k.low, +k.close];
+        if (!Lo || !Number.isFinite(b[0]) || !Number.isFinite(b[4])) return;
+        const last = Lo.m1[Lo.m1.length - 1];
+        if (last && b[0] === last[0]) Lo.m1[Lo.m1.length - 1] = b;
+        else if (!last || b[0] > last[0]) { Lo.m1.push(b); if (Lo.m1.length > MAX_BARS) Lo.m1.shift(); }
         live = true;
-        touch(s);
+        merge(id);
       }
     };
-    sock.onclose = () => {
-      if (ws !== sock) return;
-      ws = null; wsId = null; live = false; retry += 1;
-      retryAt = Date.now() + (closed ? 60000 : Math.min(1000 * 2 ** (retry - 1), 15000));
-      dirty = true;
+    sock.onclose = onClose(sock);
+  }
+
+  // Binance : historique par l'API publique (pages de 1000 bougies), direct par le flux kline 1 min
+  const bnConv = (k) => [k[0] / 1000, +k[1], +k[2], +k[3], +k[4]];
+  const bnGet = (sym, interval, endMs) => fetch(`${BN_REST}?symbol=${sym}&interval=${interval}&limit=1000${endMs ? '&endTime=' + endMs : ''}`, { signal: AbortSignal.timeout(15000) })
+    .then((r) => { if (!r.ok) throw new Error('binance ' + r.status); return r.json(); }).then((j) => j.map(bnConv));
+  const union = (a, b) => { // barres triées ; b gagne à heure égale
+    const out = []; let i = 0, j = 0;
+    while (i < a.length || j < b.length) {
+      if (j >= b.length || (i < a.length && a[i][0] < b[j][0])) out.push(a[i++]);
+      else { if (i < a.length && a[i][0] === b[j][0]) i += 1; out.push(b[j++]); }
+    }
+    return out;
+  };
+  function connectBinance(id) {
+    disconnect();
+    const sym = SYMS[id].bn;
+    let sock;
+    try { sock = new WebSocket(BN_WS + sym.toLowerCase() + '@kline_1m'); } catch (e) { retryAt = Date.now() + 5000; return; }
+    ws = sock; wsId = id; lastMsg = openedAt = Date.now(); closed = false;
+    const s = dataOf(id), mine = () => ws === sock;
+    if (s.m1.length && now() - s.m1[s.m1.length - 1][0] > 900) { s.m1 = []; s.done = false; } // mémoire trop ancienne : rechargée
+    sock.onmessage = (ev) => {
+      if (!mine()) return;
+      let m; try { m = JSON.parse(ev.data); } catch (e) { return; }
+      const k = m && m.k;
+      if (!k) return;
+      lastMsg = Date.now();
+      if (m.E) skew = m.E / 1000 - Date.now() / 1000;
+      const b = [k.t / 1000, +k.o, +k.h, +k.l, +k.c], last = s.m1[s.m1.length - 1];
+      if (last && b[0] === last[0]) s.m1[s.m1.length - 1] = b;
+      else if (!last || b[0] > last[0]) { s.m1.push(b); if (s.m1.length > MAX_BARS) s.m1.shift(); }
+      live = true;
+      touch(s);
     };
+    sock.onopen = async () => {
+      if (!mine()) return;
+      try {
+        let h1 = [], end = 0;
+        for (let p = 0; p < 5 && mine(); p++) { const g = await bnGet(sym, '1h', end); if (!g.length) break; h1 = g.concat(h1); end = g[0][0] * 1000 - 1; } // ~200 jours de 1h
+        if (!mine()) return;
+        s.h1 = h1;
+        s.m1 = union(await bnGet(sym, '1m', 0), s.m1);
+        if (!mine()) return;
+        touch(s);
+        retry = 0;
+        for (let p = 0; p < 40 && mine() && s.m1.length && s.m1[0][0] > now() - HIST_DAYS * 86400; p++) { // pages 1 min plus anciennes
+          const g = await bnGet(sym, '1m', s.m1[0][0] * 1000 - 1);
+          if (!g.length || !mine()) break;
+          s.m1 = g.filter((b) => b[0] < s.m1[0][0]).concat(s.m1); touch(s);
+          await new Promise((res) => setTimeout(res, 150));
+        }
+        if (mine()) { s.done = true; touch(s); }
+      } catch (e) { if (mine()) { disconnect(); retryAt = Date.now() + 15000; } }
+    };
+    sock.onclose = onClose(sock);
   }
 
   // ── séries dérivées des bougies 1 min ──
@@ -159,6 +269,23 @@
       return coarse.filter((b) => b[0] < exactFrom).concat(fine.filter((b) => b[0] >= exactFrom));
     });
   }
+
+  // 1h / 4h / 1D / 1W : historique IC, dernières bougies refaites avec le 1 min en direct (découpage du courtier IC, comme les fichiers).
+  // Direct arrêté (marché fermé, coupure) : bougies IC telles quelles (IC prend la relève).
+  const TAIL_KEY = { 60: (t) => Math.floor(t / 3600), 240: (t) => CDX.brokerKeys.h4(t), '1D': (t) => CDX.brokerKeys.d1(t), '1W': (t) => CDX.brokerKeys.w1(t) };
+  const liveFor = (id) => !!(SYMS[id] && !rp.on && store[id] && store[id].m1.length && isLive(id));
+  function tail(id, tf, ic) {
+    const kf = TAIL_KEY[tf];
+    if (!kf || !liveFor(id)) return ic;
+    const tag = 'tail' + tf + '|' + (ic && ic.length ? ic.length + ':' + ic[ic.length - 1][0] : 0);
+    return cached(id, tag, () => {
+      const m1 = store[id].m1, lv = group(m1, kf); // heure = 1re minute de la bougie, comme les fichiers IC
+      if (!ic || !ic.length) return lv.slice(1); // 1re bougie incomplète
+      const cut = kf(ic[ic.length - 1][0]), full = kf(m1[0][0]) < cut; // le 1 min couvre toute la dernière bougie IC ?
+      return ic.filter((b) => (full ? kf(b[0]) < cut : true)).concat(lv.filter((b) => (full ? kf(b[0]) >= cut : kf(b[0]) > cut)));
+    });
+  }
+  const m5Live = (id) => (liveFor(id) ? cached(id, 'm5', () => grid(store[id].m1, 300)) : null);
 
   function bars(id) {
     return tfNow() === 5 ? cached(id, 'm5', () => grid(store[id].m1, 300)) : store[id].m1;
@@ -269,16 +396,18 @@
 
   // source affichée sous le nom du symbole
   function badge(id) {
-    if (!SYMS[id] || !tfNow() || rp.on) return null;
-    if (!active(id)) return { text: 'IC · loading Deriv…', color: '#8b93a3' };
-    if (isLive(id)) return { text: store[id].done ? 'Deriv ● Live' : 'Deriv ● Live · loading history…', color: '#22c55e' };
-    return { text: closed ? 'Deriv · market closed' : 'Deriv · no update', color: '#f59e0b' };
+    if (!SYMS[id] || !tfOk() || rp.on) return null;
+    const src = SYMS[id].src;
+    if (!tfNow()) return liveFor(id) ? { text: 'IC + ' + src + ' ● Live', color: '#22c55e' } : { text: closed ? 'IC · ' + src + ' market closed' : 'IC · waiting ' + src + '…', color: '#8b93a3' };
+    if (!active(id)) return { text: 'IC · loading ' + src + '…', color: '#8b93a3' };
+    if (isLive(id)) return { text: store[id].done ? src + ' ● Live' : src + ' ● Live · loading history…', color: '#22c55e' };
+    return { text: closed ? src + ' · market closed' : src + ' · no update', color: '#f59e0b' };
   }
 
   // ── pilotage : connexion seulement quand le graphique 1 / 5 min d'un symbole couvert est à l'écran ──
   function wantedId() {
     const body = document.getElementById('candleBody');
-    if (!body || body.classList.contains('collapsed') || document.hidden || document.body.classList.contains('focus-on') || rp.on || !tfNow()) return null;
+    if (!body || body.classList.contains('collapsed') || document.hidden || document.body.classList.contains('focus-on') || rp.on || !tfOk()) return null;
     const id = candleCurId();
     return SYMS[id] ? id : null;
   }
@@ -286,6 +415,7 @@
   let wasId = null, lastBadge = '', seenId = null, seenAt = 0;
   const holdIC = (id) => !!(SYMS[id] && tfNow() && !rp.on && (active(id) || id !== seenId || Date.now() - seenAt < IC_WAIT_MS));
   function tick() {
+    for (const k in store) if (store[k].stale) rebuild(k);
     const id = wantedId();
     if (!id) {
       if (ws) disconnect();
@@ -298,10 +428,10 @@
     else if (closed && Date.now() - openedAt > 60000) connect(id);
     wasId = id;
     if (active(id)) runCdx(id);
-    else if (Date.now() - seenAt >= IC_WAIT_MS) { candleHistEnsure(id); candleDayEnsure(id); } // secours IC (lecture limitée par ces fonctions)
+    else if (!tfNow() || Date.now() - seenAt >= IC_WAIT_MS) { candleHistEnsure(id); candleDayEnsure(id); } // 1h / 4h / 1D / 1W : historique IC tout de suite (lecture limitée par ces fonctions) // secours IC (lecture limitée par ces fonctions)
     // redessin : au plus une fois par seconde, jamais pendant un geste (rien ne bouge sous le doigt)
     const b = badge(id), label = b ? b.text : '';
-    if ((dirty || label !== lastBadge || active(id)) && Date.now() - lastDraw >= 950 && !cg.mode && !cg.pts.size) {
+    if ((dirty || label !== lastBadge || active(id) || liveFor(id)) && Date.now() - lastDraw >= 950 && !cg.mode && !cg.pts.size) {
       dirty = false; lastBadge = label; lastDraw = Date.now();
       candleRedraw(id, candleViewOf(id));
     }
@@ -310,5 +440,5 @@
   document.addEventListener('visibilitychange', () => { retryAt = 0; tick(); });
   window.addEventListener('online', () => { retryAt = 0; disconnect(); });
 
-  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge, keys: keysOf };
+  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge, keys: keysOf, tail, m5: m5Live };
 })();

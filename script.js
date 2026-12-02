@@ -998,6 +998,7 @@ function candleHistBars(id) {
   if (candleHistTf === '0') return null;
   if (candleDv(id)) return window.CDV.bars(id);
   const h = candleHistData[id + '|' + candleHistTf];
+  if (!rp.on && window.CDV && window.CDV.tail) { const t = window.CDV.tail(id, candleHistTf, h && h.bars.length ? h.bars : null); if (t && t.length) return t; } // 1h / 4h / 1D / 1W : dernières bougies en direct
   if (!h || !h.bars.length) return null;
   return rp.on && rp.id === id ? candleRpBars(h.bars, id) : h.bars;
 }
@@ -1460,8 +1461,8 @@ function candleAgg(bars, sec, off) { // barres fines -> barres de "sec" secondes
 }
 function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu ; replay : seules les barres closes avant la position (jamais le futur)
   if (!rpCut && candleDv(id)) return window.CDV.tfBars(id, tf);
-  const H = (k) => { const h = candleHistData[id + '|' + k]; return h && h.bars.length ? h.bars : null; };
-  const m = candleDay5[id], m5 = !rpCut && m && m.bars.length ? m.bars : null;
+  const H = (k) => { const h = candleHistData[id + '|' + k], b = h && h.bars.length ? h.bars : null, t = !rpCut && window.CDV && window.CDV.tail ? window.CDV.tail(id, k, b) : b; return t && t.length ? t : null; }; // dernières bougies en direct si possible
+  const m = candleDay5[id], m5 = rpCut ? null : (window.CDV && window.CDV.m5 && window.CDV.m5(id)) || (m && m.bars.length ? m.bars : null);
   let bars;
   if (tf === '30') {
     const src = rpCut ? H('5') || (m && m.bars) || [] : m5 || [], h1 = H('60'), off = h1 ? h1[h1.length - 1][0] % 1800 : 60;
