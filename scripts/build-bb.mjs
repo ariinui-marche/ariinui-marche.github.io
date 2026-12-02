@@ -54,7 +54,8 @@ function completeDaily(daily, h1) {
 }
 
 const read = (file) => JSON.parse(readFileSync(file, 'utf8')).bars;
-const signals = [], fails = [];
+const signals = [], band = [], fails = [];
+const SECS = { '60': 3600, '240': 14400, '1D': 86400 }, nowS = Math.floor(Date.now() / 1000), dayStart = Math.floor((nowS - 36000) / 86400) * 86400 + 36000; // dayStart = minuit UTC-10 (journée en cours), pour la liste « band » (hors bande SANS RSI)
 for (const pair of PAIRS) {
   try {
     const h1 = read(`${OUT}/60/${pair}.json`), h4 = read(`${OUT}/240/${pair}.json`), daily = completeDaily(read(`data/candles/1D/${pair}.json`), h1);
@@ -75,6 +76,10 @@ for (const pair of PAIRS) {
     for (const [tf, bars, marks] of [['60', h1, intra1], ['240', h4, intra4], ['1D', daily, onDaily]]) {
       const rsi = rsiSeries(bars);
       for (const m of marks) {
+        { // liste « band » : boule / étoile dont la mèche sort de la bande, sans condition de RSI, sur une bougie de la journée UTC-10 en cours
+          const j = barAt(bars, m.t), sec = SECS[tf];
+          if (bars[j][0] <= nowS && m.t < bars[j][0] + sec) { const b2 = bbAt(bars, j), at = reached(m, tf === '1D' ? 86400 : 3600); if (at >= dayStart && b2 && (m.hi ? m.p > b2.u : m.p < b2.l)) band.push({ pair, tf, kind: m.k, t: bars[j][0], at, hi: m.hi, price: m.p }); } // « at » = heure où le haut / bas balayé a été atteint : le sweep doit dater de la journée en cours
+        }
         if ((tf === '1D' ? Math.floor((m.t + 14400) / 86400) : dayKey(m.t)) !== today) continue;
         const i = barAt(bars, m.t), bb = bbAt(bars, i), v = rsi[i]; // bande et RSI lus sur la bougie qui porte la boule / l'étoile
         if (bb && (m.hi ? m.p > bb.u && v > 70 : m.p < bb.l && v < 30)) signals.push({ rsi: Math.round(v * 100) / 100, pair, tf, kind: m.k, t: m.t, at: reached(m, tf === '1D' ? 86400 : 3600), hi: m.hi, price: m.p, band: m.hi ? bb.u : bb.l, day: today });
@@ -85,4 +90,4 @@ for (const pair of PAIRS) {
 if (fails.length) console.error('ECHECS', fails.join(' | '));
 console.log(`signaux Bollinger : ${signals.length}`, signals.map((s) => `${s.pair} ${s.tf} ${s.kind} ${s.hi ? 'haut' : 'bas'}`).join(', '));
 if (fails.length === PAIRS.length) process.exitCode = 1;
-else writeFileSync(`${OUT}/bb.json`, JSON.stringify({ updated: new Date().toISOString(), signals }));
+else writeFileSync(`${OUT}/bb.json`, JSON.stringify({ updated: new Date().toISOString(), signals, band }));
