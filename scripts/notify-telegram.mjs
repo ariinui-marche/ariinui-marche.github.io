@@ -22,6 +22,12 @@ if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf]) add(`Y|${
 if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf]) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
 if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf]) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
 
+if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
+  if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
+  const r = await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text: '✅ Test : les alertes BB / BB+RSI / Yellow sont actives (ceci est un message de test).' }), signal: AbortSignal.timeout(15000) }).catch(() => null);
+  console.log(r && r.ok ? 'TEST ENVOYE : Telegram a accepté le message' : 'TEST ECHEC : statut ' + (r ? r.status : 'injoignable'));
+  process.exit(r && r.ok ? 0 : 1);
+}
 if (!bb && !sw) { console.log('aucun fichier de signaux : rien à faire'); process.exit(0); }
 const prev = existsSync(stateFile) ? (() => { try { return JSON.parse(readFileSync(stateFile, 'utf8')); } catch { return null; } })() : null;
 const sent = prev && prev.sent ? { ...prev.sent } : {};
