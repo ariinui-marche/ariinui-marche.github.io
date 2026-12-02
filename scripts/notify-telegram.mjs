@@ -12,15 +12,19 @@ const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8'))
 const bb = rd('bb.json'), sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
 const TF = { 60: '1h', 240: '4h', '1D': 'D' };
 const hhmm = (t) => new Date((t - 36000) * 1000).toISOString().slice(11, 16); // heure UTC-10, comme le site
+const SEC = { 60: 3600, 240: 14400, '1D': 86400 };
+const dm = (t) => new Date((t - 36000) * 1000).toISOString().slice(8, 10) + '/' + new Date((t - 36000) * 1000).toISOString().slice(5, 7);
+// bougie concernée (ouverture -> clôture, heure UTC-10) : indispensable car les alertes peuvent arriver en retard
+const candle = (tf, t0) => { const t = Math.floor(t0 / 3600) * 3600, e = t + SEC[tf], same = dm(t) === dm(e); return `bougie ${same ? '' : dm(t) + ' '}${hhmm(t)}→${same ? '' : dm(e) + ' '}${hhmm(e)}`; };
 const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas = ▲
 
 // toutes les marques actuelles : clé de dédoublonnage -> { pair, text, ts }
 const cur = new Map();
 const add = (key, pair, text, ts) => { if (!cur.has(key)) cur.set(key, { pair, text, ts }); };
-if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf]) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow ${TF[x.tf]}${arrow(!x.bull)} ${hhmm(x.close)}`, x.close);
+if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf]) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow ${TF[x.tf]}${arrow(!x.bull)} · ${candle(x.tf, x.t)}`, x.close);
 // boules W et M incluses dans les alertes (demande de l'utilisateur, 2026-12-02)
-if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf]) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
-if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf]) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
+if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf]) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB ${x.kind}${arrow(x.hi)} ${TF[x.tf]} · ${candle(x.tf, x.t)} · atteint ${hhmm(x.at || x.t)}`, x.at || x.t);
+if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf]) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI ${x.kind}${arrow(x.hi)} ${TF[x.tf]} · ${candle(x.tf, x.t)} · atteint ${hhmm(x.at || x.t)}`, x.at || x.t);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
   if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
