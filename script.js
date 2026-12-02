@@ -1598,7 +1598,8 @@ function candleSvg(day, dly, view, id) {
     if (yel) col = CANDLE_YEL;
     const top = y(Math.max(o, c)), ht = Math.max(1, Math.abs(y(o) - y(c)));
     const vis = h >= lo && l <= hi; // la bougie touche la zone affichée
-    const lf = Math.min(44, 11 * step / stepB, 0.95 * step * (x.tf !== '1D' ? 2 : 1) / (0.62 * Math.max(2, String(x.dn).length))); // libellé jamais plus large que sa place
+    const nbLbl = [cs[i - 1], cs[i + 1]].some((n) => n && n.dn && n.c && Math.abs(n.pos - x.pos) < 1.5); // voisine immédiate aussi étiquetée : chaque libellé tient dans UNE case (sinon « 16h » et « 17h » se chevauchent)
+    const lf = Math.min(44, 11 * step / stepB, 0.95 * step * (x.tf !== '1D' && !nbLbl ? 2 : 1) / (0.62 * Math.max(2, String(x.dn).length))); // libellé jamais plus large que sa place
     return (vis && lf >= 3.5 && x.dn ? `<text x="${cx.toFixed(1)}" y="${Math.min(H - 6 * lf / 11, Math.max(1.3 * lf, y(h) - 0.55 * lf - (x.dnUp || 0))).toFixed(1)}" text-anchor="middle" class="pc-lbl" style="fill:${col};font-size:${lf.toFixed(1)}px">${x.dn}</text>` : '') +
       `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${y(h).toFixed(1)}" y2="${y(l).toFixed(1)}" stroke="${col}" stroke-width="0.9"/>` +
       (yel && !x.first ? `<line class="pc-yline" x1="${(cx - step).toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${y(x.yl).toFixed(1)}" y2="${y(x.yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>` : '') +
