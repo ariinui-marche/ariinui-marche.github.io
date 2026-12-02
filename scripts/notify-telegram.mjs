@@ -1,0 +1,72 @@
+// Alertes Telegram : node scripts/notify-telegram.mjs   (étape du workflow horaire, après build-sweeps et build-bb)
+// Envoie UN message par paire pour chaque NOUVELLE marque des filtres « BB » (bb.json / band), « BB+RSI » (bb.json / signals) et « Yellow » (sweeps.json / day).
+// Dédoublonnage : out/alerts-state.json (clé -> première détection), publié avec les autres fichiers de la branche candle-data.
+// Premier passage (aucun état) : mémorise tout SANS rien envoyer (sinon une trentaine de messages d'un coup).
+// Sans effet de bord sur le site : n'écrit que alerts-state.json, ne bloque jamais la publication (étape non bloquante), aucun appel Vercel.
+// Variables : OUT (défaut 'out'), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (secrets du dépôt), DRY=1 (affiche sans envoyer ni écrire l'état « envoyé »).
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+
+const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
+const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
+const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const bb = rd('bb.json'), sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
+const TF = { 60: '1h', 240: '4h', '1D': 'D' };
+const hhmm = (t) => new Date((t - 36000) * 1000).toISOString().slice(11, 16); // heure UTC-10, comme le site
+const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas = ▲
+
+// toutes les marques actuelles : clé de dédoublonnage -> { pair, text, ts }
+const cur = new Map();
+const add = (key, pair, text, ts) => { if (!cur.has(key)) cur.set(key, { pair, text, ts }); };
+if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf]) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow ${TF[x.tf]}${arrow(!x.bull)} ${hhmm(x.close)}`, x.close);
+if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf]) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
+if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf]) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
+
+if (!bb && !sw) { console.log('aucun fichier de signaux : rien à faire'); process.exit(0); }
+const prev = existsSync(stateFile) ? (() => { try { return JSON.parse(readFileSync(stateFile, 'utf8')); } catch { return null; } })() : null;
+const sent = prev && prev.sent ? { ...prev.sent } : {};
+
+if (!prev) { // premier passage : on mémorise l'existant sans rien envoyer
+  for (const k of cur.keys()) sent[k] = now;
+  if (!DRY) writeFileSync(stateFile, JSON.stringify({ updated: new Date().toISOString(), seeded: true, sent }));
+  console.log(`premier passage : ${cur.size} marques mémorisées, aucun message envoyé`);
+  process.exit(0);
+}
+
+const fresh = [...cur.entries()].filter(([k]) => !(k in sent));
+const byPair = new Map();
+for (const [k, v] of fresh) { if (!byPair.has(v.pair)) byPair.set(v.pair, []); byPair.get(v.pair).push({ k, ...v }); }
+console.log(`marques actuelles ${cur.size} | nouvelles ${fresh.length} | paires concernées ${byPair.size}`);
+
+const canSend = !DRY && TOKEN && CHAT;
+if (!DRY && !canSend) console.log('secrets Telegram absents : alertes non envoyées (rien n\'est marqué comme envoyé)');
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function send(text) { // true si Telegram a accepté le message ; jamais de jeton ni d'adresse dans les journaux
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const r = await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text, disable_web_page_preview: true }), signal: AbortSignal.timeout(15000) });
+      if (r.ok) return true;
+      if (r.status === 429) { const j = await r.json().catch(() => ({})); await sleep(Math.min(20, (j.parameters && j.parameters.retry_after) || 5) * 1000); continue; }
+      console.log('Telegram a refusé le message, statut', r.status);
+      return false;
+    } catch (e) { console.log('Telegram injoignable :', e.name); return false; }
+  }
+  return false;
+}
+
+let n = 0, ok = 0;
+const overflow = [];
+for (const [pair, items] of byPair) {
+  const text = `🔔 ${pair}\n` + items.sort((a, b) => a.ts - b.ts).map((i) => `• ${i.text}`).join('\n');
+  if (n >= MAX_MSG) { overflow.push(pair); if (canSend) for (const i of items) sent[i.k] = now; continue; } // au-delà du plafond : un seul message de synthèse
+  n++;
+  if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
+  if (!canSend) continue;
+  if (await send(text)) { ok++; for (const i of items) sent[i.k] = now; }
+  await sleep(1100); // limite de Telegram : environ 1 message par seconde et par conversation
+}
+if (overflow.length && canSend) await send(`🔔 + ${overflow.length} autres paires : ${overflow.join(', ')}`);
+else if (overflow.length) console.log(`+ ${overflow.length} autres paires : ${overflow.join(', ')}`);
+
+for (const k of Object.keys(sent)) if (sent[k] < now - KEEP && !cur.has(k)) delete sent[k]; // l'état ne grossit pas
+if (!DRY) writeFileSync(stateFile, JSON.stringify({ updated: new Date().toISOString(), seeded: true, sent }));
+console.log(`envoyés ${ok} message(s)${overflow.length ? ` + synthèse de ${overflow.length} paires` : ''}`);

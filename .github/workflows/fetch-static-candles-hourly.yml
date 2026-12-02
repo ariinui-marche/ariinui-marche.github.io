@@ -31,6 +31,11 @@ jobs:
       - run: OUT=out node scripts/fetch-static-candles.mjs ALL 240
       - run: OUT=out node scripts/build-bb.mjs      # filtre Bollinger : out/bb.json (après les bougies 1h / 4h fraîches)
         continue-on-error: true
+      - run: OUT=out node scripts/notify-telegram.mjs   # alertes Telegram des NOUVELLES marques BB / BB+RSI / Yellow ; état : out/alerts-state.json ; ne bloque jamais la publication
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Publier sur candle-data (commit unique écrasé, le dépôt ne grossit pas)
         working-directory: out
         run: |
