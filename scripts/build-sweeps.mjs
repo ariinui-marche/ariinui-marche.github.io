@@ -42,9 +42,9 @@ function fetchAll(tf, nb) { // une seule connexion pour les 31 paires
   });
 }
 
-function sweepLevel(prev, b) {
-  if (prev[4] > prev[1] && b[4] > b[1] && b[3] < prev[3] && b[4] > prev[1]) return prev[3];
-  if (prev[4] < prev[1] && b[4] < b[1] && b[2] > prev[2] && b[4] < prev[1]) return prev[2];
+function sweepLevel(prev, b, prev2) { // la bougie d'avant peut être de sens contraire si celle encore avant (prev2) est aussi balayée (même règle que candleYellowLevel du site)
+  if (b[4] > b[1] && b[3] < prev[3] && b[4] > prev[1] && (prev[4] > prev[1] || (prev2 && b[3] < prev2[3]))) return prev[3];
+  if (b[4] < b[1] && b[2] > prev[2] && b[4] < prev[1] && (prev[4] < prev[1] || (prev2 && b[2] > prev2[2]))) return prev[2];
   return null;
 }
 
@@ -57,10 +57,10 @@ for (const [tf, sec] of Object.entries(TFS)) {
   for (const pair of PAIRS) {
     const closed = (all[pair] || []).filter((b) => b.every((v) => v != null) && b[0] + sec <= now);
     if (closed.length < 2) continue;
-    const prev = closed[closed.length - 2], b = closed[closed.length - 1], level = sweepLevel(prev, b);
+    const prev = closed[closed.length - 2], b = closed[closed.length - 1], level = sweepLevel(prev, b, closed[closed.length - 3]);
     if (level !== null) signals.push({ pair, tf, t: b[0], close: b[0] + sec, bull: b[4] > b[1], level });
     for (let i = 1; i < closed.length; i++) { // toutes les bougies jaunes CLÔTURÉES depuis le début de la journée UTC-10 (filtre « Yellow »)
-      const q = closed[i], lv = sweepLevel(closed[i - 1], q);
+      const q = closed[i], lv = sweepLevel(closed[i - 1], q, closed[i - 2]);
       if (lv !== null && q[0] + sec > dayStart) day.push({ pair, tf, t: q[0], close: q[0] + sec, bull: q[4] > q[1], level: lv });
     }
   }
