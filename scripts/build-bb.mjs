@@ -78,7 +78,7 @@ for (const pair of PAIRS) {
       for (const m of marks) {
         { // liste « band » : boule / étoile dont la mèche sort de la bande, sans condition de RSI, sur une bougie de la journée UTC-10 en cours
           const j = barAt(bars, m.t), sec = SECS[tf];
-          if (bars[j][0] <= nowS && m.t < bars[j][0] + sec) { const b2 = bbAt(bars, j), at = reached(m, tf === '1D' ? 86400 : 3600); if (at >= dayStart && b2 && (m.hi ? m.p > b2.u : m.p < b2.l)) band.push({ pair, tf, kind: m.k, t: bars[j][0], at, hi: m.hi, price: m.p }); } // « at » = heure où le haut / bas balayé a été atteint : le sweep doit dater de la journée en cours
+          if (m.k !== 'W' && m.k !== 'M' && bars[j][0] <= nowS && m.t < bars[j][0] + sec) { const b2 = bbAt(bars, j), at = reached(m, tf === '1D' ? 86400 : 3600); if (at >= dayStart && b2 && (m.hi ? m.p > b2.u : m.p < b2.l)) band.push({ pair, tf, kind: m.k, t: bars[j][0], at, hi: m.hi, price: m.p }); } // « at » = heure où le haut / bas balayé a été atteint : le sweep doit dater de la journée en cours
         }
         if ((tf === '1D' ? Math.floor((m.t + 14400) / 86400) : dayKey(m.t)) !== today) continue;
         const i = barAt(bars, m.t), bb = bbAt(bars, i), v = rsi[i]; // bande et RSI lus sur la bougie qui porte la boule / l'étoile

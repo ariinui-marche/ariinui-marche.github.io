@@ -769,7 +769,7 @@ function candleBbSigOf(id) {
 const candleBbLast = (id) => candleBbSigOf(id).reduce((a, x) => Math.max(a, x.at || x.t), 0); // heure du signal le plus récent du symbole
 function candleBbBandOf(id) { // boules / étoiles hors bande SANS RSI, journée UTC-10 en cours (bb.json, clé « band », calculée par GitHub : aucun appel Vercel)
   const ds = Math.floor((Date.now() / 1000 - 36000) / 86400) * 86400 + 36000; // le fichier peut dater d'avant minuit UTC-10 : on recoupe avec la journée actuelle
-  return ((candleBbSig && candleBbSig.band) || []).filter((x) => x.pair === id && CANDLE_YEL_TF[x.tf] && (x.at || x.t) >= ds);
+  return ((candleBbSig && candleBbSig.band) || []).filter((x) => x.pair === id && CANDLE_YEL_TF[x.tf] && x.kind !== 'W' && x.kind !== 'M' && (x.at || x.t) >= ds); // sans les boules W et M (demande de l'utilisateur)
 }
 const candleBbBandLast = (id) => candleBbBandOf(id).reduce((a, x) => Math.max(a, x.at || x.t), 0);
 function candleBbBandBadge(id) { // UN seul repère : unité de temps puis sens (sweep d'un haut = ▼, d'un bas = ▲), puis l'heure du plus récent
