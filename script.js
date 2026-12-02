@@ -725,10 +725,10 @@ const candleHistData = {}; // 'PAIR|tf' -> { bars: [[t,o,h,l,c]...], at, busy }
 // ===== Bougies jaunes : les « bougies blanches » de DTFX (sweep), en 1h / 4h / daily. Jaunes ici car les baissières du Marché sont déjà blanches. =====
 // Même couleur que la bougie juste avant (doji exclu) ; verte : bas précédent balayé + clôture > ouverture précédente ; rouge : haut précédent balayé + clôture < ouverture précédente.
 const CANDLE_YEL = '#ffe500', CANDLE_YEL_LINE = '#b22833';
-function candleYellowLevel(prev, b) { // barres [t,o,h,l,c] ; renvoie le niveau balayé, sinon null
+function candleYellowLevel(prev, b, prev2) { // barres [t,o,h,l,c] ; renvoie le niveau balayé, sinon null. La bougie d'avant peut être de sens contraire si celle encore avant (prev2) est aussi balayée (sweep de plus d'une bougie)
   if (!prev || !b) return null;
-  if (prev[4] > prev[1] && b[4] > b[1] && b[3] < prev[3] && b[4] > prev[1]) return prev[3];
-  if (prev[4] < prev[1] && b[4] < b[1] && b[2] > prev[2] && b[4] < prev[1]) return prev[2];
+  if (b[4] > b[1] && b[3] < prev[3] && b[4] > prev[1] && (prev[4] > prev[1] || (prev2 && b[3] < prev2[3]))) return prev[3];
+  if (b[4] < b[1] && b[2] > prev[2] && b[4] < prev[1] && (prev[4] < prev[1] || (prev2 && b[2] > prev2[2]))) return prev[2];
   return null;
 }
 // Liste et filtre : petit fichier calculé par GitHub (scripts/build-sweeps.mjs, aucun appel Vercel) = signaux de la dernière bougie clôturée de chaque paire
@@ -1526,7 +1526,7 @@ function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [
     const n = candleSetN[tf], bars = id ? candleTfBars(id, tf, sec, dly, rpCut) : [], items = [], swBy = id && candleZones ? candleSetSweeps(id, tf, sec, bars, dly, rpCut) : null;
     for (let j = 0; j < n; j++) {
       const i = bars.length - n + j, b = i >= 0 ? bars[i] : null;
-      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b) : null, sw: swBy && swBy[b[0]] || null } : null);
+      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null } : null);
     }
     return { tf, name, items };
   });
@@ -1669,7 +1669,7 @@ function candleSvg(day, dly, view, id) {
       const i0 = hist.length - 1 - j * sg, iLo = Math.max(0, i0 - sg + 1);
       let b = hist[i0];
       if (sg > 1) { let gh = -Infinity, gl = Infinity; for (let q = iLo; q <= i0; q++) { if (hist[q][2] > gh) gh = hist[q][2]; if (hist[q][3] < gl) gl = hist[q][3]; } b = [hist[i0][0], hist[iLo][1], gh, gl, hist[i0][4]]; }
-      const yl = sg === 1 && CANDLE_YEL_TF[candleHistTf] && (RP ? j > 0 : b[0] + CANDLE_YEL_TF[candleHistTf][1] <= Date.now() / 1000 || j > 0) ? candleYellowLevel(hist[i0 - 1], b) : null;
+      const yl = sg === 1 && CANDLE_YEL_TF[candleHistTf] && (RP ? j > 0 : b[0] + CANDLE_YEL_TF[candleHistTf][1] <= Date.now() / 1000 || j > 0) ? candleYellowLevel(hist[i0 - 1], b, hist[i0 - 2]) : null;
       const x = edge - (j + 0.5) * hs, col = yl !== null ? CANDLE_YEL : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
       if (yl !== null) ylSvg += `<line class="pc-yline" x1="${(x - hs).toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(yl).toFixed(1)}" y2="${y(yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>`;
       hb += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(b[2]).toFixed(1)}" y2="${y(b[3]).toFixed(1)}" stroke="${col}" stroke-width="0.7"/>` +
