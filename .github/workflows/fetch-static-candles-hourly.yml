@@ -3,6 +3,7 @@ name: Fetch Static Candles (31 paires 1h + 4h)
 on:
   schedule:
     - cron: '3 * * * *'   # chaque heure, juste après la clôture de la barre 1h
+    - cron: '18,33 * * * *'   # passages de rattrapage (2026-12-02) : un signal BB / BB+RSI absent à :03 (données pas encore prêtes, vu sur DE40 : alerte reçue 1 h plus tard) est repris à :18 / :33 ; Telegram ne renvoie jamais deux fois la même marque
   workflow_dispatch:
 
 permissions:
