@@ -861,3 +861,10 @@ body.cc-lock { overflow: hidden; }
 .dv-wrap { position: relative; margin-right: -8px; }
 .dv-tip { position: absolute; left: 6px; top: 6px; max-width: calc(100% - 80px); padding: 8px 10px; background: rgba(20,24,33,0.96); border: 1px solid var(--border); border-radius: 8px; font-size: 11px; line-height: 1.5; white-space: pre-line; pointer-events: none; }
 .dv-tip[hidden] { display: none; }
+
+/* Surveillance : repère sur les noms surveillés, liste dans la roue */
+.cc-name { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+.cc-name.w::after { content: " \2605"; color: #f5c518; font-size: 11px; }
+.cc-watchlist { display: flex; flex-wrap: wrap; gap: 6px; }
+.cc-wchip { display: inline-flex; align-items: center; gap: 4px; background: #14161a; border: 1px solid #2a2d33; border-radius: 8px; padding: 0 4px 0 10px; height: 30px; font-size: 13px; color: #e5e5e5; }
+.cc-wchip button { background: none; border: 0; color: #9aa0a6; font-size: 18px; line-height: 1; padding: 0 6px; cursor: pointer; }

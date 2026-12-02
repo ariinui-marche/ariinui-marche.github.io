@@ -2217,10 +2217,57 @@ function candleNamesRender() {
     let cls = '';
     if (candleNamesOpen === 'sweep' || candleNamesOpen === 'both') { const h = candleSweep((candleDaily || {})[p.id], ((candlePoh[p.id] || []).filter((d) => Object.keys(d.c).length).slice(-1)[0])); cls = (h.includes('cd-sweep-lo') ? ' lo' : '') + (h.includes('cd-sweep-hi') ? ' hi' : ''); }
     if (candleNamesOpen === 'all' && p.id === curId) cls += ' cur';
+    if (candleWatch.includes(p.id)) cls += ' w';
     return `<button type="button" class="cc-name${cls}" data-go="${p.id}">${p.label}</button>`;
   }).join('') : '<span class="cc-none">No pair</span>';
   box.hidden = false;
 }
+// ===== Surveillance : symboles choisis par appui long (2 s) dans la liste des symboles ; affichés dans la roue ⚙ > Surveillance ; mémorisés sur l'appareil (localStorage), aucun appel Vercel =====
+let candleWatch = (() => { try { const a = JSON.parse(localStorage.getItem('candleWatch')); return Array.isArray(a) ? a : []; } catch { return []; } })();
+function candleWatchRender() {
+  const box = document.getElementById('candleWatch');
+  if (!box) return;
+  const items = candleWatch.map((id) => CANDLE_PAIRS.find((p) => p.id === id)).filter(Boolean);
+  box.innerHTML = '<div class="cc-counts-t">Surveillance</div>' + (items.length
+    ? '<div class="cc-watchlist">' + items.map((p) => `<span class="cc-wchip">${p.label}<button type="button" data-uw="${p.id}" aria-label="Remove ${p.label}">&times;</button></span>`).join('') + '</div>'
+    : '<div class="cc-none">Hold a symbol for 2 s in the symbol list to add it</div>');
+}
+function candleWatchToggle(id) {
+  candleWatch = candleWatch.includes(id) ? candleWatch.filter((x) => x !== id) : [...candleWatch, id];
+  try { localStorage.setItem('candleWatch', JSON.stringify(candleWatch)); } catch { /* stockage indisponible : la liste reste valable jusqu'au rechargement */ }
+  candleWatchRender();
+}
+let candleWatchTimer = 0, candleWatchFired = false, candleWatchXY = null;
+(() => {
+  const box = document.getElementById('candleNames');
+  if (!box) return;
+  const stop = () => { clearTimeout(candleWatchTimer); candleWatchTimer = 0; };
+  box.addEventListener('pointerdown', (e) => {
+    const b = e.target.closest('.cc-name[data-go]');
+    candleWatchFired = false;
+    if (!b) return;
+    candleWatchXY = [e.clientX, e.clientY];
+    stop();
+    candleWatchTimer = setTimeout(() => {
+      candleWatchTimer = 0; candleWatchFired = true;
+      candleWatchToggle(b.dataset.go);
+      candleNamesRender();
+      try { navigator.vibrate && navigator.vibrate(40); } catch { /* sans vibration */ }
+    }, 2000);
+  });
+  box.addEventListener('pointermove', (e) => { if (candleWatchTimer && candleWatchXY && Math.hypot(e.clientX - candleWatchXY[0], e.clientY - candleWatchXY[1]) > 10) stop(); });
+  for (const t of ['pointerup', 'pointercancel', 'pointerleave']) box.addEventListener(t, stop);
+  box.addEventListener('contextmenu', (e) => e.preventDefault()); // pas de menu système pendant l'appui long
+  box.addEventListener('click', (e) => { if (candleWatchFired) { candleWatchFired = false; e.stopImmediatePropagation(); e.preventDefault(); } }, true); // l'appui long ne doit pas ouvrir le graphique
+  document.getElementById('candleWatch')?.addEventListener('click', (e) => {
+    const x = e.target.closest('[data-uw]');
+    if (!x) return;
+    e.stopPropagation();
+    candleWatchToggle(x.dataset.uw);
+    candleNamesRender();
+  });
+  candleWatchRender();
+})();
 function candleGoTo(id) {
   if (candleMini) { const r = [...candleSlides()].find((x) => x.dataset.id === id); if (r) r.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
   let i = [...candleSlides()].findIndex((r) => r.dataset.id === id);
