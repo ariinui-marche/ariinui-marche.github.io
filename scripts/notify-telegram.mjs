@@ -18,8 +18,9 @@ const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas =
 const cur = new Map();
 const add = (key, pair, text, ts) => { if (!cur.has(key)) cur.set(key, { pair, text, ts }); };
 if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf]) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow ${TF[x.tf]}${arrow(!x.bull)} ${hhmm(x.close)}`, x.close);
-if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf]) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
-if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf]) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
+const NOTIF = (k) => k !== 'W' && k !== 'M'; // pas d'alerte pour les boules W et M (demande de l'utilisateur) ; les filtres du site, eux, les gardent
+if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf] && NOTIF(x.kind)) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
+if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf] && NOTIF(x.kind)) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI ${x.kind}${arrow(x.hi)} ${TF[x.tf]} ${hhmm(x.at || x.t)}`, x.at || x.t);
 
 if (!bb && !sw) { console.log('aucun fichier de signaux : rien à faire'); process.exit(0); }
 const prev = existsSync(stateFile) ? (() => { try { return JSON.parse(readFileSync(stateFile, 'utf8')); } catch { return null; } })() : null;
