@@ -72,6 +72,30 @@ function setSweeps(tf, sec, bars, h1) { // = candleSetSweeps
   }
   return by;
 }
+function completeWeekly(weekly, daily) { // hebdo (fichier toutes les 4 h) complété par les journalières, comme completeDaily
+  const last = weekly[weekly.length - 1], wk = K.w1, lastK = wk(last[0]), out = weekly.slice();
+  for (const b of daily) {
+    const k = wk(b[0]);
+    if (b[0] < last[0] || k < lastK) continue;
+    const g = out[out.length - 1];
+    if (wk(g[0]) === k) out[out.length - 1] = [g[0], g[1], Math.max(g[2], b[2]), Math.min(g[3], b[3]), b[4]];
+    else out.push([b[0], b[1], b[2], b[3], b[4]]);
+  }
+  return out;
+}
+function biasOf(b) { // = candleBias (script.js) : dernière clôture au-dessus des EMA 8 ET 21 -> 1, en dessous des deux -> -1, sinon 0 ; EMA sur les 300 dernières barres, au moins 60 barres
+  const L = b ? b.length : 0;
+  if (L < 60) return 0;
+  const c = b[L - 1][4];
+  let up = 0, dn = 0;
+  for (const n of [8, 21]) {
+    const al = 2 / (n + 1), q0 = Math.max(0, L - 300);
+    let m = b[q0][4];
+    for (let q = q0 + 1; q < L; q++) m = b[q][4] * al + m * (1 - al);
+    if (c >= m) up++; else dn++;
+  }
+  return up === 2 ? 1 : dn === 2 ? -1 : 0;
+}
 function seriesOf(pair) {
   const m5 = read(`${OUT}/5/${pair}.json`), h1 = read(`${OUT}/60/${pair}.json`), h4 = read(`${OUT}/240/${pair}.json`);
   const off = h1[h1.length - 1][0] % 1800, a30 = agg(m5.slice(-(N + 25) * 6 - 6), 1800, off);
@@ -81,7 +105,11 @@ function seriesOf(pair) {
     for (const g of agg(m5.filter((b) => b[0] >= lastT), sec, lastT % sec)) if (g.bar[0] >= lastT && g.first - g.bar[0] <= 360) map.set(g.bar[0], g.bar);
     return [...map.values()].sort((a, b) => a[0] - b[0]);
   };
-  return { '30': a30.map((g) => g.bar), '60': withM5(h1.slice(-80), 3600), '240': withM5(h4.slice(-80), 14400), '1D': completeDaily(read(`data/candles/1D/${pair}.json`), h1), h1 };
+  const d1 = completeDaily(read(`data/candles/1D/${pair}.json`), h1);
+  let w1 = null;
+  try { w1 = completeWeekly(read(`data/candles/1W/${pair}.json`), d1); } catch { w1 = null; } // hebdo absent : W1 neutre
+  const bias = { w: biasOf(w1), d: biasOf(d1), h: biasOf(withM5(h4.slice(-320), 14400)), u: biasOf(withM5(h1.slice(-320), 3600)) }; // BIAS W1 / D1 / H4 / H1 (demandé 2026-12-02)
+  return { '30': a30.map((g) => g.bar), '60': withM5(h1.slice(-80), 3600), '240': withM5(h4.slice(-80), 14400), '1D': d1, h1, bias };
 }
 const star = (cx, cy, r) => Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? r * 0.42 : r; return (cx + q * Math.cos(a)).toFixed(1) + ',' + (cy + q * Math.sin(a)).toFixed(1); }).join(' ');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -90,6 +118,7 @@ const hh = (t) => String(new Date((t - 36000) * 1000).getUTCHours()).padStart(2,
 export function renderSetsPng(pair, title = '', opts = {}) {
   let S;
   try { S = seriesOf(pair); } catch { return null; }
+  if (opts.biasOnly) return S.bias; // essai : BIAS seul (comparaison avec le site)
   const now = Date.now() / 1000, cs = [];
   let pos = 1;
   SETS.forEach(([tf, name, sec], g) => {
@@ -142,7 +171,19 @@ export function renderSetsPng(pair, title = '', opts = {}) {
     const cx = LEFT + step * (own[0].pos + own[own.length - 1].pos) / 2;
     svg += `<text x="${cx.toFixed(1)}" y="${H - 12}" text-anchor="middle" style="fill:#d1d4dc;font:700 14px DejaVu Sans,Arial,sans-serif">${own[0].name}</text>`;
   }
-  svg += `<text x="14" y="74" text-anchor="start" style="fill:#4a4d56;font:10px DejaVu Sans,Arial,sans-serif">Ariinui Marché · données IC · heures UTC-10</text></svg>`;
+  { // BIAS en haut à gauche, comme sur le site (+ W1) ; flèches dessinées (ne dépendent d'aucune police)
+    const col = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), Y = 76;
+    let x = 14;
+    svg += `<text x="${x}" y="${Y}" style="fill:#d1d4dc;font:700 15px DejaVu Sans,Arial,sans-serif">BIAS</text>`; x += 52;
+    for (const [lab, k] of [['W1', 'w'], ['D1', 'd'], ['H4', 'h'], ['H1', 'u']]) {
+      const v = S.bias ? S.bias[k] : 0, c = col(v);
+      svg += `<text x="${x}" y="${Y}" style="fill:${c};font:700 15px DejaVu Sans,Arial,sans-serif">${lab}</text>`;
+      const ax = x + 31, ay = Y - 5;
+      svg += v > 0 ? `<polygon points="${ax - 6},${ay + 5} ${ax + 6},${ay + 5} ${ax},${ay - 6}" fill="${c}"/>` : v < 0 ? `<polygon points="${ax - 6},${ay - 5} ${ax + 6},${ay - 5} ${ax},${ay + 6}" fill="${c}"/>` : `<rect x="${ax - 6}" y="${ay - 1}" width="12" height="2.5" fill="${c}"/>`;
+      x += 54;
+    }
+  }
+  svg += `<text x="${W - 8}" y="30" text-anchor="end" style="fill:#4a4d56;font:10px DejaVu Sans,Arial,sans-serif">Ariinui Marché · données IC · heures UTC-10</text></svg>`;
   try { return new Resvg(svg, { fitTo: { mode: 'zoom', value: 2 }, font: { loadSystemFonts: true, defaultFontFamily: 'DejaVu Sans' } }) /* image x2 (1920 x 1080) : plus lisible, demandé 2026-12-02 */.render().asPng(); } catch { return null; }
 }
 
