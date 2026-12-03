@@ -87,7 +87,7 @@ const star = (cx, cy, r) => Array.from({ length: 10 }, (_, k) => { const a = -Ma
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const hh = (t) => String(new Date((t - 36000) * 1000).getUTCHours()).padStart(2, '0');
 
-export function renderSetsPng(pair, title = '') {
+export function renderSetsPng(pair, title = '', opts = {}) {
   let S;
   try { S = seriesOf(pair); } catch { return null; }
   const now = Date.now() / 1000, cs = [];
@@ -108,6 +108,7 @@ export function renderSetsPng(pair, title = '') {
   });
   const vals = cs.filter((x) => x.c);
   if (!vals.length) return null;
+  if (opts.scoreOnly) return { yellow: cs.filter((x) => x.yl !== null).length, marks: cs.reduce((a, x) => a + (x.sw ? x.sw.length : 0), 0), kinds: new Set(cs.flatMap((x) => (x.sw || []).map((m) => m.kind))).size }; // essai : ce que l'image montrerait
   const W = 540, H = 960, TOP = 90, BOT = 40, LEFT = 8, AX = 58, /* format 9:16 debout (demandé 2026-12-02), exporté x2 = 1080 x 1920 */ units = pos - GAP + 1;
   let hi = Math.max(...vals.map((x) => x.c[1])), lo = Math.min(...vals.map((x) => x.c[2]));
   const pad = (hi - lo) * 0.08 || hi * 0.001; hi += pad; lo -= pad;
@@ -143,6 +144,13 @@ export function renderSetsPng(pair, title = '') {
   }
   svg += `<text x="14" y="74" text-anchor="start" style="fill:#4a4d56;font:10px DejaVu Sans,Arial,sans-serif">Ariinui Marché · données IC · heures UTC-10</text></svg>`;
   try { return new Resvg(svg, { fitTo: { mode: 'zoom', value: 2 }, font: { loadSystemFonts: true, defaultFontFamily: 'DejaVu Sans' } }) /* image x2 (1920 x 1080) : plus lisible, demandé 2026-12-02 */.render().asPng(); } catch { return null; }
+}
+
+// paire dont les jeux montrent le plus de bougies jaunes, boules et étoiles en ce moment (pour l'image de test)
+export function richestPair(pairs) {
+  let best = null, bs = -1;
+  for (const p of pairs) { let r = null; try { r = renderSetsPng(p, '', { scoreOnly: true }); } catch { r = null; } if (!r) continue; const sc = (r.yellow ? 1 : 0) * 100 + (r.marks ? 1 : 0) * 100 + r.kinds * 20 + r.yellow + r.marks; if (sc > bs) { bs = sc; best = { pair: p, ...r }; } }
+  return best;
 }
 
 if (process.argv[1] && process.argv[1].endsWith('render-sets.mjs') && process.argv[2]) { // essai : node scripts/render-sets.mjs EURUSD fichier.png

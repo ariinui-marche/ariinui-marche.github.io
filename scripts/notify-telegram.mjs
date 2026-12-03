@@ -36,13 +36,17 @@ Niveau atteint à ${hhmm(x.at || x.t)}`, x.at || x.t);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
   if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
-  const tp = process.env.TEST_PAIR || 'EURUSD'; // exemple d'image : jeux de bougies actuels de cette paire (si les fichiers de bougies sont là)
+  // exemple d'image : la paire dont les jeux montrent en ce moment le plus de bougies jaunes, boules et étoiles (vraies données), sinon EURUSD
+  const ALLP = 'EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ');
+  const rich = !process.env.TEST_PAIR ? await import('./render-sets.mjs').then((m) => m.richestPair(ALLP)).catch(() => null) : null;
+  if (rich) console.log(`paire de test : ${rich.pair} (${rich.yellow} jaune(s), ${rich.marks} boule(s) / étoile(s))`);
+  const tp = process.env.TEST_PAIR || (rich && rich.pair) || 'EURUSD';
   let png = null;
-  try { png = renderSetsPng ? renderSetsPng(tp, "Exemple d'image jointe aux alertes") : null; } catch { png = null; }
+  try { png = renderSetsPng ? renderSetsPng(tp, rich ? `Exemple : ${rich.yellow} bougie(s) jaune(s), ${rich.marks} boule(s) / étoile(s)` : "Exemple d'image jointe aux alertes") : null; } catch { png = null; }
   console.log(png ? `image de test ${tp} : ${png.length} octets` : 'image de test impossible : message texte seul');
   const sendOk = async (p) => { // même envoi que les vraies alertes
     const text = '✅ Test : les alertes BB / BB+RSI / Yellow sont actives (ceci est un message de test).' + (p ? `
-Image : jeux de bougies actuels de ${tp} (30m, 1h, 4h, D).` : '');
+Image : jeux de bougies actuels de ${tp} (30m, 1h, 4h, D), paire choisie pour montrer bougies jaunes, boules et étoiles.` : '');
     try {
       if (p) { const fd = new FormData(); fd.append('chat_id', CHAT); fd.append('caption', text); fd.append('photo', new Blob([p], { type: 'image/png' }), 'jeux.png'); return await fetch(`https://api.telegram.org/bot${TOKEN}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30000) }); }
       return await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text }), signal: AbortSignal.timeout(15000) });
