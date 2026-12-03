@@ -142,7 +142,7 @@ export function renderSetsPng(pair, title = '') {
     svg += `<text x="${cx.toFixed(1)}" y="${H - 12}" text-anchor="middle" style="fill:#d1d4dc;font:700 14px DejaVu Sans,Arial,sans-serif">${own[0].name}</text>`;
   }
   svg += `<text x="${W - 10}" y="20" text-anchor="end" style="fill:#4a4d56;font:10px DejaVu Sans,Arial,sans-serif">Ariinui Marché · données IC · heures UTC-10</text></svg>`;
-  try { return new Resvg(svg, { font: { loadSystemFonts: true, defaultFontFamily: 'DejaVu Sans' } }).render().asPng(); } catch { return null; }
+  try { return new Resvg(svg, { fitTo: { mode: 'zoom', value: 2 }, font: { loadSystemFonts: true, defaultFontFamily: 'DejaVu Sans' } }) /* image x2 (1920 x 1080) : plus lisible, demandé 2026-12-02 */.render().asPng(); } catch { return null; }
 }
 
 if (process.argv[1] && process.argv[1].endsWith('render-sets.mjs') && process.argv[2]) { // essai : node scripts/render-sets.mjs EURUSD fichier.png
