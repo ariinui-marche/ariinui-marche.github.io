@@ -96,6 +96,34 @@ function biasOf(b) { // = candleBias (script.js) : dernière clôture au-dessus 
   }
   return up === 2 ? 1 : dn === 2 ? -1 : 0;
 }
+function fibLevels(dly) { // = candleFibLevels (script.js) : 38 / 50 / 61 % de la bougie D-1, depuis son bas si elle est haussière, depuis son haut sinon
+  const a = (dly || []).slice(-4);
+  if (a.length < 2) return null;
+  const d1 = a[a.length - 2], up = d1[4] >= d1[1], r = d1[2] - d1[3];
+  return [[0.382, '38'], [0.5, '50'], [0.618, '61']].map(([p, t]) => ({ t, v: up ? d1[3] + p * r : d1[2] - p * r }));
+}
+function fibBands(fl, dly, hist) { // = candleFibBands (script.js), sur les 5 min de la journée D0 : up = bleu, dn = rouge, x = gris (zone traversée)
+  if (!fl || fl.length < 3 || !dly || !dly.length || !hist || !hist.length) return [];
+  const t0 = dly[dly.length - 1][0], bars = hist.filter((b) => b[0] >= t0);
+  if (!bars.length) return [];
+  const out = [];
+  for (const [va, vb] of [[fl[0].v, fl[1].v], [fl[1].v, fl[2].v]]) {
+    const zl = Math.min(va, vb), zh = Math.max(va, vb);
+    let origin = bars[0][1] > zh ? 'a' : bars[0][1] < zl ? 'b' : null, touched = false, col = null;
+    for (const b of bars) {
+      const h = b[2], l = b[3], c = b[4];
+      if (origin === 'a') {
+        if (l <= zh) touched = true;
+        if (touched && c > zh) { col = 'up'; touched = false; } else if (c < zl) { col = 'x'; origin = 'b'; touched = false; }
+      } else if (origin === 'b') {
+        if (h >= zl) touched = true;
+        if (touched && c < zl) { col = 'dn'; touched = false; } else if (c > zh) { col = 'x'; origin = 'a'; touched = false; }
+      } else { origin = c > zh ? 'a' : c < zl ? 'b' : null; }
+    }
+    if (col) out.push({ zl, zh, col });
+  }
+  return out;
+}
 function seriesOf(pair) {
   const m5 = read(`${OUT}/5/${pair}.json`), h1 = read(`${OUT}/60/${pair}.json`), h4 = read(`${OUT}/240/${pair}.json`);
   const off = h1[h1.length - 1][0] % 1800, a30 = agg(m5.slice(-(N + 25) * 6 - 6), 1800, off);
@@ -109,7 +137,8 @@ function seriesOf(pair) {
   let w1 = null;
   try { w1 = completeWeekly(read(`data/candles/1W/${pair}.json`), d1); } catch { w1 = null; } // hebdo absent : W1 neutre
   const bias = { w: biasOf(w1), d: biasOf(d1), h: biasOf(withM5(h4.slice(-320), 14400)), u: biasOf(withM5(h1.slice(-320), 3600)) }; // BIAS W1 / D1 / H4 / H1 (demandé 2026-12-02)
-  return { '30': a30.map((g) => g.bar), '60': withM5(h1.slice(-80), 3600), '240': withM5(h4.slice(-80), 14400), '1D': d1, h1, bias };
+  const fl = fibLevels(d1), fib = fl ? { fl, bands: fibBands(fl, d1, m5) } : null; // Fibo du site (2026-12-02)
+  return { '30': a30.map((g) => g.bar), '60': withM5(h1.slice(-80), 3600), '240': withM5(h4.slice(-80), 14400), '1D': d1, h1, bias, fib };
 }
 const star = (cx, cy, r) => Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? r * 0.42 : r; return (cx + q * Math.cos(a)).toFixed(1) + ',' + (cy + q * Math.sin(a)).toFixed(1); }).join(' ');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -148,6 +177,20 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   if (title) svg += `<text x="14" y="52" style="fill:#9598a1;font:13px DejaVu Sans,Arial,sans-serif">${esc(title.length > 70 ? title.slice(0, 68) + '…' : title)}</text>`;
   const raw = (hi - lo) / 6, p10 = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map((k) => k * p10).find((k) => k >= raw) || raw;
   for (let v = Math.ceil(lo / st) * st; v <= hi; v += st) svg += `<line x1="${LEFT}" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#1c1f26"/><text x="${W - AX + 6}" y="${(y(v) + 4).toFixed(1)}" style="fill:#787b86;font:11px DejaVu Sans,Arial,sans-serif">${v.toFixed(dec)}</text>`;
+  let fibLab = '';
+  if (S.fib) { // Fibo sur toute la largeur des 4 jeux, sous les bougies ; niveau ou zone hors de l'échelle : non affiché (échelle inchangée, comme le site)
+    const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }, yT = TOP, yB = H - BOT, X0 = LEFT, X1 = W - AX;
+    for (const z of S.fib.bands) {
+      const a = Math.max(yT, y(z.zh)), b = Math.min(yB, y(z.zl));
+      if (b > a) svg += `<rect x="${X0}" y="${a.toFixed(1)}" width="${X1 - X0}" height="${(b - a).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.5"/>`;
+    }
+    for (const fv of S.fib.fl) {
+      if (fv.v < lo || fv.v > hi) continue;
+      const yy = y(fv.v).toFixed(1);
+      svg += `<line x1="${X0}" x2="${X1}" y1="${yy}" y2="${yy}" stroke="#ff7a00" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="1.5 5" stroke-linecap="round"/>`;
+      fibLab += `<rect x="${X1 + 1}" y="${(+yy - 8).toFixed(1)}" width="${AX - 2}" height="16" rx="3" fill="#ff7a00" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(+yy + 4).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font:700 11px DejaVu Sans,Arial,sans-serif">${fv.t}%</text>`;
+    }
+  }
   for (const x of cs) {
     if (!x.c) continue;
     const cx = LEFT + step * x.pos, [o, h, l, c] = x.c, yel = x.yl !== null;
@@ -165,6 +208,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
     }
     if (x.dn) svg += `<text x="${cx.toFixed(1)}" y="${Math.max(TOP - 4, y(h) - 8 - up).toFixed(1)}" text-anchor="middle" style="fill:${col};font:11px DejaVu Sans,Arial,sans-serif">${x.dn}</text>`;
   }
+  svg += fibLab; // étiquettes 38% / 50% / 61% sur l'échelle de prix, par-dessus les prix
   for (let g = 0; g < SETS.length; g++) { // nom de chaque jeu en bas, sous ses bougies (au-dessus, il chevauchait les heures et les marques)
     const own = cs.filter((x) => x.g === g), v = own.filter((x) => x.c);
     if (!v.length) continue;
