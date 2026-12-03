@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T13:57:37.353Z",
+  "timestamp": "2026-12-03T16:14:17.328Z",
   "ffWeek": {
     "start": "2026-11-29T00:00:00-05:00",
     "end": "2026-12-06T05:00:00.000Z"
@@ -15699,7 +15699,7 @@
       "impact": "Low",
       "forecast": "1.0M",
       "previous": "1.1M",
-      "actual": ""
+      "actual": "3.3M"
     },
     {
       "title": "ANZ Commodity Prices m/m",
@@ -15708,7 +15708,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "0.6%",
-      "actual": ""
+      "actual": "2.0%"
     },
     {
       "title": "Goods Trade Balance",
@@ -15717,7 +15717,7 @@
       "impact": "Low",
       "forecast": "1.55B",
       "previous": "2.83B",
-      "actual": ""
+      "actual": "1.54B"
     },
     {
       "title": "RatingDog Services PMI",
@@ -15726,7 +15726,7 @@
       "impact": "Low",
       "forecast": "50.7",
       "previous": "50.8",
-      "actual": ""
+      "actual": "51.4"
     },
     {
       "title": "10-y Bond Auction",
@@ -15735,7 +15735,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "2.77|3.2",
-      "actual": ""
+      "actual": "2.78|3.3"
     },
     {
       "title": "Spanish Services PMI",
@@ -15744,7 +15744,7 @@
       "impact": "Low",
       "forecast": "56.1",
       "previous": "57.2",
-      "actual": ""
+      "actual": "51.5"
     },
     {
       "title": "Italian Services PMI",
@@ -15753,7 +15753,7 @@
       "impact": "Low",
       "forecast": "51.8",
       "previous": "52.0",
-      "actual": ""
+      "actual": "49.1"
     },
     {
       "title": "French Final Services PMI",
@@ -15762,7 +15762,7 @@
       "impact": "Low",
       "forecast": "46.6",
       "previous": "46.6",
-      "actual": ""
+      "actual": "47.7"
     },
     {
       "title": "German Final Services PMI",
@@ -15771,7 +15771,7 @@
       "impact": "Low",
       "forecast": "54.0",
       "previous": "54.0",
-      "actual": ""
+      "actual": "55.1"
     },
     {
       "title": "ECB President Lagarde Speaks",
@@ -15789,7 +15789,7 @@
       "impact": "Low",
       "forecast": "51.2",
       "previous": "51.2",
-      "actual": ""
+      "actual": "51.4"
     },
     {
       "title": "Final Services PMI",
@@ -15798,7 +15798,7 @@
       "impact": "Low",
       "forecast": "52.0",
       "previous": "52.0",
-      "actual": ""
+      "actual": "53.3"
     },
     {
       "title": "PPI m/m",
@@ -15807,16 +15807,7 @@
       "impact": "Low",
       "forecast": "1.5%",
       "previous": "2.5%",
-      "actual": ""
-    },
-    {
-      "title": "French 10-y Bond Auction",
-      "country": "EUR",
-      "date": "2026-12-03T05:18:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
+      "actual": "1.7%"
     },
     {
       "title": "Challenger Job Cuts y/y",
@@ -15825,7 +15816,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "-71.3%",
-      "actual": ""
+      "actual": "5.6%"
     },
     {
       "title": "Labor Productivity q/q",
@@ -15834,7 +15825,7 @@
       "impact": "Low",
       "forecast": "-0.3%",
       "previous": "1.0%",
-      "actual": ""
+      "actual": "-0.6%"
     },
     {
       "title": "Unemployment Claims",
@@ -15843,7 +15834,7 @@
       "impact": "Low",
       "forecast": "192K",
       "previous": "189K",
-      "actual": ""
+      "actual": "181K"
     },
     {
       "title": "Final Services PMI",
@@ -15852,7 +15843,7 @@
       "impact": "Low",
       "forecast": "54.7",
       "previous": "54.7",
-      "actual": ""
+      "actual": "53.8"
     },
     {
       "title": "ISM Services PMI",
@@ -15861,7 +15852,7 @@
       "impact": "Medium",
       "forecast": "54.6",
       "previous": "54.5",
-      "actual": ""
+      "actual": "55.8"
     },
     {
       "title": "Factory Orders m/m",
@@ -15870,16 +15861,16 @@
       "impact": "Low",
       "forecast": "0.4%",
       "previous": "1.8%",
-      "actual": ""
+      "actual": "1.0%"
     },
     {
       "title": "Natural Gas Storage",
       "country": "USD",
       "date": "2026-12-03T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "previous": "-24B",
-      "actual": ""
+      "actual": "-24B"
     },
     {
       "title": "French Industrial Production m/m",
