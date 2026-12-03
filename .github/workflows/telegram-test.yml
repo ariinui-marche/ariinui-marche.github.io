@@ -1,6 +1,6 @@
 name: Test Telegram
 
-# Envoie UN message de test au groupe Telegram « Analyse » pour vérifier les alertes.
+# Envoie UN message de test (avec l'image des jeux de bougies EURUSD, comme les vraies alertes) au groupe Telegram « Analyse » pour vérifier les alertes.
 # Lancement MANUEL uniquement (onglet Actions > Test Telegram > Run workflow) : aucun déclencheur planifié, aucun effet sur les bougies ni sur l'état des alertes.
 on:
   workflow_dispatch:
@@ -14,14 +14,15 @@ jobs:
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            /scripts/notify-telegram.mjs
-          sparse-checkout-cone-mode: false
+          ref: candle-data
+          path: out
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node scripts/notify-telegram.mjs --test
+      - run: npm install --no-save --no-package-lock @resvg/resvg-js   # dessin de l'image des jeux de bougies
+      - run: OUT=out node scripts/notify-telegram.mjs --test
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

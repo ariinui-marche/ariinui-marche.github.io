@@ -5,6 +5,8 @@
 // Sans effet de bord sur le site : n'écrit que alerts-state.json, ne bloque jamais la publication (étape non bloquante), aucun appel Vercel.
 // Variables : OUT (défaut 'out'), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (secrets du dépôt), DRY=1 (affiche sans envoyer ni écrire l'état « envoyé »).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+// image des jeux de bougies (30m / 1h / 4h / D) jointe à chaque alerte (2026-12-02) ; si le module ou l'image manque : texte seul, comme avant
+const renderSetsPng = await import('./render-sets.mjs').then((m) => m.renderSetsPng).catch((e) => { console.log('images désactivées :', e.message); return null; });
 
 const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
@@ -34,7 +36,20 @@ Niveau atteint à ${hhmm(x.at || x.t)}`, x.at || x.t);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
   if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
-  const r = await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text: '✅ Test : les alertes BB / BB+RSI / Yellow sont actives (ceci est un message de test).' }), signal: AbortSignal.timeout(15000) }).catch(() => null);
+  const tp = process.env.TEST_PAIR || 'EURUSD'; // exemple d'image : jeux de bougies actuels de cette paire (si les fichiers de bougies sont là)
+  let png = null;
+  try { png = renderSetsPng ? renderSetsPng(tp, "Exemple d'image jointe aux alertes") : null; } catch { png = null; }
+  console.log(png ? `image de test ${tp} : ${png.length} octets` : 'image de test impossible : message texte seul');
+  const sendOk = async (p) => { // même envoi que les vraies alertes
+    const text = '✅ Test : les alertes BB / BB+RSI / Yellow sont actives (ceci est un message de test).' + (p ? `
+Image : jeux de bougies actuels de ${tp} (30m, 1h, 4h, D).` : '');
+    try {
+      if (p) { const fd = new FormData(); fd.append('chat_id', CHAT); fd.append('caption', text); fd.append('photo', new Blob([p], { type: 'image/png' }), 'jeux.png'); return await fetch(`https://api.telegram.org/bot${TOKEN}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30000) }); }
+      return await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text }), signal: AbortSignal.timeout(15000) });
+    } catch { return null; }
+  };
+  let r = await sendOk(png);
+  if (!(r && r.ok) && png) { console.log('image refusée (statut ' + (r ? r.status : 'injoignable') + ') : essai en texte seul'); r = await sendOk(null); }
   console.log(r && r.ok ? 'TEST ENVOYE : Telegram a accepté le message' : 'TEST ECHEC : statut ' + (r ? r.status : 'injoignable'));
   process.exit(r && r.ok ? 0 : 1);
 }
@@ -57,10 +72,17 @@ console.log(`marques actuelles ${cur.size} | nouvelles ${fresh.length} | paires 
 const canSend = !DRY && TOKEN && CHAT;
 if (!DRY && !canSend) console.log('secrets Telegram absents : alertes non envoyées (rien n\'est marqué comme envoyé)');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-async function send(text) { // true si Telegram a accepté le message ; jamais de jeton ni d'adresse dans les journaux
+async function send(text, png) { // true si Telegram a accepté le message ; jamais de jeton ni d'adresse dans les journaux. png : image jointe (légende = texte, 1024 caractères max)
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
-      const r = await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text, disable_web_page_preview: true }), signal: AbortSignal.timeout(15000) });
+      let r;
+      if (png) {
+        const fd = new FormData();
+        fd.append('chat_id', CHAT);
+        fd.append('caption', text.length <= 1024 ? text : text.slice(0, 1000) + '\n…');
+        fd.append('photo', new Blob([png], { type: 'image/png' }), 'jeux.png');
+        r = await fetch(`https://api.telegram.org/bot${TOKEN}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30000) });
+      } else r = await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text, disable_web_page_preview: true }), signal: AbortSignal.timeout(15000) });
       if (r.ok) return true;
       if (r.status === 429) { const j = await r.json().catch(() => ({})); await sleep(Math.min(20, (j.parameters && j.parameters.retry_after) || 5) * 1000); continue; }
       console.log('Telegram a refusé le message, statut', r.status);
@@ -78,7 +100,12 @@ for (const [pair, items] of byPair) {
   n++;
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
   if (!canSend) continue;
-  if (await send(text)) { ok++; for (const i of items) sent[i.k] = now; }
+  let png = null;
+  try { png = renderSetsPng ? renderSetsPng(pair, items.map((i) => i.text.split('\n')[0]).join(' · ').slice(0, 110)) : null; } catch { png = null; }
+  if (!png && renderSetsPng) console.log(pair, ': image impossible, texte seul');
+  let done = await send(text, png);
+  if (!done && png) done = await send(text); // image refusée : l'alerte part quand même en texte
+  if (done) { ok++; for (const i of items) sent[i.k] = now; }
   await sleep(1100); // limite de Telegram : environ 1 message par seconde et par conversation
 }
 if (overflow.length && canSend) await send(`+ ${overflow.length} autres paires : ${overflow.join(', ')}`);

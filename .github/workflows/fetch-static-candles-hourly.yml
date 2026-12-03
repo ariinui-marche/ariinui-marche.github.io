@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install --no-save --no-package-lock ws
+      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js   # resvg : image des jeux de bougies jointe aux alertes Telegram
       - run: OUT=out node scripts/build-sweeps.mjs   # bougies jaunes (sweeps 1h / 4h / daily) : out/sweeps.json
         continue-on-error: true
       - run: OUT=out node scripts/fetch-static-candles.mjs ALL 60
