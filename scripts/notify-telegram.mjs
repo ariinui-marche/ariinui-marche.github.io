@@ -2,7 +2,7 @@
 // Envoie UN message par paire pour chaque NOUVELLE marque des filtres « BB » (bb.json / band), « BB+RSI » (bb.json / signals) et « Yellow » (sweeps.json / day).
 // Dédoublonnage : out/alerts-state.json (clé -> première détection), publié avec les autres fichiers de la branche candle-data.
 // Premier passage (aucun état) : mémorise tout SANS rien envoyer (sinon une trentaine de messages d'un coup).
-// Sans effet de bord sur le site : n'écrit que alerts-state.json, ne bloque jamais la publication (étape non bloquante), aucun appel Vercel.
+// Sans effet de bord sur le site : n'écrit que alerts-state.json et now.json (module NOW), ne bloque jamais la publication (étape non bloquante), aucun appel Vercel.
 // Variables : OUT (défaut 'out'), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (secrets du dépôt), DRY=1 (affiche sans envoyer ni écrire l'état « envoyé »).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 // image des jeux de bougies (30m / 1h / 4h / D) jointe à chaque alerte (2026-12-02) ; si le module ou l'image manque : texte seul, comme avant
@@ -12,6 +12,9 @@ const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CH
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
 const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
 const bb = rd('bb.json'), sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
+// Module « NOW » du site (2026-12-02) : out/now.json = paire -> heure de sa dernière alerte envoyée + types (BB / BB+RSI / Yellow). Le site l'affiche jusqu'à ce que l'utilisateur l'enlève (effacement gardé sur l'appareil).
+const nowFile = `${OUT}/now.json`, KIND = { Y: 'Yellow', B: 'BB', R: 'BB+RSI' }, alerted = new Map();
+const noteNow = (pair, items) => alerted.set(pair, [...new Set(items.map((i) => KIND[i.k[0]]).filter(Boolean))]);
 const TF = { 60: '1h', 240: '4h', '1D': 'D' };
 const hhmm = (t) => new Date((t - 36000) * 1000).toISOString().slice(11, 16); // heure UTC-10, comme le site
 const SEC = { 60: 3600, 240: 14400, '1D': 86400 };
@@ -100,7 +103,7 @@ let n = 0, ok = 0;
 const overflow = [];
 for (const [pair, items] of byPair) {
   const text = `${pair}\n\n` + items.sort((a, b) => a.ts - b.ts).map((i) => i.text).join('\n\n');
-  if (n >= MAX_MSG) { overflow.push(pair); if (canSend) for (const i of items) sent[i.k] = now; continue; } // au-delà du plafond : un seul message de synthèse
+  if (n >= MAX_MSG) { overflow.push(pair); if (canSend) { for (const i of items) sent[i.k] = now; noteNow(pair, items); } continue; } // au-delà du plafond : un seul message de synthèse
   n++;
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
   if (!canSend) continue;
@@ -109,7 +112,7 @@ for (const [pair, items] of byPair) {
   if (!png && renderSetsPng) console.log(pair, ': image impossible, texte seul');
   let done = await send(text, png);
   if (!done && png) done = await send(text); // image refusée : l'alerte part quand même en texte
-  if (done) { ok++; for (const i of items) sent[i.k] = now; }
+  if (done) { ok++; for (const i of items) sent[i.k] = now; noteNow(pair, items); }
   await sleep(1100); // limite de Telegram : environ 1 message par seconde et par conversation
 }
 if (overflow.length && canSend) await send(`+ ${overflow.length} autres paires : ${overflow.join(', ')}`);
@@ -117,4 +120,9 @@ else if (overflow.length) console.log(`+ ${overflow.length} autres paires : ${ov
 
 for (const k of Object.keys(sent)) if (sent[k] < now - KEEP && !cur.has(k)) delete sent[k]; // l'état ne grossit pas
 if (!DRY) writeFileSync(stateFile, JSON.stringify({ updated: new Date().toISOString(), seeded: true, sent }));
+if (!DRY && alerted.size) { // NOW : on garde toutes les paires déjà alertées (au plus une entrée par paire), la nouvelle alerte remplace l'ancienne
+  const old = rd('now.json'), items = old && old.items && typeof old.items === 'object' ? { ...old.items } : {};
+  for (const [pair, k] of alerted) items[pair] = { t: now, k };
+  try { writeFileSync(nowFile, JSON.stringify({ updated: new Date().toISOString(), items })); } catch (e) { console.log('now.json non écrit :', e.message); }
+}
 console.log(`envoyés ${ok} message(s)${overflow.length ? ` + synthèse de ${overflow.length} paires` : ''}`);
