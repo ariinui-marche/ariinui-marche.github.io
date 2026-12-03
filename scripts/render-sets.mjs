@@ -108,14 +108,14 @@ export function renderSetsPng(pair, title = '') {
   });
   const vals = cs.filter((x) => x.c);
   if (!vals.length) return null;
-  const W = 960, H = 540, TOP = 70, BOT = 40, LEFT = 10, AX = 70, units = pos - GAP + 1;
+  const W = 540, H = 960, TOP = 90, BOT = 40, LEFT = 8, AX = 58, /* format 9:16 debout (demandé 2026-12-02), exporté x2 = 1080 x 1920 */ units = pos - GAP + 1;
   let hi = Math.max(...vals.map((x) => x.c[1])), lo = Math.min(...vals.map((x) => x.c[2]));
   const pad = (hi - lo) * 0.08 || hi * 0.001; hi += pad; lo -= pad;
   const y = (v) => TOP + (1 - (v - lo) / (hi - lo)) * (H - TOP - BOT), step = (W - AX - LEFT) / units, bw = step * 0.74;
   const dec = hi >= 1000 ? 2 : hi >= 10 ? 3 : 5;
   let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="#0b0b0b"/>`;
   svg += `<text x="14" y="30" style="fill:#d1d4dc;font:700 20px DejaVu Sans,Arial,sans-serif">${esc(pair)}</text>`;
-  if (title) svg += `<text x="14" y="52" style="fill:#9598a1;font:13px DejaVu Sans,Arial,sans-serif">${esc(title)}</text>`;
+  if (title) svg += `<text x="14" y="52" style="fill:#9598a1;font:13px DejaVu Sans,Arial,sans-serif">${esc(title.length > 70 ? title.slice(0, 68) + '…' : title)}</text>`;
   const raw = (hi - lo) / 6, p10 = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map((k) => k * p10).find((k) => k >= raw) || raw;
   for (let v = Math.ceil(lo / st) * st; v <= hi; v += st) svg += `<line x1="${LEFT}" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#1c1f26"/><text x="${W - AX + 6}" y="${(y(v) + 4).toFixed(1)}" style="fill:#787b86;font:11px DejaVu Sans,Arial,sans-serif">${v.toFixed(dec)}</text>`;
   for (const x of cs) {
@@ -141,7 +141,7 @@ export function renderSetsPng(pair, title = '') {
     const cx = LEFT + step * (own[0].pos + own[own.length - 1].pos) / 2;
     svg += `<text x="${cx.toFixed(1)}" y="${H - 12}" text-anchor="middle" style="fill:#d1d4dc;font:700 14px DejaVu Sans,Arial,sans-serif">${own[0].name}</text>`;
   }
-  svg += `<text x="${W - 10}" y="20" text-anchor="end" style="fill:#4a4d56;font:10px DejaVu Sans,Arial,sans-serif">Ariinui Marché · données IC · heures UTC-10</text></svg>`;
+  svg += `<text x="14" y="74" text-anchor="start" style="fill:#4a4d56;font:10px DejaVu Sans,Arial,sans-serif">Ariinui Marché · données IC · heures UTC-10</text></svg>`;
   try { return new Resvg(svg, { fitTo: { mode: 'zoom', value: 2 }, font: { loadSystemFonts: true, defaultFontFamily: 'DejaVu Sans' } }) /* image x2 (1920 x 1080) : plus lisible, demandé 2026-12-02 */.render().asPng(); } catch { return null; }
 }
 
