@@ -124,6 +124,24 @@ function fibBands(fl, dly, hist) { // = candleFibBands (script.js), sur les 5 mi
   }
   return out;
 }
+function periodLevels(bars, d0t) { // = candlePeriodLevels (script.js) : PWH/PWL (vert) et PMH/PML (bleu) de la semaine / du mois précédant celui de D0
+  if (!bars || !bars.length || !d0t) return [];
+  const date = (t) => new Date((t + 7200) * 1000), week = (t) => Math.floor((Math.floor((t + 7200) / 86400) + 3) / 7), month = (t) => date(t).getUTCFullYear() * 12 + date(t).getUTCMonth();
+  const out = [];
+  for (const [key, th, tl, c] of [[week, 'PWH', 'PWL', '#22c55e'], [month, 'PMH', 'PML', '#3b82f6']]) {
+    const cur = key(d0t);
+    let k = null, hi = -Infinity, lo = Infinity;
+    for (let i = bars.length - 1; i >= 0; i--) {
+      const b = bars[i], kb = key(b[0]);
+      if (kb >= cur) continue;
+      if (k === null) k = kb; else if (kb !== k) break;
+      if (b[2] > hi) hi = b[2];
+      if (b[3] < lo) lo = b[3];
+    }
+    if (k !== null) out.push([hi, th, c], [lo, tl, c]);
+  }
+  return out;
+}
 function seriesOf(pair) {
   const m5 = read(`${OUT}/5/${pair}.json`), h1 = read(`${OUT}/60/${pair}.json`), h4 = read(`${OUT}/240/${pair}.json`);
   const off = h1[h1.length - 1][0] % 1800, a30 = agg(m5.slice(-(N + 25) * 6 - 6), 1800, off);
@@ -138,7 +156,9 @@ function seriesOf(pair) {
   try { w1 = completeWeekly(read(`data/candles/1W/${pair}.json`), d1); } catch { w1 = null; } // hebdo absent : W1 neutre
   const bias = { w: biasOf(w1), d: biasOf(d1), h: biasOf(withM5(h4.slice(-320), 14400)), u: biasOf(withM5(h1.slice(-320), 3600)) }; // BIAS W1 / D1 / H4 / H1 (demandé 2026-12-02)
   const fl = fibLevels(d1), fib = fl ? { fl, bands: fibBands(fl, d1, m5) } : null; // Fibo du site (2026-12-02)
-  return { '30': a30.map((g) => g.bar), '60': withM5(h1.slice(-80), 3600), '240': withM5(h4.slice(-80), 14400), '1D': d1, h1, bias, fib };
+  const pd = d1.length > 1 ? d1[d1.length - 2] : null; // PDH / PDL = plus haut / plus bas de D-1 (jaune), puis PWH/PWL et PMH/PML (2026-12-02)
+  const levels = (pd ? [[pd[2], 'PDH', '#F5B700'], [pd[3], 'PDL', '#F5B700']] : []).concat(periodLevels(d1, d1[d1.length - 1][0]));
+  return { '30': a30.map((g) => g.bar), '60': withM5(h1.slice(-80), 3600), '240': withM5(h4.slice(-80), 14400), '1D': d1, h1, bias, fib, levels };
 }
 const star = (cx, cy, r) => Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? r * 0.42 : r; return (cx + q * Math.cos(a)).toFixed(1) + ',' + (cy + q * Math.sin(a)).toFixed(1); }).join(' ');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -176,8 +196,9 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   svg += `<text x="14" y="30" style="fill:#d1d4dc;font:700 20px DejaVu Sans,Arial,sans-serif">${esc(pair)}</text>`;
   if (title) svg += `<text x="14" y="52" style="fill:#9598a1;font:13px DejaVu Sans,Arial,sans-serif">${esc(title.length > 70 ? title.slice(0, 68) + '…' : title)}</text>`;
   const raw = (hi - lo) / 6, p10 = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map((k) => k * p10).find((k) => k >= raw) || raw;
-  for (let v = Math.ceil(lo / st) * st; v <= hi; v += st) svg += `<line x1="${LEFT}" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#1c1f26"/><text x="${W - AX + 6}" y="${(y(v) + 4).toFixed(1)}" style="fill:#787b86;font:11px DejaVu Sans,Arial,sans-serif">${v.toFixed(dec)}</text>`;
-  let fibLab = '';
+  const grid = []; // prix de l'échelle : écrits à la fin, sauf s'ils touchent une étiquette Fibo / PDH... (2026-12-02)
+  for (let v = Math.ceil(lo / st) * st; v <= hi; v += st) { svg += `<line x1="${LEFT}" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#1c1f26"/>`; grid.push(v); }
+  const tags = []; // étiquettes de l'échelle de prix (Fibo, PDH/PDL, PWH/PWL, PMH/PML) : dessinées à la fin, écartées si elles se chevauchent (la ligne reste à sa place)
   if (S.fib) { // Fibo sur toute la largeur des 4 jeux, sous les bougies ; niveau ou zone hors de l'échelle : non affiché (échelle inchangée, comme le site)
     const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }, yT = TOP, yB = H - BOT, X0 = LEFT, X1 = W - AX;
     for (const z of S.fib.bands) {
@@ -188,8 +209,14 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       if (fv.v < lo || fv.v > hi) continue;
       const yy = y(fv.v).toFixed(1);
       svg += `<line x1="${X0}" x2="${X1}" y1="${yy}" y2="${yy}" stroke="#ff7a00" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="1.5 5" stroke-linecap="round"/>`;
-      fibLab += `<rect x="${X1 + 1}" y="${(+yy - 8).toFixed(1)}" width="${AX - 2}" height="16" rx="3" fill="#ff7a00" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(+yy + 4).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font:700 11px DejaVu Sans,Arial,sans-serif">${fv.t}%</text>`;
+      tags.push({ y: +yy, t: fv.t + '%', c: '#ff7a00' });
     }
+  }
+  for (const [v, t, c] of S.levels || []) { // PDH/PDL, PWH/PWL, PMH/PML : pointillés sur toute la largeur des 4 jeux, comme le Fibo ; hors de l'échelle = non affiché
+    if (v < lo || v > hi) continue;
+    const yy = y(v).toFixed(1);
+    svg += `<line x1="${LEFT}" x2="${W - AX}" y1="${yy}" y2="${yy}" stroke="${c}" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="1.5 4"/>`;
+    tags.push({ y: +yy, t, c });
   }
   for (const x of cs) {
     if (!x.c) continue;
@@ -208,7 +235,10 @@ export function renderSetsPng(pair, title = '', opts = {}) {
     }
     if (x.dn) svg += `<text x="${cx.toFixed(1)}" y="${Math.max(TOP - 4, y(h) - 8 - up).toFixed(1)}" text-anchor="middle" style="fill:${col};font:11px DejaVu Sans,Arial,sans-serif">${x.dn}</text>`;
   }
-  svg += fibLab; // étiquettes 38% / 50% / 61% sur l'échelle de prix, par-dessus les prix
+  for (const v of grid) if (!tags.some((a) => Math.abs(a.y - y(v)) < 14)) svg += `<text x="${W - AX + 6}" y="${(y(v) + 4).toFixed(1)}" style="fill:#787b86;font:11px DejaVu Sans,Arial,sans-serif">${v.toFixed(dec)}</text>`;
+  tags.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < tags.length; i++) if (tags[i].y - tags[i - 1].y < 17) tags[i].y = tags[i - 1].y + 17; // pas de chevauchement
+  for (const a of tags) svg += `<rect x="${W - AX + 1}" y="${(a.y - 8).toFixed(1)}" width="${AX - 2}" height="16" rx="3" fill="${a.c}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + 4).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font:700 11px DejaVu Sans,Arial,sans-serif">${a.t}</text>`;
   for (let g = 0; g < SETS.length; g++) { // nom de chaque jeu en bas, sous ses bougies (au-dessus, il chevauchait les heures et les marques)
     const own = cs.filter((x) => x.g === g), v = own.filter((x) => x.c);
     if (!v.length) continue;
