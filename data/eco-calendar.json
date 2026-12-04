@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T16:14:17.328Z",
+  "timestamp": "2026-12-04T08:56:15.941Z",
   "ffWeek": {
     "start": "2026-11-29T00:00:00-05:00",
     "end": "2026-12-06T05:00:00.000Z"
@@ -15879,7 +15879,7 @@
       "impact": "Low",
       "forecast": "0.2%",
       "previous": "-0.5%",
-      "actual": ""
+      "actual": "1.7%"
     },
     {
       "title": "Construction PMI",
@@ -16084,7 +16084,7 @@
       "country": "GBP",
       "date": "2026-12-11T07:00:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "0.1%",
       "previous": "0.2%",
       "actual": "",
       "src": "tv"
@@ -16326,6 +16326,16 @@
       "impact": "High",
       "forecast": "",
       "previous": "0.2%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "NAB Business Confidence",
+      "country": "AUD",
+      "date": "2027-01-04T00:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
       "actual": "",
       "src": "tv"
     }
