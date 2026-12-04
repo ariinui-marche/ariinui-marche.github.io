@@ -1003,6 +1003,17 @@ function candleHistBars(id) {
   return rp.on && rp.id === id ? candleRpBars(h.bars, id) : h.bars;
 }
 const CANDLE_STATIC = new Set('EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ').flatMap((p) => [p + '|1D', p + '|1W', p + '|60', p + '|240', p + '|5', p + '|1'])); // couples paire|timeframe servis par data/candles/<tf>/<paire>.json (workflow fetch-static-candles.yml)
+// v304 : paires voisines en 1 / 5 min : seulement les 600 dernières barres (« .recent », < 10 Ko) pour un affichage immédiat au changement de paire ; l'historique complet se charge quand la paire est affichée
+const candleHistPre = {};
+function candleHistPreload(id) {
+  const tf = candleHistTf, key = id + '|' + tf;
+  if ((tf !== '1' && tf !== '5') || rp.on || !CANDLE_STATIC.has(key) || (candleHistData[key] && candleHistData[key].bars.length) || Date.now() - (candleHistPre[key] || 0) < 60000) return;
+  candleHistPre[key] = Date.now();
+  fetch(`https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/${tf}/${id}.recent.json`, { cache: 'no-store', signal: AbortSignal.timeout(15000) })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((j) => { const h = candleHistData[key]; if (j && j.bars && j.bars.length && !(h && h.bars.length)) candleHistData[key] = { bars: j.bars, at: 0, busy: false, pre: true, upd: Date.parse(j.updated) || 0 }; })
+    .catch(() => { /* chargé normalement à l'affichage */ });
+}
 function candleHistEnsure(id, tfx) { // charge (au plus toutes les 25 s) les bougies de la paire affichée, puis redessine EN PLACE
   if (!id || (candleHistTf === '0' && !tfx)) return;
   if (!tfx && window.CDV && window.CDV.holdIC(id)) return; // 1 / 5 min en direct Deriv : fichiers IC inutiles (repris en secours si Deriv ne répond pas)
@@ -2229,7 +2240,7 @@ function candleNavUpdate() {
   const lid = candleCurId();
   if (lid && document.getElementById('candleList').clientWidth) { try { localStorage.setItem(CANDLE_LAST_LS, lid); } catch (e) { /* pas de stockage */ } } // mémorise le symbole à l'écran
   candleHistEnsure(candleCurId());
-  { const sl = [...candleSlides()], ci = candleIndex(); for (const k of [ci, ci - 1, ci + 1]) if (sl[k]) candleDayEnsure(sl[k].dataset.id); }
+  { const sl = [...candleSlides()], ci = candleIndex(); for (const k of [ci, ci - 1, ci + 1]) if (sl[k]) candleDayEnsure(sl[k].dataset.id); for (const k of [ci - 1, ci + 1]) if (sl[k]) candleHistPreload(sl[k].dataset.id); }
   candleResetUpdate();
   const n = candleSlides().length, i = Math.min(candleIndex(), Math.max(0, n - 1));
   const c = document.getElementById('candleCount');
