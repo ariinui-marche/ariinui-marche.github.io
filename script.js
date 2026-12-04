@@ -1596,8 +1596,25 @@ function candleSetsCandles(sets) { // positions (en unités) : un espace entre l
   return out;
 }
 const candleScaleDay = (day, cs) => Object.assign({}, day, { c: Object.assign({}, day && day.c, Object.fromEntries(cs.map((x, k) => ['s' + k, x.c]).filter((e) => e[1]))) }); // l'échelle de prix contient toutes les bougies affichées
+// v305 : pas de saut de cadrage : une paire n'est dessinée qu'une fois ses données de cadrage là (bougies de gauche + jeux 30m / 1h / 4h / D), 1,5 s d'attente au plus
+const candleFrameWait = {};
+function candleFrameReady(id) {
+  if (!id || rp.on) return true;
+  const has = (k) => { const h = candleHistData[id + '|' + k]; return !!(h && h.bars.length); };
+  const on = new Set(candleSetsOn().map(([k]) => k));
+  const ok = (candleHistTf === '0' || !!candleHistBars(id)) && (!on.has('60') || has('60')) && (!on.has('240') || has('240')) && (!on.has('1D') || has('1D'))
+    && (!on.has('30') || !!((candleDay5[id] && candleDay5[id].bars.length) || (window.CDV && window.CDV.m5 && window.CDV.m5(id))));
+  const k = id + '|' + candleHistTf;
+  if (ok) { delete candleFrameWait[k]; return true; }
+  const t = candleFrameWait[k] || (candleFrameWait[k] = Date.now());
+  if (Date.now() - t >= 1500) return true; // données en retard : on dessine quand même
+  clearTimeout(candleFrameReady['t' + id]);
+  candleFrameReady['t' + id] = setTimeout(() => { if (!cg.mode && !cg.pts.size) candleRedraw(id, candleViewOf(id)); }, 200);
+  return false;
+}
 function candleSvg(day, dly, view, id) {
   const rpx = candleRpPoh(id); // replay : POH / daily calculés à la position du replay
+  if (!rpx && !candleFrameReady(id)) return '';
   if (rpx) { day = rpx.day; dly = rpx.dly; }
   const dv = !rpx && candleDv(id);
   const dvx = !rpx && !!(window.CDV && window.CDV.covers(id)) && (candleHistTf === '1' || candleHistTf === '5'); // v301 : symboles du direct en 1 / 5 min = plans CDX SW du module direct (sur bougies IC + direct)
