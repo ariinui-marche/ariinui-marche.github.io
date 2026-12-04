@@ -1606,6 +1606,7 @@ function candleFrameReady(id) {
     && (!on.has('30') || !!((candleDay5[id] && candleDay5[id].bars.length) || (window.CDV && window.CDV.m5 && window.CDV.m5(id))));
   const k = id + '|' + candleHistTf;
   if (ok) { delete candleFrameWait[k]; return true; }
+  if (id !== candleCurId()) { delete candleFrameWait[k]; return false; } // paire pas à l'écran : dessinée quand elle le devient (attente comptée à partir de là)
   const t = candleFrameWait[k] || (candleFrameWait[k] = Date.now());
   if (Date.now() - t >= 1500) return true; // données en retard : on dessine quand même
   clearTimeout(candleFrameReady['t' + id]);
@@ -2257,6 +2258,7 @@ function candleNavUpdate() {
   const lid = candleCurId();
   if (lid && document.getElementById('candleList').clientWidth) { try { localStorage.setItem(CANDLE_LAST_LS, lid); } catch (e) { /* pas de stockage */ } } // mémorise le symbole à l'écran
   candleHistEnsure(candleCurId());
+  { const ch = lid && document.querySelector(`.cd-chart[data-pair="${lid}"]`); if (ch && !ch.querySelector('svg') && !cg.mode && !cg.pts.size) candleRedraw(lid, candleViewOf(lid)); } // v305 : paire restée vide (données en attente) : dessinée dès qu'elle est à l'écran
   { const sl = [...candleSlides()], ci = candleIndex(); for (const k of [ci, ci - 1, ci + 1]) if (sl[k]) candleDayEnsure(sl[k].dataset.id); for (const k of [ci - 1, ci + 1]) if (sl[k]) candleHistPreload(sl[k].dataset.id); }
   candleResetUpdate();
   const n = candleSlides().length, i = Math.min(candleIndex(), Math.max(0, n - 1));
