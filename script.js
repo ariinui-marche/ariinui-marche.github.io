@@ -1009,21 +1009,29 @@ function candleHistEnsure(id, tfx) { // charge (au plus toutes les 25 s) les bou
   if (!tfx && (candlePlans || candleZones) && candleHistTf === '5') candleHistEnsure(id, '1'); // plans en 5 min : confirmation sur les barres 1 min
   if (!tfx && candleZones && candleHistTf === '60') candleHistEnsure(id, '5'); // boules de sweep en 1h
   const tf = tfx || candleHistTf, key = id + '|' + tf, h = candleHistData[key] || (candleHistData[key] = { bars: [], at: 0, busy: false });
+  // v301 : 1h / 4h / 1D des AUTRES paires (BIAS, voisines) = fichier léger « .recent » (400 barres) ; la paire affichée (et le replay) = fichier complet
+  const lightOk = (tf === '60' || tf === '240' || tf === '1D') && !rp.on && id !== candleCurId();
+  if (h.light && !lightOk && !h.busy) h.at = 0; // la paire devient celle affichée : fichier complet tout de suite
   if (h.busy || Date.now() - h.at < (tf === '1' || tf === '5' ? 25000 : 300000)) return; // 1h / 4h / 1D : fichiers plus lourds, rechargés au plus toutes les 5 min
   h.busy = true;
   // 1 min / 5 min : après le 1er chargement complet (historique), on ne redemande que les bougies récentes (dernière = en formation)
-  const since = (tf === '1' || tf === '5') && h.bars.length ? h.bars[h.bars.length - 1][0] : 0;
+  const since = (tf === '1' || tf === '5') && h.bars.length && !h.pre ? h.bars[h.bars.length - 1][0] : 0; // pre = barres gardées sur l'appareil : 1re lecture complète
   // Fichier statique (GitHub, 0 requête Vercel). 1D / 1W : data/candles du site ; 1m / 5m / 1h / 4h : branche candle-data.
   // 1m / 5m : après le 1er chargement on ne relit que le petit fichier « .recent.json » (dernières barres) ; s'il ne remonte pas jusqu'à notre dernière barre, on relit le fichier complet.
   const stBase = tf === '1D' || tf === '1W' ? `./data/candles/${tf}/` : `https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/${tf}/`;
   const stGet = (suffix) => fetch(`${stBase}${id}${suffix}.json`, { cache: 'no-store', signal: AbortSignal.timeout(20000) }).then((r) => (r.ok ? r.json() : null)).then((j) => (j && j.bars && j.bars.length ? j : null)).catch(() => null);
   const staticFirst = !CANDLE_STATIC.has(key) ? Promise.resolve(null)
     : since ? stGet('.recent').then((j) => (j && j.bars[0][0] <= since ? Object.assign({}, j, { bars: j.bars.filter((b) => b[0] >= since) }) : stGet('').then((f) => f && Object.assign(f, { full: true }))))
-      : stGet('');
+      : lightOk ? stGet('.recent').then((r) => (r ? Object.assign(r, { light: true }) : stGet('')))
+        : (tf === '1' || tf === '5') ? stGet('.recent').then((r) => { // 1 / 5 min : les 600 dernières barres s'affichent tout de suite, l'historique complet (jusqu'à 1,2 Mo) suit
+          if (r && (!h.bars.length || h.pre)) { h.bars = r.bars; h.pre = false; h.upd = Date.parse(r.updated) || 0; if (tf === candleHistTf && id === candleCurId() && !cg.mode) candleRedraw(id, candleViewOf(id)); }
+          return stGet('').then((f) => f || r);
+        })
+          : stGet('');
   return staticFirst
     .then((sj) => sj) // plus de repli Vercel (économie du quota) : fichiers GitHub seulement
     .then((j) => {
-      if (j && j.bars && j.bars.length) { h.bars = since && !j.full ? h.bars.filter((b) => b[0] < since).concat(j.bars) : j.bars; h.upd = Date.parse(j.updated) || 0; }
+      if (j && j.bars && j.bars.length) { h.bars = since && !j.full ? h.bars.filter((b) => b[0] < since).concat(j.bars) : j.bars; h.upd = Date.parse(j.updated) || 0; h.light = !!j.light; h.pre = false; if (id === candleCurId()) candleFastSave(id); }
       if ((tf === candleHistTf || tf === '1D' || tf === '1W' || tf === '240' || tf === '60' || rp.on || (candleZones && tf === '5' && candleHistTf === '60') || ((candlePlans || candleZones) && tf === '1' && candleHistTf === '5')) && !(cg.mode)) candleRedraw(id, candleViewOf(id));
       if (!since && tf === '1' && (id === 'EURUSD' || id === 'XAUUSD') && h.bars.length && !h.deep && !(window.CDV && window.CDV.covers(id))) candleDeepLoad(id, h); // historique profond MT5 1 min : EURUSD 250 000, XAUUSD 500 000 barres
     })
@@ -1150,7 +1158,12 @@ function candleBiasLoad(id, tf) {
   if (candleBiasQd.has(k)) return;
   candleBiasQd.add(k); candleBiasQ.push([id, tf]); candleBiasPump();
 }
+let candleBiasT0 = 0;
 function candleBiasPump() {
+  // v301 : la paire affichée d'abord ; les fichiers BIAS des autres paires attendent qu'elle soit chargée (4 s au plus)
+  const cur = candleCurId();
+  if (!candleBiasT0) candleBiasT0 = Date.now();
+  if (cur && Date.now() - candleBiasT0 < 4000 && [candleHistTf, '60', '240', '1D'].some((tf) => { if (tf === '0') return false; const h = candleHistData[cur + '|' + tf]; return !h || !h.bars.length; })) { clearTimeout(candleBiasPump.t); candleBiasPump.t = setTimeout(candleBiasPump, 300); return; }
   while (candleBiasRun < 4 && candleBiasQ.length) {
     const [id, tf] = candleBiasQ.shift(); candleBiasRun++;
     Promise.resolve(candleHistEnsure(id, tf)).catch(() => {}).finally(() => { candleBiasRun--; candleBiasQd.delete(id + '|' + tf); candleBiasSync(); candleBiasPump(); });
@@ -1433,6 +1446,25 @@ const candleSetsOn = () => CANDLE_SETS.filter(([k]) => !candleSetOff.has(k));
 const CANDLE_UNITS_MIN = 12; // plancher : la largeur des bougies de l'historique dépend de ce total, elle ne doit pas exploser quand on masque des jeux
 const candleRightUnits = () => { const on = candleSetsOn(); return Math.max(CANDLE_UNITS_MIN, on.reduce((a, [k]) => a + candleSetN[k], 0) + CANDLE_SET_GAP * Math.max(0, on.length - 1) + 2); };
 const candleDay5 = {}; // paire -> { bars, at, busy } : 5 min récentes, pour les bougies en formation et le jeu 30m
+// v301 : affichage instantané : les dernières bougies de la paire affichée gardées sur l'appareil (500 par tf), remises au prochain chargement puis remplacées par les fichiers frais
+const CANDLE_FAST_LS = 'candleFastV1';
+function candleFastSave(id) {
+  clearTimeout(candleFastSave.t);
+  candleFastSave.t = setTimeout(() => {
+    if (!id || rp.on) return;
+    const d = {};
+    for (const tf of new Set([candleHistTf, '60', '240', '1D'])) { const h = candleHistData[id + '|' + tf]; if (tf !== '0' && h && h.bars.length) d[tf] = h.bars.slice(-500); }
+    const m = candleDay5[id];
+    try { localStorage.setItem(CANDLE_FAST_LS, JSON.stringify({ id, at: Date.now(), d, m5: m && m.bars.length ? m.bars.slice(-300) : null })); } catch (e) { /* quota : sans cache */ }
+  }, 3000);
+}
+try {
+  const j = JSON.parse(localStorage.getItem(CANDLE_FAST_LS) || 'null');
+  if (j && j.id && Date.now() - j.at < 3 * 86400000) {
+    for (const tf of Object.keys(j.d || {})) if (!candleHistData[j.id + '|' + tf] && j.d[tf].length) candleHistData[j.id + '|' + tf] = { bars: j.d[tf], at: 0, busy: false, pre: true, light: tf === '60' || tf === '240' || tf === '1D' };
+    if (j.m5 && j.m5.length) candleDay5[j.id] = { bars: j.m5, at: 0, busy: false };
+  }
+} catch (e) { /* pas de cache */ }
 function candleDayEnsure(id) { // charge les 1h, 4h, 1D et les 5 min récentes de la paire
   if (!id) return;
   candleHistEnsure(id, '60');
@@ -1939,7 +1971,7 @@ function candleSvg(day, dly, view, id) {
   }
   const axl = axT.map((a) => `<rect x="${W - AX + 1}" y="${(a.y - 8).toFixed(1)}" width="${AX - 2}" height="16" rx="3" fill="${a.c}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + 3.5).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:10px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
   const fibL = fibShow.map((a) => `<rect class="pc-fib" x="${(W - AX + 1).toFixed(1)}" y="${(a.y - fibH / 2).toFixed(2)}" width="${(AX - 2).toFixed(1)}" height="${fibH.toFixed(2)}" rx="${Math.min(3, fibH / 4).toFixed(1)}" fill="${CANDLE_FIB_COL}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + fibFs * 0.35).toFixed(2)}" text-anchor="middle" style="fill:#0b0b0b;font-size:${fibFs.toFixed(1)}px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
-  const cdTxt = dv ? window.CDV.countdown(id) : '';
+  const cdTxt = !RP && id && window.CDV ? window.CDV.countdown(id) : ''; // vide hors direct 1 / 5 min
   const cdTag = cdTxt ? `<rect class="pc-cd" x="${W - AX + 1}" y="${(yl + 10).toFixed(1)}" width="${AX - 2}" height="14" fill="${lastCol}"/><text class="pc-cdt" x="${W - AX + 3}" y="${(yl + 20).toFixed(1)}" style="fill:#fff;font-size:10px">${cdTxt}</text>` : '';
   const src = !RP && id && window.CDV ? window.CDV.badge(id) : null;
   const srcTag = src ? `<text class="pc-src" x="12" y="61" style="fill:${src.color};font-size:10px;font-weight:700;pointer-events:none">${src.text}</text>` : '';

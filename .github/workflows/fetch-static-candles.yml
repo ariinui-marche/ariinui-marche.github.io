@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-save --no-package-lock ws
-      - run: node scripts/fetch-static-candles.mjs ALL 1D
+      - run: RECENT=400 node scripts/fetch-static-candles.mjs ALL 1D   # + data/candles/1D/<paire>.recent.json (fichier léger, v301)
       - run: node scripts/fetch-static-candles.mjs ALL 1W
       - run: node scripts/build-daily-tv.mjs
       - name: Commit and push if changed
