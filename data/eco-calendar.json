@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T08:56:15.941Z",
+  "timestamp": "2026-12-04T17:34:33.562Z",
   "ffWeek": {
     "start": "2026-11-29T00:00:00-05:00",
     "end": "2026-12-06T05:00:00.000Z"
@@ -15888,7 +15888,7 @@
       "impact": "Low",
       "forecast": "44.2",
       "previous": "43.6",
-      "actual": ""
+      "actual": "43.0"
     },
     {
       "title": "Italian Retail Sales m/m",
@@ -15897,7 +15897,7 @@
       "impact": "Low",
       "forecast": "0.1%",
       "previous": "0.1%",
-      "actual": ""
+      "actual": "-0.2%"
     },
     {
       "title": "Retail Sales m/m",
@@ -15906,7 +15906,7 @@
       "impact": "Low",
       "forecast": "0.3%",
       "previous": "-0.7%",
-      "actual": ""
+      "actual": "0.4%"
     },
     {
       "title": "Unemployment Rate",
@@ -15915,7 +15915,7 @@
       "impact": "High",
       "forecast": "6.7%",
       "previous": "6.7%",
-      "actual": ""
+      "actual": "6.4%"
     },
     {
       "title": "Unemployment Rate",
@@ -15924,7 +15924,7 @@
       "impact": "High",
       "forecast": "4.1%",
       "previous": "4.1%",
-      "actual": ""
+      "actual": "4.0%"
     },
     {
       "title": "Employment Change",
@@ -15933,7 +15933,7 @@
       "impact": "High",
       "forecast": "19.2K",
       "previous": "-4.7K",
-      "actual": ""
+      "actual": "23.9K"
     },
     {
       "title": "Average Hourly Earnings m/m",
@@ -15942,7 +15942,7 @@
       "impact": "High",
       "forecast": "0.3%",
       "previous": "0.4%",
-      "actual": ""
+      "actual": "0.2%"
     },
     {
       "title": "Non-Farm Employment Change",
@@ -15951,7 +15951,7 @@
       "impact": "High",
       "forecast": "92K",
       "previous": "165K",
-      "actual": ""
+      "actual": "-6K"
     },
     {
       "title": "German Buba President Nagel Speaks",
@@ -15969,7 +15969,7 @@
       "impact": "Low",
       "forecast": "57.5",
       "previous": "58.3",
-      "actual": ""
+      "actual": "55.8"
     },
     {
       "title": "Prelim UoM Consumer Sentiment",
@@ -15978,7 +15978,7 @@
       "impact": "Medium",
       "forecast": "53.4",
       "previous": "51.0",
-      "actual": ""
+      "actual": "55.7"
     },
     {
       "title": "Prelim UoM Inflation Expectations",
@@ -15987,7 +15987,7 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "4.3%",
-      "actual": ""
+      "actual": "3.5%"
     },
     {
       "title": "NAB Business Confidence",
@@ -16024,7 +16024,7 @@
       "country": "USD",
       "date": "2026-12-09T15:00:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "3.67M",
       "previous": "3.75M",
       "actual": "",
       "src": "tv"
@@ -16054,7 +16054,7 @@
       "country": "USD",
       "date": "2026-12-10T13:30:00.000Z",
       "impact": "High",
-      "forecast": "2.7%",
+      "forecast": "2.9%",
       "previous": "2.6%",
       "actual": "",
       "src": "tv"
@@ -16064,7 +16064,7 @@
       "country": "USD",
       "date": "2026-12-10T13:30:00.000Z",
       "impact": "High",
-      "forecast": "0%",
+      "forecast": "-0.1%",
       "previous": "0.4%",
       "actual": "",
       "src": "tv"
@@ -16074,7 +16074,7 @@
       "country": "USD",
       "date": "2026-12-10T13:30:00.000Z",
       "impact": "High",
-      "forecast": "3.9%",
+      "forecast": "3.7%",
       "previous": "3.7%",
       "actual": "",
       "src": "tv"
@@ -16336,6 +16336,46 @@
       "impact": "High",
       "forecast": "",
       "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Ivey PMI",
+      "country": "CAD",
+      "date": "2027-01-04T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "52",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Ivey PMI s.a",
+      "country": "CAD",
+      "date": "2027-01-04T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "55.8",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "ISM Services PMI",
+      "country": "USD",
+      "date": "2027-01-04T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "55.8",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "ISM Manufacturing PMI",
+      "country": "USD",
+      "date": "2027-01-04T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "55.4",
       "actual": "",
       "src": "tv"
     }
