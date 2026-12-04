@@ -1439,7 +1439,6 @@ function candleDayEnsure(id) { // charge les 1h, 4h, 1D et les 5 min récentes d
   candleHistEnsure(id, '240');
   candleHistEnsure(id, '1D'); // jeu journalier + PWH/PWL et PMH/PML (au plus toutes les 5 min)
   if (candleZones && candleHistTf === '60') candleHistEnsure(id, '5'); // boules de sweep en 1h : calculées sur les 5 min (fichier GitHub)
-  if (window.CDV && window.CDV.holdIC(id)) return; // jeux de droite fournis par Deriv
   const m = candleDay5[id] || (candleDay5[id] = { bars: [], at: 0, busy: false });
   if (m.busy || Date.now() - m.at < 55000) return;
   m.busy = true;
@@ -1460,8 +1459,8 @@ function candleAgg(bars, sec, off) { // barres fines -> barres de "sec" secondes
   return agg;
 }
 function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu ; replay : seules les barres closes avant la position (jamais le futur)
-  if (!rpCut && candleDv(id)) return window.CDV.tfBars(id, tf);
-  const H = (k) => { const h = candleHistData[id + '|' + k], b = h && h.bars.length ? h.bars : null, t = !rpCut && window.CDV && window.CDV.tail ? window.CDV.tail(id, k, b) : b; return t && t.length ? t : null; }; // dernières bougies en direct si possible
+  // jeux identiques sur tous les tf (1m / 5m compris) : historique IC + dernières bougies en direct, découpage IC
+  const H =(k) => { const h = candleHistData[id + '|' + k], b = h && h.bars.length ? h.bars : null, t = !rpCut && window.CDV && window.CDV.tail ? window.CDV.tail(id, k, b) : b; return t && t.length ? t : null; }; // dernières bougies en direct si possible
   const m = candleDay5[id], m5 = rpCut ? null : (window.CDV && window.CDV.m5 && window.CDV.m5(id)) || (m && m.bars.length ? m.bars : null);
   let bars;
   if (tf === '30') {
@@ -1502,7 +1501,7 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   if (rpCut || !window.CDXP || !window.CDX || !bars || bars.length < 22) return null;
   const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4], ck = id + '|' + tf, c = candleSetSwCache[ck];
   if (c && c.k === k) return c.by;
-  const K = window.CDV && window.CDV.keys && candleDv(id) ? window.CDV.keys(id) : window.CDX.brokerKeys;
+  const K = window.CDX.brokerKeys; // même découpage sur tous les tf
   const SM = window.CDXP.sweepMarks, sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
   const per = (b, key) => { const k0 = key(b[0][0]), f = b.find((x) => key(x[0]) >= k0 + 2); return f ? SM(b, 0, f[0], key, false) : []; };
   const src = tf === '240' ? candleTfBars(id, '60', 3600, dly, 0) || bars : bars, marks = [];
@@ -1559,7 +1558,7 @@ function candleSvg(day, dly, view, id) {
   if (rpx) { day = rpx.day; dly = rpx.dly; }
   const dv = !rpx && candleDv(id);
   if (dv) { day = Object.assign({}, day, { c: {} }); dly = window.CDV.daily(id).slice(-4); }
-  const sets = candleSetsOf(id, dly, rpx ? rp.t + (+candleHistTf || 1) * 60 : 0);
+  const sets = candleSetsOf(id, dv ? (candleDaily || {})[id] : dly, rpx ? rp.t + (+candleHistTf || 1) * 60 : 0);
   const cs = candleSetsCandles(sets);
   const units = candleRightUnits();
   const vals = cs.filter((x) => x.c);
@@ -2019,7 +2018,7 @@ function candleGeo(id) {
   const { W, H } = candleDims(), { AX, TOP, BOT } = CANDLE_G;
   const rpx = candleRpPoh(id), dvg = !rpx && candleDv(id);
   const dl = rpx ? rpx.dly : dvg ? window.CDV.daily(id).slice(-4) : (candleDaily || {})[id], gd = rpx ? rpx.day : dvg ? Object.assign({}, candleDays[id], { c: {} }) : candleDays[id];
-  const sc = candleScale(dl, candleScaleDay(gd, candleSetsCandles(candleSetsOf(id, dl, rpx ? rp.t + (+candleHistTf || 1) * 60 : 0))), candleHistBars(id)) || { hi: 1, lo: 0 };
+  const sc = candleScale(dl, candleScaleDay(gd, candleSetsCandles(candleSetsOf(id, dvg ? (candleDaily || {})[id] : dl, rpx ? rp.t + (+candleHistTf || 1) * 60 : 0))), candleHistBars(id)) || { hi: 1, lo: 0 };
   return { plotW: W - AX, plotH: H - TOP - BOT, baseRng: sc.hi - sc.lo, cenB: (sc.hi + sc.lo) / 2 };
 }
 function candleBeginGesture(rect) {
