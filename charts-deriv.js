@@ -295,12 +295,18 @@
   }
 
   // ── Arii CDX SW (bougies clôturées seulement) ──
+  // v301 : calculé sur les bougies affichées (historique IC + fin en direct), découpage IC ; mêmes réglages (BB 2.0, 4 jours)
+  const cdxStore = {}; // id -> { 1 | 5 : { key, plans, zones } }
   function runCdx(id) {
-    const s = store[id], tf = tfNow(), list = bars(id);
+    const tf = tfNow(), list = tf && !rp.on ? candleHistBars(id) : null;
+    if (!list) return;
+    const s = { cdx: cdxStore[id] || (cdxStore[id] = {}) };
     let end = list.length;
     if (end && list[end - 1][0] + tf * 60 > now()) end -= 1;
-    if (!s.done || end < 300 || pending) return; // calcul seulement sur l'historique complet
-    const key = list[end - 1][0] + '|' + list[0][0];
+    if (end < 300 || pending) return;
+    const h1x = tf === 5 ? candleHistData[id + '|1'] : null, m1src = tf === 5 ? tail(id, '1', h1x && h1x.bars.length ? h1x.bars : null) : null;
+    if (tf === 5 && (!m1src || !m1src.length)) return; // le 5 min a besoin du 1 min
+    const key = list[end - 1][0] + '|' + list[0][0] + '|' + list[end - 1][4] + (m1src ? '|' + m1src[m1src.length - 1][0] : '');
     const cur = s.cdx[tf];
     if (cur && cur.key === key) return;
     if (!worker) {
@@ -310,7 +316,7 @@
           const p = pending;
           if (!p || e.data.seq !== p.seq) return;
           pending = null;
-          store[p.id].cdx[p.tf] = { key: p.key, plans: e.data.res.plans || [], zones: e.data.res.zones };
+          (cdxStore[p.id] || (cdxStore[p.id] = {}))[p.tf] = { key: p.key, plans: e.data.res.plans || [], zones: e.data.res.zones };
           dirty = true;
         };
         worker.onerror = () => { pending = null; worker = null; };
@@ -318,14 +324,14 @@
     }
     const bs = candlePack(list.slice(Math.max(0, end - 30000), end));
     let m1 = null;
-    if (tf === 5) { const stop = list[end - 1][0] + 300; let n = s.m1.length; while (n > 0 && s.m1[n - 1][0] >= stop) n -= 1; m1 = candlePack(s.m1.slice(0, n)); }
+    if (tf === 5) { const stop = list[end - 1][0] + 300, t0 = list[Math.max(0, end - 30000)][0]; let n = m1src.length; while (n > 0 && m1src[n - 1][0] >= stop) n -= 1; let a = 0; while (a < n && m1src[a][0] < t0) a += 1; m1 = candlePack(m1src.slice(a, n)); }
     seq += 1; pending = { id, tf, key, seq };
-    worker.postMessage({ ck: id + '|' + tf, key, seq, bs, m1, tf: String(tf), opts: { feed: 'deriv', session: SYMS[id].session, digits: SYMS[id].digits, bbMult: BB_MULT, winDays: WIN_DAYS } }, m1 ? [bs.buffer, m1.buffer] : [bs.buffer]);
+    worker.postMessage({ ck: id + '|' + tf, key, seq, bs, m1, tf: String(tf), opts: { digits: SYMS[id].digits, bbMult: BB_MULT, winDays: WIN_DAYS } }, m1 ? [bs.buffer, m1.buffer] : [bs.buffer]);
   }
 
   // repères dessinés dans le repère de CHARTS : { zones (derrière les bougies), marks (devant), hits (plans cliquables) }
   function overlay(id, k) {
-    const { y, hist, edge, hs, sg, xMax, H, TOP } = k, res = store[id].cdx[tfNow()];
+    const { y, hist, edge, hs, sg, xMax, H, TOP } = k, res = (cdxStore[id] || {})[tfNow()];
     const out = { zones: '', marks: '', hits: [] };
     if (!res || !res.zones || !hist.length) return out;
     const f = (v) => v.toFixed(1);
@@ -428,11 +434,11 @@
     else if (!closed && Date.now() - Math.max(lastMsg, openedAt) > 45000) connect(id);
     else if (closed && Date.now() - openedAt > 60000) connect(id);
     wasId = id;
-    if (active(id)) runCdx(id);
-    else { candleHistEnsure(id); candleDayEnsure(id); } // 1h / 4h / 1D / 1W : historique IC tout de suite (lecture limitée par ces fonctions) // secours IC (lecture limitée par ces fonctions)
+    candleHistEnsure(id); candleDayEnsure(id); // lectures limitées par ces fonctions
+    runCdx(id); // plans CDX SW du 1 / 5 min (Worker, relancé seulement si les bougies changent) // 1h / 4h / 1D / 1W : historique IC tout de suite (lecture limitée par ces fonctions) // secours IC (lecture limitée par ces fonctions)
     // redessin : au plus une fois par seconde, jamais pendant un geste (rien ne bouge sous le doigt)
     const b = badge(id), label = b ? b.text : '';
-    if ((dirty || label !== lastBadge || active(id) || liveFor(id)) && Date.now() - lastDraw >= 950 && !cg.mode && !cg.pts.size) {
+    if ((dirty || label !== lastBadge || liveFor(id)) && Date.now() - lastDraw >= 950 && !cg.mode && !cg.pts.size) {
       dirty = false; lastBadge = label; lastDraw = Date.now();
       candleRedraw(id, candleViewOf(id));
     }
@@ -441,5 +447,5 @@
   document.addEventListener('visibilitychange', () => { retryAt = 0; tick(); });
   window.addEventListener('online', () => { retryAt = 0; disconnect(); });
 
-  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge, keys: keysOf, tail, m5: m5Live };
+  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge, keys: keysOf, tail, m5: m5Live, cdx: (id) => cdxStore[id] };
 })();

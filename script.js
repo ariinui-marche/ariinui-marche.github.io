@@ -1589,6 +1589,7 @@ function candleSvg(day, dly, view, id) {
   const rpx = candleRpPoh(id); // replay : POH / daily calculés à la position du replay
   if (rpx) { day = rpx.day; dly = rpx.dly; }
   const dv = !rpx && candleDv(id);
+  const dvx = !rpx && !!(window.CDV && window.CDV.covers(id)) && (candleHistTf === '1' || candleHistTf === '5'); // v301 : symboles du direct en 1 / 5 min = plans CDX SW du module direct (sur bougies IC + direct)
   if (dv) { day = Object.assign({}, day, { c: {} }); dly = window.CDV.daily(id).slice(-4); }
   const sets = candleSetsOf(id, dv ? (candleDaily || {})[id] : dly, rpx ? rp.t + (+candleHistTf || 1) * 60 : 0);
   const cs = candleSetsCandles(sets);
@@ -1859,11 +1860,11 @@ function candleSvg(day, dly, view, id) {
         for (const [pts, col] of [[mid, '#2962FF'], [up, '#F23645'], [low, '#089981']]) hb += `<polyline class="pc-bb" points="${pts.join(' ')}" fill="none" stroke="${col}" stroke-width="0.9" stroke-linejoin="round"/>`;
       }
     }
-    if (dv && candleZones) { // Arii CDX SW calculé sur les bougies Deriv, dessiné comme sur TradingView (bouton « Zones »)
+    if (dvx && candleZones) { // Arii CDX SW calculé sur les bougies Deriv, dessiné comme sur TradingView (bouton « Zones »)
       const ov = window.CDV.overlay(id, { y, hist, edge, hs, sg, xMax: W - AX, H, TOP });
       zoneSvg += ov.zones; hb += ov.marks; candlePlanHits[id] = ov.hits;
     }
-    if (!dv && !RP && !is1D && (candleHistTf === '1' || candleHistTf === '5')) { // plans Arii CDX SW : boîte de risque (entrée -> stop) + boîte de gain jusqu'au pic en R, couleur de la session
+    if (!dvx && !RP && !is1D && (candleHistTf === '1' || candleHistTf === '5')) { // plans Arii CDX SW : boîte de risque (entrée -> stop) + boîte de gain jusqu'au pic en R, couleur de la session
       const pls = candlePlansGet(id, candleHistTf, hist);
       const idxOf = (t) => { let a = 0, b = hist.length - 1; while (a < b) { const m = (a + b + 1) >> 1; if (hist[m][0] <= t) a = m; else b = m - 1; } return a; };
       const xOf = (k) => edge - (Math.floor((hist.length - 1 - k) / sg) + 0.5) * hs;
