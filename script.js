@@ -1024,14 +1024,14 @@ function candleHistEnsure(id, tfx) { // charge (au plus toutes les 25 s) les bou
     : since ? stGet('.recent').then((j) => (j && j.bars[0][0] <= since ? Object.assign({}, j, { bars: j.bars.filter((b) => b[0] >= since) }) : stGet('').then((f) => f && Object.assign(f, { full: true }))))
       : lightOk ? stGet('.recent').then((r) => (r ? Object.assign(r, { light: true }) : stGet('')))
         : (tf === '1' || tf === '5') ? stGet('.recent').then((r) => { // 1 / 5 min : les 600 dernières barres s'affichent tout de suite, l'historique complet (jusqu'à 1,2 Mo) suit
-          if (r && (!h.bars.length || h.pre)) { h.bars = r.bars; h.pre = false; h.upd = Date.parse(r.updated) || 0; if (tf === candleHistTf && id === candleCurId() && !cg.mode) candleRedraw(id, candleViewOf(id)); }
+          if (r && (!h.bars.length || h.pre)) { h.bars = r.bars; h.pre = false; h.part = true; h.upd = Date.parse(r.updated) || 0; if (tf === candleHistTf && id === candleCurId() && !cg.mode) candleRedraw(id, candleViewOf(id)); }
           return stGet('').then((f) => f || r);
         })
           : stGet('');
   return staticFirst
     .then((sj) => sj) // plus de repli Vercel (économie du quota) : fichiers GitHub seulement
     .then((j) => {
-      if (j && j.bars && j.bars.length) { h.bars = since && !j.full ? h.bars.filter((b) => b[0] < since).concat(j.bars) : j.bars; h.upd = Date.parse(j.updated) || 0; h.light = !!j.light; h.pre = false; if (id === candleCurId()) candleFastSave(id); }
+      if (j && j.bars && j.bars.length) { h.bars = since && !j.full ? h.bars.filter((b) => b[0] < since).concat(j.bars) : j.bars; h.upd = Date.parse(j.updated) || 0; h.light = !!j.light; h.pre = false; h.part = false; if (id === candleCurId()) candleFastSave(id); }
       if ((tf === candleHistTf || tf === '1D' || tf === '1W' || tf === '240' || tf === '60' || rp.on || (candleZones && tf === '5' && candleHistTf === '60') || ((candlePlans || candleZones) && tf === '1' && candleHistTf === '5')) && !(cg.mode)) candleRedraw(id, candleViewOf(id));
       if (!since && tf === '1' && (id === 'EURUSD' || id === 'XAUUSD') && h.bars.length && !h.deep && !(window.CDV && window.CDV.covers(id))) candleDeepLoad(id, h); // historique profond MT5 1 min : EURUSD 250 000, XAUUSD 500 000 barres
     })

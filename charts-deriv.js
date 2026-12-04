@@ -299,7 +299,8 @@
   const cdxStore = {}; // id -> { 1 | 5 : { key, plans, zones } }
   function runCdx(id) {
     const tf = tfNow(), list = tf && !rp.on ? candleHistBars(id) : null;
-    if (!list) return;
+    const hh = candleHistData[id + '|' + tf];
+    if (!list || !hh || hh.part || hh.pre) return; // historique complet seulement (pas les 600 barres affichées d'abord)
     const s = { cdx: cdxStore[id] || (cdxStore[id] = {}) };
     let end = list.length;
     if (end && list[end - 1][0] + tf * 60 > now()) end -= 1;
