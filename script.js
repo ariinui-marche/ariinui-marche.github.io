@@ -1558,7 +1558,7 @@ const candleSwfKey = (S) => { const a = S[0], z = S[S.length - 1]; return S.leng
 function candleSwfInd(key, S) {
   const k = candleSwfKey(S), c = candleSwfCache[key];
   if (c && c.k === k) return c.v;
-  const v = { e8: candleEma(S, 8), e21: candleEma(S, 21), rsi: candleRsiCalc(S).r, zones: candleDtfxCalc(S).all };
+  const v = { e8: candleEma(S, 8), e21: candleEma(S, 21), rsi: candleRsiCalc(S).r, zones: candleDtfxCalc(S).zones }; // v313 : seulement les zones dessinées par le site (encore valides aujourd'hui, 100 dernières)
   candleSwfCache[key] = { k, v };
   return v;
 }
@@ -1588,10 +1588,10 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
   // zone née avant la bougie et pas cassée avant ni par elle ; sens de la zone indifférent. Ligne 0,3 / 0,5 / 0,7 touchée par la mèche : dessinée sur le jeu.
   let inZone = false, sam = null;
   for (const z of v.zones) {
-    if (z.born >= a || (z.died !== undefined && z.died <= a)) continue;
-    if (m.p > z.top || m.p < z.bot) continue;
+    if (!CANDLE_DTFX_TF[tf] || z.born >= a || (z.died !== undefined && z.died <= a)) continue;
+    const r = z.top - z.bot, l3 = z.bull ? z.bot + r * 0.3 : z.top - r * 0.3, l7 = z.bull ? z.bot + r * 0.7 : z.top - r * 0.7;
+    if (m.p > Math.max(l3, l7) || m.p < Math.min(l3, l7)) continue; // v313 : seulement la bande 0,3-0,7 (partie colorée de la zone)
     inZone = true;
-    const r = z.top - z.bot;
     for (const f of [0.3, 0.5, 0.7]) {
       const lv = z.bull ? z.bot + r * f : z.top - r * f;
       if (b[3] <= lv && Math.max(b[2], m.hi ? m.p : -Infinity) >= lv && (m.hi ? m.p >= lv : m.p <= lv) && (!sam || (m.hi ? lv > sam.lv : lv < sam.lv))) sam = { lv, f };
@@ -1610,9 +1610,13 @@ function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste 
   if (!S || S.length < 30) return [];
   const k = id + '|' + tf + '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf), c = candleSwfListCache.get(list);
   if (c && c.k === k) return c.out;
-  const out = list.filter((m) => candleSwfCheck(id, tf, sec, S, m));
+  const out = []; for (const m of list) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) out.push(Object.assign({}, m, { why: r.why })); } // why : lettre T / R / S affichée à côté
   candleSwfListCache.set(list, { k, out });
   return out;
+}
+const CANDLE_SWF_TAG = { T: 'T', R: 'R', S: 'S' };
+function candleSwfTag(m, x, yy) { // lettre de la raison (T tendance, R BB+RSI, S Samurai) à droite de la boule / étoile
+  return m && m.why ? `<text class="pc-swtag" x="${(x + 8).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:9px;font-weight:700;pointer-events:none">${CANDLE_SWF_TAG[m.why]}</text>` : '';
 }
 function candleSwfLines(x, cs, x0, step, bw, cx, y) { // jeux : ligne Samurai touchée, du début du jeu à la bougie, libellé « S 0.5 »
   if (!x.sw || rp.on || !x.sw.some((m) => m.sam)) return '';
@@ -1620,7 +1624,7 @@ function candleSwfLines(x, cs, x0, step, bw, cx, y) { // jeux : ligne Samurai to
   let s = '';
   for (const m of x.sw) if (m.sam) {
     const yy = y(m.sam.lv), col = m.sam.f === 0.5 ? '#FFFFFF' : '#FFFF00';
-    s += `<line class="pc-sam" x1="${xa.toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${col}" stroke-width="1" stroke-dasharray="4 3"/><text x="${(xa + 2).toFixed(1)}" y="${(yy - 3).toFixed(1)}" style="fill:${col};font-size:9px;font-weight:700;pointer-events:none">S ${m.sam.f}</text>`;
+    s += `<line class="pc-sam" x1="${xa.toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${col}" stroke-width="1" stroke-dasharray="4 3"/><text x="${(xa + 2).toFixed(1)}" y="${(yy + 10).toFixed(1)}" style="fill:${col};font-size:9px;font-weight:700;pointer-events:none">S ${m.sam.f}</text>`;
   }
   return s;
 }
@@ -1753,7 +1757,7 @@ function candleSvg(day, dly, view, id) {
     return (vis && lf >= 3.5 && x.dn ? `<text x="${cx.toFixed(1)}" y="${Math.min(H - 6 * lf / 11, Math.max(1.3 * lf, y(h) - 0.55 * lf - (x.dnUp || 0))).toFixed(1)}" text-anchor="middle" class="pc-lbl" style="fill:${col};font-size:${lf.toFixed(1)}px">${x.dn}</text>` : '') +
       `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${y(h).toFixed(1)}" y2="${y(l).toFixed(1)}" stroke="${col}" stroke-width="0.9"/>` +
       (yel && !x.first ? `<line class="pc-yline" x1="${(cx - step).toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${y(x.yl).toFixed(1)}" y2="${y(x.yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>` : '') +
-      candleSwfLines(x, cs, LEFT + xOff, step, bw, cx, y) + (x.sw && !RP ? x.sw.map((m, q) => { const yy = y(m.p) + (m.kind === 'W' || m.kind === 'M' ? (m.hi ? -1 : 1) * (12 + q * 4) : 0), cc = m.hi ? '#FF8A80' : '#00E676'; return m.kind === '4H' ? `<text class="pc-star" x="${cx.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${cc};font-size:15px;pointer-events:none">&#9733;</text>` : m.kind === 'D' ? `<circle class="pc-ball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${cc}" fill-opacity="0.9"/>` : `<circle class="pc-pball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="7" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 3).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${m.kind}</text>`; }).join('') : '') +
+      candleSwfLines(x, cs, LEFT + xOff, step, bw, cx, y) + (x.sw && !RP ? x.sw.map((m, q) => { const yy = y(m.p) + (m.kind === 'W' || m.kind === 'M' ? (m.hi ? -1 : 1) * (12 + q * 4) : 0), cc = m.hi ? '#FF8A80' : '#00E676'; return candleSwfTag(m, cx, yy) + (m.kind === '4H' ? `<text class="pc-star" x="${cx.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${cc};font-size:15px;pointer-events:none">&#9733;</text>` : m.kind === 'D' ? `<circle class="pc-ball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${cc}" fill-opacity="0.9"/>` : `<circle class="pc-pball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="7" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 3).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${m.kind}</text>`); }).join('') : '') +
       `<rect class="pc-set pc-s${x.tf}${yel ? ' pc-yel' : ''}" x="${(cx - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${ht.toFixed(1)}" fill="${c >= o && !yel ? '#0b0b0b' : col}" stroke="${col}" stroke-width="0.9"/>`;
   }).join('') + sets.map((st, g) => { // nom de chaque jeu au-dessus de sa bougie la plus haute
     const own = cs.filter((x) => x.set === g), v = own.filter((x) => x.c);
@@ -1919,7 +1923,7 @@ function candleSvg(day, dly, view, id) {
         let a = 0, b = hist.length - 1; while (a < b) { const mid = (a + b + 1) >> 1; if (hist[mid][0] <= m.t) a = mid; else b = mid - 1; }
         const x = edge - (Math.floor((hist.length - 1 - a) / sg) + 0.5) * hs, yy = y(m.p);
         if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
-        hb += `<circle class="pc-ball" cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${m.hi ? '#FF8A80' : '#00E676'}" fill-opacity="0.9"/>`;
+        hb += `<circle class="pc-ball" cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${m.hi ? '#FF8A80' : '#00E676'}" fill-opacity="0.9"/>` + candleSwfTag(m, x, yy);
       }
     }
     if (!RP && candleZones && (candleHistTf === '60' || candleHistTf === '240')) { // boules et étoiles de sweep en 1h et 4h (bouton « Zones ») ; bougie en cours complétée par les 5 min GitHub ; petites boules POH retirées sur tous les timeframes
@@ -1933,13 +1937,13 @@ function candleSvg(day, dly, view, id) {
           for (const m of list) {
             const x = xOfT(m.t), yy = y(m.p);
             if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
-            hb += `<circle class="pc-ball" cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="${rad}" fill="${m.hi ? cHi : cLo}" fill-opacity="${op}"/>`;
+            hb += `<circle class="pc-ball" cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="${rad}" fill="${m.hi ? cHi : cLo}" fill-opacity="${op}"/>` + candleSwfTag(m, x, yy);
           }
         }
         for (const m of candleSwfFilter(id, candleHistTf, swSec, swS, sb.h4)) { // étoiles = sweeps 4H, par-dessus les boules (même dessin qu'en 1 min / 5 min)
           const x = xOfT(m.t), yy = y(m.p);
           if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
-          hb += `<text class="pc-star" x="${x.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:15px;pointer-events:none">&#9733;</text>`;
+          hb += `<text class="pc-star" x="${x.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:15px;pointer-events:none">&#9733;</text>` + candleSwfTag(m, x, yy);
         }
       }
     }
@@ -1961,7 +1965,7 @@ function candleSvg(day, dly, view, id) {
             used[uk] = n + 1;
             const yy = y(m.p) + (m.hi ? -1 : 1) * (16 + n * 17);
             if (x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
-            hb += `<circle class="pc-pball pc-pball-${lab}" cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="8" fill="${col}" fill-opacity=".95"/><text x="${x.toFixed(1)}" y="${(yy + 3.2).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${lab}</text>`;
+            hb += `<circle class="pc-pball pc-pball-${lab}" cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="8" fill="${col}" fill-opacity=".95"/><text x="${x.toFixed(1)}" y="${(yy + 3.2).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${lab}</text>` + candleSwfTag(m, x + 1, yy);
           }
         }
       }
