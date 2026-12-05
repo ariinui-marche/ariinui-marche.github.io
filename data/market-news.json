@@ -1,17 +1,52 @@
 {
-  "timestamp": "2026-12-05T18:15:42.104Z",
+  "timestamp": "2026-12-05T18:21:48.734Z",
   "items": [
     {
-      "title": "An2 Therapeutics officer sells $1,454 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/an2-therapeutics-officer-sells-1454-in-stock-93CH-5069088",
-      "pubDate": "2026-12-05T17:45:49.000Z",
+      "title": "UK spy chief warns AI’s rapid growth risks surging beyond human control",
+      "link": "https://www.investing.com/news/economy-news/uk-spy-chief-warns-ais-rapid-growth-risks-surging-beyond-human-control-5069101",
+      "pubDate": "2026-12-05T18:09:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Three foreigners, five Pakistani civilians killed after militants attack Barrick’s gold mine",
+      "title": "Major Talos Energy shareholder sells $53.2M in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/major-talos-energy-shareholder-sells-532m-in-common-stock-93CH-5069098",
+      "pubDate": "2026-12-05T18:01:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Walmart executive sells $416,458 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/walmart-executive-sells-416458-in-company-stock-93CH-5069097",
+      "pubDate": "2026-12-05T18:01:13.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "One Australian, two South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
       "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-      "pubDate": "2026-12-05T17:36:19.000Z",
+      "pubDate": "2026-12-05T17:54:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
+      "pubDate": "2026-12-05T17:54:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin pares losses after hitting lowest since Jan 2024 on quantum fears",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+      "pubDate": "2026-12-05T17:52:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "An2 Therapeutics officer sells $1,454 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/an2-therapeutics-officer-sells-1454-in-stock-93CH-5069088",
+      "pubDate": "2026-12-05T17:45:49.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -33,41 +68,6 @@
       "title": "Yelp chief people officer sells $9,680 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/yelp-chief-people-officer-sells-9680-in-company-stock-93CH-5069072",
       "pubDate": "2026-12-05T17:30:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "American Well officer sells $1,217 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/american-well-officer-sells-1217-in-company-stock-93CH-5069071",
-      "pubDate": "2026-12-05T17:30:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Pedevco interim CEO buys $18,900 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/pedevco-interim-ceo-buys-18900-in-company-stock-93CH-5069070",
-      "pubDate": "2026-12-05T17:30:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Royal Gold at virtual gold royalty conference: growth, cash and scale",
-      "link": "https://www.investing.com/news/transcripts/royal-gold-at-virtual-gold-royalty-conference-growth-cash-and-scale-93CH-5069062",
-      "pubDate": "2026-12-05T17:19:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "DarkHorse Technologies officer sells $6,545 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/darkhorse-technologies-officer-sells-6545-in-stock-93CH-5069057",
-      "pubDate": "2026-12-05T17:15:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Quest Diagnostics CEO sells $2.6M in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/quest-diagnostics-ceo-sells-26m-in-common-stock-93CH-5069055",
-      "pubDate": "2026-12-05T17:15:42.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -261,6 +261,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+      "pubDate": "2026-12-04T08:51:59.000Z",
+      "description": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "pubDate": "2026-12-04T08:15:00.000Z",
@@ -301,13 +308,6 @@
       "pubDate": "2026-12-04T05:37:00.000Z",
       "description": "USD to weaken in the latter half of 2027, supporting Asia FX: Wells Fargo Securities&nbsp;&nbsp;CNBC",
       "source": "Google News"
-    },
-    {
-      "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
-      "pubDate": "2026-12-04T05:07:00.000Z",
-      "description": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
