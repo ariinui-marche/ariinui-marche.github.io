@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T03:50:51.859Z",
+  "timestamp": "2026-12-05T03:55:36.030Z",
   "items": [
     {
       "title": "Allegiance Resources plans $250K private placement, names new director",
@@ -91,6 +91,13 @@
       "pubDate": "2026-12-04T22:06:09.000Z",
       "description": "Zoomex has rolled out a platform upgrade covering copy trading, order execution, charts, U.S. stock contracts and its mobile app. The release adds a clearer asset view and auto margin to copy trading, faster order placement and smoother cha",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "pubDate": "2026-12-04T21:30:00.000Z",
+      "description": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve"
     },
     {
       "title": "New Report Reveals Secret Encryption Discovery as Martin Shkreli Makes Explosive P=BQP Claim",
@@ -597,6 +604,13 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "pubDate": "2026-12-01T21:00:00.000Z",
+      "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "2026-12-01 - Data portal - Interest rates and exchange rates, December 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261201_a",
       "pubDate": "2026-12-01T13:30:00.000Z",
@@ -660,6 +674,13 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "pubDate": "2026-11-25T20:00:00.000Z",
+      "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
       "pubDate": "2026-11-25T12:25:00.000Z",
@@ -667,31 +688,10 @@
       "source": "Federal Reserve"
     },
     {
-      "title": "Cook, The U.S. Economy in Global Context",
-      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-      "pubDate": "2026-11-20T17:15:00.000Z",
-      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Waller, Opening Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-      "pubDate": "2026-11-20T13:25:00.000Z",
-      "description": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
-      "pubDate": "2026-11-19T14:25:00.000Z",
-      "description": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America:  Progress, Challenges, and the Road Ahead,” Bras&iacute;lia, Brazil",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Barr, Investing in America’s Underserved Communities",
-      "link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-      "pubDate": "2026-11-18T18:35:00.000Z",
-      "description": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "pubDate": "2026-11-24T19:00:00.000Z",
+      "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "source": "Federal Reserve"
     },
     {
