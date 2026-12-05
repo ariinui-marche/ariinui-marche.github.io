@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-05T15:05:35.626Z",
+  "timestamp": "2026-12-05T15:10:42.599Z",
   "items": [
+    {
+      "title": "Iran says U.S. achieved none of its war aims, claims F-16 downed by own side",
+      "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify-5068681",
+      "pubDate": "2026-12-05T14:49:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Ceribell CTO Raymond Woo sells $332,339 in company shares",
       "link": "https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-332339-in-company-shares-93CH-5068981",
@@ -73,10 +80,10 @@
     },
     {
       "title": "Bitcoin down 13.8% at $41,399",
-      "link": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949",
-      "pubDate": "2026-12-05T13:18:22.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5",
+      "pubDate": "2026-12-05T13:15:15.000Z",
+      "description": "Bitcoin down 13.8% at $41,399&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued",
@@ -621,13 +628,6 @@
       "title": "Bond Market Survey (November 2026)",
       "link": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
       "pubDate": "2026-12-01T07:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "link": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
-      "pubDate": "2026-12-01T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
