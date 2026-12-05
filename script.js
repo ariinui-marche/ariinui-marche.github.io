@@ -1586,6 +1586,11 @@ function candleSwfRisk(id, tClose) {
   for (const e of candleEcoEv) { const re = CANDLE_SWF_RISK[e.country]; if (re && ccys.includes(e.country) && Math.abs(e._t - tClose) <= 8 * 3600 && re.test(e.title) && !/minutes/i.test(e.title)) return e.title; }
   return '';
 }
+function candleSwfNewsIn(id, t0, sec) { // v316 : annonce à fort impact (devises de la paire) pendant la bougie du sweep ou celle d'avant (mesure : sweeps plus fréquents mais moins fiables)
+  const ccys = chartsPairCcys(id);
+  for (const e of candleEcoEv) if (ccys.includes(e.country) && e._t >= t0 - sec && e._t < t0 + sec) return e.title;
+  return '';
+}
 function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { why: 'T' | 'R' | 'S', sam: { lv, f } | null }
   if (!S || S.length < 30) return null;
   const v = candleSwfInd(id + '|' + tf, S);
@@ -1605,16 +1610,16 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
       if (b[3] <= lv && Math.max(b[2], m.hi ? m.p : -Infinity) >= lv && (m.hi ? m.p >= lv : m.p <= lv) && (!sam || (m.hi ? lv > sam.lv : lv < sam.lv))) sam = { lv, f };
     }
   }
-  if (inZone) return { why: 'S', sam };
+  if (inZone) return { why: 'S', sam, risk: candleSwfNewsIn(id, b[0], sec) };
   const bb = candleBbAt(S, a);
   if (!bb) return null;
   const out = m.hi ? m.p > bb.u : m.p < bb.l;
-  if (out && (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30)) return { why: 'R', sam: null }; // BB+RSI : comme le filtre validé le 2026-12-02 (hors bande + RSI), clôture libre
+  if (out && (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30)) return { why: 'R', sam: null, risk: candleSwfNewsIn(id, b[0], sec) }; // BB+RSI : comme le filtre validé le 2026-12-02 (hors bande + RSI), clôture libre
   if (b[0] + sec > Date.now() / 1000) return null; // T et M : bougie close seulement
   const hb = candleSwfHtfBias(id, tf, b[0] + sec), withTrend = m.hi ? hb === -1 : hb === 1; // v311 : tendance = EMA 8/21 du timeframe au-dessus (BIAS du site)
   if (!withTrend) return null;
-  if (out && b[4] <= bb.u && b[4] >= bb.l) return { why: 'T', sam: null, risk: candleSwfRisk(id, b[0] + sec) }; // BASE : mèche hors bande + clôture DANS la bande
-  if (m.hi ? m.p > bb.m && b[4] < bb.m : m.p < bb.m && b[4] > bb.m) return { why: 'M', sam: null, risk: candleSwfRisk(id, b[0] + sec) }; // v314 (demande utilisateur) : rejet du milieu de bande (SMA 20 du même tf) : mèche de l'autre côté, clôture revenue du côté de la tendance
+  if (out && b[4] <= bb.u && b[4] >= bb.l) return { why: 'T', sam: null, risk: candleSwfRisk(id, b[0] + sec) || candleSwfNewsIn(id, b[0], sec) }; // BASE : mèche hors bande + clôture DANS la bande
+  if (m.hi ? m.p > bb.m && b[4] < bb.m : m.p < bb.m && b[4] > bb.m) return { why: 'M', sam: null, risk: candleSwfRisk(id, b[0] + sec) || candleSwfNewsIn(id, b[0], sec) }; // v314 (demande utilisateur) : rejet du milieu de bande (SMA 20 du même tf) : mèche de l'autre côté, clôture revenue du côté de la tendance
   return null;
 }
 function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste filtrée (mémorisée par liste et par série)
