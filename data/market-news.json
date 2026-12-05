@@ -1,6 +1,34 @@
 {
-  "timestamp": "2026-12-05T17:25:37.560Z",
+  "timestamp": "2026-12-05T17:31:01.369Z",
   "items": [
+    {
+      "title": "Royal Gold at virtual gold royalty conference: growth, cash and scale",
+      "link": "https://www.investing.com/news/transcripts/royal-gold-at-virtual-gold-royalty-conference-growth-cash-and-scale-93CH-5069062",
+      "pubDate": "2026-12-05T17:19:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "DarkHorse Technologies officer sells $6,545 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/darkhorse-technologies-officer-sells-6545-in-stock-93CH-5069057",
+      "pubDate": "2026-12-05T17:15:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Quest Diagnostics CEO sells $2.6M in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/quest-diagnostics-ceo-sells-26m-in-common-stock-93CH-5069055",
+      "pubDate": "2026-12-05T17:15:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Pc Connection director Jack Ferguson sells $320,000 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/pc-connection-director-jack-ferguson-sells-320000-in-stock-93CH-5069056",
+      "pubDate": "2026-12-05T17:15:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Major Ibotta shareholder sells nearly $20m in class A stock",
       "link": "https://www.investing.com/news/insider-trading-news/major-ibotta-shareholder-sells-nearly-20m-in-class-a-stock-93CH-5069047",
@@ -40,34 +68,6 @@
       "title": "Bandwidth CIO Kade Ross sells $162,120 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/bandwidth-cio-kade-ross-sells-162120-in-company-stock-93CH-5069026",
       "pubDate": "2026-12-05T16:31:08.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Joby Aviation director Paul Sciarra sells $249,375 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/joby-aviation-director-paul-sciarra-sells-249375-in-stock-93CH-5069015",
-      "pubDate": "2026-12-05T16:15:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "American Well CFO sells $153,256 in stock for taxes",
-      "link": "https://www.investing.com/news/insider-trading-news/american-well-cfo-sells-153256-in-stock-for-taxes-93CH-5069014",
-      "pubDate": "2026-12-05T16:15:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China-linked hackers used AI to breach US agencies, NYT reports",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
-      "pubDate": "2026-12-05T16:06:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Joby Aviation CFO sells over $187,000 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/joby-aviation-cfo-sells-over-187000-in-company-stock-93CH-5069005",
-      "pubDate": "2026-12-05T16:01:11.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -209,6 +209,13 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXhhUHlrcjJiaFdFTk1qNUkwS0RCQVZ3Q1JwLU9NTFVMR3VaS3BSekltMS1rQWM2NEtXbU5pT2M3UktlTDJpM1VwaC1zNzFCbVJ3YlNvSUNhUUJwYVBPMDlvV1NsSWNfaFVkZ3NhSkdaN1B4SWYwVm52YjAtaU5CUFh3TFZhMmpHS19rUzQ3RjJ5QXI3V1lQbklkVDdDMS1YTTZXQWxuV0NUcy1BdU1YUThwSFFQQQ?oc=5",
       "pubDate": "2026-12-04T15:40:30.000Z",
       "description": "Canadian dollar hits three-week high as jobs data boosts rate hike bets&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Nagornyy vaults into Olympics as gold medal favorite",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LVk10aGxHTkdFbjRPV1FtX2dRTWI5YjZnME4wdTVWWHFzWG1TRzZqVDh2YUY4OE96YjZfeTdPNnVHNHdGWU1HMGxqUHhyQ3owVzVBMUZvb0w3Q0dv?oc=5",
+      "pubDate": "2026-12-04T14:52:21.000Z",
+      "description": "Nagornyy vaults into Olympics as gold medal favorite&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -384,13 +391,6 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVZIRWpWY3BBcG14dFhVaTZQeHhTUkFwb1JFdWtVOUgza1FPSXhNNi1jM2RwYm9FS0xvREpWZm52Mmt2aVdSREpnVDZfektYcFVqZ0Vtc05UZ2xXenltYmFneVVsTHlYb1FOWlRKU20xTk54QWVudVRjUjlHSGE1cGdsdXBXSDl3YWRYRjUyd1U4NVBmVE1XMmVhYU0wdHBMT21lVnZNazVqVWkw?oc=5",
       "pubDate": "2026-12-03T19:49:55.000Z",
       "description": "Canadian dollar weakens as investors weigh prospects of a hawkish Fed&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-      "pubDate": "2026-12-03T17:29:30.000Z",
-      "description": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
