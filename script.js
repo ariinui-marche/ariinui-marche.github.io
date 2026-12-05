@@ -1579,6 +1579,13 @@ function candleSwfHtfBias(id, tf, tEnd) { // BIAS du site (clôture >= EMA 8 ET 
   const cl = H[i][4];
   return cl >= e.e8[i] && cl >= e.e21[i] ? 1 : cl < e.e8[i] && cl < e.e21[i] ? -1 : 0;
 }
+// v315 : avertissement ⚠ sur T et M quand une annonce qui retourne souvent la tendance 4h (mesure 2023-2026, effet x1,5 à x3,5) tombe à moins de 8 h de la clôture de la bougie (avant ou après)
+const CANDLE_SWF_RISK = { USD: /Interest Rate|Federal Funds Rate|FOMC (Statement|Press Conference|Economic Projections)|Fed Chair|Non Farm Payrolls|Non-Farm Employment Change|Unemployment Rate|Core PCE|Personal (Income|Spending)|Inflation Rate|CPI|PPI|ISM Manufacturing/i, JPY: /Interest Rate|BOJ Policy Rate/i };
+function candleSwfRisk(id, tClose) {
+  const ccys = chartsPairCcys(id);
+  for (const e of candleEcoEv) { const re = CANDLE_SWF_RISK[e.country]; if (re && ccys.includes(e.country) && Math.abs(e._t - tClose) <= 8 * 3600 && re.test(e.title) && !/minutes/i.test(e.title)) return e.title; }
+  return '';
+}
 function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { why: 'T' | 'R' | 'S', sam: { lv, f } | null }
   if (!S || S.length < 30) return null;
   const v = candleSwfInd(id + '|' + tf, S);
@@ -1606,22 +1613,22 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
   if (b[0] + sec > Date.now() / 1000) return null; // T et M : bougie close seulement
   const hb = candleSwfHtfBias(id, tf, b[0] + sec), withTrend = m.hi ? hb === -1 : hb === 1; // v311 : tendance = EMA 8/21 du timeframe au-dessus (BIAS du site)
   if (!withTrend) return null;
-  if (out && b[4] <= bb.u && b[4] >= bb.l) return { why: 'T', sam: null }; // BASE : mèche hors bande + clôture DANS la bande
-  if (m.hi ? m.p > bb.m && b[4] < bb.m : m.p < bb.m && b[4] > bb.m) return { why: 'M', sam: null }; // v314 (demande utilisateur) : rejet du milieu de bande (SMA 20 du même tf) : mèche de l'autre côté, clôture revenue du côté de la tendance
+  if (out && b[4] <= bb.u && b[4] >= bb.l) return { why: 'T', sam: null, risk: candleSwfRisk(id, b[0] + sec) }; // BASE : mèche hors bande + clôture DANS la bande
+  if (m.hi ? m.p > bb.m && b[4] < bb.m : m.p < bb.m && b[4] > bb.m) return { why: 'M', sam: null, risk: candleSwfRisk(id, b[0] + sec) }; // v314 (demande utilisateur) : rejet du milieu de bande (SMA 20 du même tf) : mèche de l'autre côté, clôture revenue du côté de la tendance
   return null;
 }
 function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste filtrée (mémorisée par liste et par série)
   if (!candleSwfOn(id) || !list) return list;
   if (!S || S.length < 30) return [];
-  const k = id + '|' + tf + '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf), c = candleSwfListCache.get(list);
+  const k = id + '|' + tf + '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length, c = candleSwfListCache.get(list);
   if (c && c.k === k) return c.out;
-  const out = []; for (const m of list) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) out.push(Object.assign({}, m, { why: r.why })); } // why : lettre T / R / S affichée à côté
+  const out = []; for (const m of list) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) out.push(Object.assign({}, m, { why: r.why, risk: r.risk || '' })); } // why : lettre T / R / S affichée à côté
   candleSwfListCache.set(list, { k, out });
   return out;
 }
 const CANDLE_SWF_TAG = { T: 'T', R: 'R', S: 'S', M: 'M' };
 function candleSwfTag(m, x, yy) { // lettre de la raison (T tendance, R BB+RSI, S Samurai) à droite de la boule / étoile
-  return m && m.why ? `<text class="pc-swtag" x="${(x + 8).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:9px;font-weight:700;pointer-events:none">${CANDLE_SWF_TAG[m.why]}</text>` : '';
+  return m && m.why ? `<text class="pc-swtag" x="${(x + 8).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:9px;font-weight:700;pointer-events:none">${CANDLE_SWF_TAG[m.why]}${m.risk ? '<tspan style="fill:#FFB300"> ⚠</tspan>' : ''}</text>` : '';
 }
 function candleSwfLines(x, cs, x0, step, bw, cx, y) { // jeux : ligne Samurai touchée, du début du jeu à la bougie, libellé « S 0.5 »
   if (!x.sw || rp.on || !x.sw.some((m) => m.sam)) return '';
@@ -1638,7 +1645,7 @@ const candleSetSwCache = {};
 function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   if (rpCut || !window.CDXP || !window.CDX || !bars || bars.length < 22) return null;
   const swf = candleSwfOn(id), S = swf ? candleSwfSeries(id, tf, bars) : null; // test : tri tendance / BB+RSI / Samurai
-  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
+  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
   if (c && c.k === k) return c.by;
   const K = window.CDX.brokerKeys; // même découpage sur tous les tf
   const SM = window.CDXP.sweepMarks, sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
@@ -1653,7 +1660,7 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   for (const m of marks) {
     let a = 0, b = bars.length - 1; while (a < b) { const q = (a + b + 1) >> 1; if (bars[q][0] <= m.t) a = q; else b = q - 1; }
     if (m.t >= bars[a][0] + sec) continue; // trou dans les barres du jeu
-    if (swf) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(Object.assign({}, m, { sam: r.sam, why: r.why })); continue; }
+    if (swf) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(Object.assign({}, m, { sam: r.sam, why: r.why, risk: r.risk || '' })); continue; }
     const bb = candleBbAt(bars, a);
     if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m);
   }
