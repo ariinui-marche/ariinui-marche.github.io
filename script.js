@@ -1902,6 +1902,18 @@ function candleSvg(day, dly, view, id) {
       if (sg > 1) { let gh = -Infinity, gl = Infinity; for (let q = iLo; q <= i0; q++) { if (hist[q][2] > gh) gh = hist[q][2]; if (hist[q][3] < gl) gl = hist[q][3]; } b = [hist[i0][0], hist[iLo][1], gh, gl, hist[i0][4]]; }
       const yl = sg === 1 && CANDLE_YEL_TF[candleHistTf] && (RP ? j > 0 : b[0] + CANDLE_YEL_TF[candleHistTf][1] <= Date.now() / 1000 || j > 0) ? candleYelKeep(id, candleHistTf, hist, i0, candleYellowLevel(hist[i0 - 1], b, hist[i0 - 2])) : null;
       const rv = sg === 1 && revSet.has(b[0]), x = edge - (j + 0.5) * hs, col = rv ? CANDLE_REV : yl !== null ? CANDLE_YEL : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
+      if (yl !== null && candleHistTf === '240' && candleSwfOn(id) && sg === 1) { // v324 (XAUUSD 4h) : SL / TP de la bougie jaune : entrée = clôture, SL = bout de mèche + 10 % de la distance, TP = 2 x le risque (mesure : meilleur compromis)
+        const dir = b[4] > b[1] ? 1 : -1, E = b[4], W = dir > 0 ? b[3] : b[2], SL = W - dir * 0.1 * Math.abs(E - W), TP = E + dir * 2 * Math.abs(E - SL);
+        let ke = hist.length - 1, res = '';
+        for (let k = i0 + 1; k < hist.length; k++) { const q = hist[k]; if (dir > 0 ? q[3] <= SL : q[2] >= SL) { ke = k; res = 'sl'; break; } if (dir > 0 ? q[2] >= TP : q[3] <= TP) { ke = k; res = 'tp'; break; } }
+        const xa = edge - (j + 0.5) * hs, xb = edge - (hist.length - 1 - ke + 0.5) * hs + (res ? 0 : hs * 3), f = (v) => v.toFixed(Math.abs(v) >= 1000 ? 1 : 2);
+        ylSvg += `<rect x="${xa.toFixed(1)}" y="${y(Math.max(E, TP)).toFixed(1)}" width="${Math.max(1, xb - xa).toFixed(1)}" height="${Math.abs(y(E) - y(TP)).toFixed(1)}" fill="#26a69a" opacity="${res === 'tp' ? 0.16 : 0.08}"/>` +
+          `<rect x="${xa.toFixed(1)}" y="${y(Math.max(E, SL)).toFixed(1)}" width="${Math.max(1, xb - xa).toFixed(1)}" height="${Math.abs(y(E) - y(SL)).toFixed(1)}" fill="#ef5350" opacity="${res === 'sl' ? 0.2 : 0.1}"/>` +
+          `<line class="pc-sltp" x1="${xa.toFixed(1)}" x2="${xb.toFixed(1)}" y1="${y(SL).toFixed(1)}" y2="${y(SL).toFixed(1)}" stroke="#ef5350" stroke-width="1.2" stroke-dasharray="4 3"/>` +
+          `<line class="pc-sltp" x1="${xa.toFixed(1)}" x2="${xb.toFixed(1)}" y1="${y(TP).toFixed(1)}" y2="${y(TP).toFixed(1)}" stroke="#26a69a" stroke-width="1.2" stroke-dasharray="4 3"/>` +
+          `<text x="${(xb + 3).toFixed(1)}" y="${(y(SL) + 4).toFixed(1)}" font-size="11" font-weight="700" fill="#ef5350">SL ${f(SL)}</text>` +
+          `<text x="${(xb + 3).toFixed(1)}" y="${(y(TP) + 4).toFixed(1)}" font-size="11" font-weight="700" fill="#26a69a">TP ${f(TP)}${res === 'tp' ? ' ✓' : ''}</text>`;
+      }
       if (yl !== null) ylSvg += `<line class="pc-yline" x1="${(x - hs).toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(yl).toFixed(1)}" y2="${y(yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>`;
       hb += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(b[2]).toFixed(1)}" y2="${y(b[3]).toFixed(1)}" stroke="${col}" stroke-width="0.7"/>` +
         `<rect${rv ? ' class="pc-rev"' : yl !== null ? ' class="pc-yel"' : ''} x="${(x - hw / 2).toFixed(1)}" y="${y(Math.max(b[1], b[4])).toFixed(1)}" width="${hw.toFixed(1)}" height="${Math.max(1, Math.abs(y(b[1]) - y(b[4]))).toFixed(1)}" fill="${col}"/>`;
