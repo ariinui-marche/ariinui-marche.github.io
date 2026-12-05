@@ -1585,6 +1585,7 @@ function candleYelKeep(id, tf, series, i, lvl) {
   if (!(atr > 0 && depth >= 0.05 * atr)) return null;
   // v323 : 4h : retirée si la tendance D (EMA 8/21 du dernier jour clôturé) est contraire (mesure 2023-2026 : ces jaunes = 25 % de 2R, -0,25R ; mieux chaque année sans elles)
   if (tf === '240' && candleSwfHtfBias(id, '240', series[i][0]) === -dir) return null;
+  if (tf === '240' && candleSwfHtfBias(id, '1D', series[i][0]) !== dir) return null; // v326 : BIAS Weekly (dernière W close) dans le même sens (mesure 2023-2026 : +0,30R -> +0,44R)
   return lvl;
 }
 // v322 (XAUUSD 4h) : bougie ROUGE = celle qui touche le stop d'une bougie jaune gardée ET clôture au-delà (cassure façon BOS) -> idée de trade inverse à sa clôture
@@ -1593,7 +1594,7 @@ const CANDLE_REV = '#ff1744', candleRevCache = new WeakMap();
 function candleRevSet(id, tf, series) {
   const out = new Map(); // v325 : heure de la bougie rouge -> { ty: heure de la jaune, S: son SL (bout de mèche) }
   if (tf !== '240' || !candleSwfOn(id) || !series || series.length < 30) return out;
-  const sig = series.length + ':' + series[series.length - 1][4] + ':' + candleSwfHtfSig(id, tf), c0 = candleRevCache.get(series);
+  const sig = series.length + ':' + series[series.length - 1][4] + ':' + candleSwfHtfSig(id, tf) + ':' + candleSwfHtfSig(id, '1D'), c0 = candleRevCache.get(series);
   if (c0 && c0.sig === sig) return c0.set;
   const now = Date.now() / 1000;
   for (let i = 23; i < series.length - 1; i++) {
