@@ -1543,6 +1543,7 @@ function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu 
 //  T (tendance, v311) : BIAS EMA 8/21 du timeframe au-dessus (30m->1h, 1h->H4, 4h->D1, D->W1) sur sa dernière bougie close ; ancien texte (v308) : sur la bougie d'avant
 //     EMA 8 > EMA 21 + milieu de bande (SMA 20) qui monte sur 5 bougies -> seuls les bas balayés ; l'inverse -> seuls les hauts balayés ;
 //  R (BB+RSI) : l'extrême sort de la bande et RSI 14 > 70 (haut) / < 30 (bas), même contre la tendance ;
+//  M (v314) : même tendance que T, mèche qui passe de l'autre côté du milieu de bande (SMA 20 du même tf) et clôture revenue du côté de la tendance.
 //  S (Samurai, v312) : l'extrême balayé est DANS une zone DTFX Samurai encore valide (n'importe quel sens) : affichée sans aucune autre condition.
 const CANDLE_SWF_IDS = new Set(['XAUUSD']), CANDLE_SWF_SLOPE = 5, candleSwfCache = {}, candleSwfListCache = new WeakMap();
 const candleSwfOn = (id) => CANDLE_SWF_IDS.has(id);
@@ -1598,12 +1599,16 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
     }
   }
   if (inZone) return { why: 'S', sam };
-  const bb = candleBbAt(S, a), out = !!bb && (m.hi ? m.p > bb.u : m.p < bb.l);
-  if (!out) return null;
-  if (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30) return { why: 'R', sam: null }; // BB+RSI : comme le filtre validé le 2026-12-02 (hors bande + RSI), clôture libre
-  if (b[0] + sec > Date.now() / 1000 || b[4] > bb.u || b[4] < bb.l) return null; // BASE (choix utilisateur) : bougie close qui clôture DANS la bande
-  const hb = candleSwfHtfBias(id, tf, b[0] + sec); // v311 : tendance = EMA 8/21 du timeframe au-dessus (BIAS du site), choix utilisateur après mesure
-  return (m.hi ? hb === -1 : hb === 1) ? { why: 'T', sam: null } : null;
+  const bb = candleBbAt(S, a);
+  if (!bb) return null;
+  const out = m.hi ? m.p > bb.u : m.p < bb.l;
+  if (out && (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30)) return { why: 'R', sam: null }; // BB+RSI : comme le filtre validé le 2026-12-02 (hors bande + RSI), clôture libre
+  if (b[0] + sec > Date.now() / 1000) return null; // T et M : bougie close seulement
+  const hb = candleSwfHtfBias(id, tf, b[0] + sec), withTrend = m.hi ? hb === -1 : hb === 1; // v311 : tendance = EMA 8/21 du timeframe au-dessus (BIAS du site)
+  if (!withTrend) return null;
+  if (out && b[4] <= bb.u && b[4] >= bb.l) return { why: 'T', sam: null }; // BASE : mèche hors bande + clôture DANS la bande
+  if (m.hi ? m.p > bb.m && b[4] < bb.m : m.p < bb.m && b[4] > bb.m) return { why: 'M', sam: null }; // v314 (demande utilisateur) : rejet du milieu de bande (SMA 20 du même tf) : mèche de l'autre côté, clôture revenue du côté de la tendance
+  return null;
 }
 function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste filtrée (mémorisée par liste et par série)
   if (!candleSwfOn(id) || !list) return list;
@@ -1614,7 +1619,7 @@ function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste 
   candleSwfListCache.set(list, { k, out });
   return out;
 }
-const CANDLE_SWF_TAG = { T: 'T', R: 'R', S: 'S' };
+const CANDLE_SWF_TAG = { T: 'T', R: 'R', S: 'S', M: 'M' };
 function candleSwfTag(m, x, yy) { // lettre de la raison (T tendance, R BB+RSI, S Samurai) à droite de la boule / étoile
   return m && m.why ? `<text class="pc-swtag" x="${(x + 8).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:9px;font-weight:700;pointer-events:none">${CANDLE_SWF_TAG[m.why]}</text>` : '';
 }
