@@ -1,6 +1,34 @@
 {
-  "timestamp": "2026-12-05T04:45:44.937Z",
+  "timestamp": "2026-12-05T04:50:44.776Z",
   "items": [
+    {
+      "title": "Bank of America investors question Moynihan’s future as CEO - WSJ",
+      "link": "https://www.investing.com/news/company-news/bank-of-america-investors-question-moynihans-future-as-ceo--wsj-5068569",
+      "pubDate": "2026-12-05T04:37:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "an2 therapeutics director Robin Shane Readnour sells $1.05M in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/an2-therapeutics-director-robin-shane-readnour-sells-105m-in-stock-93CH-5068565",
+      "pubDate": "2026-12-05T04:31:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Rimini Street EVP sells $105,600 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/rimini-street-evp-sells-105600-in-company-stock-93CH-5068564",
+      "pubDate": "2026-12-05T04:31:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Veracyte CFO Rebecca Chambers sells $655,922 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/veracyte-cfo-rebecca-chambers-sells-655922-in-company-stock-93CH-5068563",
+      "pubDate": "2026-12-05T04:31:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Charles River executive sells $1.45M in stock",
       "link": "https://www.investing.com/news/insider-trading-news/charles-river-executive-sells-145m-in-stock-93CH-5068549",
@@ -40,34 +68,6 @@
       "title": "Solid Biosciences officer sells $41,192 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/solid-biosciences-officer-sells-41192-in-common-stock-93CH-5068539",
       "pubDate": "2026-12-05T03:31:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan eyes household support programme of up to $18.8 billion a year, Nikkei says",
-      "link": "https://www.investing.com/news/economy-news/japan-eyes-household-support-programme-of-up-to-188-billion-a-year-nikkei-says-5068524",
-      "pubDate": "2026-12-05T03:12:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
-      "pubDate": "2026-12-05T03:06:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Red Violet CIO sells $404,250 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/red-violet-cio-sells-404250-in-company-stock-93CH-5068522",
-      "pubDate": "2026-12-05T03:05:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Red Violet CFO Daniel MacLachlan sells $1.8M in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/red-violet-cfo-daniel-maclachlan-sells-18m-in-company-stock-93CH-5068517",
-      "pubDate": "2026-12-05T03:01:05.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -119,13 +119,6 @@
       "pubDate": "2026-12-04T19:44:06.000Z",
       "description": "Accusations of market manipulation are mounting against Cloudflare CEO Matthew Prince following Bitcoin&#8217;s December 3 crash.&#160; Critics allege that Prince spread fear about Bitcoin&#8217;s cryptographic security before his company p",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-      "pubDate": "2026-12-04T19:24:13.000Z",
-      "description": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
@@ -308,6 +301,13 @@
       "pubDate": "2026-12-04T05:05:00.000Z",
       "description": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+      "pubDate": "2026-12-04T03:55:00.000Z",
+      "description": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
