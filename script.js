@@ -1572,13 +1572,15 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
   let a = 0, q = S.length - 1; while (a < q) { const x = (a + q + 1) >> 1; if (S[x][0] <= m.t) a = x; else q = x - 1; }
   if (S[a][0] > m.t || m.t >= S[a][0] + sec) return null; // trou dans la série
   const b = S[a], bb = candleBbAt(S, a), out = !!bb && (m.hi ? m.p > bb.u : m.p < bb.l);
-  if (!out || b[0] + sec > Date.now() / 1000 || b[4] > bb.u || b[4] < bb.l) return null; // BASE OBLIGATOIRE (choix utilisateur) : mèche hors bande + bougie close qui clôture DANS la bande
+  if (!out) return null;
+  if (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30) return { why: 'R', sam: null }; // BB+RSI : comme le filtre validé le 2026-12-02 (hors bande + RSI), clôture libre
+  if (b[0] + sec > Date.now() / 1000 || b[4] > bb.u || b[4] < bb.l) return null; // BASE (choix utilisateur) : bougie close qui clôture DANS la bande
   let trend = false;
   if (a > CANDLE_SWF_SLOPE) {
     const p = a - 1, m1 = candleBbAt(S, p), m0 = candleBbAt(S, p - CANDLE_SWF_SLOPE);
     if (m1 && m0) trend = m.hi ? v.e8[p] < v.e21[p] && m1.m < m0.m : v.e8[p] > v.e21[p] && m1.m > m0.m;
   }
-  const rsi = m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30;
+  const rsi = false; // traité plus haut
   let sam = null;
   for (const z of v.zones) {
     if (z.bull === m.hi || z.born >= a || (z.died !== undefined && z.died <= a)) continue; // zone née avant la bougie, pas cassée avant ni par elle
