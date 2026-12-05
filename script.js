@@ -1841,6 +1841,8 @@ function candleSvg(day, dly, view, id) {
         sepSvg += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="0" y2="${(cy - R).toFixed(1)}" stroke="#232323" stroke-width="1" stroke-dasharray="5 6"/>`;
         evb += `<circle cx="${x.toFixed(1)}" cy="${cy}" r="${R - 1}" fill="#000" stroke="#ef5350" stroke-width="2"/>` +
           `<image href="https://hatscripts.github.io/circle-flags/flags/${CANDLE_FLAG[g.ccy] || 'un'}.svg" x="${(x - R + 4).toFixed(1)}" y="${cy - R + 4}" width="${2 * R - 8}" height="${2 * R - 8}"/>`;
+        const sd = Math.sign(g.list.reduce((t, e) => t + (/Michigan|Unemployment Rate/i.test(e.title) ? 0 : candleSurpXau(id, e)), 0)); // sans les annonces sans effet mesuré (le chômage sort avec le NFP) // v319 : flèche du sens attendu de l'or au-dessus de la pastille
+        if (sd) evb += `<text x="${x.toFixed(1)}" y="${(cy - R - 4).toFixed(1)}" text-anchor="middle" font-size="${Math.round(R * 1.1)}" font-weight="700" fill="${sd > 0 ? '#26a69a' : '#ef5350'}">${sd > 0 ? '▲' : '▼'}</text>`;
         candleEvHits[id].push({ x, y: cy, r: R, list: g.list });
       });
     }
@@ -2877,6 +2879,16 @@ function candlePlanOpen(p) { // infobulle d'un plan : prix, résultat, sweep, ni
   sheet.addEventListener('touchend', () => { if (dy > 70) candleEvClose(); else sheet.style.transform = ''; y0 = null; });
 }
 // Panneau du bas façon TradingView : toutes les news de la pastille (nom, date/heure UTC-10, Actual / Forecast / Previous)
+// v319 (XAUUSD, test) : sens attendu de l'or d'après la surprise d'une annonce USD (publié vs prévu ; chômage / inscriptions : inversé). Mesure 2023-2026 : le prix suit la surprise ~6 fois sur 10 la 1re heure.
+const CANDLE_SURP_REL = [[/Core Inflation Rate|Core CPI/i, '81% 1h · 69% 24h'], [/Inflation Rate|CPI/i, '96% 1h · 69% 24h'], [/ISM Manufacturing/i, '69% 1h · 58% 24h'], [/Non Farm Payrolls|Non-Farm Employment/i, '70% 1h · fades after 8h'], [/Retail Sales/i, '75% 4h · reverses after'], [/PPI/i, '65% 1h · short effect'], [/Michigan|Unemployment Rate/i, 'no measured effect']];
+function candleSurpNum(x) { const m = /^\s*(-?[\d.]+)\s*([KMBT%]?)/.exec(String(x || '').replace(/,/g, '')); return m ? parseFloat(m[1]) * ({ K: 1e3, M: 1e6, B: 1e9, T: 1e12 }[m[2]] || 1) : null; }
+function candleSurpXau(id, e) { // +1 = or attendu en hausse, -1 = en baisse, 0 = rien (pas XAUUSD, pas USD, pas de chiffre, publié = prévu)
+  if (!candleSwfOn(id) || id !== 'XAUUSD' || e.country !== 'USD') return 0;
+  const a = candleSurpNum(e.actual), f = candleSurpNum(e.forecast);
+  if (a === null || f === null || a === f) return 0;
+  const usd = (a > f ? 1 : -1) * (/Unemployment Rate|Jobless|Claimant|Continuing Claims/i.test(e.title) ? -1 : 1);
+  return -usd;
+}
 function candleEvOpen(list) {
   candleEvClose();
   const body = document.getElementById('candleBody');
@@ -2886,7 +2898,7 @@ function candleEvOpen(list) {
   const rows = list.map((e0) => {
     const e = live(e0), d = new Date((e0._t - 36000) * 1000), v = (x) => (x === undefined || x === null || String(x).trim() === '' ? '—' : esc(x));
     return `<div class="ce-ev"><div class="ce-t">${esc(e0.title)}</div><div class="ce-d">${pad(d.getUTCDate())} ${CANDLE_MON[d.getUTCMonth()]} '${String(d.getUTCFullYear()).slice(2)} ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}</div>` +
-      `<div class="ce-r"><span>Actual</span><b class="${candleActCls(e.actual || e0.actual, e.forecast || e0.forecast)}">${v(e.actual || e0.actual)}</b></div><div class="ce-r"><span>Forecast</span><b>${v(e.forecast || e0.forecast)}</b></div><div class="ce-r"><span>Previous</span><b>${v(e.previous || e0.previous)}</b></div></div>`;
+      `<div class="ce-r"><span>Actual</span><b class="${candleActCls(e.actual || e0.actual, e.forecast || e0.forecast)}">${v(e.actual || e0.actual)}</b></div><div class="ce-r"><span>Forecast</span><b>${v(e.forecast || e0.forecast)}</b></div><div class="ce-r"><span>Previous</span><b>${v(e.previous || e0.previous)}</b></div>${(() => { const id = typeof candleCurId === 'function' ? candleCurId() : '', d = candleSurpXau(id, { country: e0.country, title: e0.title, actual: e.actual || e0.actual, forecast: e.forecast || e0.forecast }); if (!d) return ''; const rl = (CANDLE_SURP_REL.find(([re]) => re.test(e0.title)) || [0, ''])[1]; return `<div class="ce-r"><span>XAUUSD expected</span><b class="${d > 0 ? 'ce-pos' : 'ce-neg'}">${d > 0 ? '▲ Up' : '▼ Down'}${rl ? ' <small>(' + rl + ')</small>' : ''}</b></div>`; })()}</div>`;
   }).join('');
   const wrap = document.createElement('div');
   wrap.id = 'candleEvSheet';
