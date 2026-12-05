@@ -1567,6 +1567,24 @@ function candleSwfSeries(id, tf, bars) { // série de calcul : fichier complet d
   if (tf === '60' || tf === '240' || tf === '1D') { const h = candleHistData[id + '|' + tf]; if (h && h.bars && h.bars.length >= 60) return candleDtfxLive(id, tf, h.bars); }
   return bars;
 }
+// v320 (XAUUSD, test) : bougies jaunes gardées seulement en 4h et D, et seulement dans le sens de la tendance (EMA 8/21 du même tf sur la bougie d'avant) ; mesure : 4h +0,16R, D +0,12R, le reste nul ou perdant
+const candleYelEmaCache = new WeakMap();
+function candleYelKeep(id, tf, series, i, lvl) {
+  if (lvl === null || lvl === undefined || !candleSwfOn(id)) return lvl;
+  if ((tf !== '240' && tf !== '1D') || !series || i < 22 || i >= series.length) return null;
+  let em = candleYelEmaCache.get(series);
+  if (!em) { em = { e8: candleEma(series, 8), e21: candleEma(series, 21) }; candleYelEmaCache.set(series, em); }
+  const c = series[i - 1][4], e8 = em.e8[i - 1], e21 = em.e21[i - 1];
+  const bias = c >= e8 && c >= e21 ? 1 : c < e8 && c < e21 ? -1 : 0, dir = series[i][4] > series[i][1] ? 1 : -1;
+  return bias === dir ? lvl : null;
+}
+function candleYelKeepT(id, tf, bars, t, lvl) { // jeux de bougies : on retrouve la bougie dans la série complète du tf (assez d'historique pour les EMA)
+  if (lvl === null || lvl === undefined || !candleSwfOn(id)) return lvl;
+  if (tf !== '240' && tf !== '1D') return null;
+  const S = candleSwfSeries(id, tf, bars);
+  let a = 0, q = S.length - 1; while (a < q) { const x = (a + q + 1) >> 1; if (S[x][0] <= t) a = x; else q = x - 1; }
+  return S.length && S[a][0] === t ? candleYelKeep(id, tf, S, a, lvl) : null;
+}
 const CANDLE_SWF_HTF = { '30': '60', '60': '240', '240': '1D', '1D': '1W' }, CANDLE_SWF_SEC = { '60': 3600, '240': 14400, '1D': 86400, '1W': 604800 }, candleSwfHtfCache = {};
 const candleSwfHtfSig = (id, tf) => { const h = candleHistData[id + '|' + CANDLE_SWF_HTF[tf]]; return h && h.bars && h.bars.length ? h.bars.length + ':' + h.bars[h.bars.length - 1][4] : '0'; };
 function candleSwfHtfBias(id, tf, tEnd) { // BIAS du site (clôture >= EMA 8 ET EMA 21 -> 1 ; sous les deux -> -1 ; sinon 0) sur la dernière bougie du tf au-dessus close à tEnd
@@ -1687,7 +1705,7 @@ function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [
     const n = candleSetN[tf], bars = id ? candleTfBars(id, tf, sec, dly, rpCut) : [], items = [], swBy = id && candleZones ? candleSetSweeps(id, tf, sec, bars, dly, rpCut) : null;
     for (let j = 0; j < n; j++) {
       const i = bars.length - n + j, b = i >= 0 ? bars[i] : null;
-      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null } : null);
+      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYelKeepT(id, tf, bars, b[0], candleYellowLevel(bars[i - 1], b, bars[i - 2])) : null, sw: swBy && swBy[b[0]] || null } : null);
     }
     return { tf, name, items };
   });
@@ -1851,7 +1869,7 @@ function candleSvg(day, dly, view, id) {
       const i0 = hist.length - 1 - j * sg, iLo = Math.max(0, i0 - sg + 1);
       let b = hist[i0];
       if (sg > 1) { let gh = -Infinity, gl = Infinity; for (let q = iLo; q <= i0; q++) { if (hist[q][2] > gh) gh = hist[q][2]; if (hist[q][3] < gl) gl = hist[q][3]; } b = [hist[i0][0], hist[iLo][1], gh, gl, hist[i0][4]]; }
-      const yl = sg === 1 && CANDLE_YEL_TF[candleHistTf] && (RP ? j > 0 : b[0] + CANDLE_YEL_TF[candleHistTf][1] <= Date.now() / 1000 || j > 0) ? candleYellowLevel(hist[i0 - 1], b, hist[i0 - 2]) : null;
+      const yl = sg === 1 && CANDLE_YEL_TF[candleHistTf] && (RP ? j > 0 : b[0] + CANDLE_YEL_TF[candleHistTf][1] <= Date.now() / 1000 || j > 0) ? candleYelKeep(id, candleHistTf, hist, i0, candleYellowLevel(hist[i0 - 1], b, hist[i0 - 2])) : null;
       const x = edge - (j + 0.5) * hs, col = yl !== null ? CANDLE_YEL : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
       if (yl !== null) ylSvg += `<line class="pc-yline" x1="${(x - hs).toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(yl).toFixed(1)}" y2="${y(yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>`;
       hb += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(b[2]).toFixed(1)}" y2="${y(b[3]).toFixed(1)}" stroke="${col}" stroke-width="0.7"/>` +
