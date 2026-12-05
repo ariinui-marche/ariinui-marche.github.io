@@ -1,6 +1,41 @@
 {
-  "timestamp": "2026-12-05T08:01:18.864Z",
+  "timestamp": "2026-12-05T08:05:35.807Z",
   "items": [
+    {
+      "title": "Eton Pharmaceuticals COO sells $6.66M in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/eton-pharmaceuticals-coo-sells-666m-in-common-stock-93CH-5068702",
+      "pubDate": "2026-12-05T08:01:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Molina Healthcare accounting chief sells $125,100 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/molina-healthcare-accounting-chief-sells-125100-in-stock-93CH-5068701",
+      "pubDate": "2026-12-05T08:00:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Rocket Lab officer sells $37,408 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/rocket-lab-officer-sells-37408-in-common-stock-93CH-5068700",
+      "pubDate": "2026-12-05T08:00:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Aura Minerals director buys $67,530 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/aura-minerals-director-buys-67530-in-company-stock-93CH-5068693",
+      "pubDate": "2026-12-05T07:45:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Match Group director Ann McDaniel sells $133,932 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/match-group-director-ann-mcdaniel-sells-133932-in-stock-93CH-5068692",
+      "pubDate": "2026-12-05T07:45:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Merck director Risa J. Lavizzo-Mourey to retire from board at year-end",
       "link": "https://www.investing.com/news/sec-filings/merck-director-risa-j-lavizzomourey-to-retire-from-board-at-yearend-93CH-5068686",
@@ -37,46 +72,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Chiron real estate CIO buys $33,530 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/chiron-real-estate-cio-buys-33530-in-company-stock-93CH-5068672",
-      "pubDate": "2026-12-05T07:16:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Bitcoin Bull Willy Woo Sells 80% of His Holdings Months After Calling the Bottom",
       "link": "https://beincrypto.com/willy-woo-sells-80-percent-bitcoin/",
       "pubDate": "2026-12-05T07:11:08.000Z",
       "description": "Willy Woo sold 80% of his Bitcoin months after calling the bottom, warning AI could threaten the code that secures it.\nThe post Bitcoin Bull Willy Woo Sells 80% of His Holdings Months After Calling the Bottom appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Expedia chief legal officer sells $894,030 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/expedia-chief-legal-officer-sells-894030-in-company-stock-93CH-5068664",
-      "pubDate": "2026-12-05T07:01:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Star Equity Holdings CEO sells $57,060 in preferred stock",
-      "link": "https://www.investing.com/news/insider-trading-news/star-equity-holdings-ceo-sells-57060-in-preferred-stock-93CH-5068663",
-      "pubDate": "2026-12-05T07:01:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin languishes below $45k as security fears shake institutional confidence",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
-      "pubDate": "2026-12-05T06:47:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "TSMC says it has not increased investment in Arizona factory",
-      "link": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
-      "pubDate": "2026-12-05T06:36:18.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
@@ -269,7 +269,7 @@
     },
     {
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "link": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "pubDate": "2026-12-04T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -507,7 +507,7 @@
     },
     {
       "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
       "pubDate": "2026-12-02T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -570,14 +570,14 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
       "pubDate": "2026-12-02T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
       "pubDate": "2026-12-02T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -598,7 +598,7 @@
     },
     {
       "title": "Bank of Japan Accounts (November 30)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
       "pubDate": "2026-12-02T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
