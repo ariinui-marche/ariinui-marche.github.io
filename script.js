@@ -1588,6 +1588,13 @@ function candleSwfRisk(id, tClose) {
 }
 // v317 : session de l'heure du sweep (UTC : Asie 22-07, Londres 07-12, Londres + New York 12-16, New York après-midi 16-22) ; aucune sur le D (heure du sweep inconnue)
 const candleSwfSes = (t) => { const h = new Date(t * 1000).getUTCHours(); return h >= 22 || h < 7 ? 'AS' : h < 12 ? 'LDN' : h < 16 ? 'L/NY' : 'NY'; };
+function candleSwfSesD(id, m) { // v318 : marque calculée sur le D : heure du sweep retrouvée sur les bougies 1h (1re heure de la journée qui atteint le haut / bas balayé)
+  const h = candleHistData[id + '|60'], H = h && h.bars;
+  if (!H || !H.length) return '';
+  let a = 0, q = H.length; while (a < q) { const x = (a + q) >> 1; if (H[x][0] < m.t) a = x + 1; else q = x; } // 1re bougie 1h de la journée
+  for (let i = a; i < H.length && H[i][0] < m.t + 86400; i++) if (H[i][0] >= m.t && (m.hi ? H[i][2] >= m.p : H[i][3] <= m.p)) return candleSwfSes(H[i][0]);
+  return '';
+}
 function candleSwfNewsIn(id, t0, sec) { // v316 : annonce à fort impact (devises de la paire) pendant la bougie du sweep ou celle d'avant (mesure : sweeps plus fréquents mais moins fiables)
   const ccys = chartsPairCcys(id);
   for (const e of candleEcoEv) if (ccys.includes(e.country) && e._t >= t0 - sec && e._t < t0 + sec) return e.title;
@@ -1627,9 +1634,9 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
 function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste filtrée (mémorisée par liste et par série)
   if (!candleSwfOn(id) || !list) return list;
   if (!S || S.length < 30) return [];
-  const k = id + '|' + tf + '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length, c = candleSwfListCache.get(list);
+  const k = id + '|' + tf + '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length + '|' + ((candleHistData[id + '|60'] || {}).bars || []).length, c = candleSwfListCache.get(list);
   if (c && c.k === k) return c.out;
-  const out = []; for (const m of list) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) out.push(Object.assign({}, m, { why: r.why, risk: r.risk || '', ses: tf === '1D' ? '' : candleSwfSes(m.t) })); } // why : lettre T / R / S affichée à côté
+  const out = []; for (const m of list) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) out.push(Object.assign({}, m, { why: r.why, risk: r.risk || '', ses: tf === '1D' ? candleSwfSesD(id, m) : candleSwfSes(m.t) })); } // why : lettre T / R / S affichée à côté
   candleSwfListCache.set(list, { k, out });
   return out;
 }
@@ -1652,7 +1659,7 @@ const candleSetSwCache = {};
 function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   if (rpCut || !window.CDXP || !window.CDX || !bars || bars.length < 22) return null;
   const swf = candleSwfOn(id), S = swf ? candleSwfSeries(id, tf, bars) : null; // test : tri tendance / BB+RSI / Samurai
-  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
+  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length + '|' + ((candleHistData[id + '|60'] || {}).bars || []).length : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
   if (c && c.k === k) return c.by;
   const K = window.CDX.brokerKeys; // même découpage sur tous les tf
   const SM = window.CDXP.sweepMarks, sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
@@ -1667,7 +1674,7 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   for (const m of marks) {
     let a = 0, b = bars.length - 1; while (a < b) { const q = (a + b + 1) >> 1; if (bars[q][0] <= m.t) a = q; else b = q - 1; }
     if (m.t >= bars[a][0] + sec) continue; // trou dans les barres du jeu
-    if (swf) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(Object.assign({}, m, { sam: r.sam, why: r.why, risk: r.risk || '', ses: tf === '1D' ? '' : candleSwfSes(m.t) })); continue; }
+    if (swf) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(Object.assign({}, m, { sam: r.sam, why: r.why, risk: r.risk || '', ses: tf === '1D' ? candleSwfSesD(id, m) : candleSwfSes(m.t) })); continue; }
     const bb = candleBbAt(bars, a);
     if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m);
   }
