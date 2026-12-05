@@ -1571,19 +1571,18 @@ function candleSwfSeries(id, tf, bars) { // série de calcul : fichier complet d
 const candleYelEmaCache = new WeakMap();
 function candleYelKeep(id, tf, series, i, lvl) {
   if (lvl === null || lvl === undefined || !candleSwfOn(id)) return lvl;
-  if ((tf !== '240' && tf !== '1D') || !series || i < 22 || i >= series.length) return null;
+  if (tf !== '240' && tf !== '1D') return null; // graphiques 30m / 1h : pas de jaunes (les jeux de bougies, eux, gardent toutes leurs jaunes)
+  if (!series || i < 22 || i >= series.length) return null;
   let em = candleYelEmaCache.get(series);
   if (!em) { em = { e8: candleEma(series, 8), e21: candleEma(series, 21) }; candleYelEmaCache.set(series, em); }
   const c = series[i - 1][4], e8 = em.e8[i - 1], e21 = em.e21[i - 1];
   const bias = c >= e8 && c >= e21 ? 1 : c < e8 && c < e21 ? -1 : 0, dir = series[i][4] > series[i][1] ? 1 : -1;
-  return bias === dir ? lvl : null;
-}
-function candleYelKeepT(id, tf, bars, t, lvl) { // jeux de bougies : on retrouve la bougie dans la série complète du tf (assez d'historique pour les EMA)
-  if (lvl === null || lvl === undefined || !candleSwfOn(id)) return lvl;
-  if (tf !== '240' && tf !== '1D') return null;
-  const S = candleSwfSeries(id, tf, bars);
-  let a = 0, q = S.length - 1; while (a < q) { const x = (a + q + 1) >> 1; if (S[x][0] <= t) a = x; else q = x - 1; }
-  return S.length && S[a][0] === t ? candleYelKeep(id, tf, S, a, lvl) : null;
+  if (bias !== dir) return null;
+  // v321 : sweep minimal : la mèche doit dépasser le niveau balayé d'au moins 0,05 ATR 14 (mesure 4 ans : les sweeps plus petits = 24 % de 2R, -0,29R par trade)
+  let atr = 0; for (let q = i - 14; q < i; q++) atr += Math.max(series[q][2], series[q - 1][4]) - Math.min(series[q][3], series[q - 1][4]);
+  atr /= 14;
+  const depth = dir > 0 ? series[i - 1][3] - series[i][3] : series[i][2] - series[i - 1][2];
+  return atr > 0 && depth >= 0.05 * atr ? lvl : null;
 }
 const CANDLE_SWF_HTF = { '30': '60', '60': '240', '240': '1D', '1D': '1W' }, CANDLE_SWF_SEC = { '60': 3600, '240': 14400, '1D': 86400, '1W': 604800 }, candleSwfHtfCache = {};
 const candleSwfHtfSig = (id, tf) => { const h = candleHistData[id + '|' + CANDLE_SWF_HTF[tf]]; return h && h.bars && h.bars.length ? h.bars.length + ':' + h.bars[h.bars.length - 1][4] : '0'; };
@@ -1701,11 +1700,12 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
 }
 function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [o,h,l,c], yl: niveau balayé ou null }] }]
   const now = Date.now() / 1000;
+  // v321 : jeux de bougies = toutes les jaunes (règle d'origine) ; le filtre XAUUSD (tendance + sweep minimal) ne vaut que pour les graphiques 4h / D
   return candleSetsOn().map(([tf, name, sec]) => {
     const n = candleSetN[tf], bars = id ? candleTfBars(id, tf, sec, dly, rpCut) : [], items = [], swBy = id && candleZones ? candleSetSweeps(id, tf, sec, bars, dly, rpCut) : null;
     for (let j = 0; j < n; j++) {
       const i = bars.length - n + j, b = i >= 0 ? bars[i] : null;
-      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYelKeepT(id, tf, bars, b[0], candleYellowLevel(bars[i - 1], b, bars[i - 2])) : null, sw: swBy && swBy[b[0]] || null } : null);
+      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null } : null);
     }
     return { tf, name, items };
   });
