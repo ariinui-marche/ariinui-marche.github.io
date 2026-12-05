@@ -1,6 +1,34 @@
 {
-  "timestamp": "2026-12-05T13:25:35.437Z",
+  "timestamp": "2026-12-05T13:31:01.378Z",
   "items": [
+    {
+      "title": "Freedom Holding Corp. Rejects SEC Allegations and Will Defend Its Position in Court",
+      "link": "https://www.investing.com/news/company-news/freedom-holding-corp-rejects-sec-allegations-and-will-defend-its-position-in-court-5068953",
+      "pubDate": "2026-12-05T13:21:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin down 13.8% at $41,399",
+      "link": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949",
+      "pubDate": "2026-12-05T13:18:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin plunges to lowest since Jan 2024 as quantum fears spark liquidations",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+      "pubDate": "2026-12-05T13:16:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "First Community director Shell Knox Berry buys $20,351 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/first-community-director-shell-knox-berry-buys-20351-in-stock-93CH-5068948",
+      "pubDate": "2026-12-05T13:16:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "NB Bancorp CEO Joseph Campanelli buys $103,600 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/nb-bancorp-ceo-joseph-campanelli-buys-103600-in-stock-93CH-5068937",
@@ -40,34 +68,6 @@
       "title": "Henry Schein director William Daniel buys $833,130 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/henry-schein-director-william-daniel-buys-833130-in-stock-93CH-5068915",
       "pubDate": "2026-12-05T12:15:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "When will AI break today’s encryption? Analyst shares his forecast",
-      "link": "https://www.investing.com/news/stock-market-news/when-will-ai-break-todays-encryption-analyst-shares-his-forecast-5068910",
-      "pubDate": "2026-12-05T12:14:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "World Bank aims to match record $100 billion funding round for poorest nations",
-      "link": "https://www.investing.com/news/stock-market-news/world-bank-aims-to-match-record-100-billion-funding-round-for-poorest-nations-5068908",
-      "pubDate": "2026-12-05T12:06:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Miami International Holdings evp Douglas Schafer sells $1.84M in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/miami-international-holdings-evp-douglas-schafer-sells-184m-in-stock-93CH-5068907",
-      "pubDate": "2026-12-05T12:05:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Paylocity officer sells $12,613 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/paylocity-officer-sells-12613-in-company-stock-93CH-5068902",
-      "pubDate": "2026-12-05T12:01:21.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -119,13 +119,6 @@
       "pubDate": "2026-12-04T22:06:09.000Z",
       "description": "Zoomex has rolled out a platform upgrade covering copy trading, order execution, charts, U.S. stock contracts and its mobile app. The release adds a clearer asset view and auto margin to copy trading, faster order placement and smoother cha",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "TSX notches second straight weekly gain as gold climbs",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVlhaFZtYUpTbUtUSUIxUXJIX0VGTHlIY3dtaVNIbEFMak5mNkstSjkwYW40UklaREg0R19fME4zR0VMMHZSajVKR0JEcXJxUXdXcGFWVFJhZU5xa3o3UnozeUZvS0xiX2hISHNBZmRHUzFnNFpFcnQ3Ni1GVmVtUmh1RGdHQnBnamdoYUxIRkdrRE1DSUU3ZmlOcm15aU9hV0RYNUFIRnk?oc=5",
-      "pubDate": "2026-12-04T21:47:05.000Z",
-      "description": "TSX notches second straight weekly gain as gold climbs&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -609,6 +602,13 @@
       "pubDate": "2026-12-01T21:00:00.000Z",
       "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Gold Settles Lower As Yields, U.S. Dollar Rise",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbF9YR1U5WkQ5Nml2czE5Yml6bzJZbGpiTThQVTBJSWE4cDlRLXJVSGlxVGt1RlBIVDNUTHRfNC0tcS1RWkEwLWxSV3p2YjAzWE5EQUNObG9pbW5sU3l2STNOdXotRy0wV202T2ExNl93SFpyY0lnUDI4ZmNnWEpqQ2x6NDloUmZwemNxOEFXM05rWFJPdGtVNWdKcDJUSWJCRjdDckZza2F2YkUtMnljRQ?oc=5",
+      "pubDate": "2026-12-01T19:13:00.000Z",
+      "description": "Gold Settles Lower As Yields, U.S. Dollar Rise&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "2026-12-01 - Data portal - Interest rates and exchange rates, December 2026",
