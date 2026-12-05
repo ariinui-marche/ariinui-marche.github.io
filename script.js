@@ -1539,8 +1539,8 @@ function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu 
   return bars.filter((b) => b[0] + sec <= rpCut);
 }
 // ===== Tri des boules / étoiles de sweep (2026-12-04, TEST sur XAUUSD seulement : CANDLE_SWF_IDS). Calcul dans le navigateur, aucun appel serveur. =====
-// Une marque reste affichée si, sur l'unité de temps de la bougie qui la porte :
-//  T (tendance) : l'extrême sort de la bande de Bollinger, la bougie est close et clôture DANS la bande, et sur la bougie d'avant
+// BASE pour toutes : l'extrême sort de la bande de Bollinger et la bougie, close, clôture DANS la bande. Puis la marque reste si, sur l'unité de temps de la bougie :
+//  T (tendance) : sur la bougie d'avant
 //     EMA 8 > EMA 21 + milieu de bande (SMA 20) qui monte sur 5 bougies -> seuls les bas balayés ; l'inverse -> seuls les hauts balayés ;
 //  R (BB+RSI) : l'extrême sort de la bande et RSI 14 > 70 (haut) / < 30 (bas), même contre la tendance ;
 //  S (Samurai) : la mèche touche une ligne 0,3 / 0,5 / 0,7 d'une zone DTFX Samurai encore valide et du bon sens (bas -> zone haussière, haut -> zone baissière).
@@ -1572,12 +1572,13 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
   let a = 0, q = S.length - 1; while (a < q) { const x = (a + q + 1) >> 1; if (S[x][0] <= m.t) a = x; else q = x - 1; }
   if (S[a][0] > m.t || m.t >= S[a][0] + sec) return null; // trou dans la série
   const b = S[a], bb = candleBbAt(S, a), out = !!bb && (m.hi ? m.p > bb.u : m.p < bb.l);
+  if (!out || b[0] + sec > Date.now() / 1000 || b[4] > bb.u || b[4] < bb.l) return null; // BASE OBLIGATOIRE (choix utilisateur) : mèche hors bande + bougie close qui clôture DANS la bande
   let trend = false;
-  if (out && a > CANDLE_SWF_SLOPE && b[0] + sec <= Date.now() / 1000 && b[4] <= bb.u && b[4] >= bb.l) {
+  if (a > CANDLE_SWF_SLOPE) {
     const p = a - 1, m1 = candleBbAt(S, p), m0 = candleBbAt(S, p - CANDLE_SWF_SLOPE);
     if (m1 && m0) trend = m.hi ? v.e8[p] < v.e21[p] && m1.m < m0.m : v.e8[p] > v.e21[p] && m1.m > m0.m;
   }
-  const rsi = out && (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30);
+  const rsi = m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30;
   let sam = null;
   for (const z of v.zones) {
     if (z.bull === m.hi || z.born >= a || (z.died !== undefined && z.died <= a)) continue; // zone née avant la bougie, pas cassée avant ni par elle
