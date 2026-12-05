@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T03:48:59.439Z",
+  "timestamp": "2026-12-05T03:50:51.859Z",
   "items": [
     {
       "title": "Allegiance Resources plans $250K private placement, names new director",
@@ -93,13 +93,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "pubDate": "2026-12-04T21:30:00.000Z",
-      "description": "Federal Reserve Board announces approval of application by First Bancorp",
-      "source": "Federal Reserve"
-    },
-    {
       "title": "New Report Reveals Secret Encryption Discovery as Martin Shkreli Makes Explosive P=BQP Claim",
       "link": "https://beincrypto.com/openai-shkreli-p-bqp-encryption-claim/",
       "pubDate": "2026-12-04T20:27:39.000Z",
@@ -174,13 +167,6 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
       "pubDate": "2026-12-04T15:15:47.000Z",
       "description": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Nagornyy vaults into Olympics as gold medal favorite",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LVk10aGxHTkdFbjRPV1FtX2dRTWI5YjZnME4wdTVWWHFzWG1TRzZqVDh2YUY4OE96YjZfeTdPNnVHNHdGWU1HMGxqUHhyQ3owVzVBMUZvb0w3Q0dv?oc=5",
-      "pubDate": "2026-12-04T14:52:21.000Z",
-      "description": "Nagornyy vaults into Olympics as gold medal favorite&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -583,6 +569,13 @@
       "source": "European Central Bank"
     },
     {
+      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "pubDate": "2026-12-02T08:40:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
       "pubDate": "2026-12-02T08:00:00.000Z",
@@ -602,13 +595,6 @@
       "pubDate": "2026-12-02T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "pubDate": "2026-12-01T21:00:00.000Z",
-      "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve"
     },
     {
       "title": "2026-12-01 - Data portal - Interest rates and exchange rates, December 2026",
@@ -674,13 +660,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "pubDate": "2026-11-25T20:00:00.000Z",
-      "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "source": "Federal Reserve"
-    },
-    {
       "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
       "pubDate": "2026-11-25T12:25:00.000Z",
@@ -688,10 +667,31 @@
       "source": "Federal Reserve"
     },
     {
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "pubDate": "2026-11-24T19:00:00.000Z",
-      "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "title": "Cook, The U.S. Economy in Global Context",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+      "pubDate": "2026-11-20T17:15:00.000Z",
+      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Waller, Opening Remarks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+      "pubDate": "2026-11-20T13:25:00.000Z",
+      "description": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+      "pubDate": "2026-11-19T14:25:00.000Z",
+      "description": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America:  Progress, Challenges, and the Road Ahead,” Bras&iacute;lia, Brazil",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Barr, Investing in America’s Underserved Communities",
+      "link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+      "pubDate": "2026-11-18T18:35:00.000Z",
+      "description": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
       "source": "Federal Reserve"
     },
     {
