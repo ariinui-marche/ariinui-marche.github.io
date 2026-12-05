@@ -1540,7 +1540,7 @@ function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu 
 }
 // ===== Tri des boules / étoiles de sweep (2026-12-04, TEST sur XAUUSD seulement : CANDLE_SWF_IDS). Calcul dans le navigateur, aucun appel serveur. =====
 // BASE pour toutes : l'extrême sort de la bande de Bollinger et la bougie, close, clôture DANS la bande. Puis la marque reste si, sur l'unité de temps de la bougie :
-//  T (tendance) : sur la bougie d'avant
+//  T (tendance, v310 : BB seule) : sur la bougie d'avant, milieu de bande qui monte / descend sur 5 bougies ; ancien texte : sur la bougie d'avant
 //     EMA 8 > EMA 21 + milieu de bande (SMA 20) qui monte sur 5 bougies -> seuls les bas balayés ; l'inverse -> seuls les hauts balayés ;
 //  R (BB+RSI) : l'extrême sort de la bande et RSI 14 > 70 (haut) / < 30 (bas), même contre la tendance ;
 //  S (Samurai) : la mèche touche une ligne 0,3 / 0,5 / 0,7 d'une zone DTFX Samurai encore valide et du bon sens (bas -> zone haussière, haut -> zone baissière).
@@ -1578,7 +1578,7 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
   let trend = false;
   if (a > CANDLE_SWF_SLOPE) {
     const p = a - 1, m1 = candleBbAt(S, p), m0 = candleBbAt(S, p - CANDLE_SWF_SLOPE);
-    if (m1 && m0) trend = m.hi ? v.e8[p] < v.e21[p] && m1.m < m0.m : v.e8[p] > v.e21[p] && m1.m > m0.m;
+    if (m1 && m0) trend = m.hi ? m1.m < m0.m : m1.m > m0.m; // v310 : tendance = pente du milieu de bande (SMA 20) seule, sans EMA (demande utilisateur)
   }
   const rsi = false; // traité plus haut
   let sam = null;
