@@ -1584,6 +1584,31 @@ function candleYelKeep(id, tf, series, i, lvl) {
   const depth = dir > 0 ? series[i - 1][3] - series[i][3] : series[i][2] - series[i - 1][2];
   return atr > 0 && depth >= 0.05 * atr ? lvl : null;
 }
+// v322 (XAUUSD 4h) : bougie ROUGE = celle qui touche le stop d'une bougie jaune gardée ET clôture au-delà (cassure façon BOS) -> idée de trade inverse à sa clôture
+// (mesure 4 ans : 58 cas, 1R 67 %, 2R 47 %, +0,40R par trade ; l'ordre placé au prix du stop, lui, est perdant)
+const CANDLE_REV = '#ff1744', candleRevCache = new WeakMap();
+function candleRevSet(id, tf, series) {
+  const out = new Set();
+  if (tf !== '240' || !candleSwfOn(id) || !series || series.length < 30) return out;
+  const sig = series.length + ':' + series[series.length - 1][4], c0 = candleRevCache.get(series);
+  if (c0 && c0.sig === sig) return c0.set;
+  const now = Date.now() / 1000;
+  for (let i = 23; i < series.length - 1; i++) {
+    const b = series[i];
+    if (b[0] + 14400 > now) break;
+    const lvl = candleYelKeep(id, tf, series, i, candleYellowLevel(series[i - 1], b, series[i - 2]));
+    if (lvl === null || lvl === undefined) continue;
+    const d = b[4] > b[1] ? 1 : -1, E = b[4], S = d > 0 ? b[3] : b[2], R = Math.abs(E - S);
+    if (!(R > 0)) continue;
+    for (let j = i + 1; j < Math.min(series.length, i + 101); j++) {
+      const x = series[j];
+      if (d > 0 ? x[3] <= S : x[2] >= S) { if (x[0] + 14400 <= now && (d > 0 ? x[4] < S : x[4] > S)) out.add(x[0]); break; }
+      if ((d > 0 ? x[2] - E : E - x[3]) >= 2 * R) break; // objectif 2R atteint avant : pas de stop
+    }
+  }
+  candleRevCache.set(series, { sig, set: out });
+  return out;
+}
 const CANDLE_SWF_HTF = { '30': '60', '60': '240', '240': '1D', '1D': '1W' }, CANDLE_SWF_SEC = { '60': 3600, '240': 14400, '1D': 86400, '1W': 604800 }, candleSwfHtfCache = {};
 const candleSwfHtfSig = (id, tf) => { const h = candleHistData[id + '|' + CANDLE_SWF_HTF[tf]]; return h && h.bars && h.bars.length ? h.bars.length + ':' + h.bars[h.bars.length - 1][4] : '0'; };
 function candleSwfHtfBias(id, tf, tEnd) { // BIAS du site (clôture >= EMA 8 ET EMA 21 -> 1 ; sous les deux -> -1 ; sinon 0) sur la dernière bougie du tf au-dessus close à tEnd
@@ -1703,9 +1728,10 @@ function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [
   // v321 : jeux de bougies = toutes les jaunes (règle d'origine) ; le filtre XAUUSD (tendance + sweep minimal) ne vaut que pour les graphiques 4h / D
   return candleSetsOn().map(([tf, name, sec]) => {
     const n = candleSetN[tf], bars = id ? candleTfBars(id, tf, sec, dly, rpCut) : [], items = [], swBy = id && candleZones ? candleSetSweeps(id, tf, sec, bars, dly, rpCut) : null;
+    const rvSet = id && tf === '240' && !rpCut ? candleRevSet(id, tf, candleSwfSeries(id, tf, bars)) : null;
     for (let j = 0; j < n; j++) {
       const i = bars.length - n + j, b = i >= 0 ? bars[i] : null;
-      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null } : null);
+      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null, rv: !!(rvSet && rvSet.has(b[0])) } : null);
     }
     return { tf, name, items };
   });
@@ -1724,7 +1750,7 @@ function candleSetsCandles(sets) { // positions (en unités) : un espace entre l
         dn = st.tf === '30' ? hh + 'h' + String(Math.floor(d.getUTCMinutes() / 30) * 30).padStart(2, '0') : hh + 'h';
         if (x.sw && x.sw.length) dnUp = x.sw.some((m) => m.hi) ? (x.sw.some((m) => m.hi && (m.kind === 'W' || m.kind === 'M')) ? 24 : 11) : 0; // au-dessus de la boule / étoile posée sur le haut
       }
-      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, tf: st.tf });
+      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, rv: !!(x && x.rv), tf: st.tf });
       cur += 1;
     });
     cur += CANDLE_SET_GAP;
@@ -1794,6 +1820,7 @@ function candleSvg(day, dly, view, id) {
     let col = c >= o ? CANDLE_UP : CANDLE_DN;
     const yel = x.yl !== null && x.yl !== undefined;
     if (yel) col = CANDLE_YEL;
+    if (x.rv) col = CANDLE_REV;
     const top = y(Math.max(o, c)), ht = Math.max(1, Math.abs(y(o) - y(c)));
     const vis = h >= lo && l <= hi; // la bougie touche la zone affichée
     const nbLbl = [cs[i - 1], cs[i + 1]].some((n) => n && n.dn && n.c && Math.abs(n.pos - x.pos) < 1.5); // voisine immédiate aussi étiquetée : chaque libellé tient dans UNE case (sinon « 16h » et « 17h » se chevauchent)
@@ -1865,15 +1892,16 @@ function candleSvg(day, dly, view, id) {
       });
     }
     let sepX = -1e9, ylSvg = '';
+    const revSet = candleRevSet(id, candleHistTf, hist);
     for (let j = jMin; j <= jMax; j++) { // j = rang du groupe (1 bougie par groupe quand le zoom est normal)
       const i0 = hist.length - 1 - j * sg, iLo = Math.max(0, i0 - sg + 1);
       let b = hist[i0];
       if (sg > 1) { let gh = -Infinity, gl = Infinity; for (let q = iLo; q <= i0; q++) { if (hist[q][2] > gh) gh = hist[q][2]; if (hist[q][3] < gl) gl = hist[q][3]; } b = [hist[i0][0], hist[iLo][1], gh, gl, hist[i0][4]]; }
       const yl = sg === 1 && CANDLE_YEL_TF[candleHistTf] && (RP ? j > 0 : b[0] + CANDLE_YEL_TF[candleHistTf][1] <= Date.now() / 1000 || j > 0) ? candleYelKeep(id, candleHistTf, hist, i0, candleYellowLevel(hist[i0 - 1], b, hist[i0 - 2])) : null;
-      const x = edge - (j + 0.5) * hs, col = yl !== null ? CANDLE_YEL : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
+      const rv = sg === 1 && revSet.has(b[0]), x = edge - (j + 0.5) * hs, col = rv ? CANDLE_REV : yl !== null ? CANDLE_YEL : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
       if (yl !== null) ylSvg += `<line class="pc-yline" x1="${(x - hs).toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(yl).toFixed(1)}" y2="${y(yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>`;
       hb += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(b[2]).toFixed(1)}" y2="${y(b[3]).toFixed(1)}" stroke="${col}" stroke-width="0.7"/>` +
-        `<rect${yl !== null ? ' class="pc-yel"' : ''} x="${(x - hw / 2).toFixed(1)}" y="${y(Math.max(b[1], b[4])).toFixed(1)}" width="${hw.toFixed(1)}" height="${Math.max(1, Math.abs(y(b[1]) - y(b[4]))).toFixed(1)}" fill="${col}"/>`;
+        `<rect${rv ? ' class="pc-rev"' : yl !== null ? ' class="pc-yel"' : ''} x="${(x - hw / 2).toFixed(1)}" y="${y(Math.max(b[1], b[4])).toFixed(1)}" width="${hw.toFixed(1)}" height="${Math.max(1, Math.abs(y(b[1]) - y(b[4]))).toFixed(1)}" fill="${col}"/>`;
       const older = hist[iLo - 1]; // barre précédente
       if (is1D) {
         if (j % kLbl === 0) hb += `<text x="${x.toFixed(1)}" y="${H - 3}" text-anchor="middle" class="pc-ax" style="font-size:9px">${new Date((b[0] - 36000) * 1000).toISOString().slice(2, 10)}</text>`;
