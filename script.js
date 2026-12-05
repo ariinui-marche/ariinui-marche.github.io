@@ -1543,7 +1543,7 @@ function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu 
 //  T (tendance, v311) : BIAS EMA 8/21 du timeframe au-dessus (30m->1h, 1h->H4, 4h->D1, D->W1) sur sa dernière bougie close ; ancien texte (v308) : sur la bougie d'avant
 //     EMA 8 > EMA 21 + milieu de bande (SMA 20) qui monte sur 5 bougies -> seuls les bas balayés ; l'inverse -> seuls les hauts balayés ;
 //  R (BB+RSI) : l'extrême sort de la bande et RSI 14 > 70 (haut) / < 30 (bas), même contre la tendance ;
-//  S (Samurai) : la mèche touche une ligne 0,3 / 0,5 / 0,7 d'une zone DTFX Samurai encore valide et du bon sens (bas -> zone haussière, haut -> zone baissière).
+//  S (Samurai, v312) : l'extrême balayé est DANS une zone DTFX Samurai encore valide (n'importe quel sens) : affichée sans aucune autre condition.
 const CANDLE_SWF_IDS = new Set(['XAUUSD']), CANDLE_SWF_SLOPE = 5, candleSwfCache = {}, candleSwfListCache = new WeakMap();
 const candleSwfOn = (id) => CANDLE_SWF_IDS.has(id);
 function candleEma(bars, len) { // ta.ema : amorcée sur la moyenne simple des « len » premières clôtures
@@ -1583,24 +1583,27 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
   const v = candleSwfInd(id + '|' + tf, S);
   let a = 0, q = S.length - 1; while (a < q) { const x = (a + q + 1) >> 1; if (S[x][0] <= m.t) a = x; else q = x - 1; }
   if (S[a][0] > m.t || m.t >= S[a][0] + sec) return null; // trou dans la série
-  const b = S[a], bb = candleBbAt(S, a), out = !!bb && (m.hi ? m.p > bb.u : m.p < bb.l);
-  if (!out) return null;
-  if (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30) return { why: 'R', sam: null }; // BB+RSI : comme le filtre validé le 2026-12-02 (hors bande + RSI), clôture libre
-  if (b[0] + sec > Date.now() / 1000 || b[4] > bb.u || b[4] < bb.l) return null; // BASE (choix utilisateur) : bougie close qui clôture DANS la bande
-  const hb = candleSwfHtfBias(id, tf, b[0] + sec); // v311 : tendance = EMA 8/21 du timeframe au-dessus (BIAS du site), choix utilisateur après mesure
-  const trend = m.hi ? hb === -1 : hb === 1;
-  const rsi = false; // traité plus haut
-  let sam = null;
+  const b = S[a];
+  // v312 (demande utilisateur) : boule / étoile DANS une zone Samurai (entre son haut et son bas) = toujours affichée, sans autre condition ;
+  // zone née avant la bougie et pas cassée avant ni par elle ; sens de la zone indifférent. Ligne 0,3 / 0,5 / 0,7 touchée par la mèche : dessinée sur le jeu.
+  let inZone = false, sam = null;
   for (const z of v.zones) {
-    if (z.bull === m.hi || z.born >= a || (z.died !== undefined && z.died <= a)) continue; // zone née avant la bougie, pas cassée avant ni par elle
+    if (z.born >= a || (z.died !== undefined && z.died <= a)) continue;
+    if (m.p > z.top || m.p < z.bot) continue;
+    inZone = true;
     const r = z.top - z.bot;
     for (const f of [0.3, 0.5, 0.7]) {
       const lv = z.bull ? z.bot + r * f : z.top - r * f;
       if (b[3] <= lv && Math.max(b[2], m.hi ? m.p : -Infinity) >= lv && (m.hi ? m.p >= lv : m.p <= lv) && (!sam || (m.hi ? lv > sam.lv : lv < sam.lv))) sam = { lv, f };
     }
   }
-  if (!trend && !rsi && !sam) return null;
-  return { why: trend ? 'T' : rsi ? 'R' : 'S', sam };
+  if (inZone) return { why: 'S', sam };
+  const bb = candleBbAt(S, a), out = !!bb && (m.hi ? m.p > bb.u : m.p < bb.l);
+  if (!out) return null;
+  if (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30) return { why: 'R', sam: null }; // BB+RSI : comme le filtre validé le 2026-12-02 (hors bande + RSI), clôture libre
+  if (b[0] + sec > Date.now() / 1000 || b[4] > bb.u || b[4] < bb.l) return null; // BASE (choix utilisateur) : bougie close qui clôture DANS la bande
+  const hb = candleSwfHtfBias(id, tf, b[0] + sec); // v311 : tendance = EMA 8/21 du timeframe au-dessus (BIAS du site), choix utilisateur après mesure
+  return (m.hi ? hb === -1 : hb === 1) ? { why: 'T', sam: null } : null;
 }
 function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste filtrée (mémorisée par liste et par série)
   if (!candleSwfOn(id) || !list) return list;
