@@ -1,6 +1,27 @@
 {
-  "timestamp": "2026-12-05T19:15:44.582Z",
+  "timestamp": "2026-12-05T19:20:43.090Z",
   "items": [
+    {
+      "title": "Equinix executive sells $158,300 in company shares",
+      "link": "https://www.investing.com/news/insider-trading-news/equinix-executive-sells-158300-in-company-shares-93CH-5069128",
+      "pubDate": "2026-12-05T19:01:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Enanta Pharmaceuticals officer sells $4,290 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/enanta-pharmaceuticals-officer-sells-4290-in-common-stock-93CH-5069127",
+      "pubDate": "2026-12-05T19:00:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
+      "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+      "pubDate": "2026-12-05T19:00:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
       "link": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
@@ -37,13 +58,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "One Australian, two South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
-      "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-      "pubDate": "2026-12-05T17:54:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
       "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
       "pubDate": "2026-12-05T17:54:23.000Z",
@@ -58,32 +72,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "An2 Therapeutics officer sells $1,454 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/an2-therapeutics-officer-sells-1454-in-stock-93CH-5069088",
-      "pubDate": "2026-12-05T17:45:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Mercedes-Benz seals €7 bln German investment deal with unions",
-      "link": "https://www.investing.com/news/stock-market-news/mercedesbenz-seals-7-bln-german-investment-deal-with-unions-5069078",
-      "pubDate": "2026-12-05T17:33:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "XRP Could Face Another Major Crash Because of Institutional Debt",
       "link": "https://beincrypto.com/xrp-price-crash-risk-institutional-debt/",
       "pubDate": "2026-12-05T15:51:31.000Z",
       "description": "An XRP-backed borrower repaid $20.7 million to Maple as XRP hit a 2-year low. Here are the next margin-call prices.\nThe post XRP Could Face Another Major Crash Because of Institutional Debt appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-      "pubDate": "2026-12-05T15:29:46.000Z",
-      "description": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Trump Media&#039;s Bitcoin Loan Faces a $200 Million Risk",
@@ -630,6 +623,13 @@
       "pubDate": "2026-12-01T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Gold declines as firm dollar weighs on sentiment; U.S. jobs data in focus",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlZkUWJTNkhRa1ZILUZSQkZzQjI1azRJMlViWlNWUnQ2QmlLRU5ZUnY5LUJmcUswVFJyak9tWTJmTzJYWFBNMTIyZF9GbkpYX3JWck9nRUctcGdMR3JJXzI1b2tobnBwbTRQc2RZOVJqWEJ1S0J6WGt0cEpWeHBXeDFnMNIBiAFBVV95cUxOS0pVLVBaeHd1b05FTDFoOXB6aWxJMVk5S3RQLUVIVFBKSi1EOUpKNUt6Yk8wWGpCS0lXYUYwbjh6SVc4N1MxeDhRLWpwOHpnOGc3aDU0Q0lRWjRzcFFUMVpzU3lsNl8yWGU3VVlvOC1wNVhYS3R3ZVk2S3VNY19BblA5LXhRSk9F?oc=5",
+      "pubDate": "2026-12-01T04:55:00.000Z",
+      "description": "Gold declines as firm dollar weighs on sentiment; U.S. jobs data in focus&nbsp;&nbsp;CNBC",
+      "source": "Google News"
     },
     {
       "title": "Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar",
