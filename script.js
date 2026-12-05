@@ -1540,7 +1540,7 @@ function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu 
 }
 // ===== Tri des boules / étoiles de sweep (2026-12-04, TEST sur XAUUSD seulement : CANDLE_SWF_IDS). Calcul dans le navigateur, aucun appel serveur. =====
 // BASE pour toutes : l'extrême sort de la bande de Bollinger et la bougie, close, clôture DANS la bande. Puis la marque reste si, sur l'unité de temps de la bougie :
-//  T (tendance, v310 : BB seule) : sur la bougie d'avant, milieu de bande qui monte / descend sur 5 bougies ; ancien texte : sur la bougie d'avant
+//  T (tendance, v311) : BIAS EMA 8/21 du timeframe au-dessus (30m->1h, 1h->H4, 4h->D1, D->W1) sur sa dernière bougie close ; ancien texte (v308) : sur la bougie d'avant
 //     EMA 8 > EMA 21 + milieu de bande (SMA 20) qui monte sur 5 bougies -> seuls les bas balayés ; l'inverse -> seuls les hauts balayés ;
 //  R (BB+RSI) : l'extrême sort de la bande et RSI 14 > 70 (haut) / < 30 (bas), même contre la tendance ;
 //  S (Samurai) : la mèche touche une ligne 0,3 / 0,5 / 0,7 d'une zone DTFX Samurai encore valide et du bon sens (bas -> zone haussière, haut -> zone baissière).
@@ -1566,6 +1566,18 @@ function candleSwfSeries(id, tf, bars) { // série de calcul : fichier complet d
   if (tf === '60' || tf === '240' || tf === '1D') { const h = candleHistData[id + '|' + tf]; if (h && h.bars && h.bars.length >= 60) return candleDtfxLive(id, tf, h.bars); }
   return bars;
 }
+const CANDLE_SWF_HTF = { '30': '60', '60': '240', '240': '1D', '1D': '1W' }, CANDLE_SWF_SEC = { '60': 3600, '240': 14400, '1D': 86400, '1W': 604800 }, candleSwfHtfCache = {};
+const candleSwfHtfSig = (id, tf) => { const h = candleHistData[id + '|' + CANDLE_SWF_HTF[tf]]; return h && h.bars && h.bars.length ? h.bars.length + ':' + h.bars[h.bars.length - 1][4] : '0'; };
+function candleSwfHtfBias(id, tf, tEnd) { // BIAS du site (clôture >= EMA 8 ET EMA 21 -> 1 ; sous les deux -> -1 ; sinon 0) sur la dernière bougie du tf au-dessus close à tEnd
+  const htf = CANDLE_SWF_HTF[tf], h = htf && candleHistData[id + '|' + htf];
+  if (!h || !h.bars || h.bars.length < 60) { if (htf) candleHistEnsure(id, htf); return 0; }
+  const H = h.bars, hs = CANDLE_SWF_SEC[htf], k = id + '|' + htf, c = candleSwfHtfCache[k], key = candleSwfKey(H);
+  const e = c && c.k === key ? c.e : (candleSwfHtfCache[k] = { k: key, e: { e8: candleEma(H, 8), e21: candleEma(H, 21) } }).e;
+  let i = 0, q = H.length - 1; while (i < q) { const x = (i + q + 1) >> 1; if (H[x][0] + hs <= tEnd) i = x; else q = x - 1; }
+  if (H[i][0] + hs > tEnd || i < 30) return 0;
+  const cl = H[i][4];
+  return cl >= e.e8[i] && cl >= e.e21[i] ? 1 : cl < e.e8[i] && cl < e.e21[i] ? -1 : 0;
+}
 function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { why: 'T' | 'R' | 'S', sam: { lv, f } | null }
   if (!S || S.length < 30) return null;
   const v = candleSwfInd(id + '|' + tf, S);
@@ -1575,11 +1587,8 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
   if (!out) return null;
   if (m.hi ? v.rsi[a] > 70 : v.rsi[a] < 30) return { why: 'R', sam: null }; // BB+RSI : comme le filtre validé le 2026-12-02 (hors bande + RSI), clôture libre
   if (b[0] + sec > Date.now() / 1000 || b[4] > bb.u || b[4] < bb.l) return null; // BASE (choix utilisateur) : bougie close qui clôture DANS la bande
-  let trend = false;
-  if (a > CANDLE_SWF_SLOPE) {
-    const p = a - 1, m1 = candleBbAt(S, p), m0 = candleBbAt(S, p - CANDLE_SWF_SLOPE);
-    if (m1 && m0) trend = m.hi ? m1.m < m0.m : m1.m > m0.m; // v310 : tendance = pente du milieu de bande (SMA 20) seule, sans EMA (demande utilisateur)
-  }
+  const hb = candleSwfHtfBias(id, tf, b[0] + sec); // v311 : tendance = EMA 8/21 du timeframe au-dessus (BIAS du site), choix utilisateur après mesure
+  const trend = m.hi ? hb === -1 : hb === 1;
   const rsi = false; // traité plus haut
   let sam = null;
   for (const z of v.zones) {
@@ -1596,7 +1605,7 @@ function candleSwfCheck(id, tf, sec, S, m) { // -> null (marque cachée) ou { wh
 function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste filtrée (mémorisée par liste et par série)
   if (!candleSwfOn(id) || !list) return list;
   if (!S || S.length < 30) return [];
-  const k = id + '|' + tf + '|' + candleSwfKey(S), c = candleSwfListCache.get(list);
+  const k = id + '|' + tf + '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf), c = candleSwfListCache.get(list);
   if (c && c.k === k) return c.out;
   const out = list.filter((m) => candleSwfCheck(id, tf, sec, S, m));
   candleSwfListCache.set(list, { k, out });
@@ -1617,7 +1626,7 @@ const candleSetSwCache = {};
 function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   if (rpCut || !window.CDXP || !window.CDX || !bars || bars.length < 22) return null;
   const swf = candleSwfOn(id), S = swf ? candleSwfSeries(id, tf, bars) : null; // test : tri tendance / BB+RSI / Samurai
-  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
+  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
   if (c && c.k === k) return c.by;
   const K = window.CDX.brokerKeys; // même découpage sur tous les tf
   const SM = window.CDXP.sweepMarks, sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
