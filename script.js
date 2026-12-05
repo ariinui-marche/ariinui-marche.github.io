@@ -1586,6 +1586,8 @@ function candleSwfRisk(id, tClose) {
   for (const e of candleEcoEv) { const re = CANDLE_SWF_RISK[e.country]; if (re && ccys.includes(e.country) && Math.abs(e._t - tClose) <= 8 * 3600 && re.test(e.title) && !/minutes/i.test(e.title)) return e.title; }
   return '';
 }
+// v317 : session de l'heure du sweep (UTC : Asie 22-07, Londres 07-12, Londres + New York 12-16, New York après-midi 16-22) ; aucune sur le D (heure du sweep inconnue)
+const candleSwfSes = (t) => { const h = new Date(t * 1000).getUTCHours(); return h >= 22 || h < 7 ? 'AS' : h < 12 ? 'LDN' : h < 16 ? 'L/NY' : 'NY'; };
 function candleSwfNewsIn(id, t0, sec) { // v316 : annonce à fort impact (devises de la paire) pendant la bougie du sweep ou celle d'avant (mesure : sweeps plus fréquents mais moins fiables)
   const ccys = chartsPairCcys(id);
   for (const e of candleEcoEv) if (ccys.includes(e.country) && e._t >= t0 - sec && e._t < t0 + sec) return e.title;
@@ -1627,13 +1629,13 @@ function candleSwfFilter(id, tf, sec, S, list) { // graphique de gauche : liste 
   if (!S || S.length < 30) return [];
   const k = id + '|' + tf + '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length, c = candleSwfListCache.get(list);
   if (c && c.k === k) return c.out;
-  const out = []; for (const m of list) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) out.push(Object.assign({}, m, { why: r.why, risk: r.risk || '' })); } // why : lettre T / R / S affichée à côté
+  const out = []; for (const m of list) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) out.push(Object.assign({}, m, { why: r.why, risk: r.risk || '', ses: tf === '1D' ? '' : candleSwfSes(m.t) })); } // why : lettre T / R / S affichée à côté
   candleSwfListCache.set(list, { k, out });
   return out;
 }
 const CANDLE_SWF_TAG = { T: 'T', R: 'R', S: 'S', M: 'M' };
 function candleSwfTag(m, x, yy) { // lettre de la raison (T tendance, R BB+RSI, S Samurai) à droite de la boule / étoile
-  return m && m.why ? `<text class="pc-swtag" x="${(x + 8).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:9px;font-weight:700;pointer-events:none">${CANDLE_SWF_TAG[m.why]}${m.risk ? '<tspan style="fill:#FFB300"> ⚠</tspan>' : ''}</text>` : '';
+  return m && m.why ? `<text class="pc-swtag" x="${(x + 8).toFixed(1)}" y="${(yy + 3.5).toFixed(1)}" style="fill:${m.hi ? '#FF8A80' : '#00E676'};font-size:9px;font-weight:700;pointer-events:none">${CANDLE_SWF_TAG[m.why]}${m.ses ? '<tspan style="fill:#9aa4b2;font-weight:600"> ' + m.ses + '</tspan>' : ''}${m.risk ? '<tspan style="fill:#FFB300"> ⚠</tspan>' : ''}</text>` : '';
 }
 function candleSwfLines(x, cs, x0, step, bw, cx, y) { // jeux : ligne Samurai touchée, du début du jeu à la bougie, libellé « S 0.5 »
   if (!x.sw || rp.on || !x.sw.some((m) => m.sam)) return '';
@@ -1665,7 +1667,7 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   for (const m of marks) {
     let a = 0, b = bars.length - 1; while (a < b) { const q = (a + b + 1) >> 1; if (bars[q][0] <= m.t) a = q; else b = q - 1; }
     if (m.t >= bars[a][0] + sec) continue; // trou dans les barres du jeu
-    if (swf) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(Object.assign({}, m, { sam: r.sam, why: r.why, risk: r.risk || '' })); continue; }
+    if (swf) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(Object.assign({}, m, { sam: r.sam, why: r.why, risk: r.risk || '', ses: tf === '1D' ? '' : candleSwfSes(m.t) })); continue; }
     const bb = candleBbAt(bars, a);
     if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m);
   }
