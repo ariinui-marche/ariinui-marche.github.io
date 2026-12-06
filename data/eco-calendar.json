@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T04:55:36.499Z",
+  "timestamp": "2026-12-06T05:01:16.909Z",
   "ffWeek": {
     "start": "2026-11-29T00:00:00-05:00",
     "end": "2026-12-06T05:00:00.000Z"
@@ -16406,6 +16406,16 @@
       "impact": "High",
       "forecast": "",
       "previous": "3.9%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Consumer Confidence",
+      "country": "JPY",
+      "date": "2027-01-06T05:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "34.5",
       "actual": "",
       "src": "tv"
     }
