@@ -1,6 +1,27 @@
 {
-  "timestamp": "2026-12-06T23:45:44.971Z",
+  "timestamp": "2026-12-06T23:50:51.277Z",
   "items": [
+    {
+      "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Bank of Japan's Transactions with the Government (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Market Operations by the Bank of Japan (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
     {
       "title": "L.B. Foster executive sells over $569,000 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/lb-foster-executive-sells-over-569000-in-common-stock-93CH-5069795",
@@ -644,27 +665,6 @@
       "pubDate": "2026-11-30T08:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
-      "pubDate": "2026-11-30T08:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdU9aSU1wN0NvZ2RBN3Ixd1o4WncweUo3bF8yQjlibmtyX2swc29sbXdUV2dLck03R2RMaVdnQVpRRWRfZFc2NG1Ubl9SY29maTE4WV9VVklDWE9hMGo4dy16ZnFyZ2pON3V3R05zeEdPcjh2WmN0N01LQ0UxNDVrbXV3b2hVb3RLOGNrdDFoYUt6aXFPOW0yM3lrbENUeGRweFBkX1FfX0dNZXA5OUhOU2hGYWtXVThkdENB?oc=5",
-      "pubDate": "2026-11-30T07:38:00.000Z",
-      "description": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEViTGd2QzJWR3Z5UnE2d1dxY3lNaWtiR1dnZ01ZazdUdll3WlZ2ZW1TaGtvaG5DemNCZUZtazZtb0JqYkNLblh3WjN3cEowZGZjQmk3Ty1OdTJZNWFVc285dWExR1JfZmhUUGx6bmFGaXREODFRQnpSUnFEQ0F0RW1YMS1mZ9IBiwFBVV95cUxOaTBUZURSNDh5LVZTb1BFeHpwQnhSa0NKdk90bU1veU9ydkNVS1I1N2NzZkFqVDFERWhuZHp1MExaNVA5am1sQndwYS12VmN0ZEJrNmZCTHhSWndSQXl0WjVvT0MtdkxQdDFlVkZTUkFGNmFaS1dQNWxmMW40ejI5Q1JjTHZRZ09BSkRR?oc=5",
-      "pubDate": "2026-11-30T04:42:00.000Z",
-      "description": "Gold heads for third monthly drop on higher dollar, rate-hike bets&nbsp;&nbsp;CNBC",
-      "source": "Google News"
     },
     {
       "title": "2026-11-26 - SNB Economic Studies - Wholesale CBDC on public permissionless blockchains: Challenges, trade-offs, and design choices",
