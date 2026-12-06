@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T11:01:14.510Z",
+  "timestamp": "2026-12-06T11:05:34.716Z",
   "items": [
     {
       "title": "Viva Industries buys $120,000 in Rainmaker Worldwide stock",
@@ -170,6 +170,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "pubDate": "2026-12-04T21:30:00.000Z",
+      "description": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
       "pubDate": "2026-12-04T21:26:00.000Z",
@@ -237,13 +244,6 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1BWaDZTUHdPRHh1UnI3cXBQa1NMTmJ3dTJ4SElaMWU2QW4yMXZHdG9JODl0YlQycW9SdGdVcm91ZzZ4dTZxVmFXU1Jldk5lc0o4RjFsaUFuX1RncHdtZHA1d1lOWVJOeXlRdWdyTTJVaTFLcnp3dFA5alpaUWZKWVczcEtQRERCMXdXOXRael9aUQ?oc=5",
       "pubDate": "2026-12-04T11:10:49.000Z",
       "description": "PODCAST: Bitcoin's OpenAI problem&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Sterling heads for steepest weekly loss against dollar since May",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdEFkX3QyOHlCVVlTZGc4ODhpc2U4emRVNXBhTk1RcngybjNvMXNLaFYtY2RjMnJ3dXBFU2FYaHV5SXlnRjJfakZPdkFfTmhjRlpnb25ydDB0ak13U1ZqYkxvX3I3TEVCc3ZkNGhEQ2cxaFBGMTQzWnJlN2plOWlxUHBfejgwOWdYV2Fud0lBS3Jsb0VmamN4YkhwbWRkYjhlbWV3aXBwU1V6NzVoNVYxZw?oc=5",
-      "pubDate": "2026-12-04T11:04:29.000Z",
-      "description": "Sterling heads for steepest weekly loss against dollar since May&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -373,10 +373,10 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR",
+      "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
       "pubDate": "2026-12-02T21:19:42.000Z",
-      "description": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR&nbsp;&nbsp;Bloomberg.com",
+      "description": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
@@ -483,6 +483,13 @@
       "pubDate": "2026-12-01T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "pubDate": "2026-12-01T21:00:00.000Z",
+      "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+      "source": "Federal Reserve"
     },
     {
       "title": "Gold Settles Lower As Yields, U.S. Dollar Rise",
@@ -632,6 +639,13 @@
       "source": "Bank of England"
     },
     {
+      "title": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazNpbXFQZDdjNU5QTlp0bTY0QVR6V2I0YXF2YXBFQVlNS1R3QjdBOXI5WmVEcERIOFY3U1ZyZHFBNzNLeUU4bzhDMC1yYkJFY2RXdXFkMzRsbnRwbmJiVHhoQjZyOGljdHpyVm5uVWZvU0JOcF9pb3JlcENSa1FWaWxTTmdBS2JiVmdPMDh3ODVtVkRlNUd2cDZERmpNd2RLXzN4d2ZXUmJzTEIyam9ZZQ?oc=5",
+      "pubDate": "2026-11-30T09:10:30.000Z",
+      "description": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
       "title": "2026-11-30 - Data portal - Important monetary policy data, 30 November 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/11/statpub_news_20261130_gwd",
       "pubDate": "2026-11-30T09:00:00.000Z",
@@ -660,6 +674,13 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "pubDate": "2026-11-25T20:00:00.000Z",
+      "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
       "pubDate": "2026-11-25T12:25:00.000Z",
@@ -667,31 +688,10 @@
       "source": "Federal Reserve"
     },
     {
-      "title": "Cook, The U.S. Economy in Global Context",
-      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-      "pubDate": "2026-11-20T17:15:00.000Z",
-      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Waller, Opening Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-      "pubDate": "2026-11-20T13:25:00.000Z",
-      "description": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
-      "pubDate": "2026-11-19T14:25:00.000Z",
-      "description": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America:  Progress, Challenges, and the Road Ahead,” Bras&iacute;lia, Brazil",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Barr, Investing in America’s Underserved Communities",
-      "link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-      "pubDate": "2026-11-18T18:35:00.000Z",
-      "description": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "pubDate": "2026-11-24T19:00:00.000Z",
+      "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "source": "Federal Reserve"
     },
     {
