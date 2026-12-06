@@ -205,16 +205,36 @@
 1796396400	CAD	Ivey PMI	52		56.4
 1796396400	CAD	Ivey PMI s.a	55.8		58.3
 1796396400	USD	Michigan Consumer Sentiment Prel	55.7	53	51
+1796634900	GBP	BOE Gov Bailey Speaks			
+1796639400	GBP	MPC Member Breeden Speaks			
+1796643000	GBP	MPC Member Ramsden Speaks			
+1796650200	EUR	ECB President-Designate Hernandez de Cos Speaks			
 1796689800	AUD	NAB Business Confidence			-15
 1796700600	AUD	RBA Interest Rate Decision		4.85%	4.85%
+1796704200	AUD	RBA Press Conference			
+1796778000	NZD	Official Cash Rate		3.00%	2.75%
+1796778000	NZD	RBNZ Monetary Policy Statement			
+1796778000	NZD	RBNZ Rate Statement			
+1796781600	NZD	RBNZ Press Conference			
+1796807400	EUR	ECB President Lagarde Speaks			
 1796827500	CAD	Interest Rate			
 1796828400	USD	Existing Home Sales		3.65M	3.75M
+1796830200	CAD	BOC Press Conference			
+1796839200	EUR	German Buba President Nagel Speaks			
 1796842800	USD	Interest Rate		4.25%	
+1796844600	USD	FOMC Press Conference			
+1796891400	CHF	SNB Monetary Policy Assessment			
+1796891400	CHF	SNB Policy Rate		0.00%	0.00%
+1796893200	CHF	SNB Press Conference			
 1796909400	USD	Core Inflation Rate MoM		0.2%	0.3%
 1796909400	USD	Core Inflation Rate YoY		2.9%	2.6%
 1796909400	USD	Inflation Rate MoM		-0.1%	0.4%
 1796909400	USD	Inflation Rate YoY		3.7%	3.7%
 1796972400	GBP	GDP MoM		0.1%	0.2%
+1797000000	USD	FOMC Member Barkin Speaks			
+1797000000	USD	FOMC Member Goolsbee Speaks			
+1797015600	USD	FOMC Member Waller Speaks			
+1797016500	USD	FOMC Member Cook Speaks			
 1797205800	JPY	Tankan Large Manufacturers Index			24
 1797255000	CAD	Core Inflation Rate MoM s.a			0.1%
 1797255000	CAD	Inflation Rate YoY			3.1%
