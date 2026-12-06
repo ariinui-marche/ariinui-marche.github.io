@@ -1,6 +1,27 @@
 {
-  "timestamp": "2026-12-06T00:10:47.884Z",
+  "timestamp": "2026-12-06T00:15:46.359Z",
   "items": [
+    {
+      "title": "RB Global CEO sells $489,295 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/rb-global-ceo-sells-489295-in-company-stock-93CH-5069337",
+      "pubDate": "2026-12-06T00:00:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Ames National director Scot A. Trost buys $6,514 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/ames-national-director-scot-a-trost-buys-6514-in-stock-93CH-5069336",
+      "pubDate": "2026-12-06T00:00:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "These 4 drivers will support European stocks in 2027: HSBC",
+      "link": "https://www.investing.com/news/stock-market-news/these-4-drivers-will-support-european-stocks-in-2027-hsbc-5069333",
+      "pubDate": "2026-12-05T23:58:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "BV Financial director sells $20,800 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/bv-financial-director-sells-20800-in-common-stock-93CH-5069325",
@@ -47,27 +68,6 @@
       "title": "airo group holdings COO sells $25,784 in stock to cover taxes",
       "link": "https://www.investing.com/news/insider-trading-news/airo-group-holdings-coo-sells-25784-in-stock-to-cover-taxes-93CH-5069294",
       "pubDate": "2026-12-05T22:30:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Teladoc Health officer sells $2,118 in stock to cover taxes",
-      "link": "https://www.investing.com/news/insider-trading-news/teladoc-health-officer-sells-2118-in-stock-to-cover-taxes-93CH-5069283",
-      "pubDate": "2026-12-05T22:16:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Teladoc Health executive sells $57,023 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/teladoc-health-executive-sells-57023-in-common-stock-93CH-5069282",
-      "pubDate": "2026-12-05T22:15:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Teladoc Health CEO Charles Divita sells $142,037 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/teladoc-health-ceo-charles-divita-sells-142037-in-company-stock-93CH-5069269",
-      "pubDate": "2026-12-05T22:01:47.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -275,6 +275,13 @@
       "source": "Reuters"
     },
     {
+      "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "pubDate": "2026-12-04T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Dollar drops after jobs report but still up for the week",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkxLcU9neHJPb2VjaWJmdkxVbUFxcFRIRXRkZUJiWm16ZTFYUGJ4T3l0QUx2ZWJ2UkVHQ1hQWGFUZG1KeFpUVDZscFJ3c2J1MkV1eUZRNVpIRUxqU2FqWFBPS3JlenBGY0NXUnFMRndTQTlBcW0tamJuTmFWU081T2VmRG9lOXB0T0tUZTZiS3ZTU2xyajZGRk9wcXpzX0FVbTk5NdIBqgFBVV95cUxPQjJUOGt4NFlCVGJSNlYwdVgydGtBVGxJM0k4dGJKSkZKUkdJRzNfNjRUeDUyR0dWeWFJRENZZWU5RjZ1TlF3NHpkaDVEZU5fbXdvOTBKYjdvcU4tS3I2RGhzUHdFdXA1bWRrdWJNU1FCUFp1X0o2SFNtVWFDaG12VWVDZWQxTHF2blpITFpHTWppaTVEUU42LTRra0lkNWUtaVB6c0pvcjhlUQ?oc=5",
       "pubDate": "2026-12-04T05:41:47.000Z",
@@ -387,6 +394,13 @@
       "source": "Google News"
     },
     {
+      "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "pubDate": "2026-12-02T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
       "pubDate": "2026-12-02T21:19:42.000Z",
@@ -443,6 +457,20 @@
       "source": "European Central Bank"
     },
     {
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "pubDate": "2026-12-02T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "pubDate": "2026-12-02T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0NHaDJBeGlUN3huU3E5YlpQeGR5eHJlcU53dUFmRnNjMmMxMmJGNm1fa3p2R0xsSkx6VHYwQ0R3WVZBeFBCMHBjUzAwaTBRd0UxTUFGZVVMckVtTlYzbVJMb2lycDRpdzRtUUowelk4TzJpMUczSFBMSkJrUkE3aERrYjNaV0FtQ0HSAY8BQVVfeXFMTkVsU2cyc0JwV2w2aHNNYlNHVWZUdmZIWFVxdHRxaWI1S1l6SVRBSjBpSjByT1dxcG9ueGItSHpjY09HQnB2Vk1CRDlhVjRmZmFiMnFWN2dDd0h1dWpsdW5pUHNtYy1kOTYxYjdkTnVqMzRoMzNfUWc4dVI0NzJTTjFrcVBHMDF3T2JSYTVROGc?oc=5",
       "pubDate": "2026-12-02T04:36:00.000Z",
@@ -457,11 +485,32 @@
       "source": "Google News"
     },
     {
+      "title": "Bank of Japan Accounts (November 30)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "pubDate": "2026-12-02T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFpKN1dGWVFkTHRiRG9icWJEWjU4X2I0c0k4ZUVXcTl0Qm01RUtJN1gzZHFGOWNoNmFDLUZ0clJVa0U3cFhHSUFPNjdmMGl2akJ5SU1fSklhNm84MUxXc2JKQlppZVNQVzJ5Y21aX1ZJYmd3anNWR0h4aGk5V0l4NEI3cjZmeDE3eWtLV193Z0RXMmN3SDluYUMtN3pyQUYxQ2xfVklmR1pfY2ZlLW1XVXBGRFY?oc=5",
       "pubDate": "2026-12-02T00:58:00.000Z",
       "description": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
+    },
+    {
+      "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "pubDate": "2026-12-01T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Monetary Base (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+      "pubDate": "2026-12-01T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "WSJ Dollar Index Rises 0.26% to 99.29",
@@ -527,6 +576,20 @@
       "source": "European Central Bank"
     },
     {
+      "title": "Bond Market Survey (November 2026)",
+      "link": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "pubDate": "2026-12-01T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
+      "link": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+      "pubDate": "2026-12-01T05:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Gold declines as firm dollar weighs on sentiment; U.S. jobs data in focus",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlZkUWJTNkhRa1ZILUZSQkZzQjI1azRJMlViWlNWUnQ2QmlLRU5ZUnY5LUJmcUswVFJyak9tWTJmTzJYWFBNMTIyZF9GbkpYX3JWck9nRUctcGdMR3JJXzI1b2tobnBwbTRQc2RZOVJqWEJ1S0J6WGt0cEpWeHBXeDFnMNIBiAFBVV95cUxOS0pVLVBaeHd1b05FTDFoOXB6aWxJMVk5S3RQLUVIVFBKSi1EOUpKNUt6Yk8wWGpCS0lXYUYwbjh6SVc4N1MxeDhRLWpwOHpnOGc3aDU0Q0lRWjRzcFFUMVpzU3lsNl8yWGU3VVlvOC1wNVhYS3R3ZVk2S3VNY19BblA5LXhRSk9F?oc=5",
       "pubDate": "2026-12-01T04:55:00.000Z",
@@ -569,27 +632,6 @@
       "source": "Google News"
     },
     {
-      "title": "Opinion: How copper cables became a multibillion-dollar battleground for the future of AI",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQODJ2d01tRmlKWUx6ZTdtVkZ2dGFSdkR2ckNnWFI4TmwzZkUzbVByVzBYaUU0QnFjT254dFc5U3JyeDFNWXdyYUotMHhvQ1FoQ3o2d3JPZzBSVjBGd2k1cG54Wi1SM0pTYXR4cS10MHFlc2djMXQzVGVQa1F5WHZ4aHFfWFFRWU9jUmZERThaZ0o4SUFRc3ljT0Q4QlpZVHpWcFJ4cElDeDdMZ0FNeEVwWmJWSGMwWmxwNjRES2oyQ24?oc=5",
-      "pubDate": "2026-11-30T17:26:00.000Z",
-      "description": "Opinion: How copper cables became a multibillion-dollar battleground for the future of AI&nbsp;&nbsp;MarketWatch",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar’s Winning Streak Faces a Traditional December Challenge",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVG8xaWwtU1JJY3N5TnU5MlhhWVlraXp0a2dYWDFNVmZlcDNNX09mYmlUcnRtQW8ySndxMUlMMXFHaE43X3hMZUVkRm9UZmRwOF9aNG5aanJnejVZRks3WU5PcmVoaDdndzhjZ0VXODRnQzdRbTJsX2ltRjVzNjlUVjBlTGwydzd4M251aVh4V2hkdGJfZzVOVDR3eElobEJKV2tTUHBESlFjazRTeXRCNndIaw?oc=5",
-      "pubDate": "2026-11-30T15:15:31.000Z",
-      "description": "Dollar’s Winning Streak Faces a Traditional December Challenge&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "pubDate": "2026-11-30T14:30:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
       "title": "Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar",
       "link": "https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum",
       "pubDate": "2026-11-30T10:15:00.000Z",
@@ -597,25 +639,11 @@
       "source": "Bank of England"
     },
     {
-      "title": "Piero Cipollone: Interview with The Asian Banker",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "pubDate": "2026-11-30T10:00:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
       "title": "Bank of England statement: Bank Sepah International Plc",
       "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
       "pubDate": "2026-11-30T09:30:00.000Z",
       "description": "Statement from the Bank of England on Bank Sepah International Plc",
       "source": "Bank of England"
-    },
-    {
-      "title": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazNpbXFQZDdjNU5QTlp0bTY0QVR6V2I0YXF2YXBFQVlNS1R3QjdBOXI5WmVEcERIOFY3U1ZyZHFBNzNLeUU4bzhDMC1yYkJFY2RXdXFkMzRsbnRwbmJiVHhoQjZyOGljdHpyVm5uVWZvU0JOcF9pb3JlcENSa1FWaWxTTmdBS2JiVmdPMDh3ODVtVkRlNUd2cDZERmpNd2RLXzN4d2ZXUmJzTEIyam9ZZQ?oc=5",
-      "pubDate": "2026-11-30T09:10:30.000Z",
-      "description": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
     },
     {
       "title": "2026-11-30 - Data portal - Important monetary policy data, 30 November 2026",
@@ -637,34 +665,6 @@
       "pubDate": "2026-11-30T08:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdU9aSU1wN0NvZ2RBN3Ixd1o4WncweUo3bF8yQjlibmtyX2swc29sbXdUV2dLck03R2RMaVdnQVpRRWRfZFc2NG1Ubl9SY29maTE4WV9VVklDWE9hMGo4dy16ZnFyZ2pON3V3R05zeEdPcjh2WmN0N01LQ0UxNDVrbXV3b2hVb3RLOGNrdDFoYUt6aXFPOW0yM3lrbENUeGRweFBkX1FfX0dNZXA5OUhOU2hGYWtXVThkdENB?oc=5",
-      "pubDate": "2026-11-30T07:38:00.000Z",
-      "description": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEViTGd2QzJWR3Z5UnE2d1dxY3lNaWtiR1dnZ01ZazdUdll3WlZ2ZW1TaGtvaG5DemNCZUZtazZtb0JqYkNLblh3WjN3cEowZGZjQmk3Ty1OdTJZNWFVc285dWExR1JfZmhUUGx6bmFGaXREODFRQnpSUnFEQ0F0RW1YMS1mZ9IBiwFBVV95cUxOaTBUZURSNDh5LVZTb1BFeHpwQnhSa0NKdk90bU1veU9ydkNVS1I1N2NzZkFqVDFERWhuZHp1MExaNVA5am1sQndwYS12VmN0ZEJrNmZCTHhSWndSQXl0WjVvT0MtdkxQdDFlVkZTUkFGNmFaS1dQNWxmMW40ejI5Q1JjTHZRZ09BSkRR?oc=5",
-      "pubDate": "2026-11-30T04:42:00.000Z",
-      "description": "Gold heads for third monthly drop on higher dollar, rate-hike bets&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar set for strongest month since July 2025 with U.S. data, AI trade in focus",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2VadnpHNENjMU9OcjBSRk9qNF9Ka0pSc2YzcFRSRXhwVWs5NlNEVEtjQmRzQ3BzVWJQakRZN29lTVVLd2tpUE0zWjN3SFp0TU5YVnZQYjNtdG5yUUk4emx3LUc3Q3I5dHlhM1cxZWRKUGI1LUlzTURIa3BZMGJfM3JxVV8wTkllZEHSAY8BQVVfeXFMTnlGVUxjMzNlc0ZIbzlCUVdHMmYwVG9NUVVFcE85cHd1ay0xR2QxaVVNN1ZOZGM5aXh2MzdYSlctWHZjczdqcGV2QXd4VEs5NUNObWN0NkIzdWcyUzhLZG1IV0hveTMyMG1yMDE1N1o2Sk9IUXlBZURVLWFkM2toVkJwOGJYampnbUZPZDM4NnM?oc=5",
-      "pubDate": "2026-11-30T04:41:00.000Z",
-      "description": "Dollar set for strongest month since July 2025 with U.S. data, AI trade in focus&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "More Americans Bet On Their Ideas And Start Million-Dollar Businesses",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUkZrN2NQaFdXSXRUSXpnV2tOdjhwak15M2ZRMFlhRzRRc0MtamZNSDU0UlB6MDhMdnVFZzNJcl9ELUhaalF5WkZWSmR0Yk9hcjBySmFOdGY4Ql9GQ01saWU3Y3dJOGhDRi1kM1N0bEpodTdGZDhjTzRrU1VNWC0wMDZhU3ByTS1OdFdNNzhCcVR5OEpxWWJBWlVMWkVEWmRJOXF1ei1uc0x6dkNjaTA3VkV5cTZHb2ZiYzA5akFrbEJ6Zw?oc=5",
-      "pubDate": "2026-11-28T16:37:13.000Z",
-      "description": "More Americans Bet On Their Ideas And Start Million-Dollar Businesses&nbsp;&nbsp;Forbes",
-      "source": "Google News"
     },
     {
       "title": "2026-11-26 - SNB Economic Studies - Wholesale CBDC on public permissionless blockchains: Challenges, trade-offs, and design choices",
