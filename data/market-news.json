@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T03:40:50.338Z",
+  "timestamp": "2026-12-07T03:45:43.893Z",
   "items": [
     {
       "title": "US lawmakers agree on farm bill text, urge legislation to be advanced by year-end",
@@ -527,6 +527,13 @@
       "source": "Google News"
     },
     {
+      "title": "2026-12-01 - Data portal - Interest rates and exchange rates, December 2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261201_a",
+      "pubDate": "2026-12-01T13:30:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
       "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
       "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
       "pubDate": "2026-12-01T13:17:16.000Z",
@@ -625,25 +632,11 @@
       "source": "Google News"
     },
     {
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "pubDate": "2026-11-30T14:30:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
       "title": "Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar",
       "link": "https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum",
       "pubDate": "2026-11-30T10:15:00.000Z",
       "description": "Given at the ICMA Secondary Market Forum, London",
       "source": "Bank of England"
-    },
-    {
-      "title": "Piero Cipollone: Interview with The Asian Banker",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "pubDate": "2026-11-30T10:00:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
     },
     {
       "title": "Bank of England statement: Bank Sepah International Plc",
@@ -653,25 +646,32 @@
       "source": "Bank of England"
     },
     {
-      "title": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazNpbXFQZDdjNU5QTlp0bTY0QVR6V2I0YXF2YXBFQVlNS1R3QjdBOXI5WmVEcERIOFY3U1ZyZHFBNzNLeUU4bzhDMC1yYkJFY2RXdXFkMzRsbnRwbmJiVHhoQjZyOGljdHpyVm5uVWZvU0JOcF9pb3JlcENSa1FWaWxTTmdBS2JiVmdPMDh3ODVtVkRlNUd2cDZERmpNd2RLXzN4d2ZXUmJzTEIyam9ZZQ?oc=5",
-      "pubDate": "2026-11-30T09:10:30.000Z",
-      "description": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
+      "title": "2026-11-30 - Data portal - Important monetary policy data, 30 November 2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/11/statpub_news_20261130_gwd",
+      "pubDate": "2026-11-30T09:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
     },
     {
-      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "title": "2026-11-30 - Data portal - SNB balance sheet items end of October 2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/11/statpub_news_20261130_c",
       "pubDate": "2026-11-30T08:00:00.000Z",
       "description": "",
-      "source": "Bank of Japan"
+      "source": "Swiss National Bank"
     },
     {
-      "title": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdU9aSU1wN0NvZ2RBN3Ixd1o4WncweUo3bF8yQjlibmtyX2swc29sbXdUV2dLck03R2RMaVdnQVpRRWRfZFc2NG1Ubl9SY29maTE4WV9VVklDWE9hMGo4dy16ZnFyZ2pON3V3R05zeEdPcjh2WmN0N01LQ0UxNDVrbXV3b2hVb3RLOGNrdDFoYUt6aXFPOW0yM3lrbENUeGRweFBkX1FfX0dNZXA5OUhOU2hGYWtXVThkdENB?oc=5",
-      "pubDate": "2026-11-30T07:38:00.000Z",
-      "description": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets&nbsp;&nbsp;WSJ",
-      "source": "Google News"
+      "title": "2026-11-30 - Data portal - IMF SDDS Plus, 30 November 2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/11/statpub_news_20261130_sddsplus",
+      "pubDate": "2026-11-30T08:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "2026-11-26 - SNB Economic Studies - Wholesale CBDC on public permissionless blockchains: Challenges, trade-offs, and design choices",
+      "link": "https://www.snb.ch/en/publications/research/economic-studies/2026/economic_studies_2026_15",
+      "pubDate": "2026-11-25T23:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
     },
     {
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
