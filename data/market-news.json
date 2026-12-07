@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-07T07:35:35.653Z",
+  "timestamp": "2026-12-07T07:40:46.965Z",
   "items": [
+    {
+      "title": "Gold, silver to get support from commodity index rebalancing in January",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2tmTEFMdmZqd3BuSUlGTVNGb2NkdkstOWtMRjhKNzdDajF1cGZTVU01QmlGZXNiQ2N4V3gzWWQyc1AwbDRXYlNGdmlyQmkySGpOSV91em1iaFNsMkNMOHB6Zk4wcDlUUEQ2ZDIxYXlGbnAtNzR2YU5IMnQxdGlmWEtXQUwxRk5MVHd1THM0bFFWSVp4RVZ0dTFveXZ4YVdWNmlaZElLUlFkWE5YOTlaZg?oc=5",
+      "pubDate": "2026-12-07T07:33:46.000Z",
+      "description": "Gold, silver to get support from commodity index rebalancing in January&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
     {
       "title": "German industrial orders unexpectedly fell in October",
       "link": "https://www.investing.com/news/economic-indicators/german-industrial-orders-fall-31-in-october-5070041",
@@ -115,7 +122,7 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -143,7 +150,7 @@
     },
     {
       "title": "Consumption Activity Index",
-      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -220,21 +227,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -311,7 +318,7 @@
     },
     {
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "link": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "pubDate": "2026-12-04T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -416,7 +423,7 @@
     },
     {
       "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
       "pubDate": "2026-12-02T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -479,14 +486,14 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
       "pubDate": "2026-12-02T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
       "pubDate": "2026-12-02T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -500,7 +507,7 @@
     },
     {
       "title": "Bank of Japan Accounts (November 30)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
       "pubDate": "2026-12-02T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -514,14 +521,14 @@
     },
     {
       "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
       "pubDate": "2026-12-01T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Monetary Base (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
       "pubDate": "2026-12-01T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -584,14 +591,14 @@
     },
     {
       "title": "Bond Market Survey (November 2026)",
-      "link": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
       "pubDate": "2026-12-01T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "link": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+      "link": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
       "pubDate": "2026-12-01T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -622,13 +629,6 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUHlReldGNTdvMUxTdnhndU14cUpZaXdwall0ZFd4U0JIUmZQMTNkZXJnRkxnS1RDMnhUQVR6cUdmVkZvOFl0X2lkQ2l2VFpxcU1tcG9Wa3BHNGkyaXRIY0wwcW00YXQ1WkF4clFrOE5QbS1nbEtLdk5jMA?oc=5",
       "pubDate": "2026-12-01T00:25:00.000Z",
       "description": "Opinion | Iran’s Currency Hits the Skids&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmVUYjJ4OElia25DNmFLTlFPWDdKdGtuek1lZWZvaktBRm1malJlMmwtRkxLdVQzVGFBdmI4TGlsbUpJdDMxVDhCaEI5b2VxWVJiRUxNdlc1WW1MRm16LTBVN0NTa2tESnJxWUYybmlDZEhhQ3k0eU5EbHotb3c0bnBVZ25faG1GODJwNXZfWHhMU09LZm5URzF4SGk?oc=5",
-      "pubDate": "2026-11-30T22:28:00.000Z",
-      "description": "WSJ Dollar Index Rises 2.01% This Month to 99.03&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
