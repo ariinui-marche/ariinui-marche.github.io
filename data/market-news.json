@@ -1,6 +1,20 @@
 {
-  "timestamp": "2026-12-07T07:55:40.721Z",
+  "timestamp": "2026-12-07T08:01:17.793Z",
   "items": [
+    {
+      "title": "2026-12-07 - Data portal - Exchange rate indices, December 2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_wki",
+      "pubDate": "2026-12-07T08:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "2026-12-07 - Data portal - IMF SDDS Plus, 7 December 2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_sddsplus",
+      "pubDate": "2026-12-07T08:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Shell sets Q3 dividend at $0.3906 per share",
       "link": "https://www.investing.com/news/stock-market-news/shell-sets-q3-dividend-at-03906-per-share-93CH-5070061",
@@ -261,13 +275,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Video appears to show hostages taken in attack on Pakistan gold mine",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yN2FPNF9PWloyTXZVeHdKT1ZkaVd4VUpHdEZ5Mkc2U3dQOXdtQ0tJNktvR2Z4X1hMY3FRaVZuNEtFYWFIbXZ2X1BQNlRqZm40YUFod0Rwbzl5NThXNE8wVEFIMFRXUHM?oc=5",
-      "pubDate": "2026-12-05T08:00:00.000Z",
-      "description": "Video appears to show hostages taken in attack on Pakistan gold mine&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "pubDate": "2026-12-04T21:30:00.000Z",
@@ -429,10 +436,10 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg",
+      "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
       "pubDate": "2026-12-02T21:19:42.000Z",
-      "description": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR&nbsp;&nbsp;Bloomberg",
+      "description": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -632,6 +639,13 @@
       "source": "Google News"
     },
     {
+      "title": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmVUYjJ4OElia25DNmFLTlFPWDdKdGtuek1lZWZvaktBRm1malJlMmwtRkxLdVQzVGFBdmI4TGlsbUpJdDMxVDhCaEI5b2VxWVJiRUxNdlc1WW1MRm16LTBVN0NTa2tESnJxWUYybmlDZEhhQ3k0eU5EbHotb3c0bnBVZ25faG1GODJwNXZfWHhMU09LZm5URzF4SGk?oc=5",
+      "pubDate": "2026-11-30T22:28:00.000Z",
+      "description": "WSJ Dollar Index Rises 2.01% This Month to 99.03&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "Money markets matter: a bond market perspective − speech by Matt Roberts-Sklar",
       "link": "https://www.bankofengland.co.uk/speech/2026/november/matt-roberts-sklar-speech-at-the-icma-secondary-market-forum",
       "pubDate": "2026-11-30T10:15:00.000Z",
@@ -656,20 +670,6 @@
       "title": "2026-11-30 - Data portal - SNB balance sheet items end of October 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/11/statpub_news_20261130_c",
       "pubDate": "2026-11-30T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-11-30 - Data portal - IMF SDDS Plus, 30 November 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/11/statpub_news_20261130_sddsplus",
-      "pubDate": "2026-11-30T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-11-26 - SNB Economic Studies - Wholesale CBDC on public permissionless blockchains: Challenges, trade-offs, and design choices",
-      "link": "https://www.snb.ch/en/publications/research/economic-studies/2026/economic_studies_2026_15",
-      "pubDate": "2026-11-25T23:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
