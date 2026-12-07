@@ -1,6 +1,76 @@
 {
-  "timestamp": "2026-12-07T17:05:39.042Z",
+  "timestamp": "2026-12-07T17:10:53.866Z",
   "items": [
+    {
+      "title": "Belgium stocks lower at close of trade; BEL 20 down 0.47%",
+      "link": "https://www.investing.com/news/stock-market-news/belgium-stocks-lower-at-close-of-trade-bel-20-down-047-5071470",
+      "pubDate": "2026-12-07T17:05:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trivago stock rises after Meta’s Muse AI agent integration",
+      "link": "https://www.investing.com/news/stock-market-news/trivago-stock-rises-after-metas-muse-ai-agent-integration-5071469",
+      "pubDate": "2026-12-07T17:05:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Vail Resorts extends Telluride Ski Resort Epic Pass partnership",
+      "link": "https://www.investing.com/news/company-news/vail-resorts-extends-telluride-ski-resort-epic-pass-partnership-93CH-5071468",
+      "pubDate": "2026-12-07T17:04:30.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Earnest names Brent Dann as Chief Accounting Officer",
+      "link": "https://www.investing.com/news/company-news/earnest-names-brent-dann-as-chief-accounting-officer-93CH-5071467",
+      "pubDate": "2026-12-07T17:04:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "PW&W names two board directors effective January 2027",
+      "link": "https://www.investing.com/news/company-news/pww-names-two-board-directors-effective-january-2027-93CH-5071466",
+      "pubDate": "2026-12-07T17:04:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Supermicro at raymond james tmt and consumer conference: ai demand still early",
+      "link": "https://www.investing.com/news/transcripts/supermicro-at-raymond-james-tmt-and-consumer-conference-ai-demand-still-early-93CH-5071465",
+      "pubDate": "2026-12-07T17:04:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "pubDate": "2026-12-07T17:00:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sweden stocks lower at close of trade; OMX Stockholm 30 down 0.07%",
+      "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-lower-at-close-of-trade-omx-stockholm-30-down-007-5071461",
+      "pubDate": "2026-12-07T17:00:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Finland stocks lower at close of trade; OMX Helsinki 25 down 0.06%",
+      "link": "https://www.investing.com/news/stock-market-news/finland-stocks-lower-at-close-of-trade-omx-helsinki-25-down-006-5071454",
+      "pubDate": "2026-12-07T17:00:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Audi board unanimously backs $4 billion Georgia plant to offset U.S. tariffs",
+      "link": "https://www.investing.com/news/stock-market-news/audi-board-unanimously-backs-4-billion-georgia-plant-to-offset-us-tariffs-5071453",
+      "pubDate": "2026-12-07T16:56:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "What Comes After the DEX? TxFlow, Polygon, and Hacken Weigh In on the Future of On-Chain Finance",
       "link": "https://beincrypto.com/future-of-defi-on-chain-finance/",
@@ -9,81 +79,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Jefferies’ top machinery picks for 2027",
-      "link": "https://www.investing.com/news/stock-market-news/jefferies-top-machinery-picks-for-2027-5071443",
-      "pubDate": "2026-12-07T16:44:13.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US lawmakers reach deal on landmark aviation safety legislation",
-      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-reach-deal-on-landmark-aviation-safety-legislation-5071427",
-      "pubDate": "2026-12-07T16:42:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Forestar Group stock hits 52-week low at 21.67 USD",
-      "link": "https://www.investing.com/news/company-news/forestar-group-stock-hits-52week-low-at-2167-usd-93CH-5071442",
-      "pubDate": "2026-12-07T16:42:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Janus Henderson launches second-lien mortgage platform, Bloomberg reports",
-      "link": "https://www.investing.com/news/stock-market-news/janus-henderson-launches-secondlien-mortgage-platform-bloomberg-reports-5071441",
-      "pubDate": "2026-12-07T16:40:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "EXL at TD Cowen summit: AI push drives growth and margin balance",
-      "link": "https://www.investing.com/news/transcripts/exl-at-td-cowen-summit-ai-push-drives-growth-and-margin-balance-93CH-5071440",
-      "pubDate": "2026-12-07T16:40:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "DoorDash linked to breach involving 274 million email addresses, notification service says",
-      "link": "https://www.investing.com/news/stock-market-news/doordash-linked-to-breach-involving-274-million-email-addresses-notification-service-says-5071439",
-      "pubDate": "2026-12-07T16:36:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Poland stocks higher at close of trade; WIG30 up 0.53%",
-      "link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-053-5071438",
-      "pubDate": "2026-12-07T16:35:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Titan America stock hits 52-week low at 10.47 USD",
-      "link": "https://www.investing.com/news/company-news/titan-america-stock-hits-52week-low-at-1047-usd-93CH-5071436",
-      "pubDate": "2026-12-07T16:31:08.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Air Products CFO sells $762,919 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/air-products-cfo-sells-762919-in-company-stock-93CH-5071434",
-      "pubDate": "2026-12-07T16:30:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Verizon to acquire fiber-optic ‌broadband operator Fidium in $6.5 billion deal",
-      "link": "https://www.investing.com/news/stock-market-news/verizon-to-acquire-fiberoptic-broadband-operator-fidium-in-65-billion-deal-5071177",
-      "pubDate": "2026-12-07T16:30:37.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Binance Faces Top Regulator Pressure Barely 6 Weeks After Historic Hack",
       "link": "https://beincrypto.com/binance-regulator-pressure-after-hack/",
       "pubDate": "2026-12-07T15:59:35.000Z",
       "description": "Abu Dhabi's FSRA is reviewing Binance's governance and hot wallets 39 days after the record $6.3 billion hack.\nThe post Binance Faces Top Regulator Pressure Barely 6 Weeks After Historic Hack appeared first on BeInCrypto.",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Dollar eases before likely Fed rate hike this week",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
+      "pubDate": "2026-12-07T15:27:49.000Z",
+      "description": "Dollar eases before likely Fed rate hike this week&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "The Hike Is Priced, Clarity Isn&#039;t: Why Warsh&#039;s Silence Is the Real Year-End Risk",
@@ -112,13 +119,6 @@
       "pubDate": "2026-12-07T14:08:38.000Z",
       "description": "Crypto traders are increasingly using artificial intelligence to research markets, identify trading opportunities and build investment strategies. But how much of that activity is translating into actual trades? And which AI trading platfor",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Dollar gives back some gains as traders look to the Fed",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-      "pubDate": "2026-12-07T14:00:24.000Z",
-      "description": "Dollar gives back some gains as traders look to the Fed&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "MEXC Expands Proof of Trust Transparency Page, Bringing Compliance and Security Measures Into View",
@@ -308,6 +308,13 @@
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Dollar gives back some gains as traders turn to the Fed",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnZPRHlTbGNiZC1GVFFnMnR4WEpLV0dTTm12U3prR1pmeGJxQlBZcjBrRUpYZTMwT0JLaEx5MFpaamZkMnRqV0R3NlhralpxS18wLVRuMGs3dUFkZzZRQ3BZbUFBSE1UWWl2c1JsV0xjVktOQjVGX1VGUW9iWEcxUXBCazZ0a0lRS1HSAY8BQVVfeXFMT0wtc1N0Q2EyNmRlQUV6YndCRGNYUGcxdWdIeTNFRDVjMXgyWkFHUzliVHZhSmJWRF9YT085N1NSTHRGTjRYcktid2ZDekxfbVNPbzZDYW54ME80ZzRsd3ByamR4WHZxajhjQllPNERNRHEteE9YaVNocjlna2JoODFDSUxrUGxUTUF2ZkJUSFU?oc=5",
+      "pubDate": "2026-12-07T04:28:00.000Z",
+      "description": "Dollar gives back some gains as traders turn to the Fed&nbsp;&nbsp;CNBC",
+      "source": "Google News"
     },
     {
       "title": "How a No-Wait-List Ad Led to Million-Dollar Bills",
@@ -636,13 +643,6 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbF9YR1U5WkQ5Nml2czE5Yml6bzJZbGpiTThQVTBJSWE4cDlRLXJVSGlxVGt1RlBIVDNUTHRfNC0tcS1RWkEwLWxSV3p2YjAzWE5EQUNObG9pbW5sU3l2STNOdXotRy0wV202T2ExNl93SFpyY0lnUDI4ZmNnWEpqQ2x6NDloUmZwemNxOEFXM05rWFJPdGtVNWdKcDJUSWJCRjdDckZza2F2YkUtMnljRQ?oc=5",
       "pubDate": "2026-12-01T19:13:00.000Z",
       "description": "Gold Settles Lower As Yields, U.S. Dollar Rise&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Options Traders Doubt Dollar’s Rally Will Last Much Longer - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbkljanBYMDZ3Wnk0UjRRczk4N2tmMnRNUjdSc2JhUi1GYjMxd3ZValBxdjJhTTRYMmkzTHVZTF80SGV4MVJSWXNNSXZTV2RkNWJKeHdtTXlMbS1HNDMzN21YVENsY2dCZXViSnZSVUFhc3FQTVNFLVNDTUhMTkNnNm5uWGNrdUtBcURmc0pBcHZoVUJiblRXejVfa2lfdm1VSHEyZ0VEakJiakQ3VV9n?oc=5",
-      "pubDate": "2026-12-01T15:09:22.000Z",
-      "description": "Options Traders Doubt Dollar’s Rally Will Last Much Longer&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
