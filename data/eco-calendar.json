@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T19:55:38.312Z",
+  "timestamp": "2026-12-07T20:01:16.763Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16113,7 +16113,7 @@
       "impact": "Low",
       "forecast": "12.6B",
       "previous": "27.8B",
-      "actual": ""
+      "actual": "6.2B"
     },
     {
       "title": "Manufacturing Sales q/q",
