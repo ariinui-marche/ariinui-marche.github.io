@@ -1,10 +1,73 @@
 {
-  "timestamp": "2026-12-07T20:45:46.608Z",
+  "timestamp": "2026-12-07T20:50:45.628Z",
   "items": [
     {
-      "title": "Netflix at UBS Global Media and Communications Conference: growth broadens",
-      "link": "https://www.investing.com/news/transcripts/netflix-at-ubs-global-media-and-communications-conference-growth-broadens-93CH-5071696",
-      "pubDate": "2026-12-07T20:21:51.000Z",
+      "title": "Cartrack at Raymond James conference: growth, AI and focus",
+      "link": "https://www.investing.com/news/transcripts/cartrack-at-raymond-james-conference-growth-ai-and-focus-93CH-5071723",
+      "pubDate": "2026-12-07T20:45:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Harmonic at raymond james tmt and consumer conference: broadband pivot",
+      "link": "https://www.investing.com/news/transcripts/harmonic-at-raymond-james-tmt-and-consumer-conference-broadband-pivot-93CH-5071722",
+      "pubDate": "2026-12-07T20:45:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nexstar at UBS media conference: growth plans meet legal hurdles",
+      "link": "https://www.investing.com/news/transcripts/nexstar-at-ubs-media-conference-growth-plans-meet-legal-hurdles-93CH-5071717",
+      "pubDate": "2026-12-07T20:43:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Galaxy Digital at Goldman Sachs conference: AI and crypto converge",
+      "link": "https://www.investing.com/news/transcripts/galaxy-digital-at-goldman-sachs-conference-ai-and-crypto-converge-93CH-5071716",
+      "pubDate": "2026-12-07T20:42:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cogent Communications at UBS conference: growth push meets debt test",
+      "link": "https://www.investing.com/news/transcripts/cogent-communications-at-ubs-conference-growth-push-meets-debt-test-93CH-5071714",
+      "pubDate": "2026-12-07T20:41:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
+      "link": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553",
+      "pubDate": "2026-12-07T20:36:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
+      "link": "https://www.investing.com/news/stock-market-news/tesla-faces-pressure-to-prove-cybercab-optimus-plans-after-spacex-deal-collapse-5071698",
+      "pubDate": "2026-12-07T20:36:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cirrus Logic stock hits 52-week low at 105.07 USD",
+      "link": "https://www.investing.com/news/company-news/cirrus-logic-stock-hits-52week-low-at-10507-usd-93CH-5071712",
+      "pubDate": "2026-12-07T20:35:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Carronade pushes Cannae Holdings for deeper governance changes",
+      "link": "https://www.investing.com/news/company-news/carronade-pushes-cannae-holdings-for-deeper-governance-changes-93CH-5071711",
+      "pubDate": "2026-12-07T20:32:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "HyOrc outlines 2027 commercial targets and Nasdaq listing plan",
+      "link": "https://www.investing.com/news/company-news/hyorc-outlines-2027-commercial-targets-and-nasdaq-listing-plan-93CH-5071710",
+      "pubDate": "2026-12-07T20:32:42.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -16,67 +79,11 @@
       "source": "Reuters"
     },
     {
-      "title": "Why is Charles River Laboratories stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-charles-river-laboratories-stock-sliding-today-93CH-5071695",
-      "pubDate": "2026-12-07T20:20:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Brazil unveils plans to save $13.8 billion in cut to spending growth",
-      "link": "https://www.investing.com/news/economy-news/brazil-to-unveil-fiscal-package-as-reports-point-to-tighter-spending-cap-5070816",
-      "pubDate": "2026-12-07T20:18:37.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-US defense tech boom heads for shakeout as startups fight for Pentagon dollars",
-      "link": "https://www.investing.com/news/stock-market-news/analysisus-defense-tech-boom-heads-for-shakeout-as-startups-fight-for-pentagon-dollars-5071682",
-      "pubDate": "2026-12-07T20:18:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FOFO signs $5M AI data deal with U Power for EV battery robots",
-      "link": "https://www.investing.com/news/company-news/fofo-signs-5m-ai-data-deal-with-u-power-for-ev-battery-robots-93CH-5071690",
-      "pubDate": "2026-12-07T20:16:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Consumers Bancorp CEO Ralph J. Lober II buys $9.3K in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/consumers-bancorp-ceo-ralph-j-lober-ii-buys-93k-in-stock-93CH-5071688",
-      "pubDate": "2026-12-07T20:15:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Comcast stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-comcast-stock-rallying-today-93CH-5071686",
-      "pubDate": "2026-12-07T20:14:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Consumer Credit Growth Falls Short of Expectations, Signals Potential Slowdown",
-      "link": "https://www.investing.com/news/economic-indicators/consumer-credit-growth-falls-short-of-expectations-signals-potential-slowdown-93CH-5071680",
-      "pubDate": "2026-12-07T20:02:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Team Inc CFO Clinton Roeder buys $840k in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/team-inc-cfo-clinton-roeder-buys-840k-in-company-stock-93CH-5071679",
-      "pubDate": "2026-12-07T20:01:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Dollar eases before likely Fed rate hike this week",
-      "link": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
-      "pubDate": "2026-12-07T20:00:41.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
+      "pubDate": "2026-12-07T19:59:23.000Z",
+      "description": "Dollar eases before likely Fed rate hike this week&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back",
@@ -630,13 +637,6 @@
       "pubDate": "2026-12-01T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "WSJ Dollar Index Rises 0.26% to 99.29",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkpQRTBIRFJQN0Mtb1FFVWNBOVNHZEpzczRUc2duWEFMS0VhZTBkZFdvUlhSZGhhY2tSSmpUelNyUmZReUwyckl3Q2x3UzRuVFBMZmxwT0VSTkJrNWhlZlVYR1VFdS1OM0tHUUM0d2lOTDNIRzk2a01QOTNzMmdLX0tEOC1NMTlPYkFkUXl3V0VlX0FoU0huVVFDMDcxQQ?oc=5",
-      "pubDate": "2026-12-01T22:21:00.000Z",
-      "description": "WSJ Dollar Index Rises 0.26% to 99.29&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
