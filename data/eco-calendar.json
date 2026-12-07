@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T09:55:41.721Z",
+  "timestamp": "2026-12-07T10:01:27.125Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16068,7 +16068,7 @@
       "impact": "Low",
       "forecast": "0.0%",
       "previous": "0.0%",
-      "actual": ""
+      "actual": "0.0%"
     },
     {
       "title": "Revised GDP q/q",
@@ -16077,7 +16077,7 @@
       "impact": "Low",
       "forecast": "0.4%",
       "previous": "0.4%",
-      "actual": ""
+      "actual": "0.4%"
     },
     {
       "title": "MPC Member Breeden Speaks",
