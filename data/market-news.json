@@ -1,6 +1,27 @@
 {
-  "timestamp": "2026-12-07T06:05:37.182Z",
+  "timestamp": "2026-12-07T06:10:45.380Z",
   "items": [
+    {
+      "title": "Venture Global stock rating reiterated by Morgan Stanley after site tour",
+      "link": "https://www.investing.com/news/analyst-ratings/venture-global-stock-rating-reiterated-by-morgan-stanley-after-site-tour-93CH-5069972",
+      "pubDate": "2026-12-07T06:04:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Indonesia budget deficit hits 1.8% of GDP in January-November, minister says",
+      "link": "https://www.investing.com/news/economy-news/indonesia-budget-deficit-hits-18-of-gdp-in-januarynovember-minister-says-5069970",
+      "pubDate": "2026-12-07T06:00:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 4.71%",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-471-5069971",
+      "pubDate": "2026-12-07T06:00:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
@@ -9,23 +30,51 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-slide-as-nvidia-reviews-shipments-ai-outlook-weakens-5069969",
+      "pubDate": "2026-12-07T05:53:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "ECB likely to raise rates again, Moulin says",
+      "link": "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968",
+      "pubDate": "2026-12-07T05:50:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Taiwan Weighted index plunging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-taiwan-weighted-index-plunging-today-93CH-5069967",
+      "pubDate": "2026-12-07T05:50:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Singapore retail sales rise 1.5% in October, led by petrol stations",
+      "link": "https://www.investing.com/news/economic-indicators/singapore-retail-sales-rise-15-in-october-led-by-petrol-stations-93CH-5069966",
+      "pubDate": "2026-12-07T05:48:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans",
+      "link": "https://www.investing.com/news/stock-market-news/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans-5069902",
+      "pubDate": "2026-12-07T05:48:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK’s Reynolds says mandatory AI testing could hamper access to frontier models - report",
+      "link": "https://www.investing.com/news/economy-news/uks-reynolds-says-mandatory-ai-testing-could-hamper-access-to-frontier-models--report-93CH-5069965",
+      "pubDate": "2026-12-07T05:47:13.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906",
       "pubDate": "2026-12-07T05:42:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day",
-      "link": "https://www.investing.com/news/economy-news/morning-bid-great-now-we-have-to-watch-nvidia-23-hours-a-day-5069961",
-      "pubDate": "2026-12-07T05:42:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "OpenAI to launch Korea pop-up for Dots agentic service - reports",
-      "link": "https://www.investing.com/news/stock-market-news/openai-to-launch-korea-popup-for-dots-agentic-service--reports-5069960",
-      "pubDate": "2026-12-07T05:38:00.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -49,55 +98,6 @@
       "pubDate": "2026-12-07T05:33:11.000Z",
       "description": "Gold falls as firm dollar shifts focus to Fed meeting&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "China’s Moore Threads shares jump on record 20,000-chip delivery",
-      "link": "https://www.investing.com/news/stock-market-news/chinas-moore-threads-shares-jump-on-record-20000chip-delivery-5069959",
-      "pubDate": "2026-12-07T05:32:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.22%",
-      "link": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-022-5069957",
-      "pubDate": "2026-12-07T05:30:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Skydance signs 5-year deal with France’s Mediawan for global TV content- FT",
-      "link": "https://www.investing.com/news/stock-market-news/skydance-signs-5year-deal-with-frances-mediawan-for-global-tv-content-ft-93CH-5069956",
-      "pubDate": "2026-12-07T05:29:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Litecoin Climbs 10% In Rally",
-      "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-rally-5069955",
-      "pubDate": "2026-12-07T05:29:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is AEM Holdings stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-aem-holdings-stock-sliding-today-93CH-5069954",
-      "pubDate": "2026-12-07T05:26:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bain-backed software firm WHI pulls IPO after cyberattack",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivecyberattack-disrupts-bainbacked-software-firm-whis-ipo-plan-sources-say-5069908",
-      "pubDate": "2026-12-07T05:24:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Fletcher Building stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-fletcher-building-stock-sliding-today-93CH-5069953",
-      "pubDate": "2026-12-07T05:23:51.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim",
