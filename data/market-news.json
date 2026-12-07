@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T08:20:45.358Z",
+  "timestamp": "2026-12-07T08:25:38.631Z",
   "items": [
     {
       "title": "Sunoco stock initiated at Buy by UBS on acquisition growth, $89 target",
@@ -157,7 +157,7 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -185,7 +185,7 @@
     },
     {
       "title": "Consumption Activity Index",
-      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -241,21 +241,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -325,7 +325,7 @@
     },
     {
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "link": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "pubDate": "2026-12-04T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -430,7 +430,7 @@
     },
     {
       "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
       "pubDate": "2026-12-02T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -493,14 +493,14 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
       "pubDate": "2026-12-02T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
       "pubDate": "2026-12-02T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -514,7 +514,7 @@
     },
     {
       "title": "Bank of Japan Accounts (November 30)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
       "pubDate": "2026-12-02T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -528,14 +528,14 @@
     },
     {
       "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
       "pubDate": "2026-12-01T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Monetary Base (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
       "pubDate": "2026-12-01T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -598,14 +598,14 @@
     },
     {
       "title": "Bond Market Survey (November 2026)",
-      "link": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
       "pubDate": "2026-12-01T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "link": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+      "link": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
       "pubDate": "2026-12-01T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
