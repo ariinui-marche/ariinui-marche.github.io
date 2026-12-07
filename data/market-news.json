@@ -1,54 +1,82 @@
 {
-  "timestamp": "2026-12-07T08:50:45.258Z",
+  "timestamp": "2026-12-07T08:55:37.466Z",
   "items": [
+    {
+      "title": "Oil rises as much as $1.50 a barrel on supply concerns, tanker attacks",
+      "link": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
+      "pubDate": "2026-12-07T08:48:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Phillip Securities upgrades Salesforce stock rating to Buy on AI growth",
+      "link": "https://www.investing.com/news/analyst-ratings/phillip-securities-upgrades-salesforce-stock-rating-to-buy-on-ai-growth-93CH-5070188",
+      "pubDate": "2026-12-07T08:47:10.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Raymond James upgrades Evommune stock rating to Strong Buy on pipeline potential",
+      "link": "https://www.investing.com/news/analyst-ratings/raymond-james-upgrades-evommune-stock-rating-to-strong-buy-on-pipeline-potential-93CH-5070187",
+      "pubDate": "2026-12-07T08:47:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Farmland Partners stock rating upgraded by Raymond James on strategic review",
+      "link": "https://www.investing.com/news/analyst-ratings/farmland-partners-stock-rating-upgraded-by-raymond-james-on-strategic-review-93CH-5070186",
+      "pubDate": "2026-12-07T08:47:05.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Standard Chartered stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-standard-chartered-stock-sliding-today-93CH-5070185",
+      "pubDate": "2026-12-07T08:47:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Premier Foods stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-premier-foods-stock-rallying-today-93CH-5070184",
+      "pubDate": "2026-12-07T08:45:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is MicroSalt stock collapsing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-microsalt-stock-collapsing-today-93CH-5070181",
+      "pubDate": "2026-12-07T08:45:13.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Autins stock collapsing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-autins-stock-collapsing-today-93CH-5070173",
+      "pubDate": "2026-12-07T08:44:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Vontobel stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-vontobel-stock-sliding-today-93CH-5070172",
+      "pubDate": "2026-12-07T08:44:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Stabilus stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-stabilus-stock-rallying-today-93CH-5070171",
+      "pubDate": "2026-12-07T08:44:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Upbit Fuels Quick Gains in Two Altcoins With Its Latest Listings",
       "link": "https://beincrypto.com/upbit-listing-starknet-sapien-price-impact/",
       "pubDate": "2026-12-07T08:33:31.000Z",
       "description": "South Korea&#8217;s largest crypto exchange, Upbit, announced two new listings on Monday afternoon. Starknet (STRK) gained a Korean won trading pair, while Sapien (SAPIEN) joined the exchange&#8217;s Bitcoin (BTC) and Tether (USDT) markets.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Stabilus shares gain 5% despite flat 2027 outlook, dividend cut",
-      "link": "https://www.investing.com/news/stock-market-news/stabilus-guides-for-no-2027-recovery-cuts-dividend-by-37-5070019",
-      "pubDate": "2026-12-07T08:32:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Donegal Group director sells $83,624 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/donegal-group-director-sells-83624-in-common-stock-93CH-5070142",
-      "pubDate": "2026-12-07T08:31:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Mercedes-Benz stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-mercedesbenz-stock-climbing-today-93CH-5070141",
-      "pubDate": "2026-12-07T08:31:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China vows to push industrial upgrading as exports carry its economy",
-      "link": "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078",
-      "pubDate": "2026-12-07T08:30:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European shares edge lower as tech weighs; GDP data, Fed in focus",
-      "link": "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140",
-      "pubDate": "2026-12-07T08:30:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bodies of three foreigners killed in Pakistan mine attack flown to Karachi",
-      "link": "https://www.investing.com/news/stock-market-news/bodies-of-three-foreigners-killed-in-pakistan-mine-attack-flown-to-karachi-5070139",
-      "pubDate": "2026-12-07T08:30:26.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
@@ -63,34 +91,6 @@
       "pubDate": "2026-12-07T08:27:44.000Z",
       "description": "Who are the Baloch militants behind Pakistan's gold mine attack?&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "FTSE 100 today: Stocks edge lower from record as tech rout weighs",
-      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-lower-from-record-as-tech-rout-weighs-5070130",
-      "pubDate": "2026-12-07T08:26:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nestle, Bunge drop First Resources over deforestation concerns",
-      "link": "https://www.investing.com/news/stock-market-news/nestle-bunge-drop-first-resources-over-deforestation-concerns-93CH-5070129",
-      "pubDate": "2026-12-07T08:17:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BOJ set to hike rates in December, cautious on further moves: Reuters",
-      "link": "https://www.investing.com/news/stock-market-news/boj-set-to-hike-rates-in-december-cautious-on-further-moves-reuters-93CH-5070128",
-      "pubDate": "2026-12-07T08:17:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "A10 Networks stock initiated at Buy by B.Riley on AI traffic growth potential",
-      "link": "https://www.investing.com/news/analyst-ratings/a10-networks-stock-initiated-at-buy-by-briley-on-ai-traffic-growth-potential-93CH-5070127",
-      "pubDate": "2026-12-07T08:16:59.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "2026-12-07 - Data portal - Exchange rate indices, December 2026",
