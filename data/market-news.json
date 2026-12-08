@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T03:50:45.106Z",
+  "timestamp": "2026-12-08T03:55:35.844Z",
   "items": [
     {
       "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
@@ -7,6 +7,55 @@
       "pubDate": "2026-12-08T04:30:00.000Z",
       "description": "At its meeting today, the Board decided to leave the cash rate target unchanged at 4.85 per cent.",
       "source": "Reserve Bank of Australia"
+    },
+    {
+      "title": "Australia’s central bank holds rates, policy to stay restrictive",
+      "link": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
+      "pubDate": "2026-12-08T03:48:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356",
+      "pubDate": "2026-12-08T03:48:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Riley Exploration Permian owner sells $2.97M in common shares",
+      "link": "https://www.investing.com/news/insider-trading-news/riley-exploration-permian-owner-sells-297m-in-common-shares-93CH-5072423",
+      "pubDate": "2026-12-08T03:45:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Navan CEO Ariel Cohen sells $958,926 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/navan-ceo-ariel-cohen-sells-958926-in-company-stock-93CH-5072422",
+      "pubDate": "2026-12-08T03:45:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fuel costs and conflict weigh on Myanmar as World Bank cuts growth forecast",
+      "link": "https://www.investing.com/news/economic-indicators/fuel-costs-and-conflict-weigh-on-myanmar-as-world-bank-cuts-growth-forecast-5072411",
+      "pubDate": "2026-12-08T03:42:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "RBA keeps rates steady as expected, sees inflation remaining sticky",
+      "link": "https://www.investing.com/news/economy-news/rba-keeps-rates-steady-as-expected-sees-inflation-remaining-sticky-5072412",
+      "pubDate": "2026-12-08T03:41:08.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Australia’s Northern Star rebuffs Gold Fields’ sweetened $25.9 billion takeover bid",
+      "link": "https://www.investing.com/news/stock-market-news/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-5071945",
+      "pubDate": "2026-12-08T03:36:43.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Breakingviews - COMMENTARY: Gold deal defence verges on indefensible",
@@ -37,60 +86,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-5072394",
-      "pubDate": "2026-12-08T03:15:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-India’s silver economy grows, but senior care is out of reach for most people",
-      "link": "https://www.investing.com/news/stock-market-news/analysisindias-silver-economy-grows-but-senior-care-is-out-of-reach-for-most-people-5072328",
-      "pubDate": "2026-12-08T03:12:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asia stocks mixed as AI jitters persist; investors await RBA decision",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-jitters-persist-investors-await-rba-decision-5072386",
-      "pubDate": "2026-12-08T03:08:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China trade surplus widens as imports beat forecasts, exports growth cools",
-      "link": "https://www.investing.com/news/economic-indicators/china-trade-surplus-widens-as-imports-beat-forecasts-exports-growth-cools-5072385",
-      "pubDate": "2026-12-08T03:04:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028?",
       "link": "https://beincrypto.com/bitcoin-shrincs-quantum-upgrade-2028/",
       "pubDate": "2026-12-08T03:00:00.000Z",
       "description": "Bitcoin developers propose SHRINCS as Adam Back eyes 2028. Here is what the quantum defense means for BTC holders.\nThe post Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028? appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
-      "link": "https://www.investing.com/news/stock-market-news/some-nvidia-directors-want-more-time-to-submit-delayed-10q-semafor-reports-5072374",
-      "pubDate": "2026-12-08T02:57:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "\"Slow down,\" says Anthropic CEO. AI sold this chip giant after a 227% gain",
-      "link": "https://www.investing.com/news/stock-market-news/slow-down-says-anthropic-ceo-ai-sold-this-chip-giant-after-a-227-gain-5072373",
-      "pubDate": "2026-12-08T02:54:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
-      "link": "https://www.investing.com/news/economy-news/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat-5071996",
-      "pubDate": "2026-12-08T02:54:20.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Rupee draws support from lower oil, softer dollar; traders track inflows",
