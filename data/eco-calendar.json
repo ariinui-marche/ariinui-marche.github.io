@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T10:55:34.623Z",
+  "timestamp": "2026-12-08T11:01:17.643Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16302,7 +16302,7 @@
       "impact": "Low",
       "forecast": "98.0",
       "previous": "97.8",
-      "actual": ""
+      "actual": "95.2"
     },
     {
       "title": "ADP Weekly Employment Change",
