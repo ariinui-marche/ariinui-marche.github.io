@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T22:31:00.144Z",
+  "timestamp": "2026-12-08T22:35:37.477Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -17153,16 +17153,6 @@
       "impact": "High",
       "forecast": "",
       "previous": "0.2%",
-      "actual": "",
-      "src": "tv"
-    },
-    {
-      "title": "NAB Business Confidence",
-      "country": "AUD",
-      "date": "2027-01-04T00:30:00.000Z",
-      "impact": "High",
-      "forecast": "",
-      "previous": "-19",
       "actual": "",
       "src": "tv"
     },
