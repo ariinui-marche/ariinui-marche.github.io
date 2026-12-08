@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T07:45:49.120Z",
+  "timestamp": "2026-12-08T07:50:47.722Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16284,7 +16284,7 @@
       "impact": "Low",
       "forecast": "-6.4B",
       "previous": "-7.3B",
-      "actual": ""
+      "actual": "-7.7B"
     },
     {
       "title": "10-y Bond Auction",
