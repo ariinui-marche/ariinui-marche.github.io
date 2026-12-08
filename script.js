@@ -1591,7 +1591,7 @@ function candleYelKeep(id, tf, series, i, lvl) {
 // (mesure 4 ans : 58 cas, 1R 67 %, 2R 47 %, +0,40R par trade ; l'ordre placé au prix du stop, lui, est perdant)
 const CANDLE_REV = '#ff1744', candleRevCache = new WeakMap();
 // v328 (XAUUSD 4h) : bougie CRT (Candle Range Theory) VERTE = la bougie d'avant (C1) fixe le range ; cette bougie, close, balaie UN SEUL extrême de C1 (l'autre reste intact)
-// et clôture de retour DANS le range de C1. La jaune (règle validée) garde la priorité d'affichage ; la rouge aussi.
+// et clôture de retour DANS le CORPS de C1, avec une couleur opposée à C1 (v329, schéma de l'utilisateur ; v328 = range seul). La jaune (règle validée) garde la priorité d'affichage ; la rouge aussi.
 const CANDLE_CRT = '#00e676';
 function candleCrtIs(id, tf, series, i) {
   if (tf !== '240' || !candleSwfOn(id) || i < 1 || !series[i]) return false;
@@ -1599,7 +1599,9 @@ function candleCrtIs(id, tf, series, i) {
   if (b[0] + 14400 > Date.now() / 1000) return false; // bougie encore en cours
   const up = b[2] > c1[2], dn = b[3] < c1[3];
   if (up === dn) return false; // aucun côté balayé, ou les deux
-  return b[4] < c1[2] && b[4] > c1[3]; // clôture de retour dans le range de C1
+  if ((c1[4] > c1[1]) === (b[4] > b[1])) return false; // v329 (schéma de l'utilisateur) : C2 de couleur OPPOSÉE à C1
+  const lo = Math.min(c1[1], c1[4]), hi = Math.max(c1[1], c1[4]);
+  return b[4] >= lo && b[4] <= hi; // v329 : clôture dans le CORPS de C1 (donc aussi dans son range)
 }
 function candleRevSet(id, tf, series) {
   const out = new Map(); // v325 : heure de la bougie rouge -> { ty: heure de la jaune, S: son SL (bout de mèche) }
