@@ -1601,16 +1601,7 @@ function candleCrtIs(id, tf, series, i) {
   if (up === dn) return false; // aucun côté balayé, ou les deux
   if ((c1[4] > c1[1]) === (b[4] > b[1])) return false; // v329 (schéma de l'utilisateur) : C2 de couleur OPPOSÉE à C1
   const lo = Math.min(c1[1], c1[4]), hi = Math.max(c1[1], c1[4]);
-  if (!(b[4] >= lo && b[4] <= hi)) return false; // v329 : clôture dans le CORPS de C1 (donc aussi dans son range)
-  // v330 : SANS contre-tendance. Sens du trade d = achat si le bas est balayé. Tendance 4h = BIAS EMA 8/21 de la bougie d'avant (même règle que la jaune) : doit être dans le sens de d ;
-  // tendance D (dernier jour clôturé) : pas contraire (neutre accepté). Mesure 5 ans : +0,19R à 2R (263 cas) contre +0,04R sans filtre.
-  const d = b[3] < c1[3] ? 1 : -1;
-  if (i < 22) return false;
-  let em = candleYelEmaCache.get(series);
-  if (!em) { em = { e8: candleEma(series, 8), e21: candleEma(series, 21) }; candleYelEmaCache.set(series, em); }
-  const cl = c1[4], e8 = em.e8[i - 1], e21 = em.e21[i - 1];
-  const bias = cl >= e8 && cl >= e21 ? 1 : cl < e8 && cl < e21 ? -1 : 0;
-  return bias === d && candleSwfHtfBias(id, '240', b[0]) !== -d;
+  return b[4] >= lo && b[4] <= hi; // v329 : clôture dans le CORPS de C1 (donc aussi dans son range)
 }
 function candleRevSet(id, tf, series) {
   const out = new Map(); // v325 : heure de la bougie rouge -> { ty: heure de la jaune, S: son SL (bout de mèche) }
