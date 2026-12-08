@@ -1,73 +1,73 @@
 {
-  "timestamp": "2026-12-08T06:15:48.409Z",
+  "timestamp": "2026-12-08T06:20:46.301Z",
   "items": [
+    {
+      "title": "New York Times sues Musk’s SpaceXSI for copyright infringement over AI training",
+      "link": "https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553",
+      "pubDate": "2026-12-08T06:12:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "U.S. in talks with Glencore, First Quantum on Alabama copper smelter- FT",
+      "link": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-on-alabama-copper-smelter-ft-93CH-5072562",
+      "pubDate": "2026-12-08T06:07:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "China’s car sales fall in November as home market heads for worst year in 12",
+      "link": "https://www.investing.com/news/economic-indicators/chinas-car-sales-fall-in-november-as-home-market-heads-for-worst-year-in-over-a-decade-5072508",
+      "pubDate": "2026-12-08T06:06:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Guidewire Software CEO sells $167,460 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/guidewire-software-ceo-sells-167460-in-common-stock-93CH-5072558",
+      "pubDate": "2026-12-08T06:03:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Global GP buys $194,388 in Global Partners units",
+      "link": "https://www.investing.com/news/insider-trading-news/global-gp-buys-194388-in-global-partners-units-93CH-5072557",
+      "pubDate": "2026-12-08T06:03:17.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "EOS Falls 16% In Selloff",
+      "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-16-in-selloff-5072556",
+      "pubDate": "2026-12-08T06:03:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil slips for 4th straight session as resilient Gulf exports weigh",
+      "link": "https://www.investing.com/news/commodities-news/oil-slips-for-4th-straight-session-as-resilient-gulf-exports-weigh-5072308",
+      "pubDate": "2026-12-08T06:00:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.35%",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-035-5072549",
+      "pubDate": "2026-12-08T06:00:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "M&S to lift non-executive directors’ pay over 40% to £120,000 - report",
+      "link": "https://www.investing.com/news/stock-market-news/ms-to-lift-nonexecutive-directors-pay-over-40-to-120000--report-93CH-5072546",
+      "pubDate": "2026-12-08T05:56:15.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Why is Metro Performance Glass stock climbing today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-metro-performance-glass-stock-climbing-today-93CH-5072544",
       "pubDate": "2026-12-08T05:52:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Fortis Healthcare stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-fortis-healthcare-stock-rallying-today-93CH-5072543",
-      "pubDate": "2026-12-08T05:51:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is BEML stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-beml-stock-surging-today-93CH-5072542",
-      "pubDate": "2026-12-08T05:51:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Bharat Forge stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-bharat-forge-stock-surging-today-93CH-5072541",
-      "pubDate": "2026-12-08T05:50:37.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Data Patterns (India) stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-data-patterns-india-stock-surging-today-93CH-5072540",
-      "pubDate": "2026-12-08T05:49:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia’s Megaport halts trading after security incident hits cloud unit",
-      "link": "https://www.investing.com/news/stock-market-news/australias-megaport-halts-trading-after-security-incident-hits-cloud-unit-5072538",
-      "pubDate": "2026-12-08T05:49:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia’s Northern Star rebuffs Gold Fields’ sweetened $25.9 billion takeover bid",
-      "link": "https://www.investing.com/news/stock-market-news/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-5071945",
-      "pubDate": "2026-12-08T05:48:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nano Nuclear Energy director sells $63,153 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/nano-nuclear-energy-director-sells-63153-in-common-stock-93CH-5072537",
-      "pubDate": "2026-12-08T05:45:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Morning Bid: The Fed after ’peak Trump’",
-      "link": "https://www.investing.com/news/economy-news/morning-bid-the-fed-after-peak-trump-5072530",
-      "pubDate": "2026-12-08T05:42:47.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
-      "link": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-to-build-copper-smelter-ft-reports-5072529",
-      "pubDate": "2026-12-08T05:42:35.000Z",
       "description": "",
       "source": "Investing.com"
     },
