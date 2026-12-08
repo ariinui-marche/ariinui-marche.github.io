@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T15:01:24.344Z",
+  "timestamp": "2026-12-08T15:05:36.218Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -17283,6 +17283,16 @@
       "impact": "High",
       "forecast": "",
       "previous": "4%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Michigan Consumer Sentiment Prel",
+      "country": "USD",
+      "date": "2027-01-08T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "55.7",
       "actual": "",
       "src": "tv"
     }
