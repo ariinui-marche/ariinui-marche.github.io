@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T13:30:59.224Z",
+  "timestamp": "2026-12-08T13:35:35.537Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16320,7 +16320,7 @@
       "impact": "Low",
       "forecast": "4.9B",
       "previous": "5.4B",
-      "actual": ""
+      "actual": "4.5B"
     },
     {
       "title": "Revised Nonfarm Productivity q/q",
@@ -16329,7 +16329,7 @@
       "impact": "Low",
       "forecast": "4.5%",
       "previous": "3.6%",
-      "actual": ""
+      "actual": "4.9%"
     },
     {
       "title": "Revised Unit Labor Costs q/q",
@@ -16338,7 +16338,7 @@
       "impact": "Low",
       "forecast": "-1.4%",
       "previous": "-0.7%",
-      "actual": ""
+      "actual": "-2.0%"
     },
     {
       "title": "Trade Balance",
@@ -16347,7 +16347,7 @@
       "impact": "Low",
       "forecast": "-119.3B",
       "previous": "-105.0B",
-      "actual": ""
+      "actual": "-120.3B"
     },
     {
       "title": "10-y Bond Auction",
@@ -17244,6 +17244,36 @@
       "impact": "High",
       "forecast": "",
       "previous": "3.7%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Unemployment Rate",
+      "country": "CAD",
+      "date": "2027-01-08T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "6.4%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Non Farm Payrolls",
+      "country": "USD",
+      "date": "2027-01-08T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "-6K",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Unemployment Rate",
+      "country": "USD",
+      "date": "2027-01-08T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "4%",
       "actual": "",
       "src": "tv"
     }
