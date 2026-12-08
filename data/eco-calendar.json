@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T02:40:49.772Z",
+  "timestamp": "2026-12-08T02:45:49.345Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16199,20 +16199,20 @@
     {
       "title": "Trade Balance",
       "country": "CNY",
-      "date": "2026-12-07T22:03:00-05:00",
+      "date": "2026-12-07T21:30:00-05:00",
       "impact": "Low",
       "forecast": "810B",
       "previous": "713B",
-      "actual": ""
+      "actual": "791B"
     },
     {
       "title": "USD-Denominated Trade Balance",
       "country": "CNY",
-      "date": "2026-12-07T22:04:00-05:00",
+      "date": "2026-12-07T21:30:00-05:00",
       "impact": "Low",
       "forecast": "120.4B",
       "previous": "105.3B",
-      "actual": ""
+      "actual": "117.5B"
     },
     {
       "title": "Cash Rate",
