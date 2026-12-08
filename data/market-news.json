@@ -1,6 +1,76 @@
 {
-  "timestamp": "2026-12-08T11:15:46.483Z",
+  "timestamp": "2026-12-08T11:20:48.544Z",
   "items": [
+    {
+      "title": "InterDigital CTO Rajesh Pankaj sells $196,995 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/interdigital-cto-rajesh-pankaj-sells-196995-in-company-stock-93CH-5073136",
+      "pubDate": "2026-12-08T11:15:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Filana Therapeutics CEO buys $7,328 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/filana-therapeutics-ceo-buys-7328-in-company-stock-93CH-5073135",
+      "pubDate": "2026-12-08T11:15:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cytokinetics at Nasdaq London Investor Conference: global push",
+      "link": "https://www.investing.com/news/transcripts/cytokinetics-at-nasdaq-london-investor-conference-global-push-93CH-5073123",
+      "pubDate": "2026-12-08T11:14:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street futures rebound as bargain hunters lift battered AI stocks",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5072229",
+      "pubDate": "2026-12-08T11:13:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Rezolute increases authorized common stock following shareholder approval",
+      "link": "https://www.investing.com/news/sec-filings/rezolute-increases-authorized-common-stock-following-shareholder-approval-93CH-5073122",
+      "pubDate": "2026-12-08T11:12:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Caris Life Sciences launches 1M-person, 10-year disease study",
+      "link": "https://www.investing.com/news/company-news/caris-life-sciences-launches-1mperson-10year-disease-study-93CH-5073120",
+      "pubDate": "2026-12-08T11:12:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Aurelion provides risk tech for Tether Gold-backed credit card",
+      "link": "https://www.investing.com/news/company-news/aurelion-provides-risk-tech-for-tether-goldbacked-credit-card-93CH-5073121",
+      "pubDate": "2026-12-08T11:12:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Exclusive-Five US state leaders want to delay Anthropic’s index entry, citing SpaceX volatility",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivefive-us-state-leaders-want-to-delay-anthropicsindex-entry-citing-spacex-volatility-5073100",
+      "pubDate": "2026-12-08T11:12:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "InvestingPro’s Fair Value model called Similarweb’s 65% surge",
+      "link": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-model-called-similarwebs-65-surge-93CH-5073118",
+      "pubDate": "2026-12-08T11:11:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Evercore ISI reiterates Centrus Energy stock outlook after investor day",
+      "link": "https://www.investing.com/news/analyst-ratings/evercore-isi-reiterates-centrus-energy-stock-outlook-after-investor-day-93CH-5073117",
+      "pubDate": "2026-12-08T11:10:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
@@ -9,80 +79,31 @@
       "source": "Google News"
     },
     {
-      "title": "Earnings call transcript: SSP Group beats EPS in H2 2026 but shares slide",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-ssp-group-beats-eps-in-h2-2026-but-shares-slide-93CH-5073057",
-      "pubDate": "2026-12-08T10:53:54.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "Goldfish connects GGBR to Chainlink wCCIP.",
+      "link": "https://beincrypto.com/goldfish-connects-ggbr-to-chainlink-wccip/",
+      "pubDate": "2026-12-08T11:00:00.000Z",
+      "description": "Goldfish today connected GGBR, its gold token, to Chainlink&#8217;s Cross-Chain Interoperability Protocol (CCIP), starting with a route between Ethereum and Base. GGBR can now travel from one blockchain to another and back as the same token",
+      "source": "BeInCrypto"
     },
     {
-      "title": "Earnings call transcript: Araxi H1 2026 profit falls as stock drops 15%",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-araxi-h1-2026-profit-falls-as-stock-drops-15-93CH-5073056",
-      "pubDate": "2026-12-08T10:53:29.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "CoreWeave stock backed by BofA on stronger pricing and 2027 cash flow outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/coreweave-stock-backed-by-bofa-on-stronger-pricing-and-2027-cash-flow-outlook-93CH-5073055",
-      "pubDate": "2026-12-08T10:52:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Progressive stock price target raised to $268 by BofA on dividend and capital outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/progressive-stock-price-target-raised-to-268-by-bofa-on-dividend-and-capital-outlook-93CH-5073054",
-      "pubDate": "2026-12-08T10:52:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bentley Systems at 55th annual Nasdaq London investor conference: ai push",
-      "link": "https://www.investing.com/news/transcripts/bentley-systems-at-55th-annual-nasdaq-london-investor-conference-ai-push-93CH-5073053",
-      "pubDate": "2026-12-08T10:52:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Blackbaud at 55th Annual Nasdaq London Investor Conference: AI push",
-      "link": "https://www.investing.com/news/transcripts/blackbaud-at-55th-annual-nasdaq-london-investor-conference-ai-push-93CH-5073052",
-      "pubDate": "2026-12-08T10:52:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "NetApp at 55th annual Nasdaq London investor conference: ai lifts demand",
-      "link": "https://www.investing.com/news/transcripts/netapp-at-55th-annual-nasdaq-london-investor-conference-ai-lifts-demand-93CH-5073051",
-      "pubDate": "2026-12-08T10:52:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Hilton Grand Vacations stock rating cut to Underweight by JPMorgan on recovery concerns",
-      "link": "https://www.investing.com/news/analyst-ratings/hilton-grand-vacations-stock-rating-cut-to-underweight-by-jpmorgan-on-recovery-concerns-93CH-5073025",
-      "pubDate": "2026-12-08T10:47:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cogent Biosciences stock price target cut by Raymond James on FDA REMS requirement",
-      "link": "https://www.investing.com/news/analyst-ratings/cogent-biosciences-stock-price-target-cut-by-raymond-james-on-fda-rems-requirement-93CH-5073024",
-      "pubDate": "2026-12-08T10:47:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Sportradar shares downgraded to Underweight by JPMorgan on limited upside",
-      "link": "https://www.investing.com/news/analyst-ratings/sportradar-shares-downgraded-to-underweight-by-jpmorgan-on-limited-upside-93CH-5073023",
-      "pubDate": "2026-12-08T10:46:57.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "Why Did Bitcoin Miner Ionic Digital Sell All Its BTC?",
+      "link": "https://beincrypto.com/why-bitcoin-miner-sold-all-its-btc/",
+      "pubDate": "2026-12-08T10:57:29.000Z",
+      "description": "Ionic Digital (IOND) was built to mine Bitcoin (BTC). On Monday, it said it no longer owns any. The company sold every coin for $175 million. The announcement gave one tidy average price. Hidden inside it is a messier story. The numbers sug",
+      "source": "BeInCrypto"
     },
     {
       "title": "Sterling mixed as investors assess BoE rate outlook",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGxMUmc4d01QVkROOG0yZ1M0WHhMcnI3SW9VYk9zMU9LMmxoMGRyWGhCZ3NsdlVpWXFqYkVwV1NnS2o0eVFUbXNYeG9GQ1h1OWRZX3pHS0Z3UDZJYXY1b2FvcXRMZzlzYTBTNElMQWtYMDVDQnBfbEh0UV9ReUhHVVA0NFM4ZUJEaERMZkZ0UFRsVWZJaTQ4ZTZfZzZSUmVl?oc=5",
       "pubDate": "2026-12-08T10:38:48.000Z",
       "description": "Sterling mixed as investors assess BoE rate outlook&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Gold steady ahead of Fed rate call, US inflation data",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+      "pubDate": "2026-12-08T10:29:21.000Z",
+      "description": "Gold steady ahead of Fed rate call, US inflation data&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -104,13 +125,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
       "pubDate": "2026-12-08T09:09:08.000Z",
       "description": "Dollar near 21-month high as risk sentiment stays shaky, Fed in focus&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Gold steady ahead of Fed rate call, US inflation data",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-      "pubDate": "2026-12-08T08:40:10.000Z",
-      "description": "Gold steady ahead of Fed rate call, US inflation data&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -237,20 +251,6 @@
       "link": "https://beincrypto.com/michael-burry-valuation-error-one-stock/",
       "pubDate": "2026-12-08T01:55:43.000Z",
       "description": "A Michael Burry valuation error prompted a recheck of 64 companies, leaving only one stock below his IV15 price.\nThe post Michael Burry Admits Valuation Error, Finds Just One Stock Below His Buy Price appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Zoomex Launches App v3.11.27 With A Redesigned Home Screen",
-      "link": "https://beincrypto.com/zoomex-app-update-home-screen-redesign/",
-      "pubDate": "2026-12-08T01:55:30.000Z",
-      "description": "Zoomex has released App v3.11.27, a home screen redesign built around one idea: the tools traders use most should be the easiest to find. Zoomex users on Android and iOS can update to the new version now through the official download page a",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Bitrue Launches &#8220;Stake More, Hang Tight&#8221; Campaign for Flexible Staking",
-      "link": "https://beincrypto.com/bitrue-flexible-staking-12-percent-apr-usdt/",
-      "pubDate": "2026-12-08T01:52:39.000Z",
-      "description": "COSTA RICA, December 07, 2026 &#8211; Bitrue, the cryptocurrency exchange, today launched its &#8220;Stake More, Hang Tight&#8221; campaign for Bitrue Flexible Staking. The campaign invites holders to earn on the assets they already own ins",
       "source": "BeInCrypto"
     },
     {
