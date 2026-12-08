@@ -1590,11 +1590,11 @@ function candleYelKeep(id, tf, series, i, lvl) {
 // v322 (XAUUSD 4h) : bougie ROUGE = celle qui touche le stop d'une bougie jaune gardée ET clôture au-delà (cassure façon BOS) -> idée de trade inverse à sa clôture
 // (mesure 4 ans : 58 cas, 1R 67 %, 2R 47 %, +0,40R par trade ; l'ordre placé au prix du stop, lui, est perdant)
 const CANDLE_REV = '#ff1744', candleRevCache = new WeakMap();
-// v328 (XAUUSD 4h) : bougie CRT (Candle Range Theory) VERTE = la bougie d'avant (C1) fixe le range ; cette bougie, close, balaie UN SEUL extrême de C1 (l'autre reste intact)
+// v328 (4h ; XAUUSD seulement jusqu'à v331, tous les symboles dès v332) : bougie CRT (Candle Range Theory) VERTE = la bougie d'avant (C1) fixe le range ; cette bougie, close, balaie UN SEUL extrême de C1 (l'autre reste intact)
 // et clôture de retour DANS le CORPS de C1, avec une couleur opposée à C1 (v329, schéma de l'utilisateur ; v328 = range seul). La jaune (règle validée) garde la priorité d'affichage ; la rouge aussi.
 const CANDLE_CRT = '#00e676';
 function candleCrtIs(id, tf, series, i) {
-  if (tf !== '240' || !candleSwfOn(id) || i < 1 || !series[i]) return false;
+  if (tf !== '240' || i < 1 || !series[i]) return false; // v332 : tous les symboles (XAUUSD seulement en v328-v331)
   const c1 = series[i - 1], b = series[i];
   if (b[0] + 14400 > Date.now() / 1000) return false; // bougie encore en cours
   const up = b[2] > c1[2], dn = b[3] < c1[3];
