@@ -1,6 +1,34 @@
 {
-  "timestamp": "2026-12-08T20:35:35.438Z",
+  "timestamp": "2026-12-08T20:40:46.428Z",
   "items": [
+    {
+      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+      "link": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+      "pubDate": "2026-12-08T20:30:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US regulators keep Citigroup under consent orders, FT reports",
+      "link": "https://www.investing.com/news/stock-market-news/us-regulators-keep-citigroup-under-consent-orders-ft-reports-5074508",
+      "pubDate": "2026-12-08T20:30:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Brazil stocks lower at close of trade; Bovespa down 0.74%",
+      "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-074-5074544",
+      "pubDate": "2026-12-08T20:30:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Apple targets 2027 release for robotic HomeView, Bloomberg reports",
+      "link": "https://www.investing.com/news/stock-market-news/apple-targets-2027-release-for-robotic-homeview-bloomberg-reports-5074541",
+      "pubDate": "2026-12-08T20:21:15.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
       "link": "https://beincrypto.com/bank-of-england-usdc-securities-settlement/",
@@ -51,34 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Exyn Technologies at Virtual Best Ideas Winter Investment Conference: growth push",
-      "link": "https://www.investing.com/news/transcripts/exyn-technologies-at-virtual-best-ideas-winter-investment-conference-growth-push-93CH-5074524",
-      "pubDate": "2026-12-08T20:08:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "White House communications chief Steve Cheung to leave role",
-      "link": "https://www.investing.com/news/stock-market-news/white-house-communications-chief-steve-cheung-to-leave-role-5074523",
-      "pubDate": "2026-12-08T20:08:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "TJX declares $0.48 quarterly dividend payable March 2027",
-      "link": "https://www.investing.com/news/company-news/tjx-declares-048-quarterly-dividend-payable-march-2027-93CH-5074522",
-      "pubDate": "2026-12-08T20:08:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic to stop users from developing new or improved code-breaking methods",
-      "link": "https://www.investing.com/news/stock-market-news/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies-5074203",
-      "pubDate": "2026-12-08T20:08:08.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell",
       "link": "https://beincrypto.com/kiyosaki-crypto-return-conditions-bitcoin/",
       "pubDate": "2026-12-08T18:53:51.000Z",
@@ -104,13 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
       "pubDate": "2026-12-08T17:31:12.000Z",
       "description": "Stocks inch higher in choppy trading; US dollar up before Fed decision&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
-      "pubDate": "2026-12-08T16:45:50.000Z",
-      "description": "Bitcoin steadies above near-3-year low, but worries over AI risks persist&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -504,6 +497,13 @@
       "pubDate": "2026-12-07T02:01:00.000Z",
       "description": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+      "pubDate": "2026-12-07T01:41:00.000Z",
+      "description": "Bitcoin steadies above near-3-year low, but worries over AI risks persist&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
