@@ -1590,6 +1590,17 @@ function candleYelKeep(id, tf, series, i, lvl) {
 // v322 (XAUUSD 4h) : bougie ROUGE = celle qui touche le stop d'une bougie jaune gardée ET clôture au-delà (cassure façon BOS) -> idée de trade inverse à sa clôture
 // (mesure 4 ans : 58 cas, 1R 67 %, 2R 47 %, +0,40R par trade ; l'ordre placé au prix du stop, lui, est perdant)
 const CANDLE_REV = '#ff1744', candleRevCache = new WeakMap();
+// v328 (XAUUSD 4h) : bougie CRT (Candle Range Theory) VERTE = la bougie d'avant (C1) fixe le range ; cette bougie, close, balaie UN SEUL extrême de C1 (l'autre reste intact)
+// et clôture de retour DANS le range de C1. La jaune (règle validée) garde la priorité d'affichage ; la rouge aussi.
+const CANDLE_CRT = '#00e676';
+function candleCrtIs(id, tf, series, i) {
+  if (tf !== '240' || !candleSwfOn(id) || i < 1 || !series[i]) return false;
+  const c1 = series[i - 1], b = series[i];
+  if (b[0] + 14400 > Date.now() / 1000) return false; // bougie encore en cours
+  const up = b[2] > c1[2], dn = b[3] < c1[3];
+  if (up === dn) return false; // aucun côté balayé, ou les deux
+  return b[4] < c1[2] && b[4] > c1[3]; // clôture de retour dans le range de C1
+}
 function candleRevSet(id, tf, series) {
   const out = new Map(); // v325 : heure de la bougie rouge -> { ty: heure de la jaune, S: son SL (bout de mèche) }
   if (tf !== '240' || !candleSwfOn(id) || !series || series.length < 30) return out;
@@ -1901,7 +1912,7 @@ function candleSvg(day, dly, view, id) {
       let b = hist[i0];
       if (sg > 1) { let gh = -Infinity, gl = Infinity; for (let q = iLo; q <= i0; q++) { if (hist[q][2] > gh) gh = hist[q][2]; if (hist[q][3] < gl) gl = hist[q][3]; } b = [hist[i0][0], hist[iLo][1], gh, gl, hist[i0][4]]; }
       const yl = sg === 1 && CANDLE_YEL_TF[candleHistTf] && (RP ? j > 0 : b[0] + CANDLE_YEL_TF[candleHistTf][1] <= Date.now() / 1000 || j > 0) ? candleYelKeep(id, candleHistTf, hist, i0, candleYellowLevel(hist[i0 - 1], b, hist[i0 - 2])) : null;
-      const rv = sg === 1 && revSet.has(b[0]), x = edge - (j + 0.5) * hs, col = rv ? CANDLE_REV : yl !== null ? CANDLE_YEL : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
+      const rv = sg === 1 && revSet.has(b[0]), crt = !rv && yl === null && sg === 1 && candleCrtIs(id, candleHistTf, hist, i0), x = edge - (j + 0.5) * hs, col = rv ? CANDLE_REV : yl !== null ? CANDLE_YEL : crt ? CANDLE_CRT : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
       if (rv) { // v325 : pointillé du SL de la bougie jaune (bout de mèche) jusqu'à la bougie rouge qui l'a cassé
         const r = revSet.get(b[0]); let a = i0; while (a > 0 && hist[a][0] > r.ty) a--;
         const xa = edge - (hist.length - 1 - a + 0.5) * hs;
@@ -1909,7 +1920,7 @@ function candleSvg(day, dly, view, id) {
       }
       if (yl !== null) ylSvg += `<line class="pc-yline" x1="${(x - hs).toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(yl).toFixed(1)}" y2="${y(yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>`;
       hb += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(b[2]).toFixed(1)}" y2="${y(b[3]).toFixed(1)}" stroke="${col}" stroke-width="0.7"/>` +
-        `<rect${rv ? ' class="pc-rev"' : yl !== null ? ' class="pc-yel"' : ''} x="${(x - hw / 2).toFixed(1)}" y="${y(Math.max(b[1], b[4])).toFixed(1)}" width="${hw.toFixed(1)}" height="${Math.max(1, Math.abs(y(b[1]) - y(b[4]))).toFixed(1)}" fill="${col}"/>`;
+        `<rect${rv ? ' class="pc-rev"' : yl !== null ? ' class="pc-yel"' : crt ? ' class="pc-crt"' : ''} x="${(x - hw / 2).toFixed(1)}" y="${y(Math.max(b[1], b[4])).toFixed(1)}" width="${hw.toFixed(1)}" height="${Math.max(1, Math.abs(y(b[1]) - y(b[4]))).toFixed(1)}" fill="${col}"/>`;
       const older = hist[iLo - 1]; // barre précédente
       if (is1D) {
         if (j % kLbl === 0) hb += `<text x="${x.toFixed(1)}" y="${H - 3}" text-anchor="middle" class="pc-ax" style="font-size:9px">${new Date((b[0] - 36000) * 1000).toISOString().slice(2, 10)}</text>`;
