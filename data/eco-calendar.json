@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T03:35:37.657Z",
+  "timestamp": "2026-12-08T03:40:45.213Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16239,7 +16239,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "3.85|3.4",
-      "actual": ""
+      "actual": "3.93|4.4"
     },
     {
       "title": "RBA Press Conference",
