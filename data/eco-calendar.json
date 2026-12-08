@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T17:40:45.914Z",
+  "timestamp": "2026-12-08T17:45:45.979Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -17167,26 +17167,6 @@
       "src": "tv"
     },
     {
-      "title": "Ivey PMI",
-      "country": "CAD",
-      "date": "2027-01-04T15:00:00.000Z",
-      "impact": "High",
-      "forecast": "",
-      "previous": "52",
-      "actual": "",
-      "src": "tv"
-    },
-    {
-      "title": "Ivey PMI s.a",
-      "country": "CAD",
-      "date": "2027-01-04T15:00:00.000Z",
-      "impact": "High",
-      "forecast": "",
-      "previous": "55.8",
-      "actual": "",
-      "src": "tv"
-    },
-    {
       "title": "ISM Services PMI",
       "country": "USD",
       "date": "2027-01-04T15:00:00.000Z",
@@ -17243,6 +17223,26 @@
       "impact": "High",
       "forecast": "",
       "previous": "34.5",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Ivey PMI",
+      "country": "CAD",
+      "date": "2027-01-07T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "52",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Ivey PMI s.a",
+      "country": "CAD",
+      "date": "2027-01-07T15:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "55.8",
       "actual": "",
       "src": "tv"
     },
