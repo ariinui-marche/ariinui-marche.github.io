@@ -1593,10 +1593,10 @@ const CANDLE_REV = '#ff1744', candleRevCache = new WeakMap();
 // v328 (4h ; XAUUSD seulement jusqu'à v331, tous les symboles dès v332) : bougie CRT (Candle Range Theory) VERTE = la bougie d'avant (C1) fixe le range ; cette bougie, close, balaie UN SEUL extrême de C1 (l'autre reste intact)
 // et clôture de retour DANS le CORPS de C1, avec une couleur opposée à C1 (v329, schéma de l'utilisateur ; v328 = range seul). La jaune (règle validée) garde la priorité d'affichage ; la rouge aussi.
 const CANDLE_CRT = '#00e676';
-function candleCrtIs(id, tf, series, i) {
-  if (tf !== '240' || i < 1 || !series[i]) return false; // v332 : tous les symboles (XAUUSD seulement en v328-v331)
+function candleCrtIs(id, tf, series, i, sec) { // sec = durée de la bougie (14400 en 4h) ; v333 : aussi utilisé par les jeux de bougies 30m/1h/4h/D
+  if (i < 1 || !series[i]) return false; // v332 : tous les symboles (XAUUSD seulement en v328-v331)
   const c1 = series[i - 1], b = series[i];
-  if (b[0] + 14400 > Date.now() / 1000) return false; // bougie encore en cours
+  if (b[0] + (sec || 14400) > Date.now() / 1000) return false; // bougie encore en cours
   const up = b[2] > c1[2], dn = b[3] < c1[3];
   if (up === dn) return false; // aucun côté balayé, ou les deux
   if ((c1[4] > c1[1]) === (b[4] > b[1])) return false; // v329 (schéma de l'utilisateur) : C2 de couleur OPPOSÉE à C1
@@ -1747,7 +1747,7 @@ function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [
     const rvSet = id && tf === '240' && !rpCut ? candleRevSet(id, tf, candleSwfSeries(id, tf, bars)) : null;
     for (let j = 0; j < n; j++) {
       const i = bars.length - n + j, b = i >= 0 ? bars[i] : null;
-      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null, rv: !!(rvSet && rvSet.has(b[0])) } : null);
+      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null, rv: !!(rvSet && rvSet.has(b[0])), crt: i >= 1 && (rpCut || b[0] + sec <= now) && candleCrtIs(id, tf, bars, i, sec) } : null);
     }
     return { tf, name, items };
   });
@@ -1766,7 +1766,7 @@ function candleSetsCandles(sets) { // positions (en unités) : un espace entre l
         dn = st.tf === '30' ? hh + 'h' + String(Math.floor(d.getUTCMinutes() / 30) * 30).padStart(2, '0') : hh + 'h';
         if (x.sw && x.sw.length) dnUp = x.sw.some((m) => m.hi) ? (x.sw.some((m) => m.hi && (m.kind === 'W' || m.kind === 'M')) ? 24 : 11) : 0; // au-dessus de la boule / étoile posée sur le haut
       }
-      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, rv: !!(x && x.rv), tf: st.tf });
+      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, rv: !!(x && x.rv), crt: !!(x && x.crt), tf: st.tf });
       cur += 1;
     });
     cur += CANDLE_SET_GAP;
@@ -1836,6 +1836,8 @@ function candleSvg(day, dly, view, id) {
     let col = c >= o ? CANDLE_UP : CANDLE_DN;
     const yel = x.yl !== null && x.yl !== undefined;
     if (yel) col = CANDLE_YEL;
+    const crtS = x.crt && !yel && !x.rv; // v333 : CRT vert dans les jeux (la jaune et la rouge gardent la priorité)
+    if (crtS) col = CANDLE_CRT;
     if (x.rv) col = CANDLE_REV;
     const top = y(Math.max(o, c)), ht = Math.max(1, Math.abs(y(o) - y(c)));
     const vis = h >= lo && l <= hi; // la bougie touche la zone affichée
@@ -1845,7 +1847,7 @@ function candleSvg(day, dly, view, id) {
       `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${y(h).toFixed(1)}" y2="${y(l).toFixed(1)}" stroke="${col}" stroke-width="0.9"/>` +
       (yel && !x.first ? `<line class="pc-yline" x1="${(cx - step).toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${y(x.yl).toFixed(1)}" y2="${y(x.yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>` : '') +
       candleSwfLines(x, cs, LEFT + xOff, step, bw, cx, y) + (x.sw && !RP ? x.sw.map((m, q) => { const yy = y(m.p) + (m.kind === 'W' || m.kind === 'M' ? (m.hi ? -1 : 1) * (12 + q * 4) : 0), cc = m.hi ? '#FF8A80' : '#00E676'; return candleSwfTag(m, cx, yy) + (m.kind === '4H' ? `<text class="pc-star" x="${cx.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${cc};font-size:15px;pointer-events:none">&#9733;</text>` : m.kind === 'D' ? `<circle class="pc-ball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${cc}" fill-opacity="0.9"/>` : `<circle class="pc-pball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="7" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 3).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${m.kind}</text>`); }).join('') : '') +
-      `<rect class="pc-set pc-s${x.tf}${yel ? ' pc-yel' : ''}" x="${(cx - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${ht.toFixed(1)}" fill="${c >= o && !yel ? '#0b0b0b' : col}" stroke="${col}" stroke-width="0.9"/>`;
+      `<rect class="pc-set pc-s${x.tf}${yel ? ' pc-yel' : crtS ? ' pc-crt' : ''}" x="${(cx - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${ht.toFixed(1)}" fill="${c >= o && !yel && !crtS ? '#0b0b0b' : col}" stroke="${col}" stroke-width="0.9"/>`;
   }).join('') + sets.map((st, g) => { // nom de chaque jeu au-dessus de sa bougie la plus haute
     const own = cs.filter((x) => x.set === g), v = own.filter((x) => x.c);
     if (!v.length || step * own.length < 14) return '';
@@ -1914,7 +1916,7 @@ function candleSvg(day, dly, view, id) {
       let b = hist[i0];
       if (sg > 1) { let gh = -Infinity, gl = Infinity; for (let q = iLo; q <= i0; q++) { if (hist[q][2] > gh) gh = hist[q][2]; if (hist[q][3] < gl) gl = hist[q][3]; } b = [hist[i0][0], hist[iLo][1], gh, gl, hist[i0][4]]; }
       const yl = sg === 1 && CANDLE_YEL_TF[candleHistTf] && (RP ? j > 0 : b[0] + CANDLE_YEL_TF[candleHistTf][1] <= Date.now() / 1000 || j > 0) ? candleYelKeep(id, candleHistTf, hist, i0, candleYellowLevel(hist[i0 - 1], b, hist[i0 - 2])) : null;
-      const rv = sg === 1 && revSet.has(b[0]), crt = !rv && yl === null && sg === 1 && candleCrtIs(id, candleHistTf, hist, i0), x = edge - (j + 0.5) * hs, col = rv ? CANDLE_REV : yl !== null ? CANDLE_YEL : crt ? CANDLE_CRT : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
+      const rv = sg === 1 && revSet.has(b[0]), crt = !rv && yl === null && sg === 1 && candleHistTf === '240' && candleCrtIs(id, candleHistTf, hist, i0, 14400), x = edge - (j + 0.5) * hs, col = rv ? CANDLE_REV : yl !== null ? CANDLE_YEL : crt ? CANDLE_CRT : b[4] >= b[1] ? CANDLE_UP : CANDLE_DN;
       if (rv) { // v325 : pointillé du SL de la bougie jaune (bout de mèche) jusqu'à la bougie rouge qui l'a cassé
         const r = revSet.get(b[0]); let a = i0; while (a > 0 && hist[a][0] > r.ty) a--;
         const xa = edge - (hist.length - 1 - a + 0.5) * hs;
