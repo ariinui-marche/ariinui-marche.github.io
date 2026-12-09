@@ -1,12 +1,68 @@
 {
-  "timestamp": "2026-12-08T23:55:34.060Z",
+  "timestamp": "2026-12-09T00:01:17.732Z",
   "items": [
+    {
+      "title": "South Korean won remains undervalued despite rally to a two-year high, S&P economist says",
+      "link": "https://www.investing.com/news/economy-news/south-korean-won-remains-undervalued-despite-rally-to-a-twoyear-high-sp-economist-says-5075056",
+      "pubDate": "2026-12-08T23:54:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
+      "link": "https://beincrypto.com/xrp-liquidity-seven-year-low-price-crash/",
+      "pubDate": "2026-12-08T23:51:42.000Z",
+      "description": "XRP&#8217;s cushion against sharp price swings on Binance is the thinnest since 2019, CryptoQuant data shows. That leaves the token exposed near $0.79, still stuck below $0.80 after last week&#8217;s crash. Thin liquidity means smaller orde",
+      "source": "BeInCrypto"
+    },
     {
       "title": "Money Stock (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+      "link": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
+      "pubDate": "2026-12-08T23:48:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Five Below director sells $619,440 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/five-below-director-sells-619440-in-common-stock-93CH-5075048",
+      "pubDate": "2026-12-08T23:46:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Five Below director sells $306,221 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/five-below-director-sells-306221-in-common-stock-93CH-5075047",
+      "pubDate": "2026-12-08T23:46:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Park Dental Partners CEO Peter Swenson sells $80,374 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/park-dental-partners-ceo-peter-swenson-sells-80374-in-stock-93CH-5075046",
+      "pubDate": "2026-12-08T23:45:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Happen director Erin Selleck sells $29,841 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/happen-director-erin-selleck-sells-29841-in-company-stock-93CH-5075045",
+      "pubDate": "2026-12-08T23:45:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "New Lululemon boss cuts footwear, braces for underwhelming holiday sales",
+      "link": "https://www.investing.com/news/stock-market-news/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business-5074693",
+      "pubDate": "2026-12-08T23:42:22.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
@@ -30,55 +86,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Park Dental Partners CFO sells $18,469 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/park-dental-partners-cfo-sells-18469-in-common-stock-93CH-5075021",
-      "pubDate": "2026-12-08T23:15:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Workday president Robert Enslin sells $2.9M in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/workday-president-robert-enslin-sells-29m-in-company-stock-93CH-5075020",
-      "pubDate": "2026-12-08T23:15:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Zeff Capital sells $139,132 of Butler National stock",
-      "link": "https://www.investing.com/news/insider-trading-news/zeff-capital-sells-139132-of-butler-national-stock-93CH-5075019",
-      "pubDate": "2026-12-08T23:15:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: Navan tops Q3 2026 estimates, shares jump after hours",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-navan-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5075009",
-      "pubDate": "2026-12-08T23:12:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: Synopsys tops Q4 2026 forecasts, shares jump after hours",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-synopsys-tops-q4-2026-forecasts-shares-jump-after-hours-93CH-5075008",
-      "pubDate": "2026-12-08T23:12:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: Veru narrows loss in Q4 2026 as obesity trial advances",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-veru-narrows-loss-in-q4-2026-as-obesity-trial-advances-93CH-5075006",
-      "pubDate": "2026-12-08T23:08:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ryan Specialty general counsel sells $4.48 million in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ryan-specialty-general-counsel-sells-448-million-in-stock-93CH-5075000",
-      "pubDate": "2026-12-08T23:04:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Canadian Dollar Eyes Longest Quarterly Losing Run Since 1992",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjV0RTZ5MVlzc0JWbldmajd6TUJBMFNXZW96M1JFcTZMZDFWTVlSeDdXSXVoVTFucTM3bW5GMXBseWY4WF96b1JTV2J0UTBxajVVZ1lBMFg1YmJRdldFckRnMmlPZFZRVnBzZHhkQkNHWmkzNGFRUlB2QUNTa3gxTEhVb1dqQUt5Mzd1ZlBFUERpaXRFQm5QSmtqMFJldFpyQi1nckZycG9uYUlSaUtDVlptLXpSUQ?oc=5",
       "pubDate": "2026-12-08T21:27:30.000Z",
@@ -93,25 +100,11 @@
       "source": "Google News"
     },
     {
-      "title": "Canadian dollar steadies ahead of BoC rate decision, as trade surplus narrows",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHRPck5wS000b1NZSmFiM3pzZmtiUWJyemhuVTBhTUM1VUVyeHJvTllwUk03RXVTNVUwZGxxSnZJdEVza3A0di16aFhfQVZXRldqN2tXTWxLdElsakcteDhtUW85UkUwei1pV1pHT0RISUpwQ2MxVUpneUZEeDBTVWtONFlwcVJsdFEwNUR0UFdqbHhQME9GRVhRcFpsNlZfMEFPVVVjbnFQTG1Bc2hzQzB4RTNZUTc4?oc=5",
-      "pubDate": "2026-12-08T20:27:43.000Z",
-      "description": "Canadian dollar steadies ahead of BoC rate decision, as trade surplus narrows&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
       "link": "https://beincrypto.com/bank-of-england-usdc-securities-settlement/",
       "pubDate": "2026-12-08T20:15:05.000Z",
       "description": "Circle says UK regulators cleared USDC to settle tokenized securities. See why the Bank of England opened the door.\nThe post Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold edges down as traders brace for Fed's final rate decision of the year",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-      "pubDate": "2026-12-08T19:12:53.000Z",
-      "description": "Gold edges down as traders brace for Fed's final rate decision of the year&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell",
@@ -128,32 +121,11 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "UK cannot intervene in Venezuela's efforts to recover gold at Bank of England",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVW0taDZuR2RMUlBjdm5Cci00NlVzbEZ1bEItNU4waFJRcHlIQ085eDlRTzdILTlqRjNYTTVfU2lFTDBnYnQ2TTcyTTRENXFrTjRVM0JhY0lkejFxT1BUR290V2lhVHlkcDVIVFdzWlBNQkZzWndkMEZoOHlZQ3JoVE16dTRGUEE2bjRPYkp2Ynl6andQNFZ5ODBlMDRfckRUSnRpMTZuRFdqTmk3MEZsYm9YSDRTUQ?oc=5",
-      "pubDate": "2026-12-08T18:02:51.000Z",
-      "description": "UK cannot intervene in Venezuela's efforts to recover gold at Bank of England&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Stocks inch higher in choppy trading; US dollar up before Fed decision",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
-      "pubDate": "2026-12-08T17:31:12.000Z",
-      "description": "Stocks inch higher in choppy trading; US dollar up before Fed decision&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
       "link": "https://beincrypto.com/sec-broker-dealer-crypto-custody-rules/",
       "pubDate": "2026-12-08T16:44:14.000Z",
       "description": "SEC proposes broker-dealer crypto custody rules. Customers' crypto would still fall outside SIPA protection.\nThe post SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bitcoin's defences hold 'for now' | Inside ETFs",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HckRFZE5OdHVVZFNKdHcxRmY2TzM3bkdxQTl0ejh1YnMzMmk0NGJqMS1hUFRZMERZbUxfRTBWVVZBenJtRUd0R2tJY2tHRUlhQ1FMSjZkd2p5YXZsX3JCajBpY3VfV2c?oc=5",
-      "pubDate": "2026-12-08T16:21:45.000Z",
-      "description": "Bitcoin's defences hold 'for now' | Inside ETFs&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up",
@@ -212,27 +184,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Dollar near 21-month high as risk appetite stays fragile, Fed awaited",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
-      "pubDate": "2026-12-08T12:44:47.000Z",
-      "description": "Dollar near 21-month high as risk appetite stays fragile, Fed awaited&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Anthropic Donors Backed 14 Senators Who Grilled Jensen Huang: Did It Shape the Hearing?",
-      "link": "https://beincrypto.com/anthropic-donations-senators-jensen-huang-hearing/",
-      "pubDate": "2026-12-08T12:42:34.000Z",
-      "description": "FEC filings show Anthropic money reached 14 senators who grilled Jensen Huang. The harshest critics got none of it.\nThe post Anthropic Donors Backed 14 Senators Who Grilled Jensen Huang: Did It Shape the Hearing? appeared first on BeInCrypt",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Breakingviews - COMMENTARY: Gold deal defence verges on indefensible",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2U3ay1VckZvMVVjaUgtU0t1Y0FFam1Ga3I0aEt2bEU5dy1hdnhHcW5uVjA4UUsxQjJlWDVZN1FsWXFTMlNpYmJNVzM0SFVGdnQ0SENIcGZ4OVVTZkRFOU9jazY2djJXN0J0cVhvdlRKLWo2VUdnM3YxME93dzBlc3JUekQ0ZmNhNmphM0Y1T3VZa0ZZblpNU0dVZUluQ3M?oc=5",
-      "pubDate": "2026-12-08T12:00:25.000Z",
-      "description": "Breakingviews - COMMENTARY: Gold deal defence verges on indefensible&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
       "pubDate": "2026-12-08T11:00:41.000Z",
@@ -240,25 +191,11 @@
       "source": "Google News"
     },
     {
-      "title": "Sterling mixed as investors assess BoE rate outlook",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGxMUmc4d01QVkROOG0yZ1M0WHhMcnI3SW9VYk9zMU9LMmxoMGRyWGhCZ3NsdlVpWXFqYkVwV1NnS2o0eVFUbXNYeG9GQ1h1OWRZX3pHS0Z3UDZJYXY1b2FvcXRMZzlzYTBTNElMQWtYMDVDQnBfbEh0UV9ReUhHVVA0NFM4ZUJEaERMZkZ0UFRsVWZJaTQ4ZTZfZzZSUmVl?oc=5",
-      "pubDate": "2026-12-08T10:38:48.000Z",
-      "description": "Sterling mixed as investors assess BoE rate outlook&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSE1iczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5",
       "pubDate": "2026-12-08T09:10:00.000Z",
       "description": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ's Shirai says",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPemZWcldvRlpabXFzOTBLODhiQk9XT2lqTHVnZW93SmNvbjZhei1ydS1lNTdXVVh4aUtPaXJNNVlDa1NTZ05mRmt5MGIzb1F0bENPVnRuVEFNbHRNVjRXRXBqYWFvTUdhYy0yTDNaZl9CTVFJMTQyOElKREdSQnFSTlJmRXFjOWQyT0JYS0x1bkFlS1B3WEJnMGNuNk83WFI4WXhEMXlLNFp6QnU3SnY2SkEzRmVISWtfeEt3V1RteUI?oc=5",
-      "pubDate": "2026-12-08T08:34:21.000Z",
-      "description": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ's Shirai says&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "RBI Said to Reduce Offshore Currency Defense After Rupee Rally",
@@ -289,13 +226,6 @@
       "source": "Google News"
     },
     {
-      "title": "NEWSLETTER: Gold loan boom meets price plunge",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmRvYlVvMnQyUEVfOThEbHQ3VDg4c2p3c3VKNWxRWVhsUlE0ZUF1RndZYjVRWnhQNllXdTZvVmxuNnJZQzBPcGliNE5qeUQ4bnZBdFhkeDNNZ1ZiOWtUTlM3bFY5YTMyWUpqaUJUUllkU2dsYVFUQjFIbkxEYk94WHJVTFd2cExk?oc=5",
-      "pubDate": "2026-12-08T05:30:00.000Z",
-      "description": "NEWSLETTER: Gold loan boom meets price plunge&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
       "link": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
       "pubDate": "2026-12-08T04:30:00.000Z",
@@ -324,20 +254,6 @@
       "source": "Google News"
     },
     {
-      "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-      "pubDate": "2026-12-07T22:39:54.000Z",
-      "description": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjBadW8weG95cWhiUU84d3FYZGlCaXhtell4TklnREpyVzZZWjNMZ2xld3NWZElUM3VISWRtQm4xbEZhd0tFQmw3RnVjV3BTSWlmd0NaMkFRSXlNRFM1Xzg4RlBVSEFfTGE4R2xDYzd5Q2RHbTdqYWNnQm5fYVdYd2xZaGFiQUo3MU8zb3NHN2tTOUQtbGVRRzhFSHRwMGNGYUpXVF8tSVZOTVdNbFprNmdqN2lNQ3czVjZ3OHlLbF8yN0U?oc=5",
-      "pubDate": "2026-12-07T22:30:09.000Z",
-      "description": "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Emerging-Market Stocks Decline for Second Day on Tech Concerns",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEYxVlI4S2ZIMC12YzVYQkZSdnA3bUZidFhUaWZZTGdQMFZPdzRnN2xISk9CWk4wUWFtcGQzOENmZUwtVVIxaFdjakdNX3dIYWg4bmNIdHV1Wm5kaFJHOVVuUFdhVlhwaVV2SzViekVES3gySGJtbFpmSmlJdEp1X1lxMlB0YzNmdVJHWjlvT0FHWFZ1bmp0b2ttOVowRl9lNGFUeHBlNWVWTk1zc09QdTBTNA?oc=5",
       "pubDate": "2026-12-07T22:01:52.000Z",
@@ -345,32 +261,11 @@
       "source": "Google News"
     },
     {
-      "title": "Gold Fields withdraws bid to buy Australia's Northern Star",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDNYTHNpcThveUpzSHBfQkhCUnBwS2t0STFhN0hmNDJpQ3VMc2JRaHAzRHpWVUdpUG15eTg3Ujh5SWF0WjlBR1d0cHFrWVZsSzRpSkM0RFJRRXdOZWJhSHpORFFXTkwyZTEwS2ZVQVo1QnlZWU9RSXVSVE1SQkduOXpoakNmNnhKUGxJTVdIa1M0SVhPUVFEZzN5Rm5aZ2xJRGY3c1JpQ0czM0FQTkhZVXhlTC1uR2JDREE1ckY5RU5hODduTkZqc2N4ZlE?oc=5",
-      "pubDate": "2026-12-07T21:47:00.000Z",
-      "description": "Gold Fields withdraws bid to buy Australia's Northern Star&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Dollar eases before likely Fed rate hike this week",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-      "pubDate": "2026-12-07T19:59:23.000Z",
-      "description": "Dollar eases before likely Fed rate hike this week&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "BofA Says Buy Dollar Dips as FX Positioning Remains Light",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOencxR01zRnI2cjJLdDdfNkhXM2M4a1JZQmxZYWVncjhaM2tVWjVYbU9LUzlnMnBNVXFaQzNVRUxYS1U3dHgwWWJST3VwWmctQS1QTi1ob21aSzdWVzZpZUFJWW5NTjNUWnZybHJBUnV5Qmd0SnJyV2dvdmV6Y093RzBnZ293aXl1TXpaZ2p0N1ZHN2lUZUtxS0VOX0k4eExqVnQySXFXdGVHeHBN?oc=5",
       "pubDate": "2026-12-07T19:34:37.000Z",
       "description": "BofA Says Buy Dollar Dips as FX Positioning Remains Light&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Gold retreats from over two-week high, Fed rate decision in focus",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
-      "pubDate": "2026-12-07T19:12:22.000Z",
-      "description": "Gold retreats from over two-week high, Fed rate decision in focus&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Janus Plans Multi-Billion Dollar Push Into Second Mortgages",
@@ -394,32 +289,11 @@
       "source": "Google News"
     },
     {
-      "title": "Sterling steadies after trough as markets focus on Fed meeting",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNejNmQ3BEUkZmNUM3WENaelNkMjAxWTJGNndqM3FwbkZWZVJPNGo1NmJJNHhvZndXd2JwTTllcndncmxYbS1RT0ZDYnY5ZjF0bndMcWwwMFE0RHJSaFl0RWtmdEZiYjd1TFB3Tkh6S18ta0V0RVlVX0JfR0FhcG1CM01mYTRrcE9WUHhYUE16ZldPZEE5YmpoMEppRDhWVmpyX1c4?oc=5",
-      "pubDate": "2026-12-07T14:08:50.000Z",
-      "description": "Sterling steadies after trough as markets focus on Fed meeting&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "China set to become third-largest country holder of official gold reserves",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaHppYXBjc2llVkt4aURRbkI3RXBHdkFEYkVGR25wdmhfeFB6cEtvN29RMnVMeEtsR3VNX1lFdkZtZERadVZnM3dVWHhpejdxN2tXT0M3bmhaQ2x3VjRhQmFzd3NwMm9sNVpHRUlUQ2NLd01NcWdyR2l4VEc4MEo1LTFrYzdXVHhyQ0FPdE1hS2dtY0pYVmd1dUp0RnZDUEY5VTdhdHFDS3hScHYxZkEwZ1Rzc1U0WlV3?oc=5",
-      "pubDate": "2026-12-07T13:03:17.000Z",
-      "description": "China set to become third-largest country holder of official gold reserves&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
       "pubDate": "2026-12-07T12:06:00.000Z",
       "description": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?&nbsp;&nbsp;MarketWatch",
       "source": "Google News"
-    },
-    {
-      "title": "TSX futures climb as oil gains cushion impact of gold decline",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDZlaGpfQmR6OWR5cjdpbnZQN1JHcGdOZkZPdm93ckhQb1BhV2N0eTkybTlwc1NCaXo2VThHV2d6bVpvQ1pfck9OSGVNQ0JPbG9zRG1Ycl9tLUtzWVQ0b3I2dDhVMnYyMXFCUDJJczQ0Ny14VzQ4NDhWaTlRSy1QVnQyd19YRzBBQWU3Nkg2ZEpJZ1psdElsMWRtdEhDWWRpS1Y0QkNqYmpPQQ?oc=5",
-      "pubDate": "2026-12-07T12:04:09.000Z",
-      "description": "TSX futures climb as oil gains cushion impact of gold decline&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
@@ -434,20 +308,6 @@
       "pubDate": "2026-12-07T11:00:26.000Z",
       "description": "Banned Chinese Cotton Is Lurking in US Drugstore Swabs, Tests Show&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Rupee rises on softer dollar, Indian stocks shrug off AI jitters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXRIVGlWdVYxNUxHUkV4REZjZW9aS2hTcEE2OUtYb3g4ckFHRFY0VmJ1NFdxb1V1N3RCU3NEaUdIYzA1ZVJ3RXBnc0hQSGtTOGR2dk1MZWpsZURzQk9CX2JfRzk1OWNlOUJtRkdIRm82OEszMk5ZUVdMYU9hOE51cDJGd3VZYUFEVk5lOGtKNHBvdjlod3FXYU9sVndYZkJUQkhiZTVRUHpuSnJ6Q3dqNXBfZ0NzSzFvVVFv?oc=5",
-      "pubDate": "2026-12-07T10:03:28.000Z",
-      "description": "Rupee rises on softer dollar, Indian stocks shrug off AI jitters&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Euro zone investor morale falls in December, Sentix survey shows",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa0lxMEs4d1ExMzlBeG43ZkJfcjNVNVJSUHZpNDlQMDcyTzBha00yVUctS0VZUHA0Tk5Vd3J6ekZFckJhSzRlX1hMTkpvUjd1bmlNTnpxbHRQM1haYTFZeGxEbU9JcWxBeVozcVZQOVJMRGJ0eFFYWFI0Y3R5bE5TUjQyS3A4NENWd2NmS2NVSzNZNTV6bFN2d1Vlak9ZQmxUYWFTTnZEWklaX0M0VHc?oc=5",
-      "pubDate": "2026-12-07T09:35:55.000Z",
-      "description": "Euro zone investor morale falls in December, Sentix survey shows&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
@@ -485,25 +345,11 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Gold, silver to get support from commodity index rebalancing in January",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2tmTEFMdmZqd3BuSUlGTVNGb2NkdkstOWtMRjhKNzdDajF1cGZTVU01QmlGZXNiQ2N4V3gzWWQyc1AwbDRXYlNGdmlyQmkySGpOSV91em1iaFNsMkNMOHB6Zk4wcDlUUEQ2ZDIxYXlGbnAtNzR2YU5IMnQxdGlmWEtXQUwxRk5MVHd1THM0bFFWSVp4RVZ0dTFveXZ4YVdWNmlaZElLUlFkWE5YOTlaZg?oc=5",
-      "pubDate": "2026-12-07T07:33:00.000Z",
-      "description": "Gold, silver to get support from commodity index rebalancing in January&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmUtcktDZTF3TFVUTnhYSEFDMm9ibGpvV1lsOTZjTXdZaGtUSVE4NGpsZTZoUmdJU1JMRlJLVFl5alhiZTZyS0VIcWt4Y2YxdUhVLUlrbFN1YkVqSWM4MklZbkl4amRqUGh4YXp3bDB1NDFyN2FpcmZvYW1wTEVkcDlaWU9zZm9VbFhfemgyNmtlVDVsVmtDeWpoZWo1SnV5R0cyb3l5OUdxaGhBOE1WcnlmNWc?oc=5",
       "pubDate": "2026-12-07T06:53:00.000Z",
       "description": "Emerging-Market Investors Are Getting Less Afraid of the Dollar&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Japan, US will coordinate closely on recent yen falls, PM Takaichi says",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb0UwajJCT0RPMkhvRWVldVp3YWR2cVJDS2tYUkE1WnJKUFJsRWFYSnBEOUdvUFlzSHlJVFRoRW52cGxZNnpXSDZSajZCMVJhVFJmbXF5RkRDZTZuNXhSa0FYVWIxdVNwWm83ejlXakw5NzM2NENoME81bHRqY21pb1lRYm5iWEh5OWwzNmpjR29Lb0FIdHVnMHNjREdMVDJzTkRKRFNMV3hkS2s0UmRTMU5saUl3N29zUmRZ?oc=5",
-      "pubDate": "2026-12-07T06:41:17.000Z",
-      "description": "Japan, US will coordinate closely on recent yen falls, PM Takaichi says&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
@@ -520,18 +366,18 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Dollar eases before likely Fed rate hike this week",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnZPRHlTbGNiZC1GVFFnMnR4WEpLV0dTTm12U3prR1pmeGJxQlBZcjBrRUpYZTMwT0JLaEx5MFpaamZkMnRqV0R3NlhralpxS18wLVRuMGs3dUFkZzZRQ3BZbUFBSE1UWWl2c1JsV0xjVktOQjVGX1VGUW9iWEcxUXBCazZ0a0lRS1HSAY8BQVVfeXFMT0wtc1N0Q2EyNmRlQUV6YndCRGNYUGcxdWdIeTNFRDVjMXgyWkFHUzliVHZhSmJWRF9YT085N1NSTHRGTjRYcktid2ZDekxfbVNPbzZDYW54ME80ZzRsd3ByamR4WHZxajhjQllPNERNRHEteE9YaVNocjlna2JoODFDSUxrUGxUTUF2ZkJUSFU?oc=5",
+      "pubDate": "2026-12-07T04:28:00.000Z",
+      "description": "Dollar eases before likely Fed rate hike this week&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
       "title": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbkJxN0lfQnFEN054M1hWVldoQ2Fld3BESU5vWkh1bVExMFNMcVBEekJ1M3FKbUcxT3VtNTMwVzFZMzhwY1VYbkQ4VWUza3IyUkY4NGNLMkhodnRncW03ZUNENnMyd2lSX2tLVjczaTRhU2xXaGwtdVFrNU9sWUNNdXBXQlpyUzRrQnZTNzZiT0NxODdKZ0JiUk91YkVhNjc0ZEhHZW4wWUthQXZ6bExPendQaTdNYXVPS3c0?oc=5",
       "pubDate": "2026-12-07T02:01:00.000Z",
       "description": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
-      "pubDate": "2026-12-07T01:41:00.000Z",
-      "description": "Bitcoin steadies above near-3-year low, but worries over AI risks persist&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
@@ -632,6 +478,97 @@
       "source": "Google News"
     },
     {
+      "title": "USD to weaken in the latter half of 2027, supporting Asia FX: Wells Fargo Securities",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhLbTl1Mm50anNpMmlDaDlwVkpBcWZGSFI4cXUtOHo0QWlHU0dTVy1kN1pDYkpleFpGVnNyT216T284M3BtRElxSkhhVUxfVGppdnRiWktHMXFGWUs4S25WWGNiYjJHOTREU3ZEVjNUT05ZdzZqR3ZjZ3RVSjgzMUhOVnBBVTVUMC1CeDRpeWFaYkpCSEMyQXFmTEpmSVYwYlJJdzZtTjd4WEFaLUV6Xw?oc=5",
+      "pubDate": "2026-12-04T05:37:00.000Z",
+      "description": "USD to weaken in the latter half of 2027, supporting Asia FX: Wells Fargo Securities&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFpRN0tnZ3JXOU02T29DVkVTenhJZEFKakFXTUlQTW1uTVBlUWptR1ZpOXpoSG1vaUpmeHlrdC0yU0pnVWk3VTdlSUdvWnl6ZHVyLVc2UUsxaDZfQjZQLXllcVc3R1lZYlFUVzlPUDExZ2RvNnVGRWFzcjJWRl82VzBlRWtvRnp6WWpjdDBJX1ZYWjBLQjlYM3BPWlZZWnROdHR1TFdKV2tEVnJB?oc=5",
+      "pubDate": "2026-12-04T05:05:00.000Z",
+      "description": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQzZya1NwOVJycFNEZ1VpM2h4a3lLYl83bHVwT01NcG90YV9POTBKN0FuSER2N2tIUUhTTVl3b2xnNWE2OGVVVmxzb2dNVXVxSy1nOEtrTUF5eU0zYVczRGhxWjYzWVhNRVhwU0dXRFpjWHhVOWtTeDJDelZyNURZYndvcVFtR3RTYzMwaXFZYUpkSEFUM0t4NUJEN09wc0hmSlR3bjVMNHVmZHIwbUNabg?oc=5",
+      "pubDate": "2026-12-04T01:45:00.000Z",
+      "description": "Korean Won Advances to Two-Year High, Defying Dollar Strength&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar Strongest in 19 Months",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTZqekFSeW5tVVREZVMyOEZjMWZvT0UzeHZZeng4LTVxQzlxMUVXOGFKMm4tX0pzSmEtci1oc2VBUERySEg1UzNNZGxET20xVDR4aElReXJodEMxUlZ2ZnJJYUR2cWRudHJfNkptXzBoc1p2T2s5Y21rd05GYUM3TUFFeGlJY1Y4aE9CaTdpRHdLaERreldfMw?oc=5",
+      "pubDate": "2026-12-03T23:07:00.000Z",
+      "description": "Dollar Strongest in 19 Months&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFFoY1BYTzd1dUV1T3pMSHhNQjNUNmtPOHRGNU54UTYxdUhaeU50Mk9mblVuVDM3OC1BQTNsNWtyMDJOWGpjRm5UT3VIR2VhS3BreHg5VDZ4bFlfXzY1T2M5TU9UNE5SNkVTdWxoMjBEdVpJVVhKS0xCZTVQMW5zZ1M0a29DVXl0dkFCdng4elBtTFM0XzVuT0IwTmVVMG1PbDNEcDRNUm51bVVyT0ZuTw?oc=5",
+      "pubDate": "2026-12-03T22:00:32.000Z",
+      "description": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
+      "pubDate": "2026-12-03T21:34:32.000Z",
+      "description": "Japan’s Waning Power to Defend Yen Raises Intervention Bar&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Bessent, Katayama Discuss Markets in Call After Latest Yen Drop",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUtnM1luMENGdXVOSXJPbG9xUU1QazgxaElWbk1EeXU5bTl4Y1JWUk5BZml3cUhGcGgwcVptTDFuY2pabGVVcmhuSnNnUVljOWU1MkFkUVl5OHhPYWJJcFMyTW9fdWxPb19pMlV3b293VURtdkNhREFyZDM4bHQ5Z1QyTFU1MkJBM3Z2Rm01Vk5nbEw1MTByZ2F1NkxaWFFncTVXd1F3clBNZEV6VF9NeFQwaw?oc=5",
+      "pubDate": "2026-12-03T16:19:19.000Z",
+      "description": "Bessent, Katayama Discuss Markets in Call After Latest Yen Drop&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDJuWU1mMnFqMm5ScjZUMEgta3o4eDR3UTE0aVdaSGhzYTBuU2haZ3QwaXpHSktaRlZNUmtEc1Ezb3R0VWhPa3VxRW9ZellmbkZjaVlIS0habms5WUYtM0ZTSzU1YTN2OHdWWnRaUlQ1WFo4QWo3dzVnckN4RElON21hMktndjJQeGxNWmlrV2FNdERtZlFpb1BCdlJxWmpFbDdsUFc3SzFvSEk?oc=5",
+      "pubDate": "2026-12-03T15:07:00.000Z",
+      "description": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar General Slides as Sales Fall Short of Expectations - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX09BR1VxNFM4M29uXzdTVm9FZDNWTlA4QTF3cHNnTFozc3hUYUx0NXdsRFhVOThvZUFKUWJvXzYzWmdxVXhSOTBVaGdYT1J1QjMyMlZHd085QWI1Sm53VXpWV1Y3WFk2MFR4OER0STVqb04zOWYzSDB6QU4yWFEtOUVCOTVxejhZanpaTFMtY0puWUVTbWpPTzFOa0J4amZqUXg1bUx0dFlxbVhBM0NkbEdLRQ?oc=5",
+      "pubDate": "2026-12-03T13:29:36.000Z",
+      "description": "Dollar General Slides as Sales Fall Short of Expectations&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFIyUUVZYjd2b3RVWktMQ0JsVkx6OEJQUVBvdGVpMmt4WFJrQjlRS1Bnc2xoUWRFQXBPUHdSYldrM2VyY2RsMjQ5NUxGR1BTaUNHZ0VGSW52R1k1OHIta1hMa2NEZDltLTBpNnNNcUdqQldDeVprRE1jcnNIWWdKbFhZYzE3TEszMmxaajVkQnF0WXBfdWZqbzdBejhtMGRBRzdXYlFhZFJ3cnVKODVrS2d3?oc=5",
+      "pubDate": "2026-12-03T09:52:06.000Z",
+      "description": "Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY08yS0FaWFdXU0RYT3BMX3NoeTY3MVY4WVhGS1IyVVFWcDFkaXlfbWlORE9iSGhlRU1saE92cFRxS0Q0eVQyQlY1am5jX2NHaTJpa2Rsc1ZnczE1MUJnTHQtdTF6T0NjcVpmQkhFNlRhVzlLeU9qT3VtXy14aTJzcm5SZDl2bE50SnZJ0gGQAUFVX3lxTFA2RWNLNVR0cUJ4Z3pmTDJUbDJ2dUg4dHJUS09pQk5UdlZrVEJQUnZJUFc1TkFKcl9ocGdpNDg5SURGTVhhb0tYQ1U3eV9RZ2swRmFfSGZIamREN0JfUHYwUjdUbGNyZlh4UWpLTjkwOVpVdWhyQW0tSVdZdXNtOUs3dU1hZEhHTm1PN0NGZm51QQ?oc=5",
+      "pubDate": "2026-12-03T06:34:45.000Z",
+      "description": "Dollar rallies on Fed rate hike expectations, safe-haven appeal&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "pubDate": "2026-12-02T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
+      "pubDate": "2026-12-02T21:19:42.000Z",
+      "description": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
       "pubDate": "2026-12-02T17:30:00.000Z",
@@ -644,6 +581,69 @@
       "pubDate": "2026-12-02T16:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "pubDate": "2026-12-02T15:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "ECB publishes new digital euro progress report",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "pubDate": "2026-12-02T09:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "pubDate": "2026-12-02T08:40:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "pubDate": "2026-12-02T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "pubDate": "2026-12-02T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGNmbS1OOTdtX0NvUnlEYnlFNi1ONXgtT0N2R2lHOVdSSHJOSnVSaTdGTTNaSl9CM1lkVUhJNWR2Q3RMU09OR0ZTazN6dzRCRWhPdHlXb0Fnb3huXzFkZDJLdS1sTTZOek03djJZekNiVHdpaktLNUZTeFJ2a3JVVW5pOEZzMmt4WnlMZnlUNVZSMUxWeXVZTzZTUEhPU1E0UEFpMXh6Qm1jbnBIWUh3dg?oc=5",
+      "pubDate": "2026-12-02T01:05:00.000Z",
+      "description": "Yen at Weakest Since July Puts Traders on Intervention Watch&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Bank of Japan Accounts (November 30)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "pubDate": "2026-12-02T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFpKN1dGWVFkTHRiRG9icWJEWjU4X2I0c0k4ZUVXcTl0Qm01RUtJN1gzZHFGOWNoNmFDLUZ0clJVa0U3cFhHSUFPNjdmMGl2akJ5SU1fSklhNm84MUxXc2JKQlppZVNQVzJ5Y21aX1ZJYmd3anNWR0h4aGk5V0l4NEI3cjZmeDE3eWtLV193Z0RXMmN3SDluYUMtN3pyQUYxQ2xfVklmR1pfY2ZlLW1XVXBGRFY?oc=5",
+      "pubDate": "2026-12-02T00:58:00.000Z",
+      "description": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "pubDate": "2026-12-01T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
