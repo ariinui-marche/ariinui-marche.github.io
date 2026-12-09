@@ -1,12 +1,82 @@
 {
-  "timestamp": "2026-12-09T07:15:44.400Z",
+  "timestamp": "2026-12-09T07:20:47.366Z",
   "items": [
+    {
+      "title": "German exports fall more than expected in October",
+      "link": "https://www.investing.com/news/economy-news/german-exports-fall-more-than-expected-in-october-5075501",
+      "pubDate": "2026-12-09T07:12:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "France’s GDP growth likely at 0.2% in 2026, 0.5% in 2027, Finance Minister says",
+      "link": "https://www.investing.com/news/economic-indicators/frances-gdp-growth-likely-at-02-in-2026-05-in-2027-finance-minister-says-5075500",
+      "pubDate": "2026-12-09T07:12:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Holley at raymond james conference: turnaround gains traction, but stock lags",
+      "link": "https://www.investing.com/news/transcripts/holley-at-raymond-james-conference-turnaround-gains-traction-but-stock-lags-93CH-5075499",
+      "pubDate": "2026-12-09T07:09:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
+      "pubDate": "2026-12-09T07:07:16.000Z",
+      "description": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Vietnam says talks on trade deal with US are completed",
+      "link": "https://www.investing.com/news/economy-news/vietnam-says-talks-on-trade-deal-with-us-are-completed-5075489",
+      "pubDate": "2026-12-09T07:06:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan stocks lower at close of trade; Nikkei 225 down 1.07%",
+      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498",
+      "pubDate": "2026-12-09T07:05:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Accor launches €250M first tranche of share buyback program",
+      "link": "https://www.investing.com/news/company-news/accor-launches-250m-first-tranche-of-share-buyback-program-93CH-5075497",
+      "pubDate": "2026-12-09T07:04:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Only half of euro zone workers find AI useful, ECB poll shows",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1NicE1DLVVzay1aRldmcXZqOER0bFBHUjF2b2xvRExPWlcyZDh3WnRwVy1XRjFtWUFmY0djNGUtbE9JQWlHbDdGdkZvTE9CVEJFY1lhTFNLTXlOenNiWHF0ZEM4SEJsMkZBRzRZT0lwcjh3RzJlQ1hPUVpLM0RnX3hGbld0UWFtU0ZsY2VSN0xkbkd1RlkyZExFdE14TEgwMGpkTDZLenBuLUkxcUpkb2V5LUlHdVU?oc=5",
       "pubDate": "2026-12-09T07:03:35.000Z",
       "description": "Only half of euro zone workers find AI useful, ECB poll shows&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "TUI forecasts higher 2027 profit, proposes 80% dividend increase after FY26 result",
+      "link": "https://www.investing.com/news/stock-market-news/tui-forecasts-higher-2027-profit-proposes-80-dividend-increase-after-fy26-result-5075492",
+      "pubDate": "2026-12-09T07:02:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5075272",
+      "pubDate": "2026-12-09T07:02:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil dips as traders weigh tanker attacks against supply glut concerns",
+      "link": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+      "pubDate": "2026-12-09T06:56:15.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Polymarket’s $1 billion fundraise faces roadblock, FT reports",
@@ -16,67 +86,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Japan pushes back on U.S. demand for funding nuclear and minerals projects- FT",
-      "link": "https://www.investing.com/news/stock-market-news/japan-pushes-back-on-us-demand-for-funding-nuclear-and-minerals-projects-ft-93CH-5075477",
-      "pubDate": "2026-12-09T06:47:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dynatrace CTO Bernd Greifeneder reports $4,968 stock sale",
-      "link": "https://www.investing.com/news/insider-trading-news/dynatrace-cto-bernd-greifeneder-reports-4968-stock-sale-93CH-5075476",
-      "pubDate": "2026-12-09T06:46:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Pepco sees over 10% core profit growth in 2027 as store openings accelerate",
-      "link": "https://www.investing.com/news/earnings/pepco-sees-over-10-core-profit-growth-in-2027-as-store-openings-accelerate-5075474",
-      "pubDate": "2026-12-09T06:45:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BOJ’s Ueda vows to keep raising rates to hit 2% inflation target",
-      "link": "https://www.investing.com/news/economy-news/bojs-ueda-vows-to-keep-raising-rates-to-hit-2-inflation-target-5075466",
-      "pubDate": "2026-12-09T06:42:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Alibaba creates new enterprise AI unit to serve corporate clients- report",
-      "link": "https://www.investing.com/news/stock-market-news/alibaba-creates-new-enterprise-ai-unit-to-serve-corporate-clients-report-93CH-5075469",
-      "pubDate": "2026-12-09T06:37:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-Yen’s quiet unraveling set to test Tokyo’s nerve",
-      "link": "https://www.investing.com/news/economy-news/analysisyens-quiet-unraveling-set-to-test-tokyos-nerve-5075440",
-      "pubDate": "2026-12-09T06:37:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Morning Bid: Poised for 25 basis points",
-      "link": "https://www.investing.com/news/economy-news/morning-bid-poised-for-25-basis-points-5075465",
-      "pubDate": "2026-12-09T06:36:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Yen's quiet unraveling set to test Tokyo's nerve",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUw3cUdyZk9UOF9DakwtVjhNdDdKMnozdVZHc0VSNFllblRydk1pc3VQSERxdGpoNWRtbXkzd1VUekRseVJVTjZfS2Z4U1ZYTkdhSU01RTFxZnQyOFFvZXI1TjJBbDcxeHR6ZWwzZ0RoZHk0S05yb093QlBwUGR1YWtyLXNycFpHLWUzUXRxSU9Ddw?oc=5",
       "pubDate": "2026-12-09T06:31:08.000Z",
       "description": "Yen's quiet unraveling set to test Tokyo's nerve&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Lightspeed sells $158,556 in Netskope stock",
-      "link": "https://www.investing.com/news/insider-trading-news/lightspeed-sells-158556-in-netskope-stock-93CH-5075460",
-      "pubDate": "2026-12-09T06:31:01.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Jim Cramer Warns the Fed&#039;s Expected Rate Hike Won&#039;t Fix US Inflation",
@@ -287,13 +301,6 @@
       "pubDate": "2026-12-08T12:00:25.000Z",
       "description": "Breakingviews - COMMENTARY: Gold deal defence verges on indefensible&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
-      "pubDate": "2026-12-08T11:00:41.000Z",
-      "description": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Sterling mixed as investors assess BoE rate outlook",
@@ -602,13 +609,6 @@
       "pubDate": "2026-12-04T21:30:00.000Z",
       "description": "Federal Reserve Board announces approval of application by First Bancorp",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1RKaDhXT3BsaVhvV3dsYklFcl80MmZsMHVncjdRa0FDaWVuanFNX3dOdnJZYUdXTnN3XzhYRWFoYWh4M3lWc2dtWDRhMVR5cE40bUJ2bFBlODNYUVVxVGN2VTl1eW9rcElkN0ZIWUhCSHZHOFlRQ0dVQ1oyYnhrRWgtcngzTmtEcWxrN21lUDF0dS1qeUE?oc=5",
-      "pubDate": "2026-12-04T14:14:00.000Z",
-      "description": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
