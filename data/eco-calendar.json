@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T14:55:41.822Z",
+  "timestamp": "2026-12-09T15:01:21.328Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16500,7 +16500,7 @@
       "impact": "Low",
       "forecast": "3.65B",
       "previous": "3.75M",
-      "actual": ""
+      "actual": "3.49M"
     },
     {
       "title": "Final Wholesale Inventories m/m",
@@ -16509,7 +16509,7 @@
       "impact": "Low",
       "forecast": "0.8%",
       "previous": "0.9%",
-      "actual": ""
+      "actual": "1.0%"
     },
     {
       "title": "BOC Press Conference",
