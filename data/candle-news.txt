@@ -215,7 +215,8 @@
 1796781600	NZD	RBNZ Press Conference			
 1796807400	EUR	ECB President Lagarde Speaks			
 1796810400	GBP	MPC Member Breeden Speaks			
-1796827500	CAD	Interest Rate		2.75%	
+1796827500	CAD	BOC Rate Statement			
+1796827500	CAD	Overnight Rate		2.75%	2.50%
 1796828400	USD	Existing Home Sales		3.65M	3.75M
 1796830200	CAD	BOC Press Conference			
 1796839200	EUR	German Buba President Nagel Speaks			
@@ -228,6 +229,7 @@
 1796909400	USD	Core Inflation Rate YoY		2.9%	2.6%
 1796909400	USD	Inflation Rate MoM		-0.1%	0.4%
 1796909400	USD	Inflation Rate YoY		3.7%	3.7%
+1796913900	CAD	Interest Rate			
 1796972400	GBP	GDP MoM		0.1%	0.2%
 1797000000	USD	FOMC Member Barkin Speaks			
 1797000000	USD	FOMC Member Goolsbee Speaks			
