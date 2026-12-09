@@ -1,6 +1,20 @@
 {
-  "timestamp": "2026-12-09T18:55:37.711Z",
+  "timestamp": "2026-12-09T19:01:15.739Z",
   "items": [
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "pubDate": "2026-12-09T19:00:00.000Z",
+      "description": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "pubDate": "2026-12-09T19:00:00.000Z",
+      "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve"
+    },
     {
       "title": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSE1iczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5",
@@ -317,6 +331,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Gold edges down as traders brace for Fed's final rate decision of the year",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+      "pubDate": "2026-12-08T19:12:53.000Z",
+      "description": "Gold edges down as traders brace for Fed's final rate decision of the year&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "UK cannot intervene in Venezuela's efforts to recover gold at Bank of England",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVW0taDZuR2RMUlBjdm5Cci00NlVzbEZ1bEItNU4waFJRcHlIQ085eDlRTzdILTlqRjNYTTVfU2lFTDBnYnQ2TTcyTTRENXFrTjRVM0JhY0lkejFxT1BUR290V2lhVHlkcDVIVFdzWlBNQkZzWndkMEZoOHlZQ3JoVE16dTRGUEE2bjRPYkp2Ynl6andQNFZ5ODBlMDRfckRUSnRpMTZuRFdqTmk3MEZsYm9YSDRTUQ?oc=5",
       "pubDate": "2026-12-08T18:02:51.000Z",
@@ -384,13 +405,6 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmRvYlVvMnQyUEVfOThEbHQ3VDg4c2p3c3VKNWxRWVhsUlE0ZUF1RndZYjVRWnhQNllXdTZvVmxuNnJZQzBPcGliNE5qeUQ4bnZBdFhkeDNNZ1ZiOWtUTlM3bFY5YTMyWUpqaUJUUllkU2dsYVFUQjFIbkxEYk94WHJVTFd2cExk?oc=5",
       "pubDate": "2026-12-08T05:30:00.000Z",
       "description": "NEWSLETTER: Gold loan boom meets price plunge&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Gold edges down as traders brace for Fed's final rate decision of the year",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-      "pubDate": "2026-12-08T02:12:00.000Z",
-      "description": "Gold edges down as traders brace for Fed's final rate decision of the year&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -681,24 +695,10 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "pubDate": "2026-11-25T20:00:00.000Z",
-      "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-      "pubDate": "2026-11-25T12:25:00.000Z",
-      "description": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "pubDate": "2026-11-24T19:00:00.000Z",
-      "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "description": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "source": "Federal Reserve"
     }
   ]
