@@ -1,6 +1,69 @@
 {
-  "timestamp": "2026-12-09T03:35:36.690Z",
+  "timestamp": "2026-12-09T03:40:46.958Z",
   "items": [
+    {
+      "title": "Tesla CFO Vaibhav Taneja sells $1.06 million in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/tesla-cfo-vaibhav-taneja-sells-106-million-in-common-stock-93CH-5075310",
+      "pubDate": "2026-12-09T03:31:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Disney EVP Brent Woodford sells $317,520 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/disney-evp-brent-woodford-sells-317520-in-common-stock-93CH-5075311",
+      "pubDate": "2026-12-09T03:31:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US House set to consider defense bill with new China chip restrictions",
+      "link": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+      "pubDate": "2026-12-09T03:30:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Saudi Arabia’s Kingdom Tower hit by Houthi attack",
+      "link": "https://www.investing.com/news/economy-news/saudi-arabias-kingdom-tower-hit-by-houthi-attack-5075300",
+      "pubDate": "2026-12-09T03:22:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+      "link": "https://www.investing.com/news/economy-news/trump-aide-emails-fed-board-members-seeking-rate-cuts-cnbc-reports-5075298",
+      "pubDate": "2026-12-09T03:18:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+      "link": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+      "pubDate": "2026-12-09T03:18:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Asian currencies hold steady; kiwi gains after RBNZ hike",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
+      "pubDate": "2026-12-09T03:18:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Carl Icahn sells $19.6M of Monro stock",
+      "link": "https://www.investing.com/news/insider-trading-news/carl-icahn-sells-196m-of-monro-stock-93CH-5075296",
+      "pubDate": "2026-12-09T03:15:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
+      "pubDate": "2026-12-09T03:14:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
       "link": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
@@ -9,67 +72,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control",
-      "link": "https://www.investing.com/news/economy-news/lawmakers-propose-125-billion-in-new-funding-for-faa-air-traffic-control-5075283",
-      "pubDate": "2026-12-09T03:12:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Senate releases text of temporary spending bill to avert December 12 US government shutdown",
-      "link": "https://www.investing.com/news/economy-news/senate-releases-text-of-temporary-spending-bill-to-avert-december-12-us-government-shutdown-5075261",
-      "pubDate": "2026-12-09T03:01:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5075272",
-      "pubDate": "2026-12-09T02:55:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "GCAC signs MOU to acquire cybersecurity firm Altavane",
-      "link": "https://www.investing.com/news/company-news/gcac-signs-mou-to-acquire-cybersecurity-firm-altavane-93CH-5075271",
-      "pubDate": "2026-12-09T02:52:30.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-      "link": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
-      "pubDate": "2026-12-09T02:49:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia latest victim in global surge of AI-fuelled hacks",
-      "link": "https://www.investing.com/news/stock-market-news/australia-becomes-latest-victim-in-global-wave-of-ai-cyberattacks-5075142",
-      "pubDate": "2026-12-09T02:48:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia says strong-arming social media firms is starting to work",
-      "link": "https://www.investing.com/news/stock-market-news/australia-says-strongarming-social-media-firms-is-starting-to-work-5075075",
-      "pubDate": "2026-12-09T02:48:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Major holder buys $324,657 in Ark Restaurants stock",
-      "link": "https://www.investing.com/news/insider-trading-news/major-holder-buys-324657-in-ark-restaurants-stock-93CH-5075260",
-      "pubDate": "2026-12-09T02:46:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Accel Entertainment chairman sells $1.22 million in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/accel-entertainment-chairman-sells-122-million-in-common-stock-93CH-5075259",
-      "pubDate": "2026-12-09T02:46:00.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "59% of Stocks Now Beat the S&#038;P 500. Is Mag7 Dominance Over?",
+      "link": "https://beincrypto.com/sp-500-market-breadth-turns-positive/",
+      "pubDate": "2026-12-09T03:00:00.000Z",
+      "description": "S&#038;P 500 breadth turns positive as 59% of stocks beat the index. See why 1973 and 2000 complicate the signal.\nThe post 59% of Stocks Now Beat the S&#038;P 500. Is Mag7 Dominance Over? appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
@@ -129,7 +136,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -233,13 +240,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why",
-      "link": "https://beincrypto.com/why-microsoft-stock-jumped-brad-smith/",
-      "pubDate": "2026-12-08T15:08:16.000Z",
-      "description": "Microsoft stock jumped 3.55% after the US open as Brad Smith laid out a 5-point AI safety plan for Congress.\nThe post Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad Smith Says Why appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Breakingviews - COMMENTARY: Gold deal defence verges on indefensible",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2U3ay1VckZvMVVjaUgtU0t1Y0FFam1Ga3I0aEt2bEU5dy1hdnhHcW5uVjA4UUsxQjJlWDVZN1FsWXFTMlNpYmJNVzM0SFVGdnQ0SENIcGZ4OVVTZkRFOU9jazY2djJXN0J0cVhvdlRKLWo2VUdnM3YxME93dzBlc3JUekQ0ZmNhNmphM0Y1T3VZa0ZZblpNU0dVZUluQ3M?oc=5",
       "pubDate": "2026-12-08T12:00:25.000Z",
@@ -325,14 +325,14 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -528,14 +528,14 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Consumption Activity Index",
-      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -549,21 +549,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -626,7 +626,7 @@
     },
     {
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "link": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "pubDate": "2026-12-04T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
