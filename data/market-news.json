@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T13:45:46.190Z",
+  "timestamp": "2026-12-09T13:50:49.483Z",
   "items": [
     {
       "title": "NVIDIA stock gets Buy rating, $180 target from Canaccord on valuation",
@@ -28,6 +28,13 @@
       "pubDate": "2026-12-09T13:33:54.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Bitget Opens Applications for Omnibus Custody, Simplifying Access to Institutional-Grade Custody",
+      "link": "https://beincrypto.com/bitget-opens-applications-omnibus-custody/",
+      "pubDate": "2026-12-09T13:32:27.000Z",
+      "description": "Bitget, the world&#8217;s largest Universal Exchange (UEX), has opened applications for Bitget Omnibus Custody. The service lets small-to-mid-sized institutions and professional traders keep assets with an independent custody provider while",
+      "source": "BeInCrypto"
     },
     {
       "title": "Newell Brands officer sells $492,557 in common stock",
@@ -198,13 +205,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
-      "link": "https://beincrypto.com/ethena-monero-rally-falling-crypto-market/",
-      "pubDate": "2026-12-09T07:20:51.000Z",
-      "description": "Most of the crypto market fell over the past day, but Ethena (ENA) and Monero (XMR) rose. One has the world&#8217;s largest stablecoin issuer behind it, and the other has a promise with no deadline. Holders of both coins now face the same q",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Only half of euro zone workers find AI useful, ECB poll shows",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1NicE1DLVVzay1aRldmcXZqOER0bFBHUjF2b2xvRExPWlcyZDh3WnRwVy1XRjFtWUFmY0djNGUtbE9JQWlHbDdGdkZvTE9CVEJFY1lhTFNLTXlOenNiWHF0ZEM4SEJsMkZBRzRZT0lwcjh3RzJlQ1hPUVpLM0RnX3hGbld0UWFtU0ZsY2VSN0xkbkd1RlkyZExFdE14TEgwMGpkTDZLenBuLUkxcUpkb2V5LUlHdVU?oc=5",
       "pubDate": "2026-12-09T07:14:42.000Z",
@@ -234,7 +234,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -255,7 +255,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -381,14 +381,14 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -535,14 +535,14 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Consumption Activity Index",
-      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -556,21 +556,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
