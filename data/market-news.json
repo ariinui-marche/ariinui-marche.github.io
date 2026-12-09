@@ -1,6 +1,20 @@
 {
-  "timestamp": "2026-12-09T09:05:40.872Z",
+  "timestamp": "2026-12-09T09:10:46.896Z",
   "items": [
+    {
+      "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
+      "link": "https://beincrypto.com/binance-coinbase-top-crypto-exchange-live-index/",
+      "pubDate": "2026-12-09T09:05:24.000Z",
+      "description": "Coinbase leads Binance by just 0.2 points on BeInCrypto's daily Live Index of 55 crypto exchanges, down from 1.3 a day earlier. See who's on top today.\nThe post Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange appeared ",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Vanta Secures YZi Labs Investment to Build Perpetual Markets for Global Assets",
+      "link": "https://beincrypto.com/vanta-secures-yzi-labs-investment/",
+      "pubDate": "2026-12-09T09:00:00.000Z",
+      "description": "Built on Aster, Vanta is expanding the universe of tradable assets through 24/7 perpetual markets, with a strategic focus on the issuance and trading of new RWA perpetual contracts. Vanta, a next-generation trading platform with the vision ",
+      "source": "BeInCrypto"
+    },
     {
       "title": "Why is Nexans stock plunging today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-nexans-stock-plunging-today-93CH-5075621",
@@ -185,7 +199,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -195,20 +209,6 @@
       "link": "https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/",
       "pubDate": "2026-12-09T03:30:00.000Z",
       "description": "Arthur Hayes says AI labs fanned Bitcoin's panic to win a bailout. His rebound case now faces an expected Fed hike.\nThe post Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "59% of Stocks Now Beat the S&#038;P 500. Is Mag7 Dominance Over?",
-      "link": "https://beincrypto.com/sp-500-market-breadth-turns-positive/",
-      "pubDate": "2026-12-09T03:00:00.000Z",
-      "description": "S&#038;P 500 breadth turns positive as 59% of stocks beat the index. See why 1973 and 2000 complicate the signal.\nThe post 59% of Stocks Now Beat the S&#038;P 500. Is Mag7 Dominance Over? appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
-      "link": "https://beincrypto.com/benjamin-cowen-bitcoin-bottom-dca/",
-      "pubDate": "2026-12-09T02:30:00.000Z",
-      "description": "Benjamin Cowen has a message for investors hunting Bitcoin&#8217;s (BTC) exact bottom: stop. The Into the Cryptoverse founder favors dollar-cost averaging (DCA), or buying fixed amounts at regular intervals. His on-chain risk metric suggest",
       "source": "BeInCrypto"
     },
     {
@@ -227,7 +227,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -367,14 +367,14 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -420,6 +420,13 @@
       "pubDate": "2026-12-07T19:34:37.000Z",
       "description": "BofA Says Buy Dollar Dips as FX Positioning Remains Light&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
+    },
+    {
+      "title": "Gold retreats from over two-week high, Fed rate decision in focus",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
+      "pubDate": "2026-12-07T19:12:22.000Z",
+      "description": "Gold retreats from over two-week high, Fed rate decision in focus&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Janus Plans Multi-Billion Dollar Push Into Second Mortgages - Bloomberg",
@@ -549,14 +556,14 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Consumption Activity Index",
-      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -570,21 +577,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -602,13 +609,6 @@
       "pubDate": "2026-12-04T21:30:00.000Z",
       "description": "Federal Reserve Board announces approval of application by First Bancorp",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1RKaDhXT3BsaVhvV3dsYklFcl80MmZsMHVncjdRa0FDaWVuanFNX3dOdnJZYUdXTnN3XzhYRWFoYWh4M3lWc2dtWDRhMVR5cE40bUJ2bFBlODNYUVVxVGN2VTl1eW9rcElkN0ZIWUhCSHZHOFlRQ0dVQ1oyYnhrRWgtcngzTmtEcWxrN21lUDF0dS1qeUE?oc=5",
-      "pubDate": "2026-12-04T14:14:00.000Z",
-      "description": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
