@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T00:55:35.799Z",
+  "timestamp": "2026-12-09T01:01:22.693Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16392,7 +16392,7 @@
       "impact": "High",
       "forecast": "3.00%",
       "previous": "2.75%",
-      "actual": ""
+      "actual": "3.00%"
     },
     {
       "title": "RBNZ Monetary Policy Statement",
