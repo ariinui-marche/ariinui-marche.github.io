@@ -2532,19 +2532,6 @@ function candleNowOf(id) { // { t, k } si la paire est dans NOW, sinon null
   const x = candleNowData && candleNowData.items && candleNowData.items[id];
   return x && x.t > Math.max(candleNowClr[id] || 0, candleNowClr['*'] || 0) ? x : null;
 }
-function candleNowRender() {
-  const box = document.getElementById('candleNow');
-  if (!box) return;
-  const items = CANDLE_PAIRS.filter((p) => candleNowOf(p.id)).sort((a, b) => candleNowOf(b.id).t - candleNowOf(a.id).t);
-  box.innerHTML = '<div class="cc-now-head"><div class="cc-counts-t">NOW</div>' + (items.length ? '<button type="button" class="cc-now-all" data-nowall>Delete all</button>' : '') + '</div>' + (items.length
-    ? '<div class="cc-watchlist">' + items.map((p) => { const x = candleNowOf(p.id); return `<span class="cc-wchip">${p.label} <small>${(x.k || []).join(' ')} ${alerteTime(x.t)}</small><button type="button" data-unow="${p.id}" aria-label="Remove ${p.label}">&times;</button></span>`; }).join('') + '</div>'
-    : '<div class="cc-none">Pairs alerted on Telegram appear here</div>');
-}
-function candleNowSave() {
-  try { localStorage.setItem('candleNowClr', JSON.stringify(candleNowClr)); } catch { /* stockage indisponible : effacement valable jusqu'au rechargement */ }
-  candleNowRender();
-  if (candlePoh && document.getElementById('candleList')) { candleRender(); candleNavUpdate(); }
-}
 async function candleNowLoad() {
   if (Date.now() - candleNowAt < 120000) return;
   candleNowAt = Date.now();
@@ -2554,19 +2541,9 @@ async function candleNowLoad() {
     const j = await r.json();
     if (!j || !j.items || (candleNowData && candleNowData.updated === j.updated)) return;
     candleNowData = j;
-    candleNowRender();
     if (candlePoh && document.getElementById('candleList') && !rp.on && !cg.pts.size) { candleRender(); candleNavUpdate(); }
   } catch (e) { /* fichier indisponible (pas encore d'alerte) : NOW vide */ }
 }
-document.getElementById('candleNow')?.addEventListener('click', (e) => {
-  const one = e.target.closest('[data-unow]'), all = e.target.closest('[data-nowall]');
-  if (!one && !all) return;
-  e.stopPropagation();
-  const t = Math.floor(Date.now() / 1000);
-  if (all) candleNowClr = { '*': t }; else candleNowClr[one.dataset.unow] = t;
-  candleNowSave();
-});
-candleNowRender();
 candleNowLoad(); // lu dès l'ouverture, puis toutes les 2 min tant que la page est visible (GitHub, aucun appel Vercel)
 setInterval(() => { if (!document.hidden) candleNowLoad(); }, 120000);
 function candleGoTo(id) {
