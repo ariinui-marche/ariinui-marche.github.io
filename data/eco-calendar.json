@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T01:31:02.751Z",
+  "timestamp": "2026-12-09T01:35:37.434Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16419,7 +16419,7 @@
       "impact": "Low",
       "forecast": "0.6%",
       "previous": "0.7%",
-      "actual": ""
+      "actual": "0.6%"
     },
     {
       "title": "PPI y/y",
@@ -16428,7 +16428,7 @@
       "impact": "Low",
       "forecast": "5.2%",
       "previous": "5.7%",
-      "actual": ""
+      "actual": "5.3%"
     },
     {
       "title": "RBNZ Press Conference",
