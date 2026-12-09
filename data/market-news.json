@@ -1,6 +1,20 @@
 {
-  "timestamp": "2026-12-09T13:05:37.241Z",
+  "timestamp": "2026-12-09T13:10:51.681Z",
   "items": [
+    {
+      "title": "21 Seconds to Crack a Bitcoin Key? Google&#039;s New Quantum Paper Explains How",
+      "link": "https://beincrypto.com/google-quantum-research-crypto-keys-coinbase/",
+      "pubDate": "2026-12-09T13:07:18.000Z",
+      "description": "A new Google Quantum AI paper suggests future quantum computers could crack Bitcoin and Ethereum cryptography faster than expected. The research quickly drew attention across crypto. However, Coinbase&#8217;s security chief urged investors ",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
+      "link": "https://beincrypto.com/satoshi-nakamoto-reappear-bitcoin-quantum-debate/",
+      "pubDate": "2026-12-09T13:00:00.000Z",
+      "description": "Speculation about Satoshi Nakamoto has intensified this week as quantum computing fears collide with bold social media claims. Meanwhile, early Bitcoin coins have also started to move. However, none of these developments offers verifiable p",
+      "source": "BeInCrypto"
+    },
     {
       "title": "Mexico’s headline inflation accelerates again in November",
       "link": "https://www.investing.com/news/economy-news/mexicos-headline-inflation-accelerates-again-in-november-5076354",
@@ -42,6 +56,13 @@
       "pubDate": "2026-12-09T12:48:22.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%",
+      "link": "https://beincrypto.com/cloudflare-stock-drops-fake-hack-rumors/",
+      "pubDate": "2026-12-09T12:48:05.000Z",
+      "description": "Cloudflare stock fell 5.5% in pre-market trading as crypto traders spread fake hack rumors to mock CEO Matthew Prince.\nThe post Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5% appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Campbell’s updates segment reporting to move frozen business to meals and beverages",
@@ -182,27 +203,6 @@
       "pubDate": "2026-12-09T06:31:08.000Z",
       "description": "Yen's quiet unraveling set to test Tokyo's nerve&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Jim Cramer Warns the Fed&#039;s Expected Rate Hike Won&#039;t Fix US Inflation",
-      "link": "https://beincrypto.com/jim-cramer-rate-hikes-inflation-tariffs-oil/",
-      "pubDate": "2026-12-09T06:03:12.000Z",
-      "description": "Wednesday&#8217;s expected Fed rate hike could make mortgages and credit card debt costlier without cooling US inflation, Jim Cramer warns. The CNBC host traces today&#8217;s price pressures to tariffs and oil, which borrowing costs cannot ",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Bitunix Card Payments and Fiat Deposits Get Extra Protection With PCI DSS Compliance",
-      "link": "https://beincrypto.com/bitunix-card-payments-fiat-deposits-extra-protection/",
-      "pubDate": "2026-12-09T05:41:39.000Z",
-      "description": "Bitunix, one of the best chart trading cryptocurrency exchanges, has achieved compliance with the Payment Card Industry Data Security Standard (PCI DSS), marking another important step in strengthening the security of its payment-related op",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Bitcoin&#039;s Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
-      "link": "https://beincrypto.com/bitcoin-holders-who-sold-the-crash/",
-      "pubDate": "2026-12-09T05:12:10.000Z",
-      "description": "Glassnode data shows which Bitcoin holders sold the crash and why recent buyers could now limit a price rebound.\nThe post Bitcoin&#039;s Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
     },
     {
       "title": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say",
@@ -569,13 +569,6 @@
       "source": "Google News"
     },
     {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "pubDate": "2026-12-04T21:30:00.000Z",
-      "description": "Federal Reserve Board announces approval of application by First Bancorp",
-      "source": "Federal Reserve"
-    },
-    {
       "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1RKaDhXT3BsaVhvV3dsYklFcl80MmZsMHVncjdRa0FDaWVuanFNX3dOdnJZYUdXTnN3XzhYRWFoYWh4M3lWc2dtWDRhMVR5cE40bUJ2bFBlODNYUVVxVGN2VTl1eW9rcElkN0ZIWUhCSHZHOFlRQ0dVQ1oyYnhrRWgtcngzTmtEcWxrN21lUDF0dS1qeUE?oc=5",
       "pubDate": "2026-12-04T14:14:00.000Z",
@@ -646,13 +639,6 @@
       "source": "European Central Bank"
     },
     {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "pubDate": "2026-12-01T21:00:00.000Z",
-      "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve"
-    },
-    {
       "title": "2026-12-01 - Data portal - Interest rates and exchange rates, December 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261201_a",
       "pubDate": "2026-12-01T13:30:00.000Z",
@@ -681,13 +667,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "pubDate": "2026-11-25T20:00:00.000Z",
-      "description": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "source": "Federal Reserve"
-    },
-    {
       "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
       "pubDate": "2026-11-25T12:25:00.000Z",
@@ -695,10 +674,31 @@
       "source": "Federal Reserve"
     },
     {
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "pubDate": "2026-11-24T19:00:00.000Z",
-      "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "title": "Cook, The U.S. Economy in Global Context",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+      "pubDate": "2026-11-20T17:15:00.000Z",
+      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Waller, Opening Remarks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+      "pubDate": "2026-11-20T13:25:00.000Z",
+      "description": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+      "pubDate": "2026-11-19T14:25:00.000Z",
+      "description": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America:  Progress, Challenges, and the Road Ahead,” Bras&iacute;lia, Brazil",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Barr, Investing in America’s Underserved Communities",
+      "link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+      "pubDate": "2026-11-18T18:35:00.000Z",
+      "description": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
       "source": "Federal Reserve"
     }
   ]
