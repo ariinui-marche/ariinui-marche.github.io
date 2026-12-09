@@ -1,6 +1,83 @@
 {
-  "timestamp": "2026-12-09T19:15:43.744Z",
+  "timestamp": "2026-12-09T19:20:48.339Z",
   "items": [
+    {
+      "title": "U.S. dollar jumps after Fed hikes key interest rate",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
+      "pubDate": "2026-12-09T19:13:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Return of the ’black box’? Fed’s next dot plot could be its last",
+      "link": "https://www.investing.com/news/economy-news/return-of-the-black-box-feds-next-dot-plot-could-be-its-last-5076002",
+      "pubDate": "2026-12-09T19:13:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
+      "link": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
+      "pubDate": "2026-12-09T19:13:17.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bank of America CEO sees 10% drop in fourth-quarter investment banking fees",
+      "link": "https://www.investing.com/news/stock-market-news/bank-of-america-ceo-sees-10-drop-in-fourthquarter-investment-banking-fees-5077200",
+      "pubDate": "2026-12-09T19:13:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US House votes to avert shutdown as Senate struggles to align on a strategy",
+      "link": "https://www.investing.com/news/economy-news/us-house-tees-up-vote-to-avert-shutdown-but-senate-pursues-a-different-approach-5075996",
+      "pubDate": "2026-12-09T19:12:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Alkami Technology stock hits 52-week low at 12.1 USD",
+      "link": "https://www.investing.com/news/company-news/alkami-technology-stock-hits-52week-low-at-121-usd-93CH-5077198",
+      "pubDate": "2026-12-09T19:11:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Everli at Emerging Growth Conference 98: eyes bigger share of italy e-grocery",
+      "link": "https://www.investing.com/news/transcripts/everli-at-emerging-growth-conference-98-eyes-bigger-share-of-italy-egrocery-93CH-5077197",
+      "pubDate": "2026-12-09T19:09:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fed tightens policy for a second time this year, hints at two more hikes in 2027",
+      "link": "https://www.investing.com/news/economy-news/fed-hikes-key-policy-rate-by-25-basis-points-as-expected-5077170",
+      "pubDate": "2026-12-09T19:09:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Infinity Natural Resources at Emerging Growth Conference 98: growth, scale and midstream edge",
+      "link": "https://www.investing.com/news/transcripts/infinity-natural-resources-at-emerging-growth-conference-98-growth-scale-and-midstream-edge-93CH-5077196",
+      "pubDate": "2026-12-09T19:09:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Ambarella at Nasdaq London conference: edge ai bet faces memory pain",
+      "link": "https://www.investing.com/news/transcripts/ambarella-at-nasdaq-london-conference-edge-ai-bet-faces-memory-pain-93CH-5077195",
+      "pubDate": "2026-12-09T19:09:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fed Raises Rates Despite Trump&#039;s Demands, Sending Bitcoin and Gold Lower",
+      "link": "https://beincrypto.com/fed-raises-rates-hikes-2027/",
+      "pubDate": "2026-12-09T19:03:20.000Z",
+      "description": "The Fed raised rates despite Trump's demands. Bitcoin slipped below $50,000 and gold fell within minutes.\nThe post Fed Raises Rates Despite Trump&#039;s Demands, Sending Bitcoin and Gold Lower appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
+    },
     {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -28,76 +105,6 @@
       "pubDate": "2026-12-09T18:17:57.000Z",
       "description": "KuCoin Ventures' weekly research says crypto is under two pressures at once: a quantum-security timeline and shrinking liquidity.\nThe post Crypto Faces a Quantum Deadline and a Liquidity Squeeze at the Same Time appeared first on BeInCrypto",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "US existing home sales tumble to nearly 16-1/2-year low in November",
-      "link": "https://www.investing.com/news/economy-news/us-existing-home-sales-drop-to-nearly-1612year-low-in-november-5076878",
-      "pubDate": "2026-12-09T18:13:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "’Loss of innocence’: Saudis adjust to life in the shadow of war",
-      "link": "https://www.investing.com/news/commodities-news/loss-of-innocence-saudis-adjust-to-life-in-the-shadow-of-war-5077110",
-      "pubDate": "2026-12-09T18:12:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US coal-fired pollution rebounds from record lows, raising health concerns",
-      "link": "https://www.investing.com/news/stock-market-news/us-coalfired-pollution-rebounds-from-record-lows-raising-health-concerns-5077109",
-      "pubDate": "2026-12-09T18:12:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "J.Jill stock price target cut to $19 from $25 by BTIG on execution missteps",
-      "link": "https://www.investing.com/news/analyst-ratings/jjill-stock-price-target-cut-to-19-from-25-by-btig-on-execution-missteps-93CH-5077107",
-      "pubDate": "2026-12-09T18:10:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "HEICO stock price target raised to $432 by Jefferies ahead of earnings",
-      "link": "https://www.investing.com/news/analyst-ratings/heico-stock-price-target-raised-to-432-by-jefferies-ahead-of-earnings-93CH-5077106",
-      "pubDate": "2026-12-09T18:10:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Equifax at Goldman Sachs conference: mortgage pain, new growth",
-      "link": "https://www.investing.com/news/transcripts/equifax-at-goldman-sachs-conference-mortgage-pain-new-growth-93CH-5077103",
-      "pubDate": "2026-12-09T18:08:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Boreal Gold to acquire Cameco’s NPI on Manitoba gold claim",
-      "link": "https://www.investing.com/news/company-news/boreal-gold-to-acquire-camecos-npi-on-manitoba-gold-claim-93CH-5077102",
-      "pubDate": "2026-12-09T18:08:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "First Horizon at Goldman Sachs conference: strategy reset lifts returns",
-      "link": "https://www.investing.com/news/transcripts/first-horizon-at-goldman-sachs-conference-strategy-reset-lifts-returns-93CH-5077101",
-      "pubDate": "2026-12-09T18:08:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitdeer at Barclays tech conference: pivot to ai takes center stage",
-      "link": "https://www.investing.com/news/transcripts/bitdeer-at-barclays-tech-conference-pivot-to-ai-takes-center-stage-93CH-5077100",
-      "pubDate": "2026-12-09T18:07:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Return of the ’black box’? Fed’s next dot plot could be its last",
-      "link": "https://www.investing.com/news/economy-news/return-of-the-black-box-feds-next-dot-plot-could-be-its-last-5076002",
-      "pubDate": "2026-12-09T18:07:25.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Singapore Exchange Plans Asia&#039;s First Regulated Prediction Market: Will MAS Say Yes?",
@@ -230,13 +237,6 @@
       "link": "https://beincrypto.com/bitget-opens-applications-omnibus-custody/",
       "pubDate": "2026-12-09T13:32:27.000Z",
       "description": "Bitget, the world&#8217;s largest Universal Exchange (UEX), has opened applications for Bitget Omnibus Custody. The service lets small-to-mid-sized institutions and professional traders keep assets with an independent custody provider while",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "21 Seconds to Crack a Bitcoin Key? Google&#039;s New Quantum Paper Explains How",
-      "link": "https://beincrypto.com/google-quantum-research-crypto-keys-coinbase/",
-      "pubDate": "2026-12-09T13:07:18.000Z",
-      "description": "A new Google Quantum AI paper suggests future quantum computers could crack Bitcoin and Ethereum cryptography faster than expected. The research quickly drew attention across crypto. However, Coinbase&#8217;s security chief urged investors ",
       "source": "BeInCrypto"
     },
     {
@@ -578,7 +578,7 @@
     {
       "title": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbkJxN0lfQnFEN054M1hWVldoQ2Fld3BESU5vWkh1bVExMFNMcVBEekJ1M3FKbUcxT3VtNTMwVzFZMzhwY1VYbkQ4VWUza3IyUkY4NGNLMkhodnRncW03ZUNENnMyd2lSX2tLVjczaTRhU2xXaGwtdVFrNU9sWUNNdXBXQlpyUzRrQnZTNzZiT0NxODdKZ0JiUk91YkVhNjc0ZEhHZW4wWUthQXZ6bExPendQaTdNYXVPS3c0?oc=5",
-      "pubDate": "2026-12-07T02:01:00.000Z",
+      "pubDate": "2026-12-07T02:00:00.000Z",
       "description": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
