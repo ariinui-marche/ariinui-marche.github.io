@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T09:55:37.545Z",
+  "timestamp": "2026-12-09T10:01:22.075Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -17217,6 +17217,16 @@
       "src": "tv"
     },
     {
+      "title": "Inflation Rate YoY Flash",
+      "country": "EUR",
+      "date": "2027-01-06T10:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "3.7%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
       "title": "Ivey PMI",
       "country": "CAD",
       "date": "2027-01-07T15:00:00.000Z",
@@ -17233,16 +17243,6 @@
       "impact": "High",
       "forecast": "",
       "previous": "55.8",
-      "actual": "",
-      "src": "tv"
-    },
-    {
-      "title": "Inflation Rate YoY Flash",
-      "country": "EUR",
-      "date": "2027-01-08T10:00:00.000Z",
-      "impact": "High",
-      "forecast": "",
-      "previous": "3.7%",
       "actual": "",
       "src": "tv"
     },
