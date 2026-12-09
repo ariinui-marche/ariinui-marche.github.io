@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T15:45:46.330Z",
+  "timestamp": "2026-12-09T15:50:47.079Z",
   "items": [
     {
       "title": "Bank of Canada hikes rates, says it is well placed to manage risks",
@@ -63,6 +63,13 @@
       "pubDate": "2026-12-09T15:24:10.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Binance Flaw Let Outsiders Read Over 63,000 User Alerts",
+      "link": "https://beincrypto.com/binance-flaw-exposed-63000-user-alerts/",
+      "pubDate": "2026-12-09T15:23:56.000Z",
+      "description": "A Binance flaw let outsiders read over 63,000 live user alerts without an account. See what leaked and what's unknown.\nThe post Binance Flaw Let Outsiders Read Over 63,000 User Alerts appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Lennar options signal 6.4% move ahead of Dec. 16 earnings",
@@ -198,13 +205,6 @@
       "source": "Google News"
     },
     {
-      "title": "Did Claude Just Find a New Planet? Where the Candidate Stands Now",
-      "link": "https://beincrypto.com/claude-planet-nine-dwarf-planet-candidate/",
-      "pubDate": "2026-12-09T10:21:53.000Z",
-      "description": "Anthropic&#8217;s Claude has helped identify a new dwarf planet candidate in public telescope data. The search originally targeted Planet Nine, which may orbit beyond Neptune. However, Claude did not find Planet Nine. Instead, it uncovered ",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "ECB's Lagarde says digital euro accounts will be capped at €3,000",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZzJoVTBpdHZVcklNR3BkYlhZRktFX3UwNC1VY1pDSF9SVWdZV3hQMGFNeGVQVHBzMXFtVDdLeVBlY0xRMTFMYi02MlBQdjJ1RzdVdEI5OFNuY3dxSk5QeGx4SjhscEV2dkVsV0s2OUpMS1hickRoaFdLSWRuZFlub3NkQTRzYUhTMUhldU5WdzYtOWpJT25haE9kRnB4SmZienJQRWFTUTlLWDNFeXBQdmpR?oc=5",
       "pubDate": "2026-12-09T09:35:28.000Z",
@@ -241,7 +241,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -262,7 +262,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -388,7 +388,7 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -402,7 +402,7 @@
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -535,14 +535,14 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Consumption Activity Index",
-      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -563,21 +563,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -633,7 +633,7 @@
     },
     {
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "link": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "pubDate": "2026-12-04T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
