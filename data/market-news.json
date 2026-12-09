@@ -1,6 +1,48 @@
 {
-  "timestamp": "2026-12-09T03:55:42.504Z",
+  "timestamp": "2026-12-09T04:01:19.805Z",
   "items": [
+    {
+      "title": "Trends in the Money Market in Japan",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "pubDate": "2026-12-09T04:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
+      "link": "https://www.investing.com/news/stock-market-news/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-5074372",
+      "pubDate": "2026-12-09T03:48:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Riley Exploration Permian 10% owner sells $2.97M in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/riley-exploration-permian-10-owner-sells-297m-in-stock-93CH-5075323",
+      "pubDate": "2026-12-09T03:46:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "StubHub officer Mark Streams sells $20,194 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/stubhub-officer-mark-streams-sells-20194-in-company-stock-93CH-5075322",
+      "pubDate": "2026-12-09T03:45:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "StubHub officer sells $1.6M in class A stock",
+      "link": "https://www.investing.com/news/insider-trading-news/stubhub-officer-sells-16m-in-class-a-stock-93CH-5075321",
+      "pubDate": "2026-12-09T03:45:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US House set to consider defense bill with new China chip restrictions",
+      "link": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+      "pubDate": "2026-12-09T03:36:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Tesla CFO Vaibhav Taneja sells $1.06 million in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/tesla-cfo-vaibhav-taneja-sells-106-million-in-common-stock-93CH-5075310",
@@ -12,13 +54,6 @@
       "title": "Disney EVP Brent Woodford sells $317,520 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/disney-evp-brent-woodford-sells-317520-in-common-stock-93CH-5075311",
       "pubDate": "2026-12-09T03:31:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US House set to consider defense bill with new China chip restrictions",
-      "link": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
-      "pubDate": "2026-12-09T03:30:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -40,34 +75,6 @@
       "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
       "link": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
       "pubDate": "2026-12-09T03:18:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asian currencies hold steady; kiwi gains after RBNZ hike",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
-      "pubDate": "2026-12-09T03:18:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Carl Icahn sells $19.6M of Monro stock",
-      "link": "https://www.investing.com/news/insider-trading-news/carl-icahn-sells-196m-of-monro-stock-93CH-5075296",
-      "pubDate": "2026-12-09T03:15:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
-      "pubDate": "2026-12-09T03:14:37.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
-      "link": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
-      "pubDate": "2026-12-09T03:12:37.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -623,13 +630,6 @@
       "pubDate": "2026-12-04T08:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
-      "pubDate": "2026-12-04T07:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
