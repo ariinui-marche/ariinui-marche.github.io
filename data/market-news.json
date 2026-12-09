@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-09T18:15:46.435Z",
+  "timestamp": "2026-12-09T18:21:39.370Z",
   "items": [
+    {
+      "title": "Crypto Faces a Quantum Deadline and a Liquidity Squeeze at the Same Time",
+      "link": "https://beincrypto.com/crypto-quantum-deadline-liquidity-squeeze/",
+      "pubDate": "2026-12-09T18:17:57.000Z",
+      "description": "KuCoin Ventures' weekly research says crypto is under two pressures at once: a quantum-security timeline and shrinking liquidity.\nThe post Crypto Faces a Quantum Deadline and a Liquidity Squeeze at the Same Time appeared first on BeInCrypto",
+      "source": "BeInCrypto"
+    },
     {
       "title": "US existing home sales tumble to nearly 16-1/2-year low in November",
       "link": "https://www.investing.com/news/economy-news/us-existing-home-sales-drop-to-nearly-1612year-low-in-november-5076878",
@@ -70,6 +77,13 @@
       "pubDate": "2026-12-09T18:07:25.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Singapore Exchange Plans Asia&#039;s First Regulated Prediction Market: Will MAS Say Yes?",
+      "link": "https://beincrypto.com/sgx-asia-first-regulated-prediction-market/",
+      "pubDate": "2026-12-09T18:00:00.000Z",
+      "description": "SGX seeks MAS approval to list prediction market contracts on oil, freight, and rates as Singapore keeps Polymarket blocked.\nThe post Singapore Exchange Plans Asia&#039;s First Regulated Prediction Market: Will MAS Say Yes? appeared first o",
+      "source": "BeInCrypto"
     },
     {
       "title": "Why Is Bitcoin Rallying When the Fed Is About to Raise Rates?",
@@ -205,20 +219,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Was Satoshi Nakamoto Active in Recent Days? The Claims Behind the Speculation",
-      "link": "https://beincrypto.com/satoshi-nakamoto-reappear-bitcoin-quantum-debate/",
-      "pubDate": "2026-12-09T13:00:00.000Z",
-      "description": "Speculation about Satoshi Nakamoto has intensified this week as quantum computing fears collide with bold social media claims. Meanwhile, early Bitcoin coins have also started to move. However, none of these developments offers verifiable p",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5%",
-      "link": "https://beincrypto.com/cloudflare-stock-drops-fake-hack-rumors/",
-      "pubDate": "2026-12-09T12:48:05.000Z",
-      "description": "Cloudflare stock fell 5.5% in pre-market trading as crypto traders spread fake hack rumors to mock CEO Matthew Prince.\nThe post Did Crypto Get Its Revenge? Cloudflare Stock Suddenly Drops Over 5% appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
       "pubDate": "2026-12-09T10:29:04.000Z",
@@ -262,7 +262,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -283,7 +283,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -314,13 +314,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVW0taDZuR2RMUlBjdm5Cci00NlVzbEZ1bEItNU4waFJRcHlIQ085eDlRTzdILTlqRjNYTTVfU2lFTDBnYnQ2TTcyTTRENXFrTjRVM0JhY0lkejFxT1BUR290V2lhVHlkcDVIVFdzWlBNQkZzWndkMEZoOHlZQ3JoVE16dTRGUEE2bjRPYkp2Ynl6andQNFZ5ODBlMDRfckRUSnRpMTZuRFdqTmk3MEZsYm9YSDRTUQ?oc=5",
       "pubDate": "2026-12-08T18:02:51.000Z",
       "description": "UK cannot intervene in Venezuela's efforts to recover gold at Bank of England&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
-      "pubDate": "2026-12-08T16:45:50.000Z",
-      "description": "Bitcoin steadies above near-3-year low, but worries over AI risks persist&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -402,7 +395,7 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -416,7 +409,7 @@
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -549,14 +542,14 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Consumption Activity Index",
-      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -577,21 +570,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -644,6 +637,13 @@
       "pubDate": "2026-12-04T08:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "link": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "pubDate": "2026-12-04T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
