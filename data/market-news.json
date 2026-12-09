@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T20:10:48.449Z",
+  "timestamp": "2026-12-09T20:15:47.574Z",
   "items": [
     {
       "title": "Bitcoin&#039;s Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and 2022 Lows",
@@ -112,13 +112,6 @@
       "pubDate": "2026-12-09T19:00:00.000Z",
       "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSE1iczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5",
-      "pubDate": "2026-12-09T18:39:42.000Z",
-      "description": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Crypto Faces a Quantum Deadline and a Liquidity Squeeze at the Same Time",
@@ -283,7 +276,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -304,7 +297,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -373,6 +366,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSE1iczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5",
+      "pubDate": "2026-12-08T09:10:00.000Z",
+      "description": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ's Shirai says",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPemZWcldvRlpabXFzOTBLODhiQk9XT2lqTHVnZW93SmNvbjZhei1ydS1lNTdXVVh4aUtPaXJNNVlDa1NTZ05mRmt5MGIzb1F0bENPVnRuVEFNbHRNVjRXRXBqYWFvTUdhYy0yTDNaZl9CTVFJMTQyOElKREdSQnFSTlJmRXFjOWQyT0JYS0x1bkFlS1B3WEJnMGNuNk83WFI4WXhEMXlLNFp6QnU3SnY2SkEzRmVISWtfeEt3V1RteUI?oc=5",
       "pubDate": "2026-12-08T08:34:21.000Z",
@@ -409,7 +409,7 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -423,7 +423,7 @@
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -542,14 +542,14 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Consumption Activity Index",
-      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -570,21 +570,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -633,7 +633,7 @@
     },
     {
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "link": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "pubDate": "2026-12-04T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
