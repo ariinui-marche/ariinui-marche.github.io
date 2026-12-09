@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T06:55:37.468Z",
+  "timestamp": "2026-12-09T07:01:27.868Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16455,7 +16455,7 @@
       "impact": "Low",
       "forecast": "16.7B",
       "previous": "15.6B",
-      "actual": ""
+      "actual": "11.9B"
     },
     {
       "title": "ECB President Lagarde Speaks",
