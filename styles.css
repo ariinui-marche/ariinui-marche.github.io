@@ -867,7 +867,5 @@ body.cc-lock { overflow: hidden; }
 .cc-name.w::after { content: " \2605"; color: #f5c518; font-size: 11px; }
 .cc-watchlist { display: flex; flex-wrap: wrap; gap: 6px; }
 .cc-wchip { display: inline-flex; align-items: center; gap: 4px; background: #14161a; border: 1px solid #2a2d33; border-radius: 8px; padding: 0 4px 0 10px; height: 30px; font-size: 13px; color: #e5e5e5; }
-.cc-now-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.cc-now-all { background: #2a1416; border: 1px solid #5a2a2e; color: #f28b82; border-radius: 8px; height: 26px; padding: 0 10px; font-size: 12px; cursor: pointer; }
 .cc-wchip small { color: #787b86; font-size: 11px; }
 .cc-wchip button { background: none; border: 0; color: #9aa0a6; font-size: 18px; line-height: 1; padding: 0 6px; cursor: pointer; }

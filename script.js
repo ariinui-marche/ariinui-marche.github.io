@@ -2219,7 +2219,7 @@ function candleSweep(dly, day) {
   return (lo ? '<span class="cd-sweep cd-sweep-lo">Sweep</span>' : '') + (hi ? '<span class="cd-sweep cd-sweep-hi">Sweep</span>' : '');
 }
 // Boutons Fibo / Sweep : affichent immédiatement les paires concernées (les deux actifs = les deux conditions)
-const candleF = { fibo: false, sweep: false, both: false, bias: false, yellow: false, boll: false, bb: false, now: false }; // bias = paires dont le biais D1, H4 et H1 est aligné (5e bouton)
+const candleF = { fibo: false, sweep: false, both: false, bias: false, yellow: false, boll: false, bb: false }; // bias = paires dont le biais D1, H4 et H1 est aligné (5e bouton)
 // // both = Fibo ET Sweep (3e bouton « F+S »)
 function candleInfo(id) {
   const dly = (candleDaily || {})[id], a = (dly || []).slice(-4);
@@ -2228,16 +2228,16 @@ function candleInfo(id) {
   const fibo = candleFibSame(dly);
   const sweep = !!(day && candleSweep(dly, day));
   const bi = candleBias(id, false);
-  return { fibo, sweep, both: fibo && sweep, bias: bi.d !== 0 && bi.d === bi.h && bi.h === bi.u, yellow: candleYellowOf(id).length > 0, boll: candleBbSigOf(id).length > 0, bb: candleBbBandOf(id).length > 0, now: !!candleNowOf(id) };
+  return { fibo, sweep, both: fibo && sweep, bias: bi.d !== 0 && bi.d === bi.h && bi.h === bi.u, yellow: candleYellowOf(id).length > 0, boll: candleBbSigOf(id).length > 0, bb: candleBbBandOf(id).length > 0 };
 }
 function candleFilterUpdate() {
   const ids = CANDLE_PAIRS.filter((p) => candlePoh && candlePoh[p.id]).map((p) => p.id);
-  const n = { fibo: 0, sweep: 0, both: 0, bias: 0, yellow: 0, boll: 0, bb: 0, now: 0 };
-  for (const id of ids) { const i = candleInfo(id); if (i.fibo) n.fibo++; if (i.sweep) n.sweep++; if (i.both) n.both++; if (i.bias) n.bias++; if (i.yellow) n.yellow++; if (i.boll) n.boll++; if (i.bb) n.bb++; if (i.now) n.now++; }
+  const n = { fibo: 0, sweep: 0, both: 0, bias: 0, yellow: 0, boll: 0, bb: 0 };
+  for (const id of ids) { const i = candleInfo(id); if (i.fibo) n.fibo++; if (i.sweep) n.sweep++; if (i.both) n.both++; if (i.bias) n.bias++; if (i.yellow) n.yellow++; if (i.boll) n.boll++; if (i.bb) n.bb++; }
   const biasAll = ids.length && ids.every(candleBiasLoaded); // compteur « Bias » affiché seulement quand toutes les bougies sont chargées (sinon il serait faux)
   document.querySelectorAll('#candleStrip [data-f]').forEach((b) => {
     b.classList.toggle('on', candleF[b.dataset.f]);
-    b.textContent = b.dataset.f === 'bias' && !biasAll ? 'Bias' : `${{ fibo: 'Fibo', sweep: 'Sweep', both: 'F+S', bias: 'Bias', yellow: 'Yellow', boll: 'BB+RSI', bb: 'BB', now: 'NOW' }[b.dataset.f]} (${n[b.dataset.f]})`;
+    b.textContent = b.dataset.f === 'bias' && !biasAll ? 'Bias' : `${{ fibo: 'Fibo', sweep: 'Sweep', both: 'F+S', bias: 'Bias', yellow: 'Yellow', boll: 'BB+RSI', bb: 'BB' }[b.dataset.f]} (${n[b.dataset.f]})`;
   });
 }
 // ===== Zoom / déplacement façon TradingView (pincer à deux doigts, glisser), enregistré par paire =====
@@ -2405,11 +2405,10 @@ function candleRender() {
   const list = document.getElementById('candleList');
   candleBbSigLoad();
   candleYellowLoad(); // relu au plus toutes les 2 min
-  candleNowLoad();
   if (!candlePoh) { list.innerHTML = '<div class="charts-intro">POH candles unavailable right now.</div>'; return; }
-  const rows = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && (!candleF.fibo || candleInfo(p.id).fibo) && (!candleF.sweep || candleInfo(p.id).sweep) && (!candleF.both || candleInfo(p.id).both) && (!candleF.bias || candleInfo(p.id).bias) && (!candleF.yellow || candleInfo(p.id).yellow) && (!candleF.boll || candleInfo(p.id).boll) && (!candleF.bb || candleInfo(p.id).bb) && (!candleF.now || candleInfo(p.id).now))
+  const rows = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && (!candleF.fibo || candleInfo(p.id).fibo) && (!candleF.sweep || candleInfo(p.id).sweep) && (!candleF.both || candleInfo(p.id).both) && (!candleF.bias || candleInfo(p.id).bias) && (!candleF.yellow || candleInfo(p.id).yellow) && (!candleF.boll || candleInfo(p.id).boll) && (!candleF.bb || candleInfo(p.id).bb))
     .map((p) => ({ p, s: chartsCandles ? chartsScore(p.id) : { group: 2, move: 0 } }))
-    .sort((x, y) => (candleF.now ? candleNowOf(y.p.id).t - candleNowOf(x.p.id).t : 0) || (candleF.boll ? candleBbLast(y.p.id) - candleBbLast(x.p.id) : 0) || (candleF.bb ? candleBbBandLast(y.p.id) - candleBbBandLast(x.p.id) : 0) || x.s.group - y.s.group || y.s.move - x.s.move); // filtre Bollinger : du signal le plus récent au plus ancien
+    .sort((x, y) => (candleF.boll ? candleBbLast(y.p.id) - candleBbLast(x.p.id) : 0) || (candleF.bb ? candleBbBandLast(y.p.id) - candleBbBandLast(x.p.id) : 0) || x.s.group - y.s.group || y.s.move - x.s.move); // filtre Bollinger : du signal le plus récent au plus ancien
   let date = '';
   const wasMini = !!list.querySelector(':scope > .cd-mini'); // la liste affichée est encore celle des 4 bougies : sa position ne dit rien sur la paire
   const keep = candleMini || wasMini ? 0 : candleIndex(), keepId = candleMini ? null : (!wasMini && list.clientWidth ? candleCurId() : null) || candleLastId(), keepTop = candleMini ? list.scrollTop : 0, Wm = Math.max(300, Math.round(window.innerWidth));
@@ -2524,32 +2523,10 @@ let candleWatchTimer = 0, candleWatchFired = false, candleWatchXY = null;
   });
   candleWatchRender();
 })();
-// ===== NOW : paires alertées sur Telegram (now.json écrit par scripts/notify-telegram.mjs sur la branche candle-data, aucun appel Vercel) ; restent jusqu'à ce que l'utilisateur les enlève ; effacements gardés sur l'appareil (localStorage) ; une nouvelle alerte fait revenir la paire =====
-const CANDLE_NOW_URL = 'https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/now.json';
-var candleNowData = null, candleNowAt = 0; // var : candleInfo peut être appelé avant cette ligne
-var candleNowClr = (() => { try { const o = JSON.parse(localStorage.getItem('candleNowClr')); return o && typeof o === 'object' ? o : {}; } catch { return {}; } })(); // paire -> heure (s) de l'effacement ; '*' = tout effacer
-function candleNowOf(id) { // { t, k } si la paire est dans NOW, sinon null
-  const x = candleNowData && candleNowData.items && candleNowData.items[id];
-  return x && x.t > Math.max(candleNowClr[id] || 0, candleNowClr['*'] || 0) ? x : null;
-}
-async function candleNowLoad() {
-  if (Date.now() - candleNowAt < 120000) return;
-  candleNowAt = Date.now();
-  try {
-    const r = await fetch(CANDLE_NOW_URL, { signal: AbortSignal.timeout(12000) });
-    if (!r.ok) return;
-    const j = await r.json();
-    if (!j || !j.items || (candleNowData && candleNowData.updated === j.updated)) return;
-    candleNowData = j;
-    if (candlePoh && document.getElementById('candleList') && !rp.on && !cg.pts.size) { candleRender(); candleNavUpdate(); }
-  } catch (e) { /* fichier indisponible (pas encore d'alerte) : NOW vide */ }
-}
-candleNowLoad(); // lu dès l'ouverture, puis toutes les 2 min tant que la page est visible (GitHub, aucun appel Vercel)
-setInterval(() => { if (!document.hidden) candleNowLoad(); }, 120000);
 function candleGoTo(id) {
   if (candleMini) { const r = [...candleSlides()].find((x) => x.dataset.id === id); if (r) r.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
   let i = [...candleSlides()].findIndex((r) => r.dataset.id === id);
-  if (i < 0) { candleF.fibo = false; candleF.sweep = false; candleF.both = false; candleF.bias = false; candleF.yellow = false; candleF.boll = false; candleF.bb = false; candleF.now = false; candleSelected = null; candleRender(); i = [...candleSlides()].findIndex((r) => r.dataset.id === id); } // la paire est masquée par un filtre : on l'enlève
+  if (i < 0) { candleF.fibo = false; candleF.sweep = false; candleF.both = false; candleF.bias = false; candleF.yellow = false; candleF.boll = false; candleF.bb = false; candleSelected = null; candleRender(); i = [...candleSlides()].findIndex((r) => r.dataset.id === id); } // la paire est masquée par un filtre : on l'enlève
   const l = document.getElementById('candleList');
   if (i >= 0) l.scrollTo({ left: i * l.clientWidth, behavior: 'smooth' });
 }
@@ -2584,8 +2561,8 @@ document.getElementById('candleStrip')?.addEventListener('click', (e) => {
   document.getElementById('candleSetMenu').hidden = true; document.getElementById('candleSet')?.setAttribute('aria-expanded', 'false'); // le menu se referme après le choix
   const was = candleF[b.dataset.f];
   candleF[b.dataset.f] = !was;
-  const solo = b.dataset.f === 'yellow' || b.dataset.f === 'boll' || b.dataset.f === 'bb' || b.dataset.f === 'now';
-  if (solo) { candleF.fibo = candleF.sweep = candleF.both = candleF.bias = false; for (const o of ['yellow', 'boll', 'bb', 'now']) if (o !== b.dataset.f) candleF[o] = false; } else candleF.yellow = candleF.boll = candleF.bb = candleF.now = false; // « Yellow » et « Bollinger » s'utilisent seuls
+  const solo = b.dataset.f === 'yellow' || b.dataset.f === 'boll' || b.dataset.f === 'bb';
+  if (solo) { candleF.fibo = candleF.sweep = candleF.both = candleF.bias = false; for (const o of ['yellow', 'boll', 'bb']) if (o !== b.dataset.f) candleF[o] = false; } else candleF.yellow = candleF.boll = candleF.bb = false; // « Yellow » et « Bollinger » s'utilisent seuls
   if (b.dataset.f === 'bias') { candleF.fibo = candleF.sweep = candleF.both = false; if (candleF.bias) candlePoh && CANDLE_PAIRS.forEach((p) => { if (candlePoh[p.id]) candleBias(p.id, true); }); } else if (!solo) { candleF.bias = false; if (b.dataset.f === 'both') { candleF.fibo = false; candleF.sweep = false; } else candleF.both = false; } // « Bias » est seul ; « F+S » remplace Fibo+Sweep ; Fibo ou Sweep seul annule « F+S »
   candleSelected = null;
   if (candlePoh) candleRender();
