@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T08:40:47.226Z",
+  "timestamp": "2026-12-10T08:45:47.107Z",
   "items": [
     {
       "title": "Ulta Beauty officer Anita Jane Ryan sells $3.66 million in stock",
@@ -300,13 +300,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmV6Rk5jNFZ3Y0RnOFBLdmJUV2Q1bTdGWmxlaTBlTHI2aWMyR0ZESVh3TUlJSTc2OWZOOW9LaUVNMmhaVFdsWDYyOGdsdXZOeksyb0Rpc3RXNnU0UnJYaUhhd3p1YWJ0MDYxUEZpb3l0Y0hzQXFoYkdYVVRLMmVYMV9uemNCRDBIVWdVcjJlVE1Qd1Bpd09pN2lWUVVJYXJNdXNGUmZ6SkV4NXE1aV9NQU5CRGVRaEIxV1E?oc=5",
       "pubDate": "2026-12-09T17:08:19.000Z",
       "description": "Canadian dollar hits two-week low as investors bet on January rate hike pause&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Dollar holds near 21-month peak as markets brace for Fed hike",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
-      "pubDate": "2026-12-09T17:06:22.000Z",
-      "description": "Dollar holds near 21-month peak as markets brace for Fed hike&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -641,6 +634,13 @@
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Bank of Japan's Transactions with the Government (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
