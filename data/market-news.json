@@ -1,12 +1,82 @@
 {
-  "timestamp": "2026-12-10T10:15:47.265Z",
+  "timestamp": "2026-12-10T10:20:49.544Z",
   "items": [
+    {
+      "title": "Greek industrial output falls 1.6% in October",
+      "link": "https://www.investing.com/news/economic-indicators/greek-industrial-output-falls-16-in-october-93CH-5078675",
+      "pubDate": "2026-12-10T10:15:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TD Cowen initiates Magnolia Oil & Gas stock coverage at Hold on valuation",
+      "link": "https://www.investing.com/news/analyst-ratings/td-cowen-initiates-magnolia-oil--gas-stock-coverage-at-hold-on-valuation-93CH-5078674",
+      "pubDate": "2026-12-10T10:14:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TD Cowen initiates Diamondback Energy stock with Buy rating, $230 target",
+      "link": "https://www.investing.com/news/analyst-ratings/td-cowen-initiates-diamondback-energy-stock-with-buy-rating-230-target-93CH-5078672",
+      "pubDate": "2026-12-10T10:14:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TD Cowen initiates Gulfport Energy stock coverage with Hold rating",
+      "link": "https://www.investing.com/news/analyst-ratings/td-cowen-initiates-gulfport-energy-stock-coverage-with-hold-rating-93CH-5078668",
+      "pubDate": "2026-12-10T10:14:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TD Cowen initiates ConocoPhillips stock with Buy rating, $163 target",
+      "link": "https://www.investing.com/news/analyst-ratings/td-cowen-initiates-conocophillips-stock-with-buy-rating-163-target-93CH-5078667",
+      "pubDate": "2026-12-10T10:14:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "MEXC Expands “Better Is Built” Campaign, Putting People at the Heart of Everyday Progress",
+      "link": "https://www.investing.com/news/press-releases/mexc-expands-better-is-built-campaign-putting-people-at-the-heart-of-everyday-progress-5078664",
+      "pubDate": "2026-12-10T10:13:10.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Plether Launches Dollar Index Perpetual DEX on Arbitrum One",
+      "link": "https://www.investing.com/news/cryptocurrency-news/plether-launches-dollar-index-perpetual-dex-on-arbitrum-one-5078663",
+      "pubDate": "2026-12-10T10:13:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-10 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-10T10:12:09.000Z",
+      "pubDate": "2026-12-10T10:13:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Birkenstock forecasts sales, profit below estimates",
+      "link": "https://www.investing.com/news/stock-market-news/birkenstock-forecasts-sales-profit-below-estimates-5078662",
+      "pubDate": "2026-12-10T10:12:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Systemair Q2 2026/27 slides: revenue beats, margins slip on restructuring",
+      "link": "https://www.investing.com/news/company-news/systemair-q2-202627-slides-revenue-beats-margins-slip-on-restructuring-93CH-5078661",
+      "pubDate": "2026-12-10T10:12:17.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "These analysts now expect three Fed rate hikes in 2027. Here’s why.",
+      "link": "https://www.investing.com/news/economy-news/these-analysts-now-expect-three-fed-rate-hikes-in-2027-heres-why-5078660",
+      "pubDate": "2026-12-10T10:11:28.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Dollar Firms as Fed Hikes Rates, Signals Further Tightening",
@@ -30,74 +100,11 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Earnings call transcript: Watches of Switzerland H1 2026 lifts profit and cash flow",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-watches-of-switzerland-h1-2026-lifts-profit-and-cash-flow-93CH-5078604",
-      "pubDate": "2026-12-10T09:53:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Victorian Plumbing FY2026 slides: record revenue, margins hit 50%",
-      "link": "https://www.investing.com/news/company-news/victorian-plumbing-fy2026-slides-record-revenue-margins-hit-50-93CH-5078602",
-      "pubDate": "2026-12-10T09:52:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dollar heads towards 21-month highs after Fed raises rates",
-      "link": "https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056",
-      "pubDate": "2026-12-10T09:48:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "SNB chair rules out pre-emptive rate hikes to create room to cut",
-      "link": "https://www.investing.com/news/economic-indicators/snb-chair-rules-out-preemptive-rate-hikes-to-create-room-to-cut-93CH-5078599",
-      "pubDate": "2026-12-10T09:48:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia shares muted after delayed 10-Q filing warns of \"material\" fines",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
-      "pubDate": "2026-12-10T09:46:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Sight Sciences CTO David Badawi sells $189,000 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/sight-sciences-cto-david-badawi-sells-189000-in-common-stock-93CH-5078598",
-      "pubDate": "2026-12-10T09:46:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Insperity president sells $512,200 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/insperity-president-sells-512200-in-company-stock-93CH-5078597",
-      "pubDate": "2026-12-10T09:45:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Maersk warns transport fuel costs to stay high into Q1 2027",
-      "link": "https://www.investing.com/news/stock-market-news/maersk-warns-transport-fuel-costs-to-stay-high-into-q1-2027-93CH-5078591",
-      "pubDate": "2026-12-10T09:45:13.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "UBS sees rising risk of earlier Fed rate hikes after hawkish projections",
-      "link": "https://www.investing.com/news/economy-news/ubs-sees-rising-risk-of-earlier-fed-rate-hikes-after-hawkish-projections-5078587",
-      "pubDate": "2026-12-10T09:43:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is AMC Robotics stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-amc-robotics-stock-climbing-today-93CH-5078586",
-      "pubDate": "2026-12-10T09:42:49.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "Dollar heads towards 21-month highs after Fed raises rates",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
+      "pubDate": "2026-12-10T09:47:59.000Z",
+      "description": "Dollar heads towards 21-month highs after Fed raises rates&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal",
@@ -471,6 +478,13 @@
       "source": "Google News"
     },
     {
+      "title": "Gold Fields withdraws bid to buy Australia's Northern Star",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDNYTHNpcThveUpzSHBfQkhCUnBwS2t0STFhN0hmNDJpQ3VMc2JRaHAzRHpWVUdpUG15eTg3Ujh5SWF0WjlBR1d0cHFrWVZsSzRpSkM0RFJRRXdOZWJhSHpORFFXTkwyZTEwS2ZVQVo1QnlZWU9RSXVSVE1SQkduOXpoakNmNnhKUGxJTVdIa1M0SVhPUVFEZzN5Rm5aZ2xJRGY3c1JpQ0czM0FQTkhZVXhlTC1uR2JDREE1ckY5RU5hODduTkZqc2N4ZlE?oc=5",
+      "pubDate": "2026-12-08T14:16:56.000Z",
+      "description": "Gold Fields withdraws bid to buy Australia's Northern Star&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Breakingviews - COMMENTARY: Gold deal defence verges on indefensible",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2U3ay1VckZvMVVjaUgtU0t1Y0FFam1Ga3I0aEt2bEU5dy1hdnhHcW5uVjA4UUsxQjJlWDVZN1FsWXFTMlNpYmJNVzM0SFVGdnQ0SENIcGZ4OVVTZkRFOU9jazY2djJXN0J0cVhvdlRKLWo2VUdnM3YxME93dzBlc3JUekQ0ZmNhNmphM0Y1T3VZa0ZZblpNU0dVZUluQ3M?oc=5",
       "pubDate": "2026-12-08T12:00:25.000Z",
@@ -637,20 +651,6 @@
       "pubDate": "2026-12-07T04:28:00.000Z",
       "description": "Dollar eases before likely Fed rate hike this week&nbsp;&nbsp;CNBC",
       "source": "Google News"
-    },
-    {
-      "title": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbkJxN0lfQnFEN054M1hWVldoQ2Fld3BESU5vWkh1bVExMFNMcVBEekJ1M3FKbUcxT3VtNTMwVzFZMzhwY1VYbkQ4VWUza3IyUkY4NGNLMkhodnRncW03ZUNENnMyd2lSX2tLVjczaTRhU2xXaGwtdVFrNU9sWUNNdXBXQlpyUzRrQnZTNzZiT0NxODdKZ0JiUk91YkVhNjc0ZEhHZW4wWUthQXZ6bExPendQaTdNYXVPS3c0?oc=5",
-      "pubDate": "2026-12-07T02:01:00.000Z",
-      "description": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
-      "pubDate": "2026-12-06T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
