@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T13:31:08.804Z",
+  "timestamp": "2026-12-10T13:35:42.773Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16662,7 +16662,7 @@
       "impact": "High",
       "forecast": "0.2%",
       "previous": "0.3%",
-      "actual": ""
+      "actual": "0.2%"
     },
     {
       "title": "Core CPI y/y",
@@ -16671,7 +16671,7 @@
       "impact": "High",
       "forecast": "2.9%",
       "previous": "2.6%",
-      "actual": ""
+      "actual": "2.9%"
     },
     {
       "title": "CPI m/m",
@@ -16680,7 +16680,7 @@
       "impact": "High",
       "forecast": "-0.1%",
       "previous": "0.4%",
-      "actual": ""
+      "actual": "-0.1%"
     },
     {
       "title": "CPI y/y",
@@ -16689,7 +16689,7 @@
       "impact": "High",
       "forecast": "3.7%",
       "previous": "3.7%",
-      "actual": ""
+      "actual": "3.7%"
     },
     {
       "title": "Unemployment Claims",
@@ -16698,7 +16698,7 @@
       "impact": "Low",
       "forecast": "192K",
       "previous": "181K",
-      "actual": ""
+      "actual": "193K"
     },
     {
       "title": "Natural Gas Storage",
