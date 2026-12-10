@@ -1,10 +1,52 @@
 {
-  "timestamp": "2026-12-10T06:10:47.905Z",
+  "timestamp": "2026-12-10T06:15:45.144Z",
   "items": [
+    {
+      "title": "India equity fund investments hit 42-month low as investors cash in on stock gains",
+      "link": "https://www.investing.com/news/stock-market-news/india-equity-fund-investments-hit-42month-low-as-investors-cash-in-on-stock-gains-5078207",
+      "pubDate": "2026-12-10T06:06:30.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Analysis-Investors brace for growth risks as Fed signals more rate hikes",
+      "link": "https://www.investing.com/news/economy-news/analysisinvestors-brace-for-growth-risks-as-fed-signals-more-rate-hikes-5078209",
+      "pubDate": "2026-12-10T06:06:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Rivian starts limited rollout of Point to Point assisted-driving tech",
       "link": "https://www.investing.com/news/stock-market-news/rivian-starts-limited-rollout-of-point-to-point-assisted-driving-tech-5077169",
-      "pubDate": "2026-12-10T05:54:24.000Z",
+      "pubDate": "2026-12-10T06:01:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Honda’s new boss wants to restore ’youthfulness’ at struggling automaker",
+      "link": "https://www.investing.com/news/stock-market-news/hondas-new-boss-wants-to-restore-youthfulness-at-struggling-automaker-5078127",
+      "pubDate": "2026-12-10T06:01:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TSMC’s November revenue jumps 63.5% y/y on AI demand",
+      "link": "https://www.investing.com/news/stock-market-news/tsmcs-november-revenue-jumps-635-yy-on-ai-demand-5078208",
+      "pubDate": "2026-12-10T06:00:41.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.96%",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-096-5078200",
+      "pubDate": "2026-12-10T06:00:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+      "pubDate": "2026-12-10T05:59:15.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -35,48 +77,6 @@
       "pubDate": "2026-12-10T05:45:00.000Z",
       "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
       "source": "Reserve Bank of Australia"
-    },
-    {
-      "title": "Morning Bid: Nvidia to Jensen Huang: ’Bah, humbug!’",
-      "link": "https://www.investing.com/news/economy-news/morning-bid-nvidia-to-jensen-huang-bah-humbug-5078185",
-      "pubDate": "2026-12-10T05:36:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
-      "link": "https://www.investing.com/news/stock-market-news/neocloud-stocks-fall-afterhours-as-nscale-delays-45-bln-anthropic-project-5078184",
-      "pubDate": "2026-12-10T05:35:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Samurai bond sales hit 7-year high in 2026, Bloomberg data shows",
-      "link": "https://www.investing.com/news/stock-market-news/samurai-bond-sales-hit-7year-high-in-2026-bloomberg-data-shows-93CH-5078181",
-      "pubDate": "2026-12-10T05:32:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China faces record oil demand drop as Iran war accelerates energy shift: Bloomberg",
-      "link": "https://www.investing.com/news/stock-market-news/china-faces-record-oil-demand-drop-as-iran-war-accelerates-energy-shift-bloomberg-93CH-5078180",
-      "pubDate": "2026-12-10T05:31:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Matador Resources president buys $23,720 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/matador-resources-president-buys-23720-in-company-stock-93CH-5078178",
-      "pubDate": "2026-12-10T05:31:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Biostem Technologies COO sells $46,914 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/biostem-technologies-coo-sells-46914-in-common-stock-93CH-5078179",
-      "pubDate": "2026-12-10T05:31:00.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Wells Fargo CEO Urges AI Labs to Cooperate on Safety Like Banks Do",
@@ -366,13 +366,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Japan Rewrites Its Playbook for Defending the Yen From Bears - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlBTenFlWXk2ZmtRV3NRRVVHT2FIQVp6VzdGVy1udUQ5YUJEQndHUmd1RVBfUTFRVExBelRTYVRpUVFJblpEMVBNNEg5RjVhblB2b0RLSW1DOS1IcHI4eFVJY2o4ZHFpV1J4M2UxTkhWOF9fdDJtcWk5T2pLT1hoUGFDLTZnVTA3Z1NFZkVmdTZjcGRmUlB0RHVyaFAwdWRLeEtQUUVaRi0yMVZUUlRVUw?oc=5",
-      "pubDate": "2026-12-09T00:00:00.000Z",
-      "description": "Japan Rewrites Its Playbook for Defending the Yen From Bears&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
       "title": "Money Stock (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
@@ -627,6 +620,13 @@
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Market Operations by the Bank of Japan (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
