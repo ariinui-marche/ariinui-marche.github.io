@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T18:55:45.397Z",
+  "timestamp": "2026-12-10T19:01:28.780Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16725,7 +16725,7 @@
       "impact": "Low",
       "forecast": "-264.7B",
       "previous": "-404.1B",
-      "actual": ""
+      "actual": "-182.6B"
     },
     {
       "title": "BusinessNZ Manufacturing Index",
