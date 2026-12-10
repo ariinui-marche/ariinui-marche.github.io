@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T05:40:46.556Z",
+  "timestamp": "2026-12-10T05:45:47.666Z",
   "items": [
     {
       "title": "Appointments to the Payments System Board",
@@ -98,6 +98,13 @@
       "pubDate": "2026-12-10T03:58:58.000Z",
       "description": "Gold falls from 3-week high as markets assess Fed decision&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMmVsVGwwOXBnWHhUNnNkVS1PWjlKSTZhc3JqUTBfMnlWei16SGtkSjRENllMUXFBd3hqcW9uUG5FTEwwbzZKSXl2RXNwdmJjYy1kWk9sTndyaDc2bWpzN0JINDZzU01DM1BwNUFqbEVuYTdQcTZuZGNER3RxQnVSMlNzZUY3ZnFUQXpF?oc=5",
+      "pubDate": "2026-12-10T03:38:00.000Z",
+      "description": "BOJ Likely to Avoid Raising Rates to Counter Short-Term Yen Swings&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "EU institutions agree on legal framework for digital euro",
@@ -620,13 +627,6 @@
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
-      "pubDate": "2026-12-06T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
