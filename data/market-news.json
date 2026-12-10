@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T01:05:38.187Z",
+  "timestamp": "2026-12-10T01:10:45.425Z",
   "items": [
     {
       "title": "BOJ to raise rates in December and twice more to reach 2% next year: Reuters poll",
@@ -77,6 +77,13 @@
       "pubDate": "2026-12-10T00:31:53.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Corporate Goods Price Index (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "pubDate": "2026-12-09T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "The WSJ Dollar Index Falls 0.10% to 99.33",
@@ -289,6 +296,13 @@
       "source": "Google News"
     },
     {
+      "title": "Trends in the Money Market in Japan",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "pubDate": "2026-12-09T04:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Review of Payments System Regulation – Issues Prioritisation Paper",
       "link": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
       "pubDate": "2026-12-09T01:30:00.000Z",
@@ -301,6 +315,13 @@
       "pubDate": "2026-12-09T00:00:00.000Z",
       "description": "Japan Rewrites Its Playbook for Defending the Yen From Bears&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Money Stock (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "pubDate": "2026-12-08T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Stocks rise along with tech shares; US dollar up before Fed decision",
@@ -408,11 +429,25 @@
       "source": "Reuters"
     },
     {
+      "title": "Warning against Scams Using the Bank of Japan's Name",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "pubDate": "2026-12-08T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHA5QlFnUms3a2NzVm5jbUk4ZlJnQlhrTDAyRXlMNi0tLWJUOUJHcE1DdC1KbkY4MG1YbHlTQlJWRFBvbFgtbVB1WTNMa2h5SXdlbFVjTFFNR3FBcHJuajh3ZFUxcHVGTVN0ZWt2WHJnR2t4aXVpMVZ2QlhYVzRKaExfSXdyRmM?oc=5",
       "pubDate": "2026-12-08T00:00:00.000Z",
       "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
+    },
+    {
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "pubDate": "2026-12-07T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "The WSJ Dollar Index Falls 0.17% to 99.34",
@@ -506,6 +541,20 @@
       "source": "Google News"
     },
     {
+      "title": "Amounts Outstanding in the Call Money Market (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "pubDate": "2026-12-07T06:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Consumption Activity Index",
+      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Dollar eases before likely Fed rate hike this week",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnZPRHlTbGNiZC1GVFFnMnR4WEpLV0dTTm12U3prR1pmeGJxQlBZcjBrRUpYZTMwT0JLaEx5MFpaamZkMnRqV0R3NlhralpxS18wLVRuMGs3dUFkZzZRQ3BZbUFBSE1UWWl2c1JsV0xjVktOQjVGX1VGUW9iWEcxUXBCazZ0a0lRS1HSAY8BQVVfeXFMT0wtc1N0Q2EyNmRlQUV6YndCRGNYUGcxdWdIeTNFRDVjMXgyWkFHUzliVHZhSmJWRF9YT085N1NSTHRGTjRYcktid2ZDekxfbVNPbzZDYW54ME80ZzRsd3ByamR4WHZxajhjQllPNERNRHEteE9YaVNocjlna2JoODFDSUxrUGxUTUF2ZkJUSFU?oc=5",
       "pubDate": "2026-12-07T04:28:00.000Z",
@@ -518,6 +567,27 @@
       "pubDate": "2026-12-07T02:01:00.000Z",
       "description": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Bank of Japan's Transactions with the Government (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Market Operations by the Bank of Japan (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Japan Stocks to Rally on AI as Yen Slips More: Markets Pulse - Bloomberg",
@@ -569,6 +639,13 @@
       "source": "European Central Bank"
     },
     {
+      "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "pubDate": "2026-12-04T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Dollar drops after jobs report but still up for the week",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkxLcU9neHJPb2VjaWJmdkxVbUFxcFRIRXRkZUJiWm16ZTFYUGJ4T3l0QUx2ZWJ2UkVHQ1hQWGFUZG1KeFpUVDZscFJ3c2J1MkV1eUZRNVpIRUxqU2FqWFBPS3JlenBGY0NXUnFMRndTQTlBcW0tamJuTmFWU081T2VmRG9lOXB0T0tUZTZiS3ZTU2xyajZGRk9wcXpzX0FVbTk5NdIBqgFBVV95cUxPQjJUOGt4NFlCVGJSNlYwdVgydGtBVGxJM0k4dGJKSkZKUkdJRzNfNjRUeDUyR0dWeWFJRENZZWU5RjZ1TlF3NHpkaDVEZU5fbXdvOTBKYjdvcU4tS3I2RGhzUHdFdXA1bWRrdWJNU1FCUFp1X0o2SFNtVWFDaG12VWVDZWQxTHF2blpITFpHTWppaTVEUU42LTRra0lkNWUtaVB6c0pvcjhlUQ?oc=5",
       "pubDate": "2026-12-04T05:41:47.000Z",
@@ -580,83 +657,6 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhLbTl1Mm50anNpMmlDaDlwVkpBcWZGSFI4cXUtOHo0QWlHU0dTVy1kN1pDYkpleFpGVnNyT216T284M3BtRElxSkhhVUxfVGppdnRiWktHMXFGWUs4S25WWGNiYjJHOTREU3ZEVjNUT05ZdzZqR3ZjZ3RVSjgzMUhOVnBBVTVUMC1CeDRpeWFaYkpCSEMyQXFmTEpmSVYwYlJJdzZtTjd4WEFaLUV6Xw?oc=5",
       "pubDate": "2026-12-04T05:37:00.000Z",
       "description": "USD to weaken in the latter half of 2027, supporting Asia FX: Wells Fargo Securities&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFpRN0tnZ3JXOU02T29DVkVTenhJZEFKakFXTUlQTW1uTVBlUWptR1ZpOXpoSG1vaUpmeHlrdC0yU0pnVWk3VTdlSUdvWnl6ZHVyLVc2UUsxaDZfQjZQLXllcVc3R1lZYlFUVzlPUDExZ2RvNnVGRWFzcjJWRl82VzBlRWtvRnp6WWpjdDBJX1ZYWjBLQjlYM3BPWlZZWnROdHR1TFdKV2tEVnJB?oc=5",
-      "pubDate": "2026-12-04T05:05:00.000Z",
-      "description": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar Strongest in 19 Months",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeTZqekFSeW5tVVREZVMyOEZjMWZvT0UzeHZZeng4LTVxQzlxMUVXOGFKMm4tX0pzSmEtci1oc2VBUERySEg1UzNNZGxET20xVDR4aElReXJodEMxUlZ2ZnJJYUR2cWRudHJfNkptXzBoc1p2T2s5Y21rd05GYUM3TUFFeGlJY1Y4aE9CaTdpRHdLaERreldfMw?oc=5",
-      "pubDate": "2026-12-03T23:07:00.000Z",
-      "description": "Dollar Strongest in 19 Months&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFFoY1BYTzd1dUV1T3pMSHhNQjNUNmtPOHRGNU54UTYxdUhaeU50Mk9mblVuVDM3OC1BQTNsNWtyMDJOWGpjRm5UT3VIR2VhS3BreHg5VDZ4bFlfXzY1T2M5TU9UNE5SNkVTdWxoMjBEdVpJVVhKS0xCZTVQMW5zZ1M0a29DVXl0dkFCdng4elBtTFM0XzVuT0IwTmVVMG1PbDNEcDRNUm51bVVyT0ZuTw?oc=5",
-      "pubDate": "2026-12-03T22:00:32.000Z",
-      "description": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
-      "pubDate": "2026-12-03T21:34:32.000Z",
-      "description": "Japan’s Waning Power to Defend Yen Raises Intervention Bar&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "Bessent, Katayama Discuss Markets in Call After Latest Yen Drop",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUtnM1luMENGdXVOSXJPbG9xUU1QazgxaElWbk1EeXU5bTl4Y1JWUk5BZml3cUhGcGgwcVptTDFuY2pabGVVcmhuSnNnUVljOWU1MkFkUVl5OHhPYWJJcFMyTW9fdWxPb19pMlV3b293VURtdkNhREFyZDM4bHQ5Z1QyTFU1MkJBM3Z2Rm01Vk5nbEw1MTByZ2F1NkxaWFFncTVXd1F3clBNZEV6VF9NeFQwaw?oc=5",
-      "pubDate": "2026-12-03T16:19:19.000Z",
-      "description": "Bessent, Katayama Discuss Markets in Call After Latest Yen Drop&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDJuWU1mMnFqMm5ScjZUMEgta3o4eDR3UTE0aVdaSGhzYTBuU2haZ3QwaXpHSktaRlZNUmtEc1Ezb3R0VWhPa3VxRW9ZellmbkZjaVlIS0habms5WUYtM0ZTSzU1YTN2OHdWWnRaUlQ1WFo4QWo3dzVnckN4RElON21hMktndjJQeGxNWmlrV2FNdERtZlFpb1BCdlJxWmpFbDdsUFc3SzFvSEk?oc=5",
-      "pubDate": "2026-12-03T15:07:00.000Z",
-      "description": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar General Slides as Sales Fall Short of Expectations - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX09BR1VxNFM4M29uXzdTVm9FZDNWTlA4QTF3cHNnTFozc3hUYUx0NXdsRFhVOThvZUFKUWJvXzYzWmdxVXhSOTBVaGdYT1J1QjMyMlZHd085QWI1Sm53VXpWV1Y3WFk2MFR4OER0STVqb04zOWYzSDB6QU4yWFEtOUVCOTVxejhZanpaTFMtY0puWUVTbWpPTzFOa0J4amZqUXg1bUx0dFlxbVhBM0NkbEdLRQ?oc=5",
-      "pubDate": "2026-12-03T13:29:36.000Z",
-      "description": "Dollar General Slides as Sales Fall Short of Expectations&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "Warren Buffett Wanted to Invest in BofA. First, He Had to Get Past Customer Service.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGxTTnNVcVJIOG1aYnRPeGJGRUM4UmRTZHpMZEM0T1V4cDBSeHhyZERZbXlJMENZUXRJVk9jdFZuOEdDNWxWaTA4TUxWVXAtSXNaMGs3cVdXeFExUVFYOHRsNEJqeGoyS29SNFk5WVprZmRxa1FHSUxGQlVRS0JGcUlmdlpHUTc4b2p1UHZDeFVvX2E0QmVPUVJxMjB6UGdEQnA4V3loMUlYd0pUSVNrZzd5RVoyZw?oc=5",
-      "pubDate": "2026-12-03T12:00:06.000Z",
-      "description": "Warren Buffett Wanted to Invest in BofA. First, He Had to Get Past Customer Service.&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFIyUUVZYjd2b3RVWktMQ0JsVkx6OEJQUVBvdGVpMmt4WFJrQjlRS1Bnc2xoUWRFQXBPUHdSYldrM2VyY2RsMjQ5NUxGR1BTaUNHZ0VGSW52R1k1OHIta1hMa2NEZDltLTBpNnNNcUdqQldDeVprRE1jcnNIWWdKbFhZYzE3TEszMmxaajVkQnF0WXBfdWZqbzdBejhtMGRBRzdXYlFhZFJ3cnVKODVrS2d3?oc=5",
-      "pubDate": "2026-12-03T09:52:06.000Z",
-      "description": "Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY08yS0FaWFdXU0RYT3BMX3NoeTY3MVY4WVhGS1IyVVFWcDFkaXlfbWlORE9iSGhlRU1saE92cFRxS0Q0eVQyQlY1am5jX2NHaTJpa2Rsc1ZnczE1MUJnTHQtdTF6T0NjcVpmQkhFNlRhVzlLeU9qT3VtXy14aTJzcm5SZDl2bE50SnZJ0gGQAUFVX3lxTFA2RWNLNVR0cUJ4Z3pmTDJUbDJ2dUg4dHJUS09pQk5UdlZrVEJQUnZJUFc1TkFKcl9ocGdpNDg5SURGTVhhb0tYQ1U3eV9RZ2swRmFfSGZIamREN0JfUHYwUjdUbGNyZlh4UWpLTjkwOVpVdWhyQW0tSVdZdXNtOUs3dU1hZEhHTm1PN0NGZm51QQ?oc=5",
-      "pubDate": "2026-12-03T06:34:45.000Z",
-      "description": "Dollar rallies on Fed rate hike expectations, safe-haven appeal&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
-      "pubDate": "2026-12-02T21:19:42.000Z",
-      "description": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
