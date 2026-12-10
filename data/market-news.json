@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T05:25:36.665Z",
+  "timestamp": "2026-12-10T05:30:58.968Z",
   "items": [
     {
       "title": "Appointments to the Payments System Board",
@@ -49,6 +49,13 @@
       "pubDate": "2026-12-10T05:00:20.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Wells Fargo CEO Urges AI Labs to Cooperate on Safety Like Banks Do",
+      "link": "https://beincrypto.com/wells-fargo-ceo-ai-safety/",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "description": "Wells Fargo CEO Charlie Scharf urges AI labs to coordinate on safety, while his bank lends into the AI buildout.\nThe post Wells Fargo CEO Urges AI Labs to Cooperate on Safety Like Banks Do appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Why is Steel Authority of India stock sliding today?",
@@ -219,24 +226,10 @@
       "source": "Google News"
     },
     {
-      "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-      "pubDate": "2026-12-09T21:29:47.000Z",
-      "description": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Bitcoin&#039;s Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and 2022 Lows",
       "link": "https://beincrypto.com/bitcoin-quantum-crash-capitulation-levels/",
       "pubDate": "2026-12-09T19:42:08.000Z",
       "description": "Bitcoin's quantum-driven selloff pushed loss-taking to levels last seen near the 2021 and 2022 lows. BloFin explains why a bottom isn't confirmed yet.\nThe post Bitcoin&#039;s Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "LayerV Opens Early Access Waitlist for Onchain Options Venue",
-      "link": "https://beincrypto.com/layerv-onchain-options-venue-opens-early-access-waitlist/",
-      "pubDate": "2026-12-09T19:40:58.000Z",
-      "description": "Built by former Deribit C-level, Morgan Stanley risk management, and THENA founders, LayerV combines hybrid order book and RFQ systems with intuitive products built around yield, leverage, and hedging. LayerV opens its early access waitlist",
       "source": "BeInCrypto"
     },
     {
@@ -350,6 +343,13 @@
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+      "pubDate": "2026-12-09T01:47:00.000Z",
+      "description": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
@@ -469,13 +469,6 @@
       "pubDate": "2026-12-08T05:46:50.000Z",
       "description": "U.S. dollar holds near 21-month high as markets await Fed decision&nbsp;&nbsp;CNBC",
       "source": "Google News"
-    },
-    {
-      "title": "NEWSLETTER: Gold loan boom meets price plunge",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmRvYlVvMnQyUEVfOThEbHQ3VDg4c2p3c3VKNWxRWVhsUlE0ZUF1RndZYjVRWnhQNllXdTZvVmxuNnJZQzBPcGliNE5qeUQ4bnZBdFhkeDNNZ1ZiOWtUTlM3bFY5YTMyWUpqaUJUUllkU2dsYVFUQjFIbkxEYk94WHJVTFd2cExk?oc=5",
-      "pubDate": "2026-12-08T05:30:00.000Z",
-      "description": "NEWSLETTER: Gold loan boom meets price plunge&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
@@ -627,6 +620,13 @@
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Market Operations by the Bank of Japan (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
