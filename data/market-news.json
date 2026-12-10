@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T03:20:47.974Z",
+  "timestamp": "2026-12-10T03:25:35.409Z",
   "items": [
     {
       "title": "Thrive Holdings unit prices $3.45B in notes to fund ADT buyout",
@@ -101,14 +101,14 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -136,7 +136,7 @@
     },
     {
       "title": "Corporate Goods Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -332,7 +332,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -360,7 +360,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -472,7 +472,7 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -486,7 +486,7 @@
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -584,14 +584,14 @@
     },
     {
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Consumption Activity Index",
-      "link": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -612,21 +612,21 @@
     },
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
