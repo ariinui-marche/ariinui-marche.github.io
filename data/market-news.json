@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T22:05:40.546Z",
+  "timestamp": "2026-12-10T22:10:50.933Z",
   "items": [
     {
       "title": "2026-12-10 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,13 @@
       "pubDate": "2026-12-10T22:02:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "COMMENTARY: TRADING DAY Stocks sink, dollar in the pink",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkhUUjMtakZYbl9zZzgweFVBWGszbFBUMlpnNDQ0ZUZBeDdyenloOXJXbGFib1lZQk9CVldvTFZ1NWxobUZwVV9aZEk3LVg0Tld2ajI3TWdnV1ZxcW1vNVNueEUxLXVPSXBhdnctc1IzLWJZYlRubEdTS2ZzUmh2ZmFKMEFKRll1VGZDTFphbzAtVkxGbkt6bk9YTk5FV3VnT1JCNDhB?oc=5",
+      "pubDate": "2026-12-10T22:02:18.000Z",
+      "description": "COMMENTARY: TRADING DAY Stocks sink, dollar in the pink&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill",
@@ -651,13 +658,6 @@
       "pubDate": "2026-12-07T06:53:00.000Z",
       "description": "Emerging-Market Investors Are Getting Less Afraid of the Dollar&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
-    },
-    {
-      "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
-      "pubDate": "2026-12-07T06:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
