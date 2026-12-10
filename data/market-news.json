@@ -1,12 +1,89 @@
 {
-  "timestamp": "2026-12-10T11:10:49.324Z",
+  "timestamp": "2026-12-10T11:15:47.858Z",
   "items": [
+    {
+      "title": "Explainer-What are ’Basel’ capital rules and what do they mean for banks?",
+      "link": "https://www.investing.com/news/stock-market-news/explainerwhat-are-basel-capital-rules-and-what-do-they-mean-for-banks-5078786",
+      "pubDate": "2026-12-10T11:14:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Quidax Becomes Nigeria’s First Fully Registered Digital Assets Exchange",
+      "link": "https://www.investing.com/news/press-releases/quidax-becomes-nigerias-first-fully-registered-digital-assets-exchange-5078814",
+      "pubDate": "2026-12-10T11:13:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Spyker Now Available for Purchase with Crypto: First C8 Preliator XXV Coupé Sold for Digital Assets",
+      "link": "https://www.investing.com/news/press-releases/spyker-now-available-for-purchase-with-crypto-first-c8-preliator-xxv-coupe-sold-for-digital-assets-5078815",
+      "pubDate": "2026-12-10T11:13:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Heating bills top Americans’ holiday spending worry list, Reuters/Ipsos poll finds",
+      "link": "https://www.investing.com/news/economic-indicators/heating-bills-top-americans-holiday-spending-worry-list-reutersipsos-poll-finds-5078811",
+      "pubDate": "2026-12-10T11:13:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
+      "pubDate": "2026-12-10T11:13:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
+      "link": "https://www.investing.com/news/stock-market-news/wall-street-banks-set-to-win-capital-relief-as-fed-finalizes-overhaul-5078810",
+      "pubDate": "2026-12-10T11:13:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Clorox stock rating upgraded by Goldman Sachs on improved risk/reward",
+      "link": "https://www.investing.com/news/analyst-ratings/clorox-stock-rating-upgraded-by-goldman-sachs-on-improved-riskreward-93CH-5078809",
+      "pubDate": "2026-12-10T11:12:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Coty stock rating cut to Sell by Goldman Sachs on Gucci license exit",
+      "link": "https://www.investing.com/news/analyst-ratings/coty-stock-rating-cut-to-sell-by-goldman-sachs-on-gucci-license-exit-93CH-5078808",
+      "pubDate": "2026-12-10T11:12:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "A divided US Congress lurches toward a weekend government shutdown",
+      "link": "https://www.investing.com/news/economy-news/a-divided-us-congress-lurches-toward-a-weekend-government-shutdown-5078807",
+      "pubDate": "2026-12-10T11:12:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Douglas FY 2025/2026 slides: sales edge up, margins under pressure",
+      "link": "https://www.investing.com/news/company-news/douglas-fy-20252026-slides-sales-edge-up-margins-under-pressure-93CH-5078806",
+      "pubDate": "2026-12-10T11:12:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-10 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-10T11:01:23.000Z",
+      "pubDate": "2026-12-10T11:10:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Sterling slips after Fed rate hike, focus turns to data",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFZxTEFUNEVpYk45QWdHbVM2MkVvWW5oczEtWUptOENyRXZXU0ZRUF93eGZXRnNZU21EN0RvRHBubWlvc2MzdUZXMkhkcEd1U01MbmRnRFJiYWpOTkQwTXJZZG5kZVRvakVQdlNneHJfbWtlSDU2b2Z2S1Z0NFloRzlRcWxIQkN6TmtzczBpeko0cVFqS2VkamcxeXI?oc=5",
+      "pubDate": "2026-12-10T11:04:41.000Z",
+      "description": "Sterling slips after Fed rate hike, focus turns to data&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Is the Bitcoin Price Bottom In? 4 Risks to Watch Before March",
@@ -14,76 +91,6 @@
       "pubDate": "2026-12-10T11:00:00.000Z",
       "description": "Bitcoin (BTC) lost nearly a third of its value in three days last week, and one research desk now says that crash ended the bear market. Bitrue Research Institute puts the cycle low at $40,782. The call rests on timing, capitulation, and fe",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Factbox-What we know about Megaspeed, the company at the centre of the Nvidia scandal",
-      "link": "https://www.investing.com/news/stock-market-news/factboxwhat-we-know-about-megaspeed-the-company-at-the-centre-of-the-nvidia-scandal-5078342",
-      "pubDate": "2026-12-10T10:54:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-      "link": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
-      "pubDate": "2026-12-10T10:49:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
-      "link": "https://www.investing.com/news/stock-market-news/meta-loses-court-fight-in-data-spat-with-eu-antitrust-regulators-5078445",
-      "pubDate": "2026-12-10T10:49:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nscale pauses key project; Nvidia flags \"material\" fines - what’s moving markets",
-      "link": "https://www.investing.com/news/economy-news/nvidia-flags-material-fines-warsh-comments-cpi-ahead--whats-moving-markets-5078473",
-      "pubDate": "2026-12-10T10:49:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Morgan Stanley, Barclays see more Fed rate hikes in 2027 after hawkish policy meeting",
-      "link": "https://www.investing.com/news/economy-news/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-5078169",
-      "pubDate": "2026-12-10T10:49:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
-      "link": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
-      "pubDate": "2026-12-10T10:49:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "GlaxoSmithKline stock rating upgraded by HSBC on portfolio value, HIV treatment potential",
-      "link": "https://www.investing.com/news/analyst-ratings/glaxosmithkline-stock-rating-upgraded-by-hsbc-on-portfolio-value-hiv-treatment-potential-93CH-5078733",
-      "pubDate": "2026-12-10T10:48:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Citi raises Airbus stock price target on euro decline and production outlook",
-      "link": "https://www.investing.com/news/stock-market-news/citi-raises-airbus-stock-price-target-on-euro-decline-and-production-outlook-93CH-5078732",
-      "pubDate": "2026-12-10T10:48:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Pfizer stock rating upgraded by HSBC on oncology pipeline potential",
-      "link": "https://www.investing.com/news/analyst-ratings/pfizer-stock-rating-upgraded-by-hsbc-on-oncology-pipeline-potential-93CH-5078731",
-      "pubDate": "2026-12-10T10:48:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "New York set to pass Amazon delivery worker bill",
-      "link": "https://www.investing.com/news/stock-market-news/new-york-set-to-pass-amazon-delivery-worker-bill-5078259",
-      "pubDate": "2026-12-10T10:48:49.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Who&#039;s Buying Bitcoin and Who&#039;s Dumping It? The Corporate Scorecard",
@@ -643,13 +650,6 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnZPRHlTbGNiZC1GVFFnMnR4WEpLV0dTTm12U3prR1pmeGJxQlBZcjBrRUpYZTMwT0JLaEx5MFpaamZkMnRqV0R3NlhralpxS18wLVRuMGs3dUFkZzZRQ3BZbUFBSE1UWWl2c1JsV0xjVktOQjVGX1VGUW9iWEcxUXBCazZ0a0lRS1HSAY8BQVVfeXFMT0wtc1N0Q2EyNmRlQUV6YndCRGNYUGcxdWdIeTNFRDVjMXgyWkFHUzliVHZhSmJWRF9YT085N1NSTHRGTjRYcktid2ZDekxfbVNPbzZDYW54ME80ZzRsd3ByamR4WHZxajhjQllPNERNRHEteE9YaVNocjlna2JoODFDSUxrUGxUTUF2ZkJUSFU?oc=5",
       "pubDate": "2026-12-07T04:28:00.000Z",
       "description": "Dollar eases before likely Fed rate hike this week&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbkJxN0lfQnFEN054M1hWVldoQ2Fld3BESU5vWkh1bVExMFNMcVBEekJ1M3FKbUcxT3VtNTMwVzFZMzhwY1VYbkQ4VWUza3IyUkY4NGNLMkhodnRncW03ZUNENnMyd2lSX2tLVjczaTRhU2xXaGwtdVFrNU9sWUNNdXBXQlpyUzRrQnZTNzZiT0NxODdKZ0JiUk91YkVhNjc0ZEhHZW4wWUthQXZ6bExPendQaTdNYXVPS3c0?oc=5",
-      "pubDate": "2026-12-07T02:01:00.000Z",
-      "description": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
