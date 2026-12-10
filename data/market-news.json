@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-10T10:10:49.907Z",
+  "timestamp": "2026-12-10T10:15:47.265Z",
   "items": [
     {
       "title": "2026-12-10 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-10T10:03:01.000Z",
+      "pubDate": "2026-12-10T10:12:09.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Dollar Firms as Fed Hikes Rates, Signals Further Tightening",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMmVsVGwwOXBnWHhUNnNkVS1PWjlKSTZhc3JqUTBfMnlWei16SGtkSjRENllMUXFBd3hqcW9uUG5FTEwwbzZKSXl2RXNwdmJjYy1kWk9sTndyaDc2bWpzN0JINDZzU01DM1BwNUFqbEVuYTdQcTZuZGNER3RxQnVSMlNzZUY3ZnFUQXpF?oc=5",
+      "pubDate": "2026-12-10T10:01:00.000Z",
+      "description": "Dollar Firms as Fed Hikes Rates, Signals Further Tightening&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "Polkadot App Launches on Android",
@@ -280,6 +287,13 @@
       "pubDate": "2026-12-09T21:29:47.000Z",
       "description": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Dollar Gains as Fed Hikes, Traders Bet on Further Tightening",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFdLZ2k1SGRHZDV4OTctT0xWS0Y1T05neWo0bkdKdlVQc2pGR3pFM1A0a25EZVdtUXpRUkw2Q2NuVGNKc0M4MWYzekVOU0tQWnNhbDV3dmhRN3RON1hRUm9adXczMnU2cWFjcGZ3OGpDaU1pcVRwU2dXYWpqUC1kejhlTGluWHNkeENILWNpeVM4bkxRcTdIaW1BN3pORUl6enJZb0ZwODJONGFkeGsw?oc=5",
+      "pubDate": "2026-12-09T21:17:52.000Z",
+      "description": "Dollar Gains as Fed Hikes, Traders Bet on Further Tightening&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -634,20 +648,6 @@
     {
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
-      "pubDate": "2026-12-06T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
-      "pubDate": "2026-12-06T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
