@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T16:20:54.771Z",
+  "timestamp": "2026-12-10T16:25:38.642Z",
   "items": [
     {
       "title": "2026-12-10 - Web-TV - Web TV: SNB events",
@@ -464,13 +464,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Bitcoin's defences hold 'for now' | Inside ETFs",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HckRFZE5OdHVVZFNKdHcxRmY2TzM3bkdxQTl0ejh1YnMzMmk0NGJqMS1hUFRZMERZbUxfRTBWVVZBenJtRUd0R2tJY2tHRUlhQ1FMSjZkd2p5YXZsX3JCajBpY3VfV2c?oc=5",
-      "pubDate": "2026-12-08T16:21:45.000Z",
-      "description": "Bitcoin's defences hold 'for now' | Inside ETFs&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5",
       "pubDate": "2026-12-08T16:08:56.000Z",
@@ -648,6 +641,13 @@
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Market Operations by the Bank of Japan (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
