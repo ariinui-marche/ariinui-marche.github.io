@@ -1,52 +1,80 @@
 {
-  "timestamp": "2026-12-10T21:10:51.177Z",
+  "timestamp": "2026-12-10T21:15:52.543Z",
   "items": [
     {
       "title": "2026-12-10 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-10T21:08:59.000Z",
+      "pubDate": "2026-12-10T21:14:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Stifel cuts Birkenstock stock price target to $33 from $51 on poor visibility",
-      "link": "https://www.investing.com/news/analyst-ratings/stifel-cuts-birkenstock-stock-price-target-to-33-from-51-on-poor-visibility-93CH-5080294",
-      "pubDate": "2026-12-10T20:54:52.000Z",
+      "title": "BigCommerce enables direct checkout in Google AI Search and Gemini",
+      "link": "https://www.investing.com/news/company-news/bigcommerce-enables-direct-checkout-in-google-ai-search-and-gemini-93CH-5080359",
+      "pubDate": "2026-12-10T21:13:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "GLJ Research reiterates Buy on Cleveland-Cliffs stock with $17.18 target",
-      "link": "https://www.investing.com/news/analyst-ratings/glj-research-reiterates-buy-on-clevelandcliffs-stock-with-1718-target-93CH-5080293",
-      "pubDate": "2026-12-10T20:54:48.000Z",
+      "title": "TFI International raises quarterly dividend 6.5% to $0.50",
+      "link": "https://www.investing.com/news/company-news/tfi-international-raises-quarterly-dividend-65-to-050-93CH-5080360",
+      "pubDate": "2026-12-10T21:13:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
-      "link": "https://www.investing.com/news/economy-news/us-racks-up-587-billion-deficit-for-first-two-months-of-fiscal-2027-5080167",
-      "pubDate": "2026-12-10T20:54:46.000Z",
+      "title": "California Bancorp declares $0.12 quarterly cash dividend",
+      "link": "https://www.investing.com/news/company-news/california-bancorp-declares-012-quarterly-cash-dividend-93CH-5080356",
+      "pubDate": "2026-12-10T21:13:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Exclusive-Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275",
-      "pubDate": "2026-12-10T20:48:44.000Z",
+      "title": "The Andersons raises Q1 2027 dividend to $0.205 per share",
+      "link": "https://www.investing.com/news/company-news/the-andersons-raises-q1-2027-dividend-to-0205-per-share-93CH-5080357",
+      "pubDate": "2026-12-10T21:13:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Trump’s efforts to influence the Fed were almost all in vain",
-      "link": "https://www.investing.com/news/economy-news/trumps-efforts-to-influence-the-fed-were-almost-all-in-vain-5080239",
-      "pubDate": "2026-12-10T20:48:32.000Z",
+      "title": "Starling Oncology shares new data on its Nexus platform",
+      "link": "https://www.investing.com/news/company-news/starling-oncology-shares-new-data-on-its-nexus-platform-93CH-5080354",
+      "pubDate": "2026-12-10T21:13:02.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Mitcham Industries stock price target cut to $8 by Kansas City Capital",
-      "link": "https://www.investing.com/news/analyst-ratings/mitcham-industries-stock-price-target-cut-to-8-by-kansas-city-capital-93CH-5080284",
-      "pubDate": "2026-12-10T20:46:54.000Z",
+      "title": "Rocket Lab to launch Lockheed Martin missile defense demo in Feb",
+      "link": "https://www.investing.com/news/company-news/rocket-lab-to-launch-lockheed-martin-missile-defense-demo-in-feb-93CH-5080355",
+      "pubDate": "2026-12-10T21:13:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Argan raises buyback to $300M, keeps dividend at $0.70",
+      "link": "https://www.investing.com/news/company-news/argan-raises-buyback-to-300m-keeps-dividend-at-070-93CH-5080353",
+      "pubDate": "2026-12-10T21:13:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "CoreCivic board approves updates to deferred compensation plans",
+      "link": "https://www.investing.com/news/sec-filings/corecivic-board-approves-updates-to-deferred-compensation-plans-93CH-5080352",
+      "pubDate": "2026-12-10T21:12:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Mizuho raises Humana stock price target to $570 on stronger EPS outlook",
+      "link": "https://www.investing.com/news/analyst-ratings/mizuho-raises-humana-stock-price-target-to-570-on-stronger-eps-outlook-93CH-5080346",
+      "pubDate": "2026-12-10T21:10:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street selloff deepens as Dow slides below 50,000, Nasdaq drops 3%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878",
+      "pubDate": "2026-12-10T21:10:43.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -56,34 +84,6 @@
       "pubDate": "2026-12-10T20:45:40.000Z",
       "description": "Sites selected in US, Canada for 2027 CONCACAF Gold Cup&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Fed’s Warsh doesn’t want to take on his board, Trump says",
-      "link": "https://www.investing.com/news/economy-news/feds-warsh-doesnt-want-to-take-on-his-board-trump-says-5079963",
-      "pubDate": "2026-12-10T20:42:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Birkenstock stock rating cut by William Blair on Americas market concerns",
-      "link": "https://www.investing.com/news/analyst-ratings/birkenstock-stock-rating-cut-by-william-blair-on-americas-market-concerns-93CH-5080281",
-      "pubDate": "2026-12-10T20:41:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US inflation remains high, but lower gasoline prices offer some relief",
-      "link": "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522",
-      "pubDate": "2026-12-10T20:37:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Microsoft issues emergency fix for critical flaw under active attack",
-      "link": "https://www.investing.com/news/stock-market-news/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack-5080278",
-      "pubDate": "2026-12-10T20:37:32.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold",
@@ -98,6 +98,13 @@
       "pubDate": "2026-12-10T19:54:03.000Z",
       "description": "IBM stock fell 3.3% after a $30 billion quantum goal, as CEO Arvind Krishna warned it is time to worry about cybersecurity.\nThe post IBM Stock Falls 3% Despite $30 Billion Quantum Target appeared first on BeInCrypto.",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+      "pubDate": "2026-12-10T19:26:31.000Z",
+      "description": "Gold set for biggest intraday drop in over one month as Fed outlook weighs&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "AI Bust Would Hit Dollar Harder Than Dot-Com, Deutsche Bank Says - Bloomberg",
@@ -140,13 +147,6 @@
       "pubDate": "2026-12-10T17:00:00.000Z",
       "description": "Gold is heading for its weakest year in more than a decade. The metal is down nearly 13% in 2026, on pace for its worst performance since 2013. A stronger dollar and tighter Fed policy drive the decline, though analysts see limits to the se",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold set for biggest intraday drop in over two weeks as Fed outlook weighs",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-      "pubDate": "2026-12-10T16:57:03.000Z",
-      "description": "Gold set for biggest intraday drop in over two weeks as Fed outlook weighs&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -492,10 +492,10 @@
       "source": "Google News"
     },
     {
-      "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992",
+      "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992 - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjV0RTZ5MVlzc0JWbldmajd6TUJBMFNXZW96M1JFcTZMZDFWTVlSeDdXSXVoVTFucTM3bW5GMXBseWY4WF96b1JTV2J0UTBxajVVZ1lBMFg1YmJRdldFckRnMmlPZFZRVnBzZHhkQkNHWmkzNGFRUlB2QUNTa3gxTEhVb1dqQUt5Mzd1ZlBFUERpaXRFQm5QSmtqMFJldFpyQi1nckZycG9uYUlSaUtDVlptLXpSUQ?oc=5",
       "pubDate": "2026-12-08T21:27:30.000Z",
-      "description": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992&nbsp;&nbsp;Bloomberg.com",
+      "description": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
