@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-10T08:26:49.840Z",
+  "timestamp": "2026-12-10T08:31:02.511Z",
   "items": [
+    {
+      "title": "2026-12-10 - Press release\t - Monetary policy assessment of 10 December 2026",
+      "link": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
+      "pubDate": "2026-12-10T08:30:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "UBS sees 20% upside in distributor riding aerospace, data-centre growth",
       "link": "https://www.investing.com/news/stock-market-news/ubs-sees-20-upside-in-distributor-riding-aerospace-datacentre-growth-5078351",
@@ -286,13 +293,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmV6Rk5jNFZ3Y0RnOFBLdmJUV2Q1bTdGWmxlaTBlTHI2aWMyR0ZESVh3TUlJSTc2OWZOOW9LaUVNMmhaVFdsWDYyOGdsdXZOeksyb0Rpc3RXNnU0UnJYaUhhd3p1YWJ0MDYxUEZpb3l0Y0hzQXFoYkdYVVRLMmVYMV9uemNCRDBIVWdVcjJlVE1Qd1Bpd09pN2lWUVVJYXJNdXNGUmZ6SkV4NXE1aV9NQU5CRGVRaEIxV1E?oc=5",
       "pubDate": "2026-12-09T17:08:19.000Z",
       "description": "Canadian dollar hits two-week low as investors bet on January rate hike pause&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Dollar holds near 21-month peak as markets brace for Fed hike",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
-      "pubDate": "2026-12-09T17:06:22.000Z",
-      "description": "Dollar holds near 21-month peak as markets brace for Fed hike&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -639,6 +639,13 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Market Operations by the Bank of Japan (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "pubDate": "2026-12-06T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "pubDate": "2026-12-04T21:30:00.000Z",
@@ -686,13 +693,6 @@
       "pubDate": "2026-12-01T13:17:16.000Z",
       "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
       "source": "Bank of England"
-    },
-    {
-      "title": "2026-11-30 - Data portal - Important monetary policy data, 30 November 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/11/statpub_news_20261130_gwd",
-      "pubDate": "2026-11-30T09:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
