@@ -1,12 +1,61 @@
 {
-  "timestamp": "2026-12-09T23:55:34.664Z",
+  "timestamp": "2026-12-10T00:01:17.797Z",
   "items": [
+    {
+      "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+      "link": "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
+      "pubDate": "2026-12-09T23:54:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US Democrats vowed to end the Iran war. Is now their time?",
+      "link": "https://www.investing.com/news/economy-news/us-democrats-vowed-to-end-the-iran-war-is-now-their-time-5077854",
+      "pubDate": "2026-12-09T23:54:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Corporate Goods Price Index (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Tenable at barclays tech conference: growth gains as threats widen",
+      "link": "https://www.investing.com/news/transcripts/tenable-at-barclays-tech-conference-growth-gains-as-threats-widen-93CH-5077852",
+      "pubDate": "2026-12-09T23:48:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
+      "pubDate": "2026-12-09T23:48:17.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Impinj at Barclays global tech conference: margins brighten, growth broadens",
+      "link": "https://www.investing.com/news/transcripts/impinj-at-barclays-global-tech-conference-margins-brighten-growth-broadens-93CH-5077851",
+      "pubDate": "2026-12-09T23:47:41.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "DoorDash director Andy Fang sells $900,000 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/doordash-director-andy-fang-sells-900000-in-stock-93CH-5077850",
+      "pubDate": "2026-12-09T23:45:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Credo at Barclays tech conference: broadening beyond copper",
+      "link": "https://www.investing.com/news/transcripts/credo-at-barclays-tech-conference-broadening-beyond-copper-93CH-5077838",
+      "pubDate": "2026-12-09T23:35:46.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Gen Digital COO Bryan Ko sells $318,153 in company stock",
@@ -26,55 +75,6 @@
       "title": "Copart director David Joel Berger buys $40,000 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/copart-director-david-joel-berger-buys-40000-in-company-stock-93CH-5077831",
       "pubDate": "2026-12-09T23:30:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dollar General officer sells $288,633 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/dollar-general-officer-sells-288633-in-company-stock-93CH-5077830",
-      "pubDate": "2026-12-09T23:30:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-      "link": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
-      "pubDate": "2026-12-09T23:30:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
-      "pubDate": "2026-12-09T23:24:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Adobe Q4 FY2026 slides: beats estimates but stock slides on ARR miss",
-      "link": "https://www.investing.com/news/company-news/adobe-q4-fy2026-slides-beats-estimates-but-stock-slides-on-arr-miss-93CH-5077820",
-      "pubDate": "2026-12-09T23:20:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Meta Platforms COO Javier Olivan sells $936,011 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/meta-platforms-coo-javier-olivan-sells-936011-in-stock-93CH-5077817",
-      "pubDate": "2026-12-09T23:19:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Hershey major owner sells $5.4m in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/hershey-major-owner-sells-54m-in-company-stock-93CH-5077818",
-      "pubDate": "2026-12-09T23:19:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "QuinStreet CFO Gregory Wong sells $138,766 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/quinstreet-cfo-gregory-wong-sells-138766-in-company-stock-93CH-5077815",
-      "pubDate": "2026-12-09T23:19:49.000Z",
       "description": "",
       "source": "Investing.com"
     },
