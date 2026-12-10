@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-10T09:10:54.238Z",
+  "timestamp": "2026-12-10T09:15:50.701Z",
   "items": [
+    {
+      "title": "2026-12-10 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-10T09:10:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
       "pubDate": "2026-12-10T09:01:23.000Z",
       "description": "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "2026-12-10 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-10T09:01:09.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Washington&#039;s Stock Trading Ban Has a Catch: Can Traders Front-Run the President?",
@@ -310,6 +310,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Dollar holds near 21-month peak as markets brace for Fed hike",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
+      "pubDate": "2026-12-09T17:06:22.000Z",
+      "description": "Dollar holds near 21-month peak as markets brace for Fed hike&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "First meeting of the Systemic Resilience Council",
       "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
       "pubDate": "2026-12-09T15:00:00.000Z",
@@ -394,6 +401,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Stocks rise along with tech shares; US dollar up before Fed decision",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+      "pubDate": "2026-12-09T01:33:59.000Z",
+      "description": "Stocks rise along with tech shares; US dollar up before Fed decision&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Money Stock (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
@@ -406,13 +420,6 @@
       "pubDate": "2026-12-08T22:57:00.000Z",
       "description": "The WSJ Dollar Index Rises 0.09% to 99.43&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Stocks rise along with tech shares; US dollar up before Fed decision",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
-      "pubDate": "2026-12-08T22:24:33.000Z",
-      "description": "Stocks rise along with tech shares; US dollar up before Fed decision&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992",
@@ -641,13 +648,6 @@
     {
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
-      "pubDate": "2026-12-06T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Market Operations by the Bank of Japan (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "pubDate": "2026-12-06T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
