@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T06:55:37.533Z",
+  "timestamp": "2026-12-11T07:01:23.373Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16752,7 +16752,7 @@
       "impact": "High",
       "forecast": "0.1%",
       "previous": "0.2%",
-      "actual": ""
+      "actual": "0.0%"
     },
     {
       "title": "Construction Output m/m",
@@ -16761,7 +16761,7 @@
       "impact": "Low",
       "forecast": "-0.3%",
       "previous": "0.8%",
-      "actual": ""
+      "actual": "0.7%"
     },
     {
       "title": "Goods Trade Balance",
@@ -16779,7 +16779,7 @@
       "impact": "Low",
       "forecast": "0.6%",
       "previous": "0.9%",
-      "actual": ""
+      "actual": "0.6%"
     },
     {
       "title": "Industrial Production m/m",
@@ -16788,7 +16788,7 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "actual": ""
+      "actual": "0.3%"
     },
     {
       "title": "Manufacturing Production m/m",
@@ -16797,7 +16797,7 @@
       "impact": "Low",
       "forecast": "0.0%",
       "previous": "0.7%",
-      "actual": ""
+      "actual": "-0.4%"
     },
     {
       "title": "French Final CPI m/m",
