@@ -1,24 +1,80 @@
 {
-  "timestamp": "2026-12-11T17:15:50.303Z",
+  "timestamp": "2026-12-11T17:20:50.623Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T17:09:59.000Z",
+      "pubDate": "2026-12-11T17:18:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Earnings call transcript: Quanex tops Q4 2026 estimates but keeps cautious tone",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-quanex-tops-q4-2026-estimates-but-keeps-cautious-tone-93CH-5082431",
-      "pubDate": "2026-12-11T16:54:25.000Z",
+      "title": "European shares close at 2-week lows as AI financing rout hammers tech",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-slide-to-2week-lows-as-ai-financing-rout-hammers-tech-5081126",
+      "pubDate": "2026-12-11T17:14:15.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "US dollar set for eighth straight weekly gain against euro",
-      "link": "https://www.investing.com/news/economy-news/king-dollar-reigns-as-ai-trade-turns-sour-5080840",
-      "pubDate": "2026-12-11T16:48:18.000Z",
+      "title": "American States Water stock hits 52-week high at 91.97 USD",
+      "link": "https://www.investing.com/news/company-news/american-states-water-stock-hits-52week-high-at-9197-usd-93CH-5082457",
+      "pubDate": "2026-12-11T17:12:41.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BoE to hike rates to 4.25% on December 17, majority view flips from hold: poll",
+      "link": "https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891",
+      "pubDate": "2026-12-11T17:12:30.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BJ’s Wholesale Club closes $1B unsecured revolving credit facility",
+      "link": "https://www.investing.com/news/company-news/bjs-wholesale-club-closes-1b-unsecured-revolving-credit-facility-93CH-5082456",
+      "pubDate": "2026-12-11T17:12:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK economy stalls in October but AI-linked sectors race ahead",
+      "link": "https://www.investing.com/news/economy-news/uk-economy-shows-no-growth-in-october-5081185",
+      "pubDate": "2026-12-11T17:12:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Litecoin Climbs 10% In a Green Day",
+      "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-a-green-day-5082455",
+      "pubDate": "2026-12-11T17:11:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 0.75%",
+      "link": "https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-075-5082454",
+      "pubDate": "2026-12-11T17:09:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Spain stocks lower at close of trade; IBEX 35 down 1.04%",
+      "link": "https://www.investing.com/news/stock-market-news/spain-stocks-lower-at-close-of-trade-ibex-35-down-104-5082452",
+      "pubDate": "2026-12-11T17:08:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Portugal stocks lower at close of trade; PSI down 0.96%",
+      "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-096-5082451",
+      "pubDate": "2026-12-11T17:08:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Netherlands stocks lower at close of trade; AEX down 0.61%",
+      "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-lower-at-close-of-trade-aex-down-061-5082450",
+      "pubDate": "2026-12-11T17:07:55.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -30,67 +86,11 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Why is Nuvation Bio stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-nuvation-bio-stock-rallying-today-93CH-5082425",
-      "pubDate": "2026-12-11T16:44:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US House passes five-year farm bill, including food aid provision backed by Democrats",
-      "link": "https://www.investing.com/news/commodities-news/us-house-passes-fiveyear-farm-bill-including-food-aid-provision-backed-by-democrats-5082400",
-      "pubDate": "2026-12-11T16:42:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "GigaCloud Technology stock hits all-time high at 73.25 USD",
-      "link": "https://www.investing.com/news/company-news/gigacloud-technology-stock-hits-alltime-high-at-7325-usd-93CH-5082422",
-      "pubDate": "2026-12-11T16:39:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US Senate poised to pass spending bill to avert government shutdown",
-      "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
-      "pubDate": "2026-12-11T16:36:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dell shares slide as Nscale financing woes put AI data center project on hold",
-      "link": "https://www.investing.com/news/stock-market-news/dell-shares-slide-as-nscale-financing-woes-put-ai-data-center-project-on-hold-5082421",
-      "pubDate": "2026-12-11T16:36:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: Johnson Outdoors misses Q4 2026 estimates as stock falls",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-johnson-outdoors-misses-q4-2026-estimates-as-stock-falls-93CH-5082420",
-      "pubDate": "2026-12-11T16:36:08.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Poland stocks lower at close of trade; WIG30 down 1.33%",
-      "link": "https://www.investing.com/news/stock-market-news/poland-stocks-lower-at-close-of-trade-wig30-down-133-5082419",
-      "pubDate": "2026-12-11T16:35:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Amazon Could Move Its Operations Out of America&#039;s Largest City. Will the Stock Feel It?",
       "link": "https://beincrypto.com/amazon-new-york-city-delivery-bill-stock/",
       "pubDate": "2026-12-11T16:33:39.000Z",
       "description": "Amazon says it may move its NYC operations before a Dec. 17 council vote. What the bill means for AMZN stock.\nThe post Amazon Could Move Its Operations Out of America&#039;s Largest City. Will the Stock Feel It? appeared first on BeInCrypto",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Saker Aviation Services insider buys $10,140 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/saker-aviation-services-insider-buys-10140-in-stock-93CH-5082417",
-      "pubDate": "2026-12-11T16:30:55.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win",
