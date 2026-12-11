@@ -1,38 +1,80 @@
 {
-  "timestamp": "2026-12-11T08:35:37.059Z",
+  "timestamp": "2026-12-11T08:40:52.392Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T08:34:47.000Z",
+      "pubDate": "2026-12-11T08:34:37.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Stocks slide on AI financing worries, boosting US bonds",
-      "link": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
-      "pubDate": "2026-12-11T08:06:46.000Z",
+      "title": "Novo Nordisk Foundation names new board chair",
+      "link": "https://www.investing.com/news/stock-market-news/novo-nordisk-foundation-names-new-board-chair-93CH-5081280",
+      "pubDate": "2026-12-11T08:32:14.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Take Five: 2026’s last act",
-      "link": "https://www.investing.com/news/economy-news/take-five-2026s-last-act-5081251",
-      "pubDate": "2026-12-11T08:06:30.000Z",
+      "title": "Why is Sealsq stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-sealsq-stock-sliding-today-93CH-5081279",
+      "pubDate": "2026-12-11T08:31:27.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Cogent Communications officer sells $14,447 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/cogent-communications-officer-sells-14447-in-company-stock-93CH-5081254",
-      "pubDate": "2026-12-11T08:00:55.000Z",
+      "title": "London’s FTSE 100 drops near two-week lows as UK economy stalls",
+      "link": "https://www.investing.com/news/stock-market-news/londons-ftse-100-drops-near-twoweek-lows-as-uk-economy-stalls-5081268",
+      "pubDate": "2026-12-11T08:31:12.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-      "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-      "pubDate": "2026-12-11T08:00:35.000Z",
+      "title": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+      "link": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
+      "pubDate": "2026-12-11T08:30:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is MiniMax stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-minimax-stock-surging-today-93CH-5081267",
+      "pubDate": "2026-12-11T08:25:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "NBC to acquire Absa Bank Tanzania in group merger deal",
+      "link": "https://www.investing.com/news/stock-market-news/nbc-to-acquire-absa-bank-tanzania-in-group-merger-deal-93CH-5081266",
+      "pubDate": "2026-12-11T08:25:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Avio stock gains as Leonardo approves potential stake increase",
+      "link": "https://www.investing.com/news/stock-market-news/avio-stock-gains-as-leonardo-approves-potential-stake-increase-93CH-5081265",
+      "pubDate": "2026-12-11T08:21:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK GDP stalls in October as services weaken, AI-linked sectors offer support",
+      "link": "https://www.investing.com/news/economic-indicators/uk-gdp-stalls-in-october-missing-forecasts-as-manufacturing-output-falls-5081179",
+      "pubDate": "2026-12-11T08:20:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Perma-Fix executive Richard Grondin sells $91,797 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/permafix-executive-richard-grondin-sells-91797-in-stock-93CH-5081263",
+      "pubDate": "2026-12-11T08:15:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "European shares slide to 2-week lows as AI financing rout hammers tech",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-slide-to-2week-lows-as-ai-financing-rout-hammers-tech-5081126",
+      "pubDate": "2026-12-11T08:13:19.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -56,48 +98,6 @@
       "pubDate": "2026-12-11T08:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "No Santa rally yet: Barclays flags more equity downside, defence bright spot",
-      "link": "https://www.investing.com/news/stock-market-news/no-santa-rally-yet-barclays-flags-more-equity-downside-defence-bright-spot-5081244",
-      "pubDate": "2026-12-11T07:59:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Birkenstock stock rating cut by UBS on weak FY27 outlook, price target slashed",
-      "link": "https://www.investing.com/news/analyst-ratings/birkenstock-stock-rating-cut-by-ubs-on-weak-fy27-outlook-price-target-slashed-93CH-5081243",
-      "pubDate": "2026-12-11T07:56:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "France November inflation falls 0.7% monthly, rises 2.8% yearly",
-      "link": "https://www.investing.com/news/economic-indicators/france-november-inflation-falls-07-monthly-rises-28-yearly-93CH-5081241",
-      "pubDate": "2026-12-11T07:54:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Goldman Sachs outlines five key themes shaping European oil majors in 2027",
-      "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-outlines-five-key-themes-shaping-european-oil-majors-in-2027-5081238",
-      "pubDate": "2026-12-11T07:52:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bernstein SocGen initiates Watsco stock with Underperform, $280 target",
-      "link": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-initiates-watsco-stock-with-underperform-280-target-93CH-5081237",
-      "pubDate": "2026-12-11T07:50:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Logitech stock rating reiterated Underweight by JPMorgan on earnings risk",
-      "link": "https://www.investing.com/news/analyst-ratings/logitech-stock-rating-reiterated-underweight-by-jpmorgan-on-earnings-risk-93CH-5081235",
-      "pubDate": "2026-12-11T07:50:51.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "BeInCrypto to Host TxFlow Fireside Chat Featuring TxFlow, ETHGlobal and DefiLlama",
@@ -181,6 +181,13 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYURfdnlUcWpXYTRzTlZ6RFpqOEVaU3FmTHJkcUprcUZnbGFVWUJkQWktUEF0MDVXR244bVFCQWVkZmpZbHFSSmNrWFlsQWtZMDByNGRpc242SS1NbXlFZlVmZG8zSy1IaklIS2sxZGZzbzVHX1ZnQ2pUV1dLc2lWYk5GNko4aEIyTTJndXN1eWlFd3JOeFJWSFlXUFljMVNYR1pQNEZTTzBvenZBaVRETg?oc=5",
       "pubDate": "2026-12-11T03:31:00.000Z",
       "description": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Yen Intervention Seen as Less Effective Amid Dollar Strength",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSW1NQU85NE5rSHpXT2k2dzUwOVMxanhOM0EzOGFzekpSNzdVV3BPSkVZOGNSN0JBQ1lZS0tsS05vcHdjMjBySnRsOEVZN2NMSEdBaEI3eWRpeFktUU9JU1lOOUlLYzhZcFRHc1FUYVdQNnFRNXQyYlhvUVhuQVYtUmQ2eS1PcWZkemtkZVhhU25YWjVjbWVDMmZFYUszcF8yY0tzSUxZTFlneDZWTkRqYw?oc=5",
+      "pubDate": "2026-12-11T02:45:00.000Z",
+      "description": "Yen Intervention Seen as Less Effective Amid Dollar Strength&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -636,13 +643,6 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEYxVlI4S2ZIMC12YzVYQkZSdnA3bUZidFhUaWZZTGdQMFZPdzRnN2xISk9CWk4wUWFtcGQzOENmZUwtVVIxaFdjakdNX3dIYWg4bmNIdHV1Wm5kaFJHOVVuUFdhVlhwaVV2SzViekVES3gySGJtbFpmSmlJdEp1X1lxMlB0YzNmdVJHWjlvT0FHWFZ1bmp0b2ttOVowRl9lNGFUeHBlNWVWTk1zc09QdTBTNA?oc=5",
       "pubDate": "2026-12-07T22:01:52.000Z",
       "description": "Emerging-Market Stocks Decline for Second Day on Tech Concerns&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "BofA Says Buy Dollar Dips as FX Positioning Remains Light",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOencxR01zRnI2cjJLdDdfNkhXM2M4a1JZQmxZYWVncjhaM2tVWjVYbU9LUzlnMnBNVXFaQzNVRUxYS1U3dHgwWWJST3VwWmctQS1QTi1ob21aSzdWVzZpZUFJWW5NTjNUWnZybHJBUnV5Qmd0SnJyV2dvdmV6Y093RzBnZ293aXl1TXpaZ2p0N1ZHN2lUZUtxS0VOX0k4eExqVnQySXFXdGVHeHBN?oc=5",
-      "pubDate": "2026-12-07T19:34:37.000Z",
-      "description": "BofA Says Buy Dollar Dips as FX Positioning Remains Light&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
