@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11T03:15:47.725Z",
+  "timestamp": "2026-12-11T03:20:49.626Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T03:13:03.000Z",
+      "pubDate": "2026-12-11T03:15:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -23,9 +23,58 @@
       "source": "Reuters"
     },
     {
+      "title": "Fintech Plaid eyes IPO in early 2027 at $15 bln valuation, WSJ reports",
+      "link": "https://www.investing.com/news/stock-market-news/fintech-plaid-eyes-ipo-in-early-2027-at-15-bln-valuation-wsj-reports-5080944",
+      "pubDate": "2026-12-11T03:05:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Thoma Bravo funds sell $636 million in SailPoint stock",
+      "link": "https://www.investing.com/news/insider-trading-news/thoma-bravo-funds-sell-636-million-in-sailpoint-stock-93CH-5080937",
+      "pubDate": "2026-12-11T03:01:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Thoma Bravo sells $636.4 million in SailPoint shares",
+      "link": "https://www.investing.com/news/insider-trading-news/thoma-bravo-sells-6364-million-in-sailpoint-shares-93CH-5080936",
+      "pubDate": "2026-12-11T03:01:05.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cingulate director Peter J. Werth sells $255,328 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/cingulate-director-peter-j-werth-sells-255328-in-common-stock-93CH-5080934",
+      "pubDate": "2026-12-11T03:00:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SentinelOne accounting chief sells $262,848 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/sentinelone-accounting-chief-sells-262848-in-company-stock-93CH-5080935",
+      "pubDate": "2026-12-11T03:00:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Australian government says wave of cyberattacks to weigh on sentiment and economy",
+      "link": "https://www.investing.com/news/economy-news/australia-says-cyberattacks-threaten-to-deepen-economic-woes-5080506",
+      "pubDate": "2026-12-11T02:54:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Analysis-Japan wins new foreign bond buyers, but loses some shelter from global shocks",
       "link": "https://www.investing.com/news/economy-news/analysisjapan-wins-new-foreign-bond-buyers-but-loses-some-shelter-from-global-shocks-5080914",
-      "pubDate": "2026-12-11T02:48:18.000Z",
+      "pubDate": "2026-12-11T02:54:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US Senate approves landmark aviation safety legislation",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-approves-landmark-aviation-safety-legislation-5080753",
+      "pubDate": "2026-12-11T02:54:26.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -44,55 +93,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Fastly CFO sells $125,820 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/fastly-cfo-sells-125820-in-common-stock-93CH-5080923",
-      "pubDate": "2026-12-11T02:45:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BOJ signals conviction of broadening wage gains next year",
-      "link": "https://www.investing.com/news/economy-news/many-smaller-japan-firms-expected-to-sustain-wage-hikes-next-year-boj-says-5080895",
-      "pubDate": "2026-12-11T02:42:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
-      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
-      "pubDate": "2026-12-11T02:36:37.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cloudflare co-chair Michelle Zatlyn sells $5.7M in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/cloudflare-cochair-michelle-zatlyn-sells-57m-in-stock-93CH-5080912",
-      "pubDate": "2026-12-11T02:31:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-      "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-      "pubDate": "2026-12-11T02:30:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australian shares fall on weak economic outlook, cybersecurity jitters",
-      "link": "https://www.investing.com/news/stock-market-news/australian-shares-fall-on-weak-economic-outlook-cybersecurity-jitters-5080902",
-      "pubDate": "2026-12-11T02:28:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dianthus Therapeutics prices $350M stock offering at $90 per share",
-      "link": "https://www.investing.com/news/company-news/dianthus-therapeutics-prices-350m-stock-offering-at-90-per-share-93CH-5080901",
-      "pubDate": "2026-12-11T02:24:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Palantir&#039;s Karp Pitches Sovereign AI, Says Closed Models Learn From Customers",
       "link": "https://beincrypto.com/alex-karp-sovereign-ai-closed-models/",
       "pubDate": "2026-12-11T02:04:00.000Z",
@@ -102,7 +102,7 @@
     {
       "title": "Stocks slide on AI financing worries; bonds and dollar gain",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-      "pubDate": "2026-12-11T01:31:42.000Z",
+      "pubDate": "2026-12-11T02:00:56.000Z",
       "description": "Stocks slide on AI financing worries; bonds and dollar gain&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
@@ -149,10 +149,10 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention - Bloomberg",
+      "title": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdm40S1JRVXJDa0dITjJFWGxGdXZKd2dNY1N5ZEVCOWNEX1doZzRMbUhKcmhVaHFoeTdaTWZ6cllzc3BGU1Uxbm1xU004a180amRuNXp4MlRJSy04bnEyRENfQW9QbWVHQUhWdXh3T2w5VEdqOGl0blJ3a0tfTXIyXzNneGdKeUs4Z0hScE96a3N4RnFkOS1fNnVLeS1ZYy15MlhXRDFNZ01sdERzTkhJMzRfVQ?oc=5",
       "pubDate": "2026-12-10T22:26:56.000Z",
-      "description": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention&nbsp;&nbsp;Bloomberg",
+      "description": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
