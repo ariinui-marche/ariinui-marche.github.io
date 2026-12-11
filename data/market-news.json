@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11T09:45:53.659Z",
+  "timestamp": "2026-12-11T09:50:52.156Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T09:40:00.000Z",
+      "pubDate": "2026-12-11T09:49:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -149,13 +149,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Fundamentals in Driving Seat for Dollar",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT?oc=5",
-      "pubDate": "2026-12-11T06:54:00.000Z",
-      "description": "Fundamentals in Driving Seat for Dollar&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "Cramer&#039;s Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
       "link": "https://beincrypto.com/cramer-margin-warning-bitcoin-leverage/",
       "pubDate": "2026-12-11T06:00:00.000Z",
@@ -164,7 +157,7 @@
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -367,7 +360,7 @@
     },
     {
       "title": "Basic Figures on Fails (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "pubDate": "2026-12-10T07:30:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -409,21 +402,21 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Corporate Goods Price Index (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -528,7 +521,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -542,7 +535,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -605,7 +598,7 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -619,7 +612,7 @@
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -643,6 +636,13 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOencxR01zRnI2cjJLdDdfNkhXM2M4a1JZQmxZYWVncjhaM2tVWjVYbU9LUzlnMnBNVXFaQzNVRUxYS1U3dHgwWWJST3VwWmctQS1QTi1ob21aSzdWVzZpZUFJWW5NTjNUWnZybHJBUnV5Qmd0SnJyV2dvdmV6Y093RzBnZ293aXl1TXpaZ2p0N1ZHN2lUZUtxS0VOX0k4eExqVnQySXFXdGVHeHBN?oc=5",
       "pubDate": "2026-12-07T19:34:37.000Z",
       "description": "BofA Says Buy Dollar Dips as FX Positioning Remains Light&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Harry Potter and the Mostly Unstoppable Money Machine",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUW5Nc2lFc2MzRV8wNmViYk1WQXJkN0o1MXJYT0FWRUdYc3RjdTBXSzQxbXhNVTI0cEo4MjNsd1hFaVVfYVhBN3lMSG1uX0c3Zm5IMlpzdE42NFNfTGtGOTNGWlNKMV9NTGN1VDBEdENWQlBQY19mNjVGTUhHWURjdm9jb3VPS2hURTRwRm85T2dhcWdGUWNtaWdCdnNOVWx6b29SWGZITExHTmJ4b1VyQ3pwTHZwV3M?oc=5",
+      "pubDate": "2026-12-07T16:00:06.000Z",
+      "description": "Harry Potter and the Mostly Unstoppable Money Machine&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
