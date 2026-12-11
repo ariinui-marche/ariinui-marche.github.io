@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-11T16:05:42.511Z",
+  "timestamp": "2026-12-11T16:10:48.412Z",
   "items": [
+    {
+      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-11T16:08:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "pubDate": "2026-12-11T16:00:00.000Z",
       "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T15:59:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "SEC declares FreeCast resale amendment effective, enabling shareholder sales",
