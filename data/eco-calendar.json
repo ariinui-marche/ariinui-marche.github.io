@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T08:55:38.902Z",
+  "timestamp": "2026-12-11T09:01:21.176Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16815,7 +16815,7 @@
       "impact": "Low",
       "forecast": "-0.2%",
       "previous": "1.2%",
-      "actual": ""
+      "actual": "0.2%"
     },
     {
       "title": "M2 Money Supply y/y",

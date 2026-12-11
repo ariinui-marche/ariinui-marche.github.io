@@ -1,12 +1,68 @@
 {
-  "timestamp": "2026-12-11T08:55:38.902Z",
+  "timestamp": "2026-12-11T09:01:21.176Z",
   "items": [
+    {
+      "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+      "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+      "pubDate": "2026-12-11T08:54:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "How Trump and Xi went from tariff war to trade truce",
+      "link": "https://www.investing.com/news/stock-market-news/how-trump-and-xi-went-from-tariff-war-to-trade-truce-5081348",
+      "pubDate": "2026-12-11T08:54:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+      "link": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-as-fed-hike-fears-and-ai-funding-worries-bite-5081281",
+      "pubDate": "2026-12-11T08:53:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
       "pubDate": "2026-12-11T08:52:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "First Citizens BancShares stock gets RBC Capital coverage with $2,300 target",
+      "link": "https://www.investing.com/news/analyst-ratings/first-citizens-bancshares-stock-gets-rbc-capital-coverage-with-2300-target-93CH-5081307",
+      "pubDate": "2026-12-11T08:46:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "WSFS Financial stock gets RBC Capital coverage with $82 price target",
+      "link": "https://www.investing.com/news/analyst-ratings/wsfs-financial-stock-gets-rbc-capital-coverage-with-82-price-target-93CH-5081308",
+      "pubDate": "2026-12-11T08:46:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters",
+      "link": "https://www.investing.com/news/stock-market-news/uk-weighs-nhs-drug-rebate-cuts-to-attract-pharma-investment-reuters-93CH-5081304",
+      "pubDate": "2026-12-11T08:45:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK 30-year gilt yields drop to lowest since July 6",
+      "link": "https://www.investing.com/news/stock-market-news/uk-30year-gilt-yields-drop-to-lowest-since-july-6-93CH-5081283",
+      "pubDate": "2026-12-11T08:39:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "European shares head for weekly loss as hawkish Fed outlook, AI concerns weigh",
+      "link": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
+      "pubDate": "2026-12-11T08:36:18.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Novo Nordisk Foundation names new board chair",
@@ -19,62 +75,6 @@
       "title": "Why is Sealsq stock sliding today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-sealsq-stock-sliding-today-93CH-5081279",
       "pubDate": "2026-12-11T08:31:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "London’s FTSE 100 drops near two-week lows as UK economy stalls",
-      "link": "https://www.investing.com/news/stock-market-news/londons-ftse-100-drops-near-twoweek-lows-as-uk-economy-stalls-5081268",
-      "pubDate": "2026-12-11T08:31:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-      "link": "https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
-      "pubDate": "2026-12-11T08:30:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is MiniMax stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-minimax-stock-surging-today-93CH-5081267",
-      "pubDate": "2026-12-11T08:25:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "NBC to acquire Absa Bank Tanzania in group merger deal",
-      "link": "https://www.investing.com/news/stock-market-news/nbc-to-acquire-absa-bank-tanzania-in-group-merger-deal-93CH-5081266",
-      "pubDate": "2026-12-11T08:25:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Avio stock gains as Leonardo approves potential stake increase",
-      "link": "https://www.investing.com/news/stock-market-news/avio-stock-gains-as-leonardo-approves-potential-stake-increase-93CH-5081265",
-      "pubDate": "2026-12-11T08:21:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "UK GDP stalls in October as services weaken, AI-linked sectors offer support",
-      "link": "https://www.investing.com/news/economic-indicators/uk-gdp-stalls-in-october-missing-forecasts-as-manufacturing-output-falls-5081179",
-      "pubDate": "2026-12-11T08:20:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Perma-Fix executive Richard Grondin sells $91,797 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/permafix-executive-richard-grondin-sells-91797-in-stock-93CH-5081263",
-      "pubDate": "2026-12-11T08:15:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European shares slide to 2-week lows as AI financing rout hammers tech",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-slide-to-2week-lows-as-ai-financing-rout-hammers-tech-5081126",
-      "pubDate": "2026-12-11T08:13:19.000Z",
       "description": "",
       "source": "Investing.com"
     },
