@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11T23:10:50.029Z",
+  "timestamp": "2026-12-11T23:15:49.513Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T23:07:00.000Z",
+      "pubDate": "2026-12-11T23:11:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -297,7 +297,7 @@
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -437,7 +437,7 @@
     },
     {
       "title": "Basic Figures on Fails (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "pubDate": "2026-12-10T07:30:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -472,31 +472,24 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Corporate Goods Price Index (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5",
-      "pubDate": "2026-12-09T23:10:52.000Z",
-      "description": "US dollar jumps against yen after Fed delivers hawkish rate hike&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "RBNZ Wary Sustained Low Currency May Fan Inflation, Silk Says - Bloomberg",
@@ -584,7 +577,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -598,7 +591,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -647,7 +640,7 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -661,7 +654,7 @@
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -671,6 +664,13 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
       "pubDate": "2026-12-07T23:22:00.000Z",
       "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Emerging-Market Stocks Decline for Second Day on Tech Concerns - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEYxVlI4S2ZIMC12YzVYQkZSdnA3bUZidFhUaWZZTGdQMFZPdzRnN2xISk9CWk4wUWFtcGQzOENmZUwtVVIxaFdjakdNX3dIYWg4bmNIdHV1Wm5kaFJHOVVuUFdhVlhwaVV2SzViekVES3gySGJtbFpmSmlJdEp1X1lxMlB0YzNmdVJHWjlvT0FHWFZ1bmp0b2ttOVowRl9lNGFUeHBlNWVWTk1zc09QdTBTNA?oc=5",
+      "pubDate": "2026-12-07T22:01:52.000Z",
+      "description": "Emerging-Market Stocks Decline for Second Day on Tech Concerns&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
