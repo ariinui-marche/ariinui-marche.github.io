@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-11T20:01:16.936Z",
+  "timestamp": "2026-12-11T20:05:41.109Z",
   "items": [
+    {
+      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-11T20:03:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay",
       "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-11T19:54:45.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T19:52:02.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Fed policymakers express concerns about inflation path",
