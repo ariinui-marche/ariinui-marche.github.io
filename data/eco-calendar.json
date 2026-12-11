@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T08:50:54.621Z",
+  "timestamp": "2026-12-11T08:55:38.902Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -17011,7 +17011,7 @@
       "country": "GBP",
       "date": "2026-12-16T09:30:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "52.7",
       "previous": "",
       "actual": "",
       "src": "tv"
@@ -17101,7 +17101,7 @@
       "country": "GBP",
       "date": "2026-12-18T07:00:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "-0.3%",
       "previous": "0.7%",
       "actual": "",
       "src": "tv"
