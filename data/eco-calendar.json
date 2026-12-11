@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T08:45:47.096Z",
+  "timestamp": "2026-12-11T08:50:54.621Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16951,7 +16951,7 @@
       "country": "GBP",
       "date": "2026-12-15T07:00:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "4.6%",
       "previous": "4.6%",
       "actual": "",
       "src": "tv"
@@ -16981,7 +16981,7 @@
       "country": "GBP",
       "date": "2026-12-16T07:00:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "-0.1%",
       "previous": "0.3%",
       "actual": "",
       "src": "tv"
@@ -16991,7 +16991,7 @@
       "country": "GBP",
       "date": "2026-12-16T07:00:00.000Z",
       "impact": "High",
-      "forecast": "3.9%",
+      "forecast": "3.7%",
       "previous": "3.6%",
       "actual": "",
       "src": "tv"
@@ -17001,7 +17001,7 @@
       "country": "GBP",
       "date": "2026-12-16T09:30:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "53",
       "previous": "",
       "actual": "",
       "src": "tv"
