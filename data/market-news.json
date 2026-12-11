@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-11T04:50:49.962Z",
+  "timestamp": "2026-12-11T04:55:38.631Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T04:49:59.000Z",
+      "pubDate": "2026-12-11T04:53:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Brazil raises $674 million in debut yuan bond issuance in China",
+      "link": "https://www.investing.com/news/economic-indicators/brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china-5081021",
+      "pubDate": "2026-12-11T04:42:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
+      "pubDate": "2026-12-11T04:42:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+      "link": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953",
+      "pubDate": "2026-12-11T04:36:22.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Gold prices head for weekly loss as firm dollar, Fed tightening outlook weigh",
@@ -19,6 +40,13 @@
       "title": "Why is Global Lithium Resources stock surging today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-global-lithium-resources-stock-surging-today-93CH-5081013",
       "pubDate": "2026-12-11T04:30:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "+50%, +48%, +46%: AI’s healthcare picks hold up as stocks slide after CPI",
+      "link": "https://www.investing.com/news/stock-market-news/50-48-46-ais-healthcare-picks-hold-up-as-stocks-slide-after-cpi-5081012",
+      "pubDate": "2026-12-11T04:28:59.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -47,34 +75,6 @@
       "title": "Why is Geely Automobile stock rallying today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-geely-automobile-stock-rallying-today-93CH-5081008",
       "pubDate": "2026-12-11T04:19:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-      "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-      "pubDate": "2026-12-11T04:18:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Clear Secure CEO Caryn Seidman Becker sells $25.2M in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/clear-secure-ceo-caryn-seidman-becker-sells-252m-in-stock-93CH-5081005",
-      "pubDate": "2026-12-11T04:15:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Carvana officer Thomas Taira sells $428,623 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/carvana-officer-thomas-taira-sells-428623-in-company-stock-93CH-5081004",
-      "pubDate": "2026-12-11T04:15:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "+50%, +23%, +15%: AI’s energy picks stay steady while tech drags stocks lower",
-      "link": "https://www.investing.com/news/stock-market-news/50-23-15-ais-energy-picks-stay-steady-while-tech-drags-stocks-lower-5080998",
-      "pubDate": "2026-12-11T04:12:00.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -317,6 +317,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Basic Figures on Fails (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "pubDate": "2026-12-10T07:30:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Frank Elderson: Interview with Milano Finanza",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "pubDate": "2026-12-10T07:00:00.000Z",
@@ -350,6 +357,27 @@
       "pubDate": "2026-12-10T03:01:00.000Z",
       "description": "Higher rate expectations boost US dollar&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "pubDate": "2026-12-10T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "pubDate": "2026-12-10T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Corporate Goods Price Index (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "pubDate": "2026-12-09T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
@@ -478,11 +506,25 @@
       "source": "Google News"
     },
     {
+      "title": "Trends in the Money Market in Japan",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "pubDate": "2026-12-09T04:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Japan Rewrites Its Playbook for Defending the Yen From Bears",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlBTenFlWXk2ZmtRV3NRRVVHT2FIQVp6VzdGVy1udUQ5YUJEQndHUmd1RVBfUTFRVExBelRTYVRpUVFJblpEMVBNNEg5RjVhblB2b0RLSW1DOS1IcHI4eFVJY2o4ZHFpV1J4M2UxTkhWOF9fdDJtcWk5T2pLT1hoUGFDLTZnVTA3Z1NFZkVmdTZjcGRmUlB0RHVyaFAwdWRLeEtQUUVaRi0yMVZUUlRVUw?oc=5",
       "pubDate": "2026-12-09T00:00:00.000Z",
       "description": "Japan Rewrites Its Playbook for Defending the Yen From Bears&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
+    },
+    {
+      "title": "Money Stock (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "pubDate": "2026-12-08T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992 - Bloomberg",
@@ -534,11 +576,25 @@
       "source": "Google News"
     },
     {
+      "title": "Warning against Scams Using the Bank of Japan's Name",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "pubDate": "2026-12-08T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHA5QlFnUms3a2NzVm5jbUk4ZlJnQlhrTDAyRXlMNi0tLWJUOUJHcE1DdC1KbkY4MG1YbHlTQlJWRFBvbFgtbVB1WTNMa2h5SXdlbFVjTFFNR3FBcHJuajh3ZFUxcHVGTVN0ZWt2WHJnR2t4aXVpMVZ2QlhYVzRKaExfSXdyRmM?oc=5",
       "pubDate": "2026-12-08T00:00:00.000Z",
       "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "pubDate": "2026-12-07T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "The WSJ Dollar Index Falls 0.17% to 99.34",
@@ -576,20 +632,6 @@
       "source": "Google News"
     },
     {
-      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCWmpwU1Rxc3lDRmpXSkc1bnpnVHNuX3pLN3ViTUZEcDNUMGJyOWtxRmx1UTkxWWxQS1pXUnlMeVltVF92WmJObUFLMDAyRjU5MElSdEUxaUhhMFNLdEg5Qi05WnNKYWdhU2ZFTURaYjdVcVnSAXhBVV95cUxNNzhhVzBqalY4N3Q4Z1JTOW4zM2U4NE1WRW5hMWxEclhUbk1abjBOQ2VXZThCWWRiblNqaUMxRFFZWWNzZjB3UEdkREQzcnFEcDhVbEE0TXktT2V0S2xsOXVsZmhBaE96eGh6YWdzV2c1ZFZWQkxHSS0?oc=5",
-      "pubDate": "2026-12-07T11:01:00.000Z",
-      "description": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Banned Chinese Cotton Is Lurking in US Drugstore Swabs, Tests Show - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcFlhb2g2bklvM1dmXzJfZlZXNHV3MFFkSlhkd053RjhyQTlUQmNpOENkaGhuVXB4ZmhoVTBwcFJPVUZaSWc5U056Y0Q0ZHpXVzlja0kwVUtjWDRUMUVCY2xFZG8zRUdYU0o4bHVqTFZ6d3VCZzctQzVZYnVGbTVHem4zMmZoYXlqTlRXd1Z4Q3pfbE0ybHVNQXJGR0JlaGNva0p3bVZ1WmNUc1Jsb09wZ0NHazlGUloyNm9IWVVZbw?oc=5",
-      "pubDate": "2026-12-07T11:00:26.000Z",
-      "description": "Banned Chinese Cotton Is Lurking in US Drugstore Swabs, Tests Show&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
       "link": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
       "pubDate": "2026-12-07T09:15:00.000Z",
@@ -618,41 +660,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "2026-12-07 - Data portal - IMF SDDS Plus, 7 December 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_sddsplus",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "BofA India Trading Head Urges RBI to Ease Banks’ Dollar Strain",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOF9tUEpFcHNOLThDSFdrb1A5QnZRZldQUkVfUFlwREJUUHI5UG02X2xidmNwWndjZmNxTUswLUNwMmgtUDhjVGthTXFuaHJTZXFNLUxDWjExZ0ZYTkNabnQweUh0SWs3NFVEUGtfck9wdVVhMzhORkhPVmphRTNic2hiNkpNdDJyLWszN0VfRExYclZBcGpuSEhmQWVoU1prcFZzb3VnRjI2dTZJZ2g5eGhB?oc=5",
-      "pubDate": "2026-12-07T07:20:00.000Z",
-      "description": "BofA India Trading Head Urges RBI to Ease Banks’ Dollar Strain&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmUtcktDZTF3TFVUTnhYSEFDMm9ibGpvV1lsOTZjTXdZaGtUSVE4NGpsZTZoUmdJU1JMRlJLVFl5alhiZTZyS0VIcWt4Y2YxdUhVLUlrbFN1YkVqSWM4MklZbkl4amRqUGh4YXp3bDB1NDFyN2FpcmZvYW1wTEVkcDlaWU9zZm9VbFhfemgyNmtlVDVsVmtDeWpoZWo1SnV5R0cyb3l5OUdxaGhBOE1WcnlmNWc?oc=5",
-      "pubDate": "2026-12-07T06:53:00.000Z",
-      "description": "Emerging-Market Investors Are Getting Less Afraid of the Dollar&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar eases before likely Fed rate hike this week",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnZPRHlTbGNiZC1GVFFnMnR4WEpLV0dTTm12U3prR1pmeGJxQlBZcjBrRUpYZTMwT0JLaEx5MFpaamZkMnRqV0R3NlhralpxS18wLVRuMGs3dUFkZzZRQ3BZbUFBSE1UWWl2c1JsV0xjVktOQjVGX1VGUW9iWEcxUXBCazZ0a0lRS1HSAY8BQVVfeXFMT0wtc1N0Q2EyNmRlQUV6YndCRGNYUGcxdWdIeTNFRDVjMXgyWkFHUzliVHZhSmJWRF9YT085N1NSTHRGTjRYcktid2ZDekxfbVNPbzZDYW54ME80ZzRsd3ByamR4WHZxajhjQllPNERNRHEteE9YaVNocjlna2JoODFDSUxrUGxUTUF2ZkJUSFU?oc=5",
-      "pubDate": "2026-12-07T04:28:00.000Z",
-      "description": "Dollar eases before likely Fed rate hike this week&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbkJxN0lfQnFEN054M1hWVldoQ2Fld3BESU5vWkh1bVExMFNMcVBEekJ1M3FKbUcxT3VtNTMwVzFZMzhwY1VYbkQ4VWUza3IyUkY4NGNLMkhodnRncW03ZUNENnMyd2lSX2tLVjczaTRhU2xXaGwtdVFrNU9sWUNNdXBXQlpyUzRrQnZTNzZiT0NxODdKZ0JiUk91YkVhNjc0ZEhHZW4wWUthQXZ6bExPendQaTdNYXVPS3c0?oc=5",
-      "pubDate": "2026-12-07T02:01:00.000Z",
-      "description": "The Perfect Scheme: Meet the Parents Stuck With Million-Dollar Autism-Therapy Bills&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
       "pubDate": "2026-12-04T21:30:00.000Z",
@@ -672,13 +679,6 @@
       "pubDate": "2026-12-04T12:00:00.000Z",
       "description": "Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.",
       "source": "Bank of England"
-    },
-    {
-      "title": "TikTok Star Nara Smith Is Cooking Up A Multi-Million-Dollar Media Brand",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeThyM3hkNjRyR3hjZEY1MmZLM0FhUFkwUHFkVEFXM2V5TFlaNkpMLWMzZ3lOY1BGcGJmM2d5YzktUWdDVk45UHpLcFVqWjh2OXRxX2tRMEVUcUVzbzYydE1zNEswVTc3eXBpZWd0OEdLNERsdFZ4LWI5ODllRnVYUFVRWmhTZDdwLTdob2EtY3I0cC1NY0NuZjBrUWpTZHdMaFItd2owUVhLcHZjcWc?oc=5",
-      "pubDate": "2026-12-04T11:00:00.000Z",
-      "description": "TikTok Star Nara Smith Is Cooking Up A Multi-Million-Dollar Media Brand&nbsp;&nbsp;Forbes",
-      "source": "Google News"
     },
     {
       "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
