@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11T22:35:38.509Z",
+  "timestamp": "2026-12-11T22:40:50.413Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T22:34:59.000Z",
+      "pubDate": "2026-12-11T22:34:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -304,7 +304,7 @@
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -444,7 +444,7 @@
     },
     {
       "title": "Basic Figures on Fails (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "pubDate": "2026-12-10T07:30:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -479,21 +479,21 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Corporate Goods Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -591,7 +591,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -605,7 +605,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -618,10 +618,10 @@
       "source": "Google News"
     },
     {
-      "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992",
+      "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992 - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjV0RTZ5MVlzc0JWbldmajd6TUJBMFNXZW96M1JFcTZMZDFWTVlSeDdXSXVoVTFucTM3bW5GMXBseWY4WF96b1JTV2J0UTBxajVVZ1lBMFg1YmJRdldFckRnMmlPZFZRVnBzZHhkQkNHWmkzNGFRUlB2QUNTa3gxTEhVb1dqQUt5Mzd1ZlBFUERpaXRFQm5QSmtqMFJldFpyQi1nckZycG9uYUlSaUtDVlptLXpSUQ?oc=5",
       "pubDate": "2026-12-08T21:27:30.000Z",
-      "description": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992&nbsp;&nbsp;Bloomberg.com",
+      "description": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
@@ -661,7 +661,7 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
