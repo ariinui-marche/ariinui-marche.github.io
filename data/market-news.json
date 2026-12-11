@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11T21:05:41.800Z",
+  "timestamp": "2026-12-11T21:10:48.429Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T20:59:59.000Z",
+      "pubDate": "2026-12-11T21:01:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -443,13 +443,6 @@
       "source": "European Central Bank"
     },
     {
-      "title": "Appointments to the Payments System Board",
-      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "pubDate": "2026-12-10T05:45:00.000Z",
-      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "source": "Reserve Bank of Australia"
-    },
-    {
       "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczVPWW1zak91VE9zQmtJZDdIbHZ0RnUyVl9ZRHZPVHNpbnQzZEl1T1BueWZYQUdydElVaUlLZmx6SG1YakhrZGw3NGlDalBrSU5lMEI0VTh2dDlybnY1bGVBRFQ2cnhKZmlRcHhlc0NWQjluV1lhSDdfRTFtdHRyTjBBZ1FTVE45RTZmcWtpQm9RZVFyZEFTa2d3SDN2bHFwZFQtWl96SmtaWFU5OUp3?oc=5",
       "pubDate": "2026-12-10T05:23:00.000Z",
@@ -672,6 +665,13 @@
       "pubDate": "2026-12-08T00:00:00.000Z",
       "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "pubDate": "2026-12-07T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
