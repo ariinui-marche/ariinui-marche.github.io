@@ -1,45 +1,80 @@
 {
-  "timestamp": "2026-12-11T20:10:46.934Z",
+  "timestamp": "2026-12-11T20:15:55.966Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T20:01:59.000Z",
+      "pubDate": "2026-12-11T20:13:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay",
-      "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
-      "pubDate": "2026-12-11T19:55:02.000Z",
+      "title": "Wall St bounces back with pause in AI selling, decline in oil",
+      "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+      "pubDate": "2026-12-11T20:12:53.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
-      "link": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
-      "pubDate": "2026-12-11T19:54:45.000Z",
+      "title": "Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+      "link": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576",
+      "pubDate": "2026-12-11T20:12:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
+      "link": "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581",
+      "pubDate": "2026-12-11T20:12:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "These stocks could gain if Iran war ends",
+      "link": "https://www.investing.com/news/stock-market-news/these-stocks-could-gain-if-iran-war-ends-93CH-5082580",
+      "pubDate": "2026-12-11T20:08:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Brazil fiscal bill includes little-publicized bank tax measure, raising questions",
+      "link": "https://www.investing.com/news/economy-news/brazil-fiscal-bill-includes-littlepublicized-bank-tax-measure-raising-questions-5082579",
+      "pubDate": "2026-12-11T20:07:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fed’s Waller says he read email on rate demands from Trump, and \"deleted it\"",
+      "link": "https://www.investing.com/news/economy-news/feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it-5082578",
+      "pubDate": "2026-12-11T20:07:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "FNB Corporation elects Mari Oishi to its board of directors",
+      "link": "https://www.investing.com/news/company-news/fnb-corporation-elects-mari-oishi-to-its-board-of-directors-93CH-5082575",
+      "pubDate": "2026-12-11T20:04:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "RH earnings analysis: questions answered and next catalysts",
+      "link": "https://www.investing.com/news/stock-market-news/rh-earnings-analysis-questions-answered-and-next-catalysts-93CH-5082571",
+      "pubDate": "2026-12-11T20:00:23.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "Fed policymakers express concerns about inflation path",
       "link": "https://www.investing.com/news/economy-news/fed-policymakers-express-concerns-about-inflation-path-5082488",
-      "pubDate": "2026-12-11T19:48:37.000Z",
+      "pubDate": "2026-12-11T20:00:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Semiconductors could rally as analyst sees US-Iran war risk fading",
-      "link": "https://www.investing.com/news/stock-market-news/semiconductors-could-rally-as-analyst-sees-usiran-war-risk-fading-5082562",
-      "pubDate": "2026-12-11T19:47:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall St bounces back with pause in AI selling, decline in oil",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
-      "pubDate": "2026-12-11T19:42:18.000Z",
+      "title": "Planet Labs earnings analysis: questions answered and next catalysts",
+      "link": "https://www.investing.com/news/stock-market-news/planet-labs-earnings-analysis-questions-answered-and-next-catalysts-93CH-5082569",
+      "pubDate": "2026-12-11T19:59:51.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -49,41 +84,6 @@
       "pubDate": "2026-12-11T19:42:01.000Z",
       "description": "BlackRock's new paper finds just $31B in tokenized assets against a $319T market and says only some crypto tokens may win.\nThe post BlackRock Sees a $319 Trillion Opportunity Coming to Crypto appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Donegal Group director sells $21,996 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/donegal-group-director-sells-21996-in-common-stock-93CH-5082554",
-      "pubDate": "2026-12-11T19:31:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Donegal Group director sells $76,556 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/donegal-group-director-sells-76556-in-stock-93CH-5082553",
-      "pubDate": "2026-12-11T19:30:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Fed’s Cook says financial system remains resilient amid volatility",
-      "link": "https://www.investing.com/news/economy-news/feds-cook-says-financial-system-remains-resilient-amid-volatility-5082547",
-      "pubDate": "2026-12-11T19:26:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Revolve at KeyBanc Capital Markets Consumer Conference: growth shifts to harvest",
-      "link": "https://www.investing.com/news/transcripts/revolve-at-keybanc-capital-markets-consumer-conference-growth-shifts-to-harvest-93CH-5082545",
-      "pubDate": "2026-12-11T19:25:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US appeals court upholds freeze on Nexstar, Tegna merger",
-      "link": "https://www.investing.com/news/stock-market-news/us-appeals-court-upholds-freeze-on-nexstar-tegna-merger-5082523",
-      "pubDate": "2026-12-11T19:24:43.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Cook, Continuous Improvement in Financial Stability Analysis",
@@ -520,13 +520,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Canadian dollar hits two-week low as investors bet on BoC rate hike pause",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmV6Rk5jNFZ3Y0RnOFBLdmJUV2Q1bTdGWmxlaTBlTHI2aWMyR0ZESVh3TUlJSTc2OWZOOW9LaUVNMmhaVFdsWDYyOGdsdXZOeksyb0Rpc3RXNnU0UnJYaUhhd3p1YWJ0MDYxUEZpb3l0Y0hzQXFoYkdYVVRLMmVYMV9uemNCRDBIVWdVcjJlVE1Qd1Bpd09pN2lWUVVJYXJNdXNGUmZ6SkV4NXE1aV9NQU5CRGVRaEIxV1E?oc=5",
-      "pubDate": "2026-12-09T20:14:58.000Z",
-      "description": "Canadian dollar hits two-week low as investors bet on BoC rate hike pause&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "pubDate": "2026-12-09T19:00:00.000Z",
@@ -672,6 +665,13 @@
       "pubDate": "2026-12-08T00:00:00.000Z",
       "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "pubDate": "2026-12-07T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
