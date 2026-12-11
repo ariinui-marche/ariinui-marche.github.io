@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-11T07:20:52.512Z",
+  "timestamp": "2026-12-11T07:25:36.598Z",
   "items": [
+    {
+      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-11T07:21:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Exclusive-Europeans split on Tesla’s self-driving tech as EU vote nears",
       "link": "https://www.investing.com/news/stock-market-news/exclusiveeuropeans-split-on-teslas-selfdriving-tech-as-eu-vote-nears-5081177",
@@ -35,13 +42,6 @@
       "pubDate": "2026-12-11T07:12:24.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T07:11:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "UK GDP stalls in October, missing forecasts as manufacturing output falls",
@@ -233,6 +233,13 @@
       "source": "BeInCrypto"
     },
     {
+      "title": "Higher rate expectations boost US dollar",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
+      "pubDate": "2026-12-10T20:58:51.000Z",
+      "description": "Higher rate expectations boost US dollar&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Sites selected in US, Canada for 2027 CONCACAF Gold Cup",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDlWOHl5bHB3UGdlcC1XcDZUOFltWTFicnctaFhzVDl2UHZ6bGVzTDRhTW01YUNzanJVNm45Wl91dnpsZHY0WUlmcTNKYWYwbWw5bFZMakd0T3pLMEZLTG9UM3dZX29HWEQzeHY4VTA5S2RhTmZJQzJuMzBuVDFCNFRIM1pxSGwwQWFES2NqQ01oR0JBRlRMSkZESzE5WXg2ejE0SQ?oc=5",
       "pubDate": "2026-12-10T20:45:40.000Z",
@@ -357,13 +364,6 @@
       "pubDate": "2026-12-10T05:22:52.000Z",
       "description": "Dollar strengthens as higher U.S. rates support gains&nbsp;&nbsp;CNBC",
       "source": "Google News"
-    },
-    {
-      "title": "Higher rate expectations boost US dollar",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
-      "pubDate": "2026-12-10T03:01:00.000Z",
-      "description": "Higher rate expectations boost US dollar&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs",
