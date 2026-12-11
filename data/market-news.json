@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T18:20:48.276Z",
+  "timestamp": "2026-12-11T18:25:42.406Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
@@ -98,6 +98,13 @@
       "pubDate": "2026-12-11T16:10:19.000Z",
       "description": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "pubDate": "2026-12-11T16:00:00.000Z",
+      "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve"
     },
     {
       "title": "Satoshi&#039;s $50 Billion in Bitcoin Never Moved, and His Code Style Points to Microsoft",
@@ -345,6 +352,13 @@
       "source": "Google News"
     },
     {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "pubDate": "2026-12-10T16:45:00.000Z",
+      "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Canadian dollar hits 20-month low as US inflation data boosts greenback",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemVyc082d2NVODlPeUhxWnJJQkh5U2lISVZieFdnYVdjT05saW5OdU9OS1NEUWxoUGYzSmhwY1c3amN4OTZFUDMwcExxb3VpZFNFVlJzZUphRzZkOEY3eEF6eVVwRE8tTzZzZ0dOUi1taWVFdUp4OHF4aHpzd2VlYUw1M01kWjRSZ3FyMG5Rclk4TXRwZDZnRlZyRUp5QjZoWEhUbmFZaUYyMFRjVFlwRUl3QmpUZw?oc=5",
       "pubDate": "2026-12-10T16:25:17.000Z",
@@ -506,6 +520,20 @@
       "source": "Reuters"
     },
     {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "pubDate": "2026-12-09T19:00:00.000Z",
+      "description": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "pubDate": "2026-12-09T19:00:00.000Z",
+      "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
       "pubDate": "2026-12-09T17:30:00.000Z",
@@ -653,6 +681,13 @@
       "source": "Bank of England"
     },
     {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "pubDate": "2026-12-04T21:30:00.000Z",
+      "description": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
       "pubDate": "2026-12-04T13:00:00.000Z",
@@ -665,41 +700,6 @@
       "pubDate": "2026-12-04T08:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-      "pubDate": "2026-11-25T12:25:00.000Z",
-      "description": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Cook, The U.S. Economy in Global Context",
-      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-      "pubDate": "2026-11-20T17:15:00.000Z",
-      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Waller, Opening Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-      "pubDate": "2026-11-20T13:25:00.000Z",
-      "description": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
-      "pubDate": "2026-11-19T14:25:00.000Z",
-      "description": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America:  Progress, Challenges, and the Road Ahead,” Bras&iacute;lia, Brazil",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Barr, Investing in America’s Underserved Communities",
-      "link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-      "pubDate": "2026-11-18T18:35:00.000Z",
-      "description": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
-      "source": "Federal Reserve"
     }
   ]
 }
