@@ -1,17 +1,52 @@
 {
-  "timestamp": "2026-12-11T10:25:43.094Z",
+  "timestamp": "2026-12-11T10:31:09.259Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T10:18:00.000Z",
+      "pubDate": "2026-12-11T10:28:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Citigroup injects $2.4 billion in India operations, Bloomberg News reports",
+      "title": "Will the BoE hike rates next week? Here’s what BofA expects",
+      "link": "https://www.investing.com/news/economic-indicators/will-the-boe-hike-rates-next-week-heres-what-bofa-expects-5081464",
+      "pubDate": "2026-12-11T10:24:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sunrise shares fall after Citi downgrade",
+      "link": "https://www.investing.com/news/stock-market-news/sunrise-shares-fall-after-citi-downgrade-93CH-5081463",
+      "pubDate": "2026-12-11T10:23:41.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Citi forecasts Turkey current account deficit widening through 2027",
+      "link": "https://www.investing.com/news/economy-news/citi-forecasts-turkey-current-account-deficit-widening-through-2027-93CH-5081462",
+      "pubDate": "2026-12-11T10:22:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin slides to $47k, but set for first positive week in 10",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884",
+      "pubDate": "2026-12-11T10:18:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lego to take full ownership of Legoland, Madame Tussauds owner Merlin",
+      "link": "https://www.investing.com/news/stock-market-news/lego-to-take-full-ownership-of-legoland-madame-tussauds-owner-merlin-5081460",
+      "pubDate": "2026-12-11T10:18:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Citigroup injects $2.4 billion to expand India operations, Bloomberg News reports",
       "link": "https://www.investing.com/news/stock-market-news/citigroup-injects-24-billion-in-india-operations-bloomberg-news-reports-5081457",
-      "pubDate": "2026-12-11T10:12:54.000Z",
+      "pubDate": "2026-12-11T10:18:24.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -44,34 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Brunswick CEO sells $2.60M in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/brunswick-ceo-sells-260m-in-common-stock-93CH-5081452",
-      "pubDate": "2026-12-11T10:00:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Chewy chief accounting officer sells $19,750 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/chewy-chief-accounting-officer-sells-19750-in-stock-93CH-5081451",
-      "pubDate": "2026-12-11T10:00:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nissan to invest $1.4 billion in three US plants",
-      "link": "https://www.investing.com/news/stock-market-news/nissan-to-invest-14-billion-in-three-us-plants-5081450",
-      "pubDate": "2026-12-11T10:00:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European shares hit two-week low as energy and banks lead selloff",
-      "link": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
-      "pubDate": "2026-12-11T10:00:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
       "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
       "pubDate": "2026-12-11T10:00:00.000Z",
@@ -84,13 +91,6 @@
       "pubDate": "2026-12-11T10:00:00.000Z",
       "description": "Given at CLS FX Market Leaders Shaping FX event, London",
       "source": "Bank of England"
-    },
-    {
-      "title": "Stocks slide as AI fears linger, boosting US bonds",
-      "link": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
-      "pubDate": "2026-12-11T09:54:17.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win",
@@ -163,13 +163,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Dollar reigns supreme as investors sour on AI trade",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXV1Q3Q2R3JNLUpITFdVN05OTFJNcHVkOXdpV2VFNVFQTi1tVzhRVjBMaTgza3RnT3NsT3dKelNwdDBfdGFWbjRSbkZuSV96UExVcEctWnE0YmExOUdQdjBaSDF1ZUo2MmlYQjU4QXN4OGRNWThLTEZ0cy1HNmR5Zzlvb0VoR3dzclUxZFRqeFE?oc=5",
-      "pubDate": "2026-12-11T07:00:59.000Z",
-      "description": "Dollar reigns supreme as investors sour on AI trade&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
       "pubDate": "2026-12-11T06:54:29.000Z",
@@ -182,6 +175,13 @@
       "pubDate": "2026-12-11T06:54:00.000Z",
       "description": "Fundamentals in Driving Seat for Dollar&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "Stocks dive on AI financing worries, boosting bonds and dollar",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+      "pubDate": "2026-12-11T06:53:12.000Z",
+      "description": "Stocks dive on AI financing worries, boosting bonds and dollar&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Cramer&#039;s Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
