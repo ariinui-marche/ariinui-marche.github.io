@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-11T14:55:43.382Z",
+  "timestamp": "2026-12-11T15:01:21.209Z",
   "items": [
+    {
+      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-11T15:00:21.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Why is Alphabet stock sliding today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5082310",
@@ -70,13 +77,6 @@
       "pubDate": "2026-12-11T14:48:59.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T14:46:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "ECB considers 'cryptographic agility' to protect digital euro",
