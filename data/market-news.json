@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-11T19:20:51.796Z",
+  "timestamp": "2026-12-11T19:25:41.461Z",
   "items": [
+    {
+      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-11T19:23:01.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Cook, Continuous Improvement in Financial Stability Analysis",
       "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
       "pubDate": "2026-12-11T19:15:00.000Z",
       "description": "Speech At the New York Association for Business Economics, New York, New York",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T19:13:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Goldman Sachs’ top tools sector picks heading into 2027",
@@ -84,6 +84,13 @@
       "pubDate": "2026-12-11T19:00:20.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia Stock Hits a 2026 Low as Nearly $2.8 Trillion Vanishes Since October",
+      "link": "https://beincrypto.com/nvidia-stock-2026-low-2-8-trillion/",
+      "pubDate": "2026-12-11T19:00:00.000Z",
+      "description": "Nvidia (NVDA) stock fell to its lowest level of 2026 on Friday, trading near $125. The slide has erased roughly $2.8 trillion in market value since early October. Mounting probes weigh on the shares, yet many analysts still see room for a r",
+      "source": "BeInCrypto"
     },
     {
       "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
@@ -280,13 +287,6 @@
       "pubDate": "2026-12-11T08:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "BeInCrypto to Host TxFlow Fireside Chat Featuring TxFlow, ETHGlobal and DefiLlama",
-      "link": "https://beincrypto.com/beincrypto-host-txflow-fireside-chat-ethglobal-defillama/",
-      "pubDate": "2026-12-11T07:47:38.000Z",
-      "description": "BeInCrypto will host the second TxFlow Fireside Chat, titled The Trust Stack of Onchain Finance, on Tuesday, December 15, at 3:00 PM UTC. The session brings together voices from infrastructure, data and the builder community to discuss what",
-      "source": "BeInCrypto"
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
