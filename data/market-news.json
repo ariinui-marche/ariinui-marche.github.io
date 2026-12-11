@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11T01:10:47.424Z",
+  "timestamp": "2026-12-11T01:15:48.427Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T01:08:00.000Z",
+      "pubDate": "2026-12-11T01:08:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -168,13 +168,6 @@
       "pubDate": "2026-12-10T18:45:34.000Z",
       "description": "The FDIC finalized its stablecoin rule for state banks, but holders get no deposit insurance and crypto capital rules wait.\nThe post America&#039;s Biggest Stablecoin Shift Is Official, But Banks Still Face One Unknown appeared first on BeI",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Stocks fall, dollar rises as rate-hike outlook in focus",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-      "pubDate": "2026-12-10T18:13:43.000Z",
-      "description": "Stocks fall, dollar rises as rate-hike outlook in focus&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Gold Crashes Toward Its Worst Year Since 2013",
@@ -656,6 +649,13 @@
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "pubDate": "2026-12-07T06:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Consumption Activity Index",
+      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "pubDate": "2026-12-07T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
