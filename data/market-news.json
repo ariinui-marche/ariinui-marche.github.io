@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-11T16:55:42.581Z",
+  "timestamp": "2026-12-11T17:01:21.312Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T16:55:00.000Z",
+      "pubDate": "2026-12-11T17:00:15.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Earnings call transcript: Quanex tops Q4 2026 estimates but keeps cautious tone",
+      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-quanex-tops-q4-2026-estimates-but-keeps-cautious-tone-93CH-5082431",
+      "pubDate": "2026-12-11T16:54:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US dollar set for eighth straight weekly gain against euro",
+      "link": "https://www.investing.com/news/economy-news/king-dollar-reigns-as-ai-trade-turns-sour-5080840",
+      "pubDate": "2026-12-11T16:48:18.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "2026-12-11 - Press release\t - Silvan Wildhaber nominated for election to Bank Council of Swiss National Bank",
@@ -14,6 +28,48 @@
       "pubDate": "2026-12-11T16:45:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Why is Nuvation Bio stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-nuvation-bio-stock-rallying-today-93CH-5082425",
+      "pubDate": "2026-12-11T16:44:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US House passes five-year farm bill, including food aid provision backed by Democrats",
+      "link": "https://www.investing.com/news/commodities-news/us-house-passes-fiveyear-farm-bill-including-food-aid-provision-backed-by-democrats-5082400",
+      "pubDate": "2026-12-11T16:42:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "GigaCloud Technology stock hits all-time high at 73.25 USD",
+      "link": "https://www.investing.com/news/company-news/gigacloud-technology-stock-hits-alltime-high-at-7325-usd-93CH-5082422",
+      "pubDate": "2026-12-11T16:39:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US Senate poised to pass spending bill to avert government shutdown",
+      "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
+      "pubDate": "2026-12-11T16:36:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dell shares slide as Nscale financing woes put AI data center project on hold",
+      "link": "https://www.investing.com/news/stock-market-news/dell-shares-slide-as-nscale-financing-woes-put-ai-data-center-project-on-hold-5082421",
+      "pubDate": "2026-12-11T16:36:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Earnings call transcript: Johnson Outdoors misses Q4 2026 estimates as stock falls",
+      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-johnson-outdoors-misses-q4-2026-estimates-as-stock-falls-93CH-5082420",
+      "pubDate": "2026-12-11T16:36:08.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Poland stocks lower at close of trade; WIG30 down 1.33%",
@@ -33,62 +89,6 @@
       "title": "Saker Aviation Services insider buys $10,140 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/saker-aviation-services-insider-buys-10140-in-stock-93CH-5082417",
       "pubDate": "2026-12-11T16:30:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Court says US improperly withheld California highway funding",
-      "link": "https://www.investing.com/news/economy-news/court-says-us-improperly-withheld-california-highway-funding-5082416",
-      "pubDate": "2026-12-11T16:30:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Kyiv blast kills general, Ukraine calls attack terrorism",
-      "link": "https://www.investing.com/news/commodities-news/kyiv-blast-kills-general-ukraine-calls-attack-terrorism-5082272",
-      "pubDate": "2026-12-11T16:30:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Denmark stocks lower at close of trade; OMX Copenhagen 20 down 0.73%",
-      "link": "https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-073-5082413",
-      "pubDate": "2026-12-11T16:30:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US House passes five-year farm bill, including food aid provision backed by Democrats",
-      "link": "https://www.investing.com/news/commodities-news/us-house-passes-fiveyear-farm-bill-including-food-aid-provision-backed-by-democrats-5082400",
-      "pubDate": "2026-12-11T16:24:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US stocks bounce back as oil prices tumble",
-      "link": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
-      "pubDate": "2026-12-11T16:24:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall Street edges higher as tech rebounds, but AI funding concerns keep investors",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
-      "pubDate": "2026-12-11T16:20:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nuvation Bio stock rises nearly 5% as EU panel backs lung cancer drug",
-      "link": "https://www.investing.com/news/stock-market-news/nuvation-bio-stock-rises-nearly-5-as-eu-panel-backs-lung-cancer-drug-5082409",
-      "pubDate": "2026-12-11T16:18:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Brighthouse Financial stock hits 52-week low at 8.34 USD",
-      "link": "https://www.investing.com/news/company-news/brighthouse-financial-stock-hits-52week-low-at-834-usd-93CH-5082408",
-      "pubDate": "2026-12-11T16:16:41.000Z",
       "description": "",
       "source": "Investing.com"
     },
