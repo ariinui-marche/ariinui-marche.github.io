@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-11T02:40:52.669Z",
+  "timestamp": "2026-12-11T02:45:50.845Z",
   "items": [
+    {
+      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-11T02:37:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
       "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-11T02:36:21.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T02:33:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Cloudflare co-chair Michelle Zatlyn sells $5.7M in stock",
