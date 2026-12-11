@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T15:31:04.945Z",
+  "timestamp": "2026-12-11T15:35:38.330Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16878,7 +16878,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "0.0%",
-      "actual": ""
+      "actual": "0.1%"
     },
     {
       "title": "FOMC Member Waller Speaks",
