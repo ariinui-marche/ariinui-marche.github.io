@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T01:40:49.736Z",
+  "timestamp": "2026-12-11T01:45:47.459Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16921,7 +16921,7 @@
       "country": "JPY",
       "date": "2026-12-13T23:50:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "26",
       "previous": "24",
       "actual": "",
       "src": "tv"
