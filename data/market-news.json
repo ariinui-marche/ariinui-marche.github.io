@@ -1,73 +1,87 @@
 {
-  "timestamp": "2026-12-11T15:55:41.133Z",
+  "timestamp": "2026-12-11T16:01:20.293Z",
   "items": [
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "pubDate": "2026-12-11T16:00:00.000Z",
+      "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve"
+    },
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T15:48:18.000Z",
+      "pubDate": "2026-12-11T15:58:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Dell, Chevron among market cap stock movers on Friday",
-      "link": "https://www.investing.com/news/stock-market-news/dell-chevron-among-market-cap-stock-movers-on-friday-93CH-5082358",
-      "pubDate": "2026-12-11T15:35:58.000Z",
+      "title": "SEC declares FreeCast resale amendment effective, enabling shareholder sales",
+      "link": "https://www.investing.com/news/sec-filings/sec-declares-freecast-resale-amendment-effective-enabling-shareholder-sales-93CH-5082374",
+      "pubDate": "2026-12-11T15:52:42.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Sonos at KeyBanc Capital Markets Consumer Conference: growth returns",
-      "link": "https://www.investing.com/news/transcripts/sonos-at-keybanc-capital-markets-consumer-conference-growth-returns-93CH-5082357",
-      "pubDate": "2026-12-11T15:31:29.000Z",
+      "title": "Why is Royal Caribbean Cruises stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-cruises-stock-rallying-today-93CH-5082373",
+      "pubDate": "2026-12-11T15:52:11.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Anthropic CEO Dario Amodei named Time’s ’Person of the Year’",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5082355",
-      "pubDate": "2026-12-11T15:30:42.000Z",
+      "title": "Earnings call transcript: EnWave posts weak Q4 2026 results as royalties rise",
+      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-enwave-posts-weak-q4-2026-results-as-royalties-rise-93CH-5082371",
+      "pubDate": "2026-12-11T15:49:25.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Wall St seesaws as AI recovery is met with oil weakness, rate-hike bets",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
-      "pubDate": "2026-12-11T15:30:25.000Z",
+      "title": "Lennox declares $1.36 quarterly dividend, sets 2027 annual meeting",
+      "link": "https://www.investing.com/news/company-news/lennox-declares-136-quarterly-dividend-sets-2027-annual-meeting-93CH-5082370",
+      "pubDate": "2026-12-11T15:48:30.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.59%",
-      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-059-5082347",
-      "pubDate": "2026-12-11T15:30:04.000Z",
+      "title": "Why is Carnival stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-carnival-stock-rallying-today-93CH-5082368",
+      "pubDate": "2026-12-11T15:48:05.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "U.S. stocks find footing amid AI jitters, oil price drop",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
-      "pubDate": "2026-12-11T15:24:46.000Z",
+      "title": "Integrated Quantum Technologies Expands Intellectual Property Portfolio with SIFER Patent Application for Secure Enterprise Data Transmission",
+      "link": "https://www.investing.com/news/company-news/integrated-quantum-technologies-expands-intellectual-property-portfolio-with-sifer-patent-application-for-secure-enterprise-data-transmission-5082366",
+      "pubDate": "2026-12-11T15:44:29.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Temasek, Universal Music Group launch $800 million venture to invest in Chinese music catalogues",
-      "link": "https://www.investing.com/news/stock-market-news/temasek-universal-music-group-launch-800-million-venture-to-invest-in-chinese-music-catalogues-5081120",
-      "pubDate": "2026-12-11T15:24:20.000Z",
+      "title": "Turkey opens competition probe into Universal, Sony and Warner over music platform agreements",
+      "link": "https://www.investing.com/news/stock-market-news/turkey-opens-competition-probe-into-universal-sony-and-warner-over-music-platform-agreements-5081935",
+      "pubDate": "2026-12-11T15:42:17.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Exclusive: J&J Snack Foods CEO sees return to growth after transition year",
-      "link": "https://www.investing.com/news/stock-market-news/exclusive-jj-snack-foods-ceo-sees-return-to-growth-after-transition-year-5082346",
-      "pubDate": "2026-12-11T15:24:13.000Z",
+      "title": "Moderna flu vaccine gets positive EU opinion for adults 50+",
+      "link": "https://www.investing.com/news/company-news/moderna-flu-vaccine-gets-positive-eu-opinion-for-adults-50-93CH-5082364",
+      "pubDate": "2026-12-11T15:40:32.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "BJ’s Wholesale Club secures $1 billion unsecured revolving credit facility",
-      "link": "https://www.investing.com/news/sec-filings/bjs-wholesale-club-secures-1-billion-unsecured-revolving-credit-facility-93CH-5082345",
-      "pubDate": "2026-12-11T15:22:47.000Z",
+      "title": "Tesla’s Optimus ambitions are already priced into the stock, Wells Fargo says",
+      "link": "https://www.investing.com/news/stock-market-news/teslas-optimus-ambitions-are-already-priced-into-the-stock-wells-fargo-says-5082363",
+      "pubDate": "2026-12-11T15:39:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Brighthouse Financial stock hits 52-week low at $9.11",
+      "link": "https://www.investing.com/news/company-news/brighthouse-financial-stock-hits-52week-low-at-911-93CH-5082362",
+      "pubDate": "2026-12-11T15:38:45.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -77,13 +91,6 @@
       "pubDate": "2026-12-11T15:19:42.000Z",
       "description": "BitOK found Satoshi's 1.1 million BTC untouched since 2010, traced last week's transfer to another miner, and linked his code to Microsoft.\nThe post Satoshi&#039;s $50 Billion in Bitcoin Never Moved, and His Code Style Points to Microsoft a",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "HubSpot stock hits 52-week low at 169.47 USD",
-      "link": "https://www.investing.com/news/company-news/hubspot-stock-hits-52week-low-at-16947-usd-93CH-5082340",
-      "pubDate": "2026-12-11T15:18:43.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Bill Gates Expects a Major AI Cyberattack Almost Every Week in 2027",
@@ -223,6 +230,13 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPekVKc0wyVVZjVFZJNnNuZUxNSjl2WTE2NDl3bE1jTVdhQ2g1MkRnRkxId204UzRwelFlV3FLSHNMdjJ3dU5xcDk1WVlGUlVCelMtZEl6cWpnR0VhNm5JT2dkS0t2VTliUkhjMHBwclBqMEd2NGtQMmRDOEpfeTJDNEEyc3ZEdXZ4cGk5dDZCOWhfVnM5aC00cUtMekNiYWthOU84X0FleVJFbk9IR25GVHBza1FuMG82R0VnMw?oc=5",
       "pubDate": "2026-12-11T08:53:44.000Z",
       "description": "Dollar crunch pushes Malawi's health system to the brink&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Bitcoin's defences hold 'for now' | Inside ETFs",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA1aWlfTHBOUUVBVXg1Y2RNZXRGMHA1Z2kybE9wSHlsc244YUFYcEdYNG91bkVCWWpXbV9RWVAwZl94ODhy?oc=5",
+      "pubDate": "2026-12-11T08:23:16.000Z",
+      "description": "Bitcoin's defences hold 'for now' | Inside ETFs&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -653,13 +667,6 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "The WSJ Dollar Index Falls 0.17% to 99.34",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
-      "pubDate": "2026-12-07T23:22:00.000Z",
-      "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
       "link": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
       "pubDate": "2026-12-07T09:15:00.000Z",
@@ -693,13 +700,6 @@
       "pubDate": "2026-12-04T08:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "pubDate": "2026-12-01T21:00:00.000Z",
-      "description": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve"
     }
   ]
 }
