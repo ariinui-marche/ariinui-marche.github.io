@@ -1,24 +1,59 @@
 {
-  "timestamp": "2026-12-11T19:10:47.518Z",
+  "timestamp": "2026-12-11T19:15:50.564Z",
   "items": [
+    {
+      "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+      "pubDate": "2026-12-11T19:15:00.000Z",
+      "description": "Speech At the New York Association for Business Economics, New York, New York",
+      "source": "Federal Reserve"
+    },
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T19:04:59.000Z",
+      "pubDate": "2026-12-11T19:14:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay",
-      "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
-      "pubDate": "2026-12-11T18:54:34.000Z",
+      "title": "OpenAI launches GPT-6.3 Astra with persistent mode",
+      "link": "https://www.investing.com/news/stock-market-news/openai-launches-gpt63-astra-with-persistent-mode-5082522",
+      "pubDate": "2026-12-11T19:02:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "OPEC monthly report among economic data due Monday",
+      "link": "https://www.investing.com/news/stock-market-news/opec-monthly-report-among-economic-data-due-monday-93CH-5082521",
+      "pubDate": "2026-12-11T19:00:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oracle, Dave & Buster’s, and more set to report earnings Friday",
+      "link": "https://www.investing.com/news/stock-market-news/oracle-dave--busters-and-more-set-to-report-earnings-friday-93CH-5082520",
+      "pubDate": "2026-12-11T19:00:31.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "White House to proceed with hearing for Fed’s Cook despite lawyer’s objections",
       "link": "https://www.investing.com/news/economy-news/white-house-to-proceed-with-hearing-for-feds-cook-despite-lawyers-objections-5082516",
-      "pubDate": "2026-12-11T18:54:23.000Z",
+      "pubDate": "2026-12-11T19:00:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Axiom Solutions International to be spun off from Flex, Nasdaq trading set for January",
+      "link": "https://www.investing.com/news/sec-filings/axiom-solutions-international-to-be-spun-off-from-flex-nasdaq-trading-set-for-january-93CH-5082518",
+      "pubDate": "2026-12-11T18:56:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US Senate tees up vote to avert shutdown, but daylight saving time dispute threatens delay",
+      "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
+      "pubDate": "2026-12-11T18:54:34.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -47,34 +82,6 @@
       "title": "Wall Street edges up as tech rebounds, but AI funding concerns keep investors wary",
       "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
       "pubDate": "2026-12-11T18:46:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "GE Aerospace declares $0.47 dividend payable January 2027",
-      "link": "https://www.investing.com/news/company-news/ge-aerospace-declares-047-dividend-payable-january-2027-93CH-5082510",
-      "pubDate": "2026-12-11T18:44:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan’s Nissan to invest $1.4 billion in three US auto plants",
-      "link": "https://www.investing.com/news/stock-market-news/nissan-to-invest-14-billion-in-three-us-plants-5081450",
-      "pubDate": "2026-12-11T18:42:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Family behind Lego to take full control of Legoland operator Merlin",
-      "link": "https://www.investing.com/news/stock-market-news/lego-to-take-full-ownership-of-legoland-madame-tussauds-owner-merlin-5081460",
-      "pubDate": "2026-12-11T18:42:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Gold rises as dollar, yields dip amid stock market selloff",
-      "link": "https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
-      "pubDate": "2026-12-11T18:42:17.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -679,13 +686,6 @@
       "pubDate": "2026-12-07T08:30:00.000Z",
       "description": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
       "source": "Bank of England"
-    },
-    {
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "pubDate": "2026-12-04T21:30:00.000Z",
-      "description": "Federal Reserve Board announces approval of application by First Bancorp",
-      "source": "Federal Reserve"
     },
     {
       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
