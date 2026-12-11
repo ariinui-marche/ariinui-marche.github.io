@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11T04:05:38.648Z",
+  "timestamp": "2026-12-11T04:10:49.034Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T04:02:01.000Z",
+      "pubDate": "2026-12-11T04:04:03.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -91,6 +91,13 @@
       "pubDate": "2026-12-11T03:05:57.000Z",
       "description": "Rupee's anti-AI trade tailwind offers buffer against biggest dollar surge this year&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Yen Hovers Above 161 as Katayama Reiterates FX Stance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT?oc=5",
+      "pubDate": "2026-12-11T02:33:00.000Z",
+      "description": "Yen Hovers Above 161 as Katayama Reiterates FX Stance&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "Palantir&#039;s Karp Pitches Sovereign AI, Says Closed Models Learn From Customers",
@@ -189,13 +196,6 @@
       "pubDate": "2026-12-10T21:00:00.000Z",
       "description": "Stablecoins top the EU's MiCA survey, but bank-deposit reserve rules still squeeze Circle's USDC in Europe.\nThe post Dollar Stablecoins Win EU Survey, but MiCA Rules Still Squeeze USDC appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Higher rate expectations boost US dollar",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
-      "pubDate": "2026-12-10T20:58:51.000Z",
-      "description": "Higher rate expectations boost US dollar&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Sites selected in US, Canada for 2027 CONCACAF Gold Cup",
@@ -318,7 +318,7 @@
     },
     {
       "title": "Basic Figures on Fails (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "pubDate": "2026-12-10T07:30:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -352,22 +352,29 @@
       "source": "Google News"
     },
     {
+      "title": "Higher rate expectations boost US dollar",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
+      "pubDate": "2026-12-10T03:01:00.000Z",
+      "description": "Higher rate expectations boost US dollar&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Corporate Goods Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -500,7 +507,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -514,7 +521,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -570,7 +577,7 @@
     },
     {
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -584,7 +591,7 @@
     },
     {
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -622,13 +629,6 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
       "pubDate": "2026-12-07T12:06:00.000Z",
       "description": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?&nbsp;&nbsp;MarketWatch",
-      "source": "Google News"
-    },
-    {
-      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCWmpwU1Rxc3lDRmpXSkc1bnpnVHNuX3pLN3ViTUZEcDNUMGJyOWtxRmx1UTkxWWxQS1pXUnlMeVltVF92WmJObUFLMDAyRjU5MElSdEUxaUhhMFNLdEg5Qi05WnNKYWdhU2ZFTURaYjdVcVnSAXhBVV95cUxNNzhhVzBqalY4N3Q4Z1JTOW4zM2U4NE1WRW5hMWxEclhUbk1abjBOQ2VXZThCWWRiblNqaUMxRFFZWWNzZjB3UEdkREQzcnFEcDhVbEE0TXktT2V0S2xsOXVsZmhBaE96eGh6YWdzV2c1ZFZWQkxHSS0?oc=5",
-      "pubDate": "2026-12-07T11:01:00.000Z",
-      "description": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
