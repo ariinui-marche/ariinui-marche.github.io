@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T19:05:38.871Z",
+  "timestamp": "2026-12-11T19:10:47.518Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
@@ -79,6 +79,13 @@
       "source": "Investing.com"
     },
     {
+      "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+      "pubDate": "2026-12-11T16:48:07.000Z",
+      "description": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "2026-12-11 - Press release\t - Silvan Wildhaber nominated for election to Bank Council of Swiss National Bank",
       "link": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261211_2",
       "pubDate": "2026-12-11T16:45:00.000Z",
@@ -125,13 +132,6 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZGRxMzFNN2V5Q05ldFRyX3RVbDQ3dXZqYzRJdjgtLXNVcG12NXM4X2pzNG5LR1lLVEtONWQwemZZV0xLRm9FVUExTWpiS19STGk1dVZhZnM1THI1QklIUElaa3BNYWJsWWlfYXo0c2lTbE50cVR6MXg0RGFpNld0TFhQVUtwbFphcGo1WjkwSXlBMVMwblAzdVpTSG9HcV9Ba3ppclllc2tlNklpV0E?oc=5",
       "pubDate": "2026-12-11T14:41:41.000Z",
       "description": "ECB considers 'cryptographic agility' to protect digital euro&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
-      "pubDate": "2026-12-11T14:38:56.000Z",
-      "description": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -534,6 +534,13 @@
       "source": "Federal Reserve"
     },
     {
+      "title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
+      "pubDate": "2026-12-09T17:50:14.000Z",
+      "description": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
       "pubDate": "2026-12-09T17:30:00.000Z",
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-08T00:00:00.000Z",
       "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
-    },
-    {
-      "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-      "pubDate": "2026-12-07T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
