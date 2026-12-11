@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T09:40:54.959Z",
+  "timestamp": "2026-12-11T09:45:53.659Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -16816,24 +16816,6 @@
       "forecast": "-0.2%",
       "previous": "1.2%",
       "actual": "0.2%"
-    },
-    {
-      "title": "M2 Money Supply y/y",
-      "country": "CNY",
-      "date": "2026-12-11T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "7.1%",
-      "previous": "7.1%",
-      "actual": ""
-    },
-    {
-      "title": "New Loans",
-      "country": "CNY",
-      "date": "2026-12-11T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "220B",
-      "previous": "-100B",
-      "actual": ""
     },
     {
       "title": "Consumer Inflation Expectations",
