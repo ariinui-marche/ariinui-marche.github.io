@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T14:10:50.912Z",
+  "timestamp": "2026-12-11T14:15:48.465Z",
   "items": [
     {
       "title": "2026-12-11 - Web-TV - Web TV: SNB events",
@@ -14,6 +14,13 @@
       "pubDate": "2026-12-11T13:54:23.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Robinhood Trails Binance in Tokenized Stocks Despite Building the Retail Trading Boom",
+      "link": "https://beincrypto.com/robinhood-trails-binance-tokenized-stocks/",
+      "pubDate": "2026-12-11T13:51:49.000Z",
+      "description": "Robinhood ranks second behind Binance among 26 tokenized US stock venues on the BeInCrypto Live Index, with Coinbase close behind.\nThe post Robinhood Trails Binance in Tokenized Stocks Despite Building the Retail Trading Boom appeared first",
+      "source": "BeInCrypto"
     },
     {
       "title": "AGCO Corporation adopts deferred compensation plan for executives",
@@ -112,13 +119,6 @@
       "pubDate": "2026-12-11T12:20:44.000Z",
       "description": "Trading platform Zoomex has officially kicked off its fifth-anniversary celebration under the theme &#8220;HIGH FIVE. LET&#8217;S THRIVE,&#8221; rolling out an anniversary campaign lineup featuring up to $500,000 in total prize pools, inter",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Stock Market News - Bond Market - Currencies Markets",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WSk1SMEVJUWVGN1RIVTEtSThObVFxbkFHTE9ySmdyRUx4NjJMNWsta3lOaFBOVFF5eUEtN0lVaXc5QlFiTEdiQVZYSQ?oc=5",
-      "pubDate": "2026-12-11T12:14:06.000Z",
-      "description": "Stock Market News - Bond Market - Currencies Markets&nbsp;&nbsp;MarketWatch",
-      "source": "Google News"
     },
     {
       "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
@@ -301,13 +301,6 @@
       "pubDate": "2026-12-11T01:42:00.000Z",
       "description": "Japan’s Mimura Warns Excessive Currency Moves Will Be Corrected&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
-    },
-    {
-      "title": "Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
-      "link": "https://beincrypto.com/goldman-sachs-2027-outlook-ai-risk/",
-      "pubDate": "2026-12-11T01:03:00.000Z",
-      "description": "Goldman Sachs 2027 outlook ties the selloff to AI worries, not the Fed, and flags 2028 earnings as the real test.\nThe post Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
     },
     {
       "title": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
@@ -604,13 +597,6 @@
       "source": "Google News"
     },
     {
-      "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5",
-      "pubDate": "2026-12-08T16:08:56.000Z",
-      "description": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMG5DTVRGdWpNNkkzSGdSbEFKWGx4Y25sVlBVNDJla0dKRjVMYTROQUhBbWNYMEE1Wmk0WjZPdzhRb0tnOFR3QTZTNkRILUsxSFVtQzRRaTlnSDd5YXg0SUNxWnJKcXBWYVU1NUtaRG9ybGxpVFl3YlFFWEZidmtiUlk5Z3N1S1M3UDNNdDNJZ1hJMEYxV09Td3R0MHpYOXRoMDc4ZXJmaWhSUHB6UFU2MGtZVGxIYWY2cm1KRzh2dmk4VHI2dlkyYjQ2R1NvSDliNEpXQ1FR?oc=5",
       "pubDate": "2026-12-08T13:06:00.000Z",
@@ -656,6 +642,20 @@
       "title": "Warning against Scams Using the Bank of Japan's Name",
       "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHA5QlFnUms3a2NzVm5jbUk4ZlJnQlhrTDAyRXlMNi0tLWJUOUJHcE1DdC1KbkY4MG1YbHlTQlJWRFBvbFgtbVB1WTNMa2h5SXdlbFVjTFFNR3FBcHJuajh3ZFUxcHVGTVN0ZWt2WHJnR2t4aXVpMVZ2QlhYVzRKaExfSXdyRmM?oc=5",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
