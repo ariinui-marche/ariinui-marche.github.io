@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T00:31:04.889Z",
+  "timestamp": "2026-12-11T00:35:38.680Z",
   "ffWeek": {
     "start": "2026-12-06T00:00:00-05:00",
     "end": "2026-12-13T05:00:00.000Z"
@@ -17283,6 +17283,16 @@
       "impact": "High",
       "forecast": "",
       "previous": "55.7",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Balance of Trade",
+      "country": "AUD",
+      "date": "2027-01-11T00:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "A$1.538B",
       "actual": "",
       "src": "tv"
     }
