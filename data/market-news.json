@@ -1,19 +1,26 @@
 {
-  "timestamp": "2026-12-11T16:40:51.428Z",
+  "timestamp": "2026-12-11T16:45:49.042Z",
   "items": [
+    {
+      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-11T16:45:17.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "2026-12-11 - Press release\t - Silvan Wildhaber nominated for election to Bank Council of Swiss National Bank",
+      "link": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261211_2",
+      "pubDate": "2026-12-11T16:45:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Poland stocks lower at close of trade; WIG30 down 1.33%",
       "link": "https://www.investing.com/news/stock-market-news/poland-stocks-lower-at-close-of-trade-wig30-down-133-5082419",
       "pubDate": "2026-12-11T16:35:03.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T16:34:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Saker Aviation Services insider buys $10,140 in stock",
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "The WSJ Dollar Index Falls 0.17% to 99.34",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
-      "pubDate": "2026-12-07T23:22:00.000Z",
-      "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
