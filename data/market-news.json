@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-11T05:20:49.016Z",
+  "timestamp": "2026-12-11T05:25:39.018Z",
   "items": [
+    {
+      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-11T05:17:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Only one more to go? Five questions for the ECB",
       "link": "https://www.investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5081042",
@@ -21,13 +28,6 @@
       "pubDate": "2026-12-11T05:12:29.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-11 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-11T05:12:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
