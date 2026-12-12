@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-12T11:01:29.916Z",
+  "timestamp": "2026-12-12T11:05:45.217Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T10:53:01.000Z",
+      "pubDate": "2026-12-12T10:56:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -130,7 +130,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:16.000Z",
+      "pubDate": "2026-12-11T21:56:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -429,13 +429,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Sterling slips after Fed rate hike, focus turns to data",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFZxTEFUNEVpYk45QWdHbVM2MkVvWW5oczEtWUptOENyRXZXU0ZRUF93eGZXRnNZU21EN0RvRHBubWlvc2MzdUZXMkhkcEd1U01MbmRnRFJiYWpOTkQwTXJZZG5kZVRvakVQdlNneHJfbWtlSDU2b2Z2S1Z0NFloRzlRcWxIQkN6TmtzczBpeko0cVFqS2VkamcxeXI?oc=5",
-      "pubDate": "2026-12-10T11:04:41.000Z",
-      "description": "Sterling slips after Fed rate hike, focus turns to data&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "2026-12-10 - Speech - Introductory remarks, news conference",
       "link": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20261210_mslanmargpe",
       "pubDate": "2026-12-10T09:00:00.000Z",
@@ -644,6 +637,13 @@
       "pubDate": "2026-12-08T07:30:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "U.S. dollar holds near 21-month high as markets await Fed decision",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zaWlKbXRCa2VfNTNZcHZDcEIzM1FVVGtzT2xveTFGNVdWZV9nMnFERS1kbGJUenlZdVNYR3A0SlJKNVJVTm1GclREanpoT1lyVk91Um1Wdnh4Z2xWLVZFU01tRHptSjJ6RzRzamtyZVF3TTR0c29veEZUWjNaSVXSAYQBQVVfeXFMUHBmRzk3R0g0cXMyckhwWmxaRHVwTXJfcDY0dTV2YzNna2wzS3lLbldsZXBnZ1RLUkE5dmg1N3c0eG16dW9CMThwdFh4Q3FYa0ZYQWtXTTlXaldPbDBoZEs2dTBtQ1M3RDRKOVdjSVlSNW5TeVdYZEJmTU1WamNrbkkyZGE4?oc=5",
+      "pubDate": "2026-12-08T05:46:50.000Z",
+      "description": "U.S. dollar holds near 21-month high as markets await Fed decision&nbsp;&nbsp;CNBC",
+      "source": "Google News"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
