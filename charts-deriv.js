@@ -362,7 +362,7 @@
     }
 
     let all = res.plans;
-    if (id === 'XAUUSD' && tfNow() === 1) {
+    if (candleHistOn && id === 'XAUUSD' && tfNow() === 1) {
       oldPlansLoad();
       const cut = hist[hist.length - 1][0] - WIN_DAYS * 86400; // à partir d'ici : plans du direct uniquement
       all = oldPlans.filter((p) => p.t0 < cut && p.te !== null).concat(res.plans.filter((p) => p.t0 >= cut));

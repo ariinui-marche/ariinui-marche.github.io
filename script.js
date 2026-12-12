@@ -714,6 +714,8 @@ function candleSlotClosed(dayStr, k) { // tranche POH terminée (jamais pendant 
 let candleDaily = null; // { PAIR: [[t,o,h,l,c], ...4 derniers jours D3..D0] }
 // Historique 1 min / 5 min à gauche des POH (flèches ‹ › dans l'en-tête) : '0' = POH seuls (vue habituelle), '1' / '5' = bougies 1 min / 5 min
 let candleHistTf = '0';
+let candleHistOn = false; // bouton « Historique » de la roue : archive 500 000 bougies + anciens plans (XAUUSD 1 min), éteint par défaut (fluidité)
+try { candleHistOn = localStorage.getItem('candleHistOn') === '1'; } catch (e) { /* pas de stockage */ }
 let candleMini = false; // vue « 4 candles » retirée des réglages : toujours désactivée (même si elle était enregistrée sur l'appareil)
 let candleClean = false; // clic sur le nom du symbole : échelle de prix + rangée Fibo / Sweep / F+S masquées, jusqu'au prochain clic (enregistré)
 try { candleClean = localStorage.getItem('candleClean') === '1'; } catch (e) { /* pas de stockage */ }
@@ -1044,7 +1046,7 @@ function candleHistEnsure(id, tfx) { // charge (au plus toutes les 25 s) les bou
     .then((j) => {
       if (j && j.bars && j.bars.length) { h.bars = since && !j.full ? h.bars.filter((b) => b[0] < since).concat(j.bars) : (h.deep ? h.bars.filter((b) => b[0] < j.bars[0][0]) : []).concat(j.bars); h.upd = Date.parse(j.updated) || 0; h.light = !!j.light; h.pre = false; h.part = false; if (id === candleCurId()) candleFastSave(id); }
       if ((tf === candleHistTf || tf === '1D' || tf === '1W' || tf === '240' || tf === '60' || rp.on || (candleZones && tf === '5' && candleHistTf === '60') || ((candlePlans || candleZones) && tf === '1' && candleHistTf === '5')) && !(cg.mode)) candleRedraw(id, candleViewOf(id));
-      if (!since && tf === '1' && id === 'XAUUSD' && h.bars.length && !h.deep) candleDeepLoad(id, h); // historique profond MT5 1 min : XAUUSD 500 000 barres, à gauche des bougies récentes (direct Deriv inchangé)
+      if (!since && tf === '1' && id === 'XAUUSD' && candleHistOn && h.bars.length && !h.deep) candleDeepLoad(id, h); // historique profond MT5 1 min : XAUUSD 500 000 barres, à gauche des bougies récentes (direct Deriv inchangé)
     })
     .catch(() => { /* on garde ce qui est affiché */ })
     .finally(() => { h.busy = false; h.at = Date.now(); });
@@ -1057,6 +1059,7 @@ async function candleDeepLoad(id, h) {
     const r = await fetch(`https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/deep/${id}_1.cd.gz`, { signal: AbortSignal.timeout(60000) });
     if (!r.ok || !r.body || typeof DecompressionStream === 'undefined') throw new Error('indisponible');
     const d = JSON.parse(await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text());
+    if (!candleHistOn) return; // éteint pendant le téléchargement
     const P = d.p, first = h.bars.length ? h.bars[0][0] : Infinity, out = [];
     let pt = 0, pc = 0;
     for (let i = 0; i < d.n; i++) {
@@ -1066,6 +1069,7 @@ async function candleDeepLoad(id, h) {
     }
     if (out.length && h.bars.length) {
       const f2 = h.bars[0][0];
+      h.cut = f2; // début des bougies récentes : on y revient quand « Historique » est éteint
       h.bars = (out[out.length - 1][0] < f2 ? out : out.filter((b) => b[0] < f2)).concat(h.bars);
       if (candleHistTf === '1' && !(cg.mode)) candleRedraw(id, candleViewOf(id));
     }
@@ -2649,6 +2653,8 @@ function candleSetMenuUpdate() {
   if (bbb) bbb.setAttribute('aria-checked', String(candleBb));
   const rsb = m.querySelector('[data-a="rsi"]');
   if (rsb) rsb.setAttribute('aria-checked', String(candleRsi));
+  const hsb = m.querySelector('[data-a="hist"]');
+  if (hsb) hsb.setAttribute('aria-checked', String(candleHistOn));
   if (ai) ai.disabled = candleMini;
 }
 let candleMiniBack = null; // { id, top } : paire ouverte depuis la liste « 4 candles » et position de défilement, pour y revenir exactement
@@ -2728,6 +2734,19 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
     try { localStorage.setItem('candleRsi', candleRsi ? '1' : '0'); } catch (err) { /* pas de stockage */ }
     candleSetMenuUpdate();
     if (candlePoh) candleRender(); // la hauteur de tous les graphiques change
+  } else if (a.dataset.a === 'hist') {
+    candleHistOn = !candleHistOn;
+    try { localStorage.setItem('candleHistOn', candleHistOn ? '1' : '0'); } catch (err) { /* pas de stockage */ }
+    candleSetMenuUpdate();
+    const h = candleHistData['XAUUSD|1'], id = candleCurId();
+    if (h) {
+      if (candleHistOn) { if (h.bars.length && !h.deep) candleDeepLoad('XAUUSD', h); }
+      else { if (h.cut) h.bars = h.bars.filter((b) => b[0] >= h.cut); h.cut = 0; h.deep = false; }
+    }
+    if (id) {
+      if (!candleHistOn && id === 'XAUUSD' && candleHistTf === '1') candleViewSave(id, Object.assign(candleViewOf(id), { xp: 0, yp: 0 })); // retour sur le présent (sinon écran vide)
+      candleRedraw(id, candleViewOf(id));
+    }
   } else if (a.dataset.a === 'dtfx') {
     candleDtfx = !candleDtfx;
     try { localStorage.setItem('candleDtfx', candleDtfx ? '1' : '0'); } catch (err) { /* pas de stockage */ }
