@@ -1742,6 +1742,27 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   candleSetSwCache[ck] = { k, by };
   return by;
 }
+// FVG des jeux (bouton Zones) : 3 bougies du jeu, la 3e close. Rectangle dès la formation ; mitigé (une mèche suivante entre dans la zone) = ligne 50 % pointillée en plus ;
+// cassé (une bougie suivante close au-delà de toute la zone) = effacé. Vert = haussier, rouge = baissier, 30 %. i = 1re des 3 bougies.
+const CANDLE_FVG_UP = '#00c853', CANDLE_FVG_DN = '#ff1744';
+function candleSetFvg(items, sec, rpCut) {
+  const now = Date.now() / 1000, done = (x) => !!rpCut || x.t + sec <= now, out = [];
+  for (let k = 2; k < items.length; k++) {
+    const a = items[k - 2], b = items[k];
+    if (!a || !b || !done(b)) continue;
+    const up = b.c[2] > a.c[1];
+    if (!up && !(b.c[1] < a.c[2])) continue;
+    const lo = up ? a.c[1] : b.c[1], hi = up ? b.c[2] : a.c[2];
+    let mit = false, dead = false;
+    for (let j = k + 1; j < items.length && !dead; j++) {
+      const x = items[j];
+      if (up ? x.c[2] < hi : x.c[1] > lo) mit = true;
+      if (done(x) && (up ? x.c[3] < lo : x.c[3] > hi)) dead = true;
+    }
+    if (!dead) out.push({ i: k - 2, up, lo, hi, mit });
+  }
+  return out;
+}
 function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [o,h,l,c], yl: niveau balayé ou null }] }]
   const now = Date.now() / 1000;
   // v321 : jeux de bougies = toutes les jaunes (règle d'origine) ; le filtre XAUUSD (tendance + sweep minimal) ne vaut que pour les graphiques 4h / D
@@ -1752,7 +1773,7 @@ function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [
       const i = bars.length - n + j, b = i >= 0 ? bars[i] : null;
       items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null, rv: !!(rvSet && rvSet.has(b[0])), crt: i >= 1 && (rpCut || b[0] + sec <= now) && candleCrtIs(id, tf, bars, i, sec) } : null);
     }
-    return { tf, name, items };
+    return { tf, name, items, fvg: candleZones ? candleSetFvg(items, sec, rpCut) : [] };
   });
 }
 function candleSetsCandles(sets) { // positions (en unités) : un espace entre les bougies, un plus grand entre les jeux
@@ -1833,7 +1854,15 @@ function candleSvg(day, dly, view, id) {
   const last = RP ? { c: [hl[1], hl[2], hl[3], hl[4]] } : [...cs].reverse().find((x) => x.c) || (live ? { c: live.slice(1, 5) } : null);
   if (!last) return '';
   const lastC = last.c[3], lastCol = last.c[3] >= last.c[0] ? '#089981' : '#f23645'; // ligne du dernier prix : verte si haussière, rouge si baissière
-  const body = cs.map((x, i) => {
+  const fvgSvg = sets.map((st, g) => { // derrière les bougies, limité au jeu
+    const own = cs.filter((x) => x.set === g);
+    return (st.fvg || []).map((z) => {
+      const x1 = LEFT + xOff + step * own[z.i].pos, x2 = LEFT + xOff + step * (own[own.length - 1].pos + 0.37), col = z.up ? CANDLE_FVG_UP : CANDLE_FVG_DN, yy = y((z.lo + z.hi) / 2).toFixed(1);
+      return `<rect class="pc-setfvg" x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="${col}" fill-opacity="0.3"/>` +
+        (z.mit ? `<line class="pc-setfvg50" x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="${col}" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 3"/>` : '');
+    }).join('');
+  }).join('');
+  const body = fvgSvg + cs.map((x, i) => {
     const cx = LEFT + xOff + step * x.pos, bw = Math.min(step * x.wd * 0.74, 120);
     if (!x.c) return '';
     const [o, h, l, c] = x.c;
