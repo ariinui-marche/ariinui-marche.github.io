@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-12T01:35:42.704Z",
+  "timestamp": "2026-12-12T01:40:47.314Z",
   "items": [
+    {
+      "title": "2026-12-12 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-12T01:34:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Edwards Lifesciences director sells $357,046 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/edwards-lifesciences-director-sells-357046-in-common-stock-93CH-5083075",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-12T01:30:20.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-12 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T01:26:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Appeals court says US improperly withheld California highway funding",
@@ -98,6 +98,13 @@
       "pubDate": "2026-12-11T22:00:00.000Z",
       "description": "Fed's Waller says more rate hikes may be needed, backs a January move, and says he deleted Trump's rate-cut email.\nThe post Waller Backs a January Rate Hike After Deleting Trump&#039;s Email Demanding Cuts appeared first on BeInCrypto.",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-11T21:56:16.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win - Bloomberg",
@@ -639,41 +646,6 @@
       "source": "European Central Bank"
     },
     {
-      "title": "U.S. dollar holds near 21-month high as markets await Fed decision",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zaWlKbXRCa2VfNTNZcHZDcEIzM1FVVGtzT2xveTFGNVdWZV9nMnFERS1kbGJUenlZdVNYR3A0SlJKNVJVTm1GclREanpoT1lyVk91Um1Wdnh4Z2xWLVZFU01tRHptSjJ6RzRzamtyZVF3TTR0c29veEZUWjNaSVXSAYQBQVVfeXFMUHBmRzk3R0g0cXMyckhwWmxaRHVwTXJfcDY0dTV2YzNna2wzS3lLbldsZXBnZ1RLUkE5dmg1N3c0eG16dW9CMThwdFh4Q3FYa0ZYQWtXTTlXaldPbDBoZEs2dTBtQ1M3RDRKOVdjSVlSNW5TeVdYZEJmTU1WamNrbkkyZGE4?oc=5",
-      "pubDate": "2026-12-08T05:46:50.000Z",
-      "description": "U.S. dollar holds near 21-month high as markets await Fed decision&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "AI's trillion-dollar investment boom is bound to see a 'shakeout': Northern Trust CEO",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXVTWmVkWFl3YWFmQXN1SWVSWGpMTFRwOTdXVUxWVURsX3lLVVVXOU5XdHVqbGVtYlRxaUJJVmxlYUZlUkNWZ2w2ZEpha1puU1VfaDJOOXZRT2xzdGxVOHRkTFhEUzktdmdJTjBzbUhmLWdIdTZUQnJjbTdxMVlLUmo5dVhUZ3k1ZFNEOVJrX3RwUXdLRWhRT0VyWVJWLXZaakJSeDFDZzZsQQ?oc=5",
-      "pubDate": "2026-12-08T02:48:00.000Z",
-      "description": "AI's trillion-dollar investment boom is bound to see a 'shakeout': Northern Trust CEO&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
-      "pubDate": "2026-12-08T01:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHA5QlFnUms3a2NzVm5jbUk4ZlJnQlhrTDAyRXlMNi0tLWJUOUJHcE1DdC1KbkY4MG1YbHlTQlJWRFBvbFgtbVB1WTNMa2h5SXdlbFVjTFFNR3FBcHJuajh3ZFUxcHVGTVN0ZWt2WHJnR2t4aXVpMVZ2QlhYVzRKaExfSXdyRmM?oc=5",
-      "pubDate": "2026-12-08T00:00:00.000Z",
-      "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-      "pubDate": "2026-12-07T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
       "link": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
       "pubDate": "2026-12-07T09:15:00.000Z",
@@ -700,6 +672,34 @@
       "pubDate": "2026-12-04T08:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
+      "link": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/",
+      "pubDate": "2026-12-01T10:00:54.000Z",
+      "description": "The Bank of Canada has announced the five finalist teams in the 2026-27 edition of The Governor’s Challenge, a competition where university students simulate the role of advisor to the Bank’s Governing Council.",
+      "source": "Bank of Canada"
+    },
+    {
+      "title": "Bank of Canada Governor Tiff Macklem to step down in June 2027",
+      "link": "https://www.bankofcanada.ca/2026/11/bank-of-canada-governor-tiff-macklem-to-step-down-in-june-2027/",
+      "pubDate": "2026-11-16T10:00:04.000Z",
+      "description": "The Board of Directors of the Bank of Canada announced today that Governor Tiff Macklem has informed them that he will not seek a second term as Governor when his seven-year term expires on June&nbsp;2, 2027.",
+      "source": "Bank of Canada"
+    },
+    {
+      "title": "Joint Statement of the Government of Canada and the Bank of Canada on the Renewal of the Monetary Policy Framework",
+      "link": "https://www.bankofcanada.ca/2026/11/joint-statement-of-the-government-of-canada-and-the-bank-of-canada-on-the-renewal-of-the-monetary-policy-framework-2026/",
+      "pubDate": "2026-11-05T16:00:19.000Z",
+      "description": "The Government and the Bank agree that monetary policy must work to promote the economic and financial well-being of Canadians. We also agree that the best way monetary policy can do this is by keeping inflation low, stable and predictable,",
+      "source": "Bank of Canada"
+    },
+    {
+      "title": "Bank of Canada Board launches process to fill external Deputy Governor position",
+      "link": "https://www.bankofcanada.ca/2026/09/bank-canada-board-launches-process-fill-external-deputy-governor-position/",
+      "pubDate": "2026-09-10T11:00:09.000Z",
+      "description": "The Board of Directors of the Bank of Canada has initiated a recruitment process to fill the external Deputy Governor position left vacant by the appointment of Nicolas Vincent as a full-time Deputy Governor.",
+      "source": "Bank of Canada"
     }
   ]
 }
