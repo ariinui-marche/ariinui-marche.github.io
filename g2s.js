@@ -41,10 +41,21 @@ function compute(bars) {
   const plans = [], open = [];
   const setups = { 1: null, '-1': null };
   let atr = 0;
+  let dk = null, day = null, prevDay = null; // journée en cours et veille (découpage du courtier), pour les Fibo 38 / 50 / 61 %
+  // niveaux de la veille (même calcul que le site, candleFibLevels) que le prix a touchés entre le balayage et l'entrée
+  const fibTouched = (from, to) => {
+    if (!prevDay) return [];
+    let hi = -Infinity, lo = Infinity;
+    for (let k = from; k <= to; k++) { if (bars[k][2] > hi) hi = bars[k][2]; if (bars[k][3] < lo) lo = bars[k][3]; }
+    const up = prevDay[3] >= prevDay[0], r = prevDay[1] - prevDay[2]; // [o, h, l, c]
+    return [[0.382, '38'], [0.5, '50'], [0.618, '61']].filter(([q]) => { const v = up ? prevDay[2] + q * r : prevDay[1] - q * r; return v >= lo && v <= hi; }).map((x) => x[1]);
+  };
 
   for (let i = 0; i < bars.length; i++) {
     const b = bars[i], t = b[0], o = b[1], h = b[2], l = b[3], c = b[4];
     atr = i ? atr + (h - l - atr) / Math.min(i + 1, 14) : h - l;
+    const dn = K.d1(t);
+    if (dn !== dk) { prevDay = day; dk = dn; day = [o, h, l, c]; } else { day[1] = Math.max(day[1], h); day[2] = Math.min(day[2], l); day[3] = c; }
 
     for (let j = open.length - 1; j >= 0; j--) { // plans en cours
       const p = open[j], R = Math.abs(p.e - p.s);
@@ -101,8 +112,9 @@ function compute(bars) {
       if (s.cisd !== null && s.iv === null) continue;
       if (s.cisd !== null && s.cisd < s.iv.i) { setups[d] = null; continue; } // CISD avant l'IFVG : refusé (ordre strict)
       if (s.cisd === i && s.iv && Math.abs(c - s.ext) >= MIN_RISK) {
-        const p = { t0: t, ts: t, te: null, lg, e: c, s: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - s.ext) / 0.01, dec: 2, tf: '1',
-          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm', 'CISD'] } };
+        const fib = fibTouched(s.x, i);
+        const p = { fib, t0: t, ts: t, te: null, lg, e: c, s: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - s.ext) / 0.01, dec: 2, tf: '1',
+          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm', 'CISD'], levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
         setups[d] = null;
       }

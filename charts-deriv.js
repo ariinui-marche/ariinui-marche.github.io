@@ -399,7 +399,7 @@
       const yE = y(p.e), yS = y(p.s), yT = y(p.e + (p.lg ? 1 : -1) * R * p.pic);
       out.zones += rect(x0, Math.min(yE, yS), w, Math.abs(yS - yE), RISK_COL, 0.15, 0.45) + rect(x0, Math.min(yE, yT), w, Math.abs(yT - yE), SESS_COL[p.sid] || SESS_COL[0], 0.15, 0.45);
       const perLot = perLotOf(id, R, hist[hist.length - 1][4]), zap = p.dx || /daily|weekly/.test((p.info && p.info.sw) || '');
-      const lot = (zap && !p.g2s ? '⚡ ' : '') + (p.g2s ? 'G2S ' : 'LOT ') + (perLot > 0 ? Math.round(RISK_USD / perLot * 100) / 100 : '-');
+      const lot = (zap && !p.g2s ? '⚡ ' : '') + (p.g2s ? 'G2S ' : 'LOT ') + (perLot > 0 ? Math.round(RISK_USD / perLot * 100) / 100 : '-') + (p.fib && p.fib.length ? ' · F' + p.fib.join('/') : '');
       if (Math.abs(yS - yE) >= 11 && w >= lot.length * 6) out.marks += text(x0 + w / 2, (yE + yS) / 2 + 3.5, lot, 'rgba(255,255,255,0.75)', 'middle');
       out.marks += text(Math.min(x0 + w, xMax) - 2, yT - 3, '+' + p.pic.toFixed(2) + 'R', '#35c6ff', 'end');
       out.hits.push({ x0, x1: x0 + w, y0: Math.min(yE, yS, yT), y1: Math.max(yE, yS, yT), p });
