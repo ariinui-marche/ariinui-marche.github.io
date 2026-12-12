@@ -1,10 +1,13 @@
 // Plans « G2S » (XAUUSD 1 min) — règle validée le 2026-12-11, dans cet ordre :
 // 1. balayage d'une bougie 15m / 1H / 4H / D (détecté à la mèche, sans attendre la clôture de la période : aucun regard vers la suite) ;
 // 2. l'extrême du balayage est dans un FVG M15 ou H1 déjà formé ;
-// 3. IFVG 1 min (plus de 5 min) après le balayage, dont la zone chevauche un de ces FVG ;
-// Entrée = clôture de la bougie inverse de l'IFVG (le CISD n'est plus attendu, 2026-12-11) ; il est seulement repéré (p.cisd : niveau = ouverture de la
-// série de bougies qui a conduit au balayage, franchi en clôture dans les 2 h).
-// Stop = début de la 1re bougie du FVG que forme la bougie inverse (la bougie juste avant elle : son bas à l'achat, son haut à la vente) ; plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
+// 3. IFVG 1 min après le balayage, dont la zone d'origine chevauche un de ces FVG. Règle de l'utilisateur (2026-12-12) :
+//    a) la bougie inverse clôture au-delà du MILIEU du FVG d'origine ;
+//    b) elle forme elle-même un FVG dans l'autre sens ;
+//    c) son corps et celui de la bougie centrale du FVG d'origine se font face (au moins en partie).
+// Entrée = clôture de la bougie qui SUIT la bougie inverse (le FVG inverse n'existe qu'à ce moment-là : aucun regard vers la suite). Le CISD est seulement
+// repéré (p.cisd : niveau = ouverture de la série de bougies qui a conduit au balayage, franchi en clôture dans les 2 h).
+// Stop = début de la 1re bougie du FVG inverse (son bas à l'achat, son haut à la vente) ; plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
 (function () {
 'use strict';
 const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
@@ -81,8 +84,8 @@ function compute(bars) {
         q.c.push(bar); if (q.c.length > 3) q.c.shift();
         const g = gap(q.c);
         if (g) q.g.push(Object.assign(g, { at: t, sec: q.s }));
-        // IFVG : chaque zone n'est franchie qu'UNE fois, par la première clôture au-delà ; seule cette bougie peut donner une entrée
-        for (const z of q.g) if (z.inv === undefined && z.at < t && (z.bull ? bar[4] < z.bot : bar[4] > z.top)) z.inv = t;
+        // IFVG : chaque zone n'est franchie qu'UNE fois, par la première clôture au-delà de son milieu ; seule cette bougie peut être la bougie inverse
+        for (const z of q.g) if (z.inv === undefined && z.at < t && (z.bull ? bar[4] < (z.bot + z.top) / 2 : bar[4] > (z.bot + z.top) / 2)) z.inv = t;
         fresh.push({ q });
       }
       while (q.g.length && t - q.g[0].mid > 3 * 3600) q.g.shift();
@@ -106,19 +109,25 @@ function compute(bars) {
       }
       for (let n = list.length - 1; n >= 0; n--) { // le plus récent d'abord : un seul plan par bougie et par sens
         const s = list[n];
-      if (!s.iv) {
+      const prev = s.iv; s.iv = null; // bougie inverse de la barre précédente, à confirmer avec celle-ci
+      {
         for (const f of fresh) {
           for (let k = f.q.g.length - 1; k >= 0 && !s.iv; k--) {
             const g = f.q.g[k];
             if (g.bull === lg || g.mid < s.t - 3600 || g.inv !== t || g.top - g.bot < 0.3 * s.atr) continue;
             const z = s.zones.find((z) => g.bot <= z.top && g.top >= z.bot);
-            if (z) s.iv = { i, t1: g.mid, t2: t, bot: g.bot, top: g.top, tf: g.sec / 60 };
+            if (z) { let m = i; while (m > 0 && bars[m][0] > g.mid) m--; s.iv = { m, i, t1: g.mid, t2: t, bot: g.bot, top: g.top, tf: g.sec / 60 }; }
           }
           if (s.iv) break;
         }
       }
-      const stop = i ? (lg ? bars[i - 1][3] : bars[i - 1][2]) : s.ext; // 1re bougie du FVG formé par la bougie inverse
-      if (s.iv && s.iv.i === i && (lg ? c - stop : stop - c) >= MIN_RISK) {
+      if (!prev || prev.i !== i - 1) continue;
+      const A = bars[prev.m], B = bars[i - 1], C = bars[i - 2]; // bougie du FVG d'origine, bougie inverse, 1re bougie du FVG inverse
+      const fvgInv = lg ? l > C[2] : h < C[3];
+      const face = Math.min(Math.max(A[1], A[4]), Math.max(B[1], B[4])) > Math.max(Math.min(A[1], A[4]), Math.min(B[1], B[4]));
+      const stop = lg ? C[3] : C[2];
+      if (fvgInv && face && (lg ? c - stop : stop - c) >= MIN_RISK) {
+        s.iv = prev;
         const fib = fibTouched(s.x, i);
         let done = false; // CISD déjà franchi avant ou sur la bougie d'entrée ?
         const cisd = { t1: s.lvlT, t2: null, v: s.lvl };
