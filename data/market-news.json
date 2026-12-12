@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-12T17:45:50.276Z",
+  "timestamp": "2026-12-12T17:50:53.413Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T17:39:00.000Z",
+      "pubDate": "2026-12-12T17:48:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
+      "link": "https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
+      "pubDate": "2026-12-12T17:42:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump presses Zelenskyy to ’go to Moscow’ for peace deal in tense call-  FT",
+      "link": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
+      "pubDate": "2026-12-12T17:36:01.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Uranium Energy CFO buys $52,000 in company stock",
@@ -75,20 +89,6 @@
       "title": "QCR Holdings director buys $181k in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/qcr-holdings-director-buys-181k-in-company-stock-93CH-5083594",
       "pubDate": "2026-12-12T15:31:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Milstein Properties surrenders 2 luxury Manhattan apartment towers to UBS affilite",
-      "link": "https://www.investing.com/news/stock-market-news/milstein-properties-surrenders-2-luxury-manhattan-apartment-towers-to-ubs-affilite-5083592",
-      "pubDate": "2026-12-12T15:08:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Beam Therapeutics SCD therapy shows no severe crises in trial",
-      "link": "https://www.investing.com/news/company-news/beam-therapeutics-scd-therapy-shows-no-severe-crises-in-trial-93CH-5083590",
-      "pubDate": "2026-12-12T15:04:37.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -165,7 +165,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:17.000Z",
+      "pubDate": "2026-12-11T21:56:16.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
