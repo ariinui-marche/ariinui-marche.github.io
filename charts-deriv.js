@@ -424,7 +424,7 @@
         else out.marks += `<circle class="pc-ball" cx="${f(x)}" cy="${f(yy)}" r="${r}" fill="${col}" fill-opacity="${op}"/>`;
       }
     };
-    put(sw.poh, '#f23645', '#089981', 'dot', 3, 0.75);
+    put(sw.h1, '#f23645', '#089981', 'dot', 3, 0.75);
     put(sw.d, '#FF8A80', '#00E676', 'dot', 4.5, 1);
     put(sw.h4, '#FF8A80', '#00E676', 'star', 7, 1);
     put(sw.w, '#FF9800', '#2979FF', 'dot', 6, 1);

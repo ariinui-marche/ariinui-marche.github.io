@@ -1,5 +1,5 @@
 // Plans « G2S » (XAUUSD 1 min) — règle validée le 2026-12-11, dans cet ordre :
-// 1. balayage d'un niveau POH / 4H / D (détecté à la mèche, sans attendre la clôture de la période : aucun regard vers la suite) ;
+// 1. balayage d'une bougie 1H / 4H / D (détecté à la mèche, sans attendre la clôture de la période : aucun regard vers la suite) ;
 // 2. l'extrême du balayage est dans un FVG M15 ou H1 déjà formé ;
 // 3. IFVG 1 min / 5 min après le balayage, dont la zone chevauche un de ces FVG ;
 // 4. CISD à la même bougie ou après l'IFVG (clôture au-delà de l'ouverture de la série qui a conduit au balayage).
@@ -35,7 +35,7 @@ function gap(a) {
 
 function compute(bars) {
   const CDX = root.CDX, K = CDX.brokerKeys;
-  const keys = [['POH', CDX.pohIx], ['4H', K.h4], ['D', K.d1]].map(([nm, f]) => ({ nm, f, k: null, h: 0, l: 0, ph: null, pl: null }));
+  const keys = [['1H', (t) => Math.floor(t / 3600)], ['4H', K.h4], ['D', K.d1]].map(([nm, f]) => ({ nm, f, k: null, h: 0, l: 0, ph: null, pl: null }));
   const htf = HTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
   const ltf = LTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
   const plans = [], open = [];

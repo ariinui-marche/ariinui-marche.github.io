@@ -21,6 +21,7 @@ function sweepMarks(bars, i0, prevU, keyOf, isPoh) { // règle de l'EA MT5 / Pin
   flush();
   return out;
 }
+const hourKey = (t) => Math.floor(t / 3600); // sweeps des bougies 1h (remplacent les boules POH, 2026-12-11)
 // bs : fenêtre des dernières barres du timeframe (30 000 en 1 min, 15 000 en 5 min) ; m1 : barres 1 min couvrant cette fenêtre (mode 5 min) sinon null
 function compute(bs, m1, tf, extra) { // extra : options du moteur en plus (ex. { bbMult: 2 }) ; absent pour CHARTS
   const CDX = root.CDX, lb = bs[bs.length - 1], t0 = bs[0][0];
@@ -45,10 +46,10 @@ function compute(bs, m1, tf, extra) { // extra : options du moteur en plus (ex. 
         zones.fvg.push({ ts: b2[0], top: bu ? bi[3] : b2[3], bot: bu ? b2[2] : bi[2], sid: CDX.sidOf(CDX.hourLoc(bars[i - 1][0])), hit: deriv && out.jaune.includes(i - 2) });
       }
       if (zones.fvg.length > 300) zones.fvg.splice(0, zones.fvg.length - 300);
-      let j0 = n; while (j0 > 0 && bars[j0][0] >= prevU - 2 * 86400) j0--; // marqueurs de sweep : POH (●), daily (●), 4H (★)
-      zones.sw = { poh: sweepMarks(bars, j0, prevU, CDX.pohIx, true), d: sweepMarks(bars, j0, prevU, K.d1, false), h4: sweepMarks(bars, j0, prevU, K.h4, false) };
+      let j0 = n; while (j0 > 0 && bars[j0][0] >= prevU - 2 * 86400) j0--; // marqueurs de sweep : 1H (●), daily (●), 4H (★)
+      zones.sw = { h1: sweepMarks(bars, j0, prevU, hourKey, false), d: sweepMarks(bars, j0, prevU, K.d1, false), h4: sweepMarks(bars, j0, prevU, K.h4, false) };
       if (deriv) { // tout l'historique chargé, weekly et monthly compris, et les débuts de journée pour les séparateurs
-        zones.sw = { poh: sweepMarks(bars, 0, 0, CDX.pohIx, true), d: sweepMarks(bars, 0, 0, K.d1, false), h4: sweepMarks(bars, 0, 0, K.h4, false), w: sweepMarks(bars, 0, 0, K.w1, false), mn: sweepMarks(bars, 0, 0, K.mn1, false) };
+        zones.sw = { h1: sweepMarks(bars, 0, 0, hourKey, false), d: sweepMarks(bars, 0, 0, K.d1, false), h4: sweepMarks(bars, 0, 0, K.h4, false), w: sweepMarks(bars, 0, 0, K.w1, false), mn: sweepMarks(bars, 0, 0, K.mn1, false) };
         zones.days = [];
         for (let i = 1; i < bars.length; i++) { const d = K.d1(bars[i][0]); if (d !== K.d1(bars[i - 1][0])) zones.days.push({ t: bars[i][0], wd: (d + 4) % 7 }); }
       }
