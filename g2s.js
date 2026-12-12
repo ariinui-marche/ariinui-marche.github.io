@@ -1,5 +1,5 @@
 // Plans « G2S » (XAUUSD 1 min) — règle validée le 2026-12-11, dans cet ordre :
-// 1. balayage d'une bougie 1H / 4H / D (détecté à la mèche, sans attendre la clôture de la période : aucun regard vers la suite) ;
+// 1. balayage d'une bougie 15m / 1H / 4H / D (détecté à la mèche, sans attendre la clôture de la période : aucun regard vers la suite) ;
 // 2. l'extrême du balayage est dans un FVG M15 ou H1 déjà formé ;
 // 3. IFVG 1 min / 5 min après le balayage, dont la zone chevauche un de ces FVG ;
 // Entrée = clôture de la bougie inverse de l'IFVG (le CISD n'est plus attendu, 2026-12-11) ; il est seulement repéré (p.cisd : niveau = ouverture de la
@@ -35,11 +35,11 @@ function gap(a) {
 
 function compute(bars) {
   const CDX = root.CDX, K = CDX.brokerKeys;
-  const keys = [['1H', (t) => Math.floor(t / 3600)], ['4H', K.h4], ['D', K.d1]].map(([nm, f]) => ({ nm, f, k: null, h: 0, l: 0, ph: null, pl: null }));
+  const keys = [['15m', (t) => Math.floor(t / 900)], ['1H', (t) => Math.floor(t / 3600)], ['4H', K.h4], ['D', K.d1]].map(([nm, f]) => ({ nm, f, k: null, h: 0, l: 0, ph: null, pl: null }));
   const htf = HTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
   const ltf = LTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
   const plans = [], open = [], pending = []; // pending : plans dont le CISD n'est pas encore franchi
-  const setups = { 1: null, '-1': null };
+  const setups = { 1: [], '-1': [] };
   let atr = 0;
   let dk = null, day = null, prevDay = null; // journée en cours et veille (découpage du courtier), pour les Fibo 38 / 50 / 61 %
   // niveaux de la veille (même calcul que le site, candleFibLevels) que le prix a touchés entre le balayage et l'entrée
@@ -87,20 +87,22 @@ function compute(bars) {
 
     for (const d of [1, -1]) {
       const lg = d === 1, ext = lg ? l : h;
-      let s = setups[d];
-      const taken = keys.filter((k) => (lg ? k.pl !== null && l < k.pl && l < k.bl : k.ph !== null && h > k.ph && h > k.bh)); // niveau précédent dépassé ET nouvel extrême de la période : pas de nouveau plan tant que le prix ne va pas plus loin
-      if (taken.length && (!s || (lg ? ext < s.ext : ext > s.ext))) { // nouveau balayage, ou extrême repoussé plus loin
+      const taken = keys.filter((k) => (lg ? k.pl !== null && l < k.pl && l < k.bl : k.ph !== null && h > k.ph && h > k.bh));
+      // un balayage dont l'extrême est dépassé ou trop ancien est abandonné ; les autres restent actifs, même plus profonds
+      let list = setups[d] = setups[d].filter((s) => i - s.x <= SWEEP_MAX && !(lg ? l < s.ext : h > s.ext) && s.zones.length);
+      if (taken.length) {
         const against = (x) => (lg ? x[4] < x[1] : x[4] > x[1]);
         let a = i; while (a > 0 && i - a < 60 && !against(bars[a])) a--;
         while (a > 0 && i - a < 120 && against(bars[a - 1])) a--;
         const zones = [];
         for (const q of htf) for (const g of q.g) if (ext <= g.top && ext >= g.bot && g.top - g.bot >= atr) zones.push(g);
         const top = taken[taken.length - 1];
-        s = setups[d] = { x: i, t, ext, nm: top.nm, lvl: bars[a][1], lvlT: bars[a][0], zones, iv: null, atr };
+        const ns = { x: i, t, ext, nm: top.nm, lvl: bars[a][1], lvlT: bars[a][0], zones, iv: null, atr };
+        if (ns.zones.length) list.push(ns);
         continue;
       }
-      if (!s) continue;
-      if (i - s.x > SWEEP_MAX || (lg ? l < s.ext : h > s.ext) || !s.zones.length) { setups[d] = null; continue; }
+      for (let n = list.length - 1; n >= 0; n--) { // le plus récent d'abord : un seul plan par bougie et par sens
+        const s = list[n];
       if (!s.iv) {
         for (const f of fresh) {
           for (let k = f.q.g.length - 1; k >= 0 && !s.iv; k--) {
@@ -122,7 +124,9 @@ function compute(bars) {
           ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : []), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
         if (!done) pending.push({ p, until: s.t + SWEEP_MAX * 60 });
-        setups[d] = null;
+        list.splice(n, 1);
+        break;
+      }
       }
     }
 
