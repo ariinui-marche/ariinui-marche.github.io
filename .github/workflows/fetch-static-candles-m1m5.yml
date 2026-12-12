@@ -27,6 +27,8 @@ jobs:
       - run: npm install --no-save --no-package-lock ws
       - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs ALL 1
       - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs ALL 5
+      - run: DATA=out OUT=out node scripts/build-plans.mjs   # plans 1 min XAUUSD sur tout l'historique
+        continue-on-error: true   # ne bloque jamais la publication des bougies
       - name: Publier sur candle-data (commit unique écrasé, le dépôt ne grossit pas)
         working-directory: out
         run: |

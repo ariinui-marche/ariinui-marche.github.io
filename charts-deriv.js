@@ -331,6 +331,17 @@
   }
 
   // repères dessinés dans le repère de CHARTS : { zones (derrière les bougies), marks (devant), hits (plans cliquables) }
+  // plans 1 min XAUUSD anciens (avant les 4 jours du direct) : fichier statique `plans/XAUUSD_1.json` de la branche candle-data (scripts/build-plans.mjs), relu au plus toutes les 30 min
+  let oldPlans = [], oldAt = 0;
+  function oldPlansLoad() {
+    if (Date.now() - oldAt < 1800000) return;
+    oldAt = Date.now();
+    fetch('https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/plans/XAUUSD_1.json', { signal: AbortSignal.timeout(30000) })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => { if (j && j.plans) { oldPlans = j.plans; dirty = true; } })
+      .catch(() => { oldAt = Date.now() - 1740000; }); // nouvel essai dans 1 min
+  }
+
   function overlay(id, k) {
     const { y, hist, edge, hs, sg, xMax, H, TOP } = k, res = (cdxStore[id] || {})[tfNow()];
     const out = { zones: '', marks: '', hits: [] };
@@ -350,7 +361,13 @@
       out.zones += rect(x0, yt, Math.max(1, xNowEnd - x0), yb - yt, SESS_COL[z.sid] || SESS_COL[0], z.hit ? 0.45 : 0.35, 0);
     }
 
-    const shown = res.plans.filter((p) => p.vis && p.t0 >= first); // comme le Pine : un plan apparaît après 0,5R
+    let all = res.plans;
+    if (id === 'XAUUSD' && tfNow() === 1) {
+      oldPlansLoad();
+      const cut = hist[hist.length - 1][0] - WIN_DAYS * 86400; // à partir d'ici : plans du direct uniquement
+      all = oldPlans.filter((p) => p.t0 < cut && p.te !== null).concat(res.plans.filter((p) => p.t0 >= cut));
+    }
+    const shown = all.filter((p) => p.vis && p.t0 >= first); // comme le Pine : un plan apparaît après 0,5R
     const own = shown.filter((p) => p.te === null).sort((a, b) => b.t0 - a.t0)[0];
     for (const p of shown) {
       const i0 = idxOf(p.t0), xs = xAt(i0) - hs / 2;
