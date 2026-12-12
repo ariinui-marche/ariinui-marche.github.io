@@ -1,12 +1,54 @@
 {
-  "timestamp": "2026-12-12T20:25:36.736Z",
+  "timestamp": "2026-12-12T20:31:06.925Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T20:19:00.000Z",
+      "pubDate": "2026-12-12T20:23:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
+      "link": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664",
+      "pubDate": "2026-12-12T20:21:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Disc Medicine reports Phase 2 anemia drug data at ASH meeting",
+      "link": "https://www.investing.com/news/company-news/disc-medicine-reports-phase-2-anemia-drug-data-at-ash-meeting-93CH-5083663",
+      "pubDate": "2026-12-12T20:20:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Moderna mRNA cancer therapy shows 45% response in myeloma trial",
+      "link": "https://www.investing.com/news/company-news/moderna-mrna-cancer-therapy-shows-45-response-in-myeloma-trial-93CH-5083662",
+      "pubDate": "2026-12-12T20:20:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Legend Biotech’s CARVYKTI shows durable results in myeloma at ASH",
+      "link": "https://www.investing.com/news/company-news/legend-biotechs-carvykti-shows-durable-results-in-myeloma-at-ash-93CH-5083658",
+      "pubDate": "2026-12-12T20:04:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "City Therapeutics reports Phase 1 data for FXI drug candidate",
+      "link": "https://www.investing.com/news/company-news/city-therapeutics-reports-phase-1-data-for-fxi-drug-candidate-93CH-5083659",
+      "pubDate": "2026-12-12T20:04:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lilly’s LY5830966 shows spleen reduction in myelofibrosis trial",
+      "link": "https://www.investing.com/news/company-news/lillys-ly5830966-shows-spleen-reduction-in-myelofibrosis-trial-93CH-5083657",
+      "pubDate": "2026-12-12T20:04:37.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
@@ -30,6 +72,13 @@
       "source": "Investing.com"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-12T19:45:08.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Uranium Energy CEO buys $125,000 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/uranium-energy-ceo-buys-125000-in-company-stock-93CH-5083644",
       "pubDate": "2026-12-12T19:30:56.000Z",
@@ -40,48 +89,6 @@
       "title": "Artesian Resources director Dian C. Taylor sells $63,520 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/artesian-resources-director-dian-c-taylor-sells-63520-in-stock-93CH-5083641",
       "pubDate": "2026-12-12T19:15:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-      "link": "https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
-      "pubDate": "2026-12-12T18:36:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why silver must wait until next summer to outshine gold: strategist",
-      "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
-      "pubDate": "2026-12-12T18:34:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China summons GM, other US automakers over connected-vehicle security bill",
-      "link": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484",
-      "pubDate": "2026-12-12T18:30:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Belgium in crisis as government collapses amid months-long budget spat",
-      "link": "https://www.investing.com/news/economy-news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-5083584",
-      "pubDate": "2026-12-12T18:24:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump signs bill to avert government shutdown",
-      "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
-      "pubDate": "2026-12-12T18:24:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin in the AI age: How real is the attack vector?",
-      "link": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
-      "pubDate": "2026-12-12T18:21:53.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -147,13 +154,6 @@
       "pubDate": "2026-12-12T00:14:57.000Z",
       "description": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-12T00:10:42.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Gold Reserve files Texas suit against three IHC units",
