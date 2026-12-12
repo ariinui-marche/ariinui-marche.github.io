@@ -1,24 +1,38 @@
 {
-  "timestamp": "2026-12-12T18:25:43.456Z",
+  "timestamp": "2026-12-12T18:31:10.060Z",
   "items": [
+    {
+      "title": "Belgium in crisis as government collapses amid months-long budget spat",
+      "link": "https://www.investing.com/news/economy-news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-5083584",
+      "pubDate": "2026-12-12T18:24:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump signs bill to avert government shutdown",
+      "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
+      "pubDate": "2026-12-12T18:24:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T18:18:00.000Z",
+      "pubDate": "2026-12-12T18:23:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Bitcoin in the AI age: How real is the attack vector?",
+      "link": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
+      "pubDate": "2026-12-12T18:21:53.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "US calls Mexico’s manufacturing practices unreasonable, but defers new tariffs",
       "link": "https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
       "pubDate": "2026-12-12T18:00:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Belgian government collapses amid months-long budget spat",
-      "link": "https://www.investing.com/news/economy-news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-5083584",
-      "pubDate": "2026-12-12T17:48:21.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -68,20 +82,6 @@
       "title": "Trump to host Xi for dinner at end of Miami G20 summit - Reuters",
       "link": "https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603",
       "pubDate": "2026-12-12T16:07:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Amtech Systems CEO buys $49,455 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/amtech-systems-ceo-buys-49455-in-company-stock-93CH-5083600",
-      "pubDate": "2026-12-12T16:01:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
-      "link": "https://www.investing.com/news/stock-market-news/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-5083597",
-      "pubDate": "2026-12-12T15:54:17.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -165,7 +165,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:16.000Z",
+      "pubDate": "2026-12-11T21:56:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
