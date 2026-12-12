@@ -1,87 +1,80 @@
 {
-  "timestamp": "2026-12-12T00:35:38.429Z",
+  "timestamp": "2026-12-12T00:40:48.492Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T00:30:59.000Z",
+      "pubDate": "2026-12-12T00:40:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "KKR Infrastructure Conglomerate expands board, appoints three new directors",
+      "link": "https://www.investing.com/news/sec-filings/kkr-infrastructure-conglomerate-expands-board-appoints-three-new-directors-93CH-5083006",
+      "pubDate": "2026-12-12T00:31:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sellas Life Sciences director sells $87,000 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/sellas-life-sciences-director-sells-87000-in-common-stock-93CH-5083005",
+      "pubDate": "2026-12-12T00:30:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lyell Immunopharma CMO sells $7,869 in stock to cover taxes",
+      "link": "https://www.investing.com/news/insider-trading-news/lyell-immunopharma-cmo-sells-7869-in-stock-to-cover-taxes-93CH-5083004",
+      "pubDate": "2026-12-12T00:30:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "PMV Pharmaceuticals files to offer up to $75 million in common stock",
+      "link": "https://www.investing.com/news/sec-filings/pmv-pharmaceuticals-files-to-offer-up-to-75-million-in-common-stock-93CH-5082995",
+      "pubDate": "2026-12-12T00:28:13.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Kennametal names Elizabeth Spoust as vice president and corporate controller",
+      "link": "https://www.investing.com/news/sec-filings/kennametal-names-elizabeth-spoust-as-vice-president-and-corporate-controller-93CH-5082994",
+      "pubDate": "2026-12-12T00:24:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Yorkton Equity Group nears sale of Kelowna townhouse complex",
+      "link": "https://www.investing.com/news/company-news/yorkton-equity-group-nears-sale-of-kelowna-townhouse-complex-93CH-5082993",
+      "pubDate": "2026-12-12T00:24:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Everus Construction Group imposes blackout period on 401(k) plan after system incident",
+      "link": "https://www.investing.com/news/sec-filings/everus-construction-group-imposes-blackout-period-on-401k-plan-after-system-incident-93CH-5082991",
+      "pubDate": "2026-12-12T00:20:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Verisk Analytics officer sells $1.19M in company shares",
+      "link": "https://www.investing.com/news/insider-trading-news/verisk-analytics-officer-sells-119m-in-company-shares-93CH-5082988",
+      "pubDate": "2026-12-12T00:19:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump to delay Saudi nuclear deal over Israel normalization - WSJ",
+      "link": "https://www.investing.com/news/economy-news/trump-to-delay-saudi-nuclear-deal-over-israel-normalization--wsj-5082982",
+      "pubDate": "2026-12-12T00:18:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
-      "pubDate": "2026-12-12T00:14:51.000Z",
-      "description": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Quantum BioPharma repays convertible debentures, ends offering",
-      "link": "https://www.investing.com/news/company-news/quantum-biopharma-repays-convertible-debentures-ends-offering-93CH-5082972",
-      "pubDate": "2026-12-12T00:12:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Integra LifeSciences renews executive severance program effective January 2027",
-      "link": "https://www.investing.com/news/sec-filings/integra-lifesciences-renews-executive-severance-program-effective-january-2027-93CH-5082971",
-      "pubDate": "2026-12-12T00:11:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
-      "link": "https://www.investing.com/news/stock-market-news/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system-5082933",
-      "pubDate": "2026-12-12T00:06:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BlackSky CFO sells $219,451 in class A common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/blacksky-cfo-sells-219451-in-class-a-common-stock-93CH-5082967",
-      "pubDate": "2026-12-12T00:05:29.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Greenland Mines Ltd invests $1.5 million in Tungsten Reserve Corp. through SAFE agreement",
-      "link": "https://www.investing.com/news/sec-filings/greenland-mines-ltd-invests-15-million-in-tungsten-reserve-corp-through-safe-agreement-93CH-5082962",
-      "pubDate": "2026-12-12T00:03:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "OpenAI misses revenue targets as new AI model disappoints - WSJ",
-      "link": "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961",
-      "pubDate": "2026-12-12T00:01:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Enphase Energy CFO Mandy Yang sells $186,347 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/enphase-energy-cfo-mandy-yang-sells-186347-in-company-stock-93CH-5082960",
-      "pubDate": "2026-12-12T00:01:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "hewlett packard enterprise executive sells $1.28M in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/hewlett-packard-enterprise-executive-sells-128m-in-stock-93CH-5082959",
-      "pubDate": "2026-12-12T00:01:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Hewlett Packard Enterprise evp Fidelma Russo sells $1.86M in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/hewlett-packard-enterprise-evp-fidelma-russo-sells-186m-in-stock-93CH-5082958",
-      "pubDate": "2026-12-12T00:01:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Saba Capital sells $37,875 in PIMCO Dynamic Income shares",
-      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-37875-in-pimco-dynamic-income-shares-93CH-5082957",
-      "pubDate": "2026-12-12T00:00:38.000Z",
+      "link": "https://www.investing.com/news/stock-market-news/gold-reserve-alleges-us-pressure-in-12-billion-suit-over-venezuela-mining-deal-5082981",
+      "pubDate": "2026-12-12T00:18:23.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -671,6 +664,13 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
       "pubDate": "2026-12-07T23:22:00.000Z",
       "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Emerging-Market Stocks Decline for Second Day on Tech Concerns - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEYxVlI4S2ZIMC12YzVYQkZSdnA3bUZidFhUaWZZTGdQMFZPdzRnN2xISk9CWk4wUWFtcGQzOENmZUwtVVIxaFdjakdNX3dIYWg4bmNIdHV1Wm5kaFJHOVVuUFdhVlhwaVV2SzViekVES3gySGJtbFpmSmlJdEp1X1lxMlB0YzNmdVJHWjlvT0FHWFZ1bmp0b2ttOVowRl9lNGFUeHBlNWVWTk1zc09QdTBTNA?oc=5",
+      "pubDate": "2026-12-07T22:01:52.000Z",
+      "description": "Emerging-Market Stocks Decline for Second Day on Tech Concerns&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
