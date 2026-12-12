@@ -1,17 +1,38 @@
 {
-  "timestamp": "2026-12-12T10:31:03.793Z",
+  "timestamp": "2026-12-12T10:35:40.154Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T10:28:00.000Z",
+      "pubDate": "2026-12-12T10:34:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "Extreme Networks director Charles Carinalli sells $43,297 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/extreme-networks-director-charles-carinalli-sells-43297-in-stock-93CH-5083441",
+      "pubDate": "2026-12-12T10:30:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Exclusive-Alice ’Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well",
       "link": "https://www.investing.com/news/stock-market-news/exclusivealice-boss-huang-ran-amegaspeedlinked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well-5083419",
-      "pubDate": "2026-12-12T10:06:17.000Z",
+      "pubDate": "2026-12-12T10:30:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
+      "link": "https://www.investing.com/news/stock-market-news/alice-huang-remained-involved-in-megaspeed-after-stepping-down--reuters-5083432",
+      "pubDate": "2026-12-12T10:24:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Honest Company svp Etienne von Kunssberg sells $21,219 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/honest-company-svp-etienne-von-kunssberg-sells-21219-in-stock-93CH-5083430",
+      "pubDate": "2026-12-12T10:15:54.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -58,32 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "KKR affiliate sells $194.4 million of BrightView stock",
-      "link": "https://www.investing.com/news/insider-trading-news/kkr-affiliate-sells-1944-million-of-brightview-stock-93CH-5083383",
-      "pubDate": "2026-12-12T08:31:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Burnham faces mounting economic pressures ahead of 10-year Britain plan",
-      "link": "https://www.investing.com/news/economy-news/burnham-faces-mounting-economic-pressures-ahead-of-10year-britain-plan-5083379",
-      "pubDate": "2026-12-12T08:19:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong&#039;s Case vs. Coinbase&#039;s Data",
       "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/",
       "pubDate": "2026-12-12T08:16:15.000Z",
       "description": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.\nThe post Will AI Agents Ever Pay in Crypto? Brian Armstrong&#039;s Case vs. Coinbase&#039;s Data appeared firs",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Global GP buys $99,225 in Global Partners stock",
-      "link": "https://www.investing.com/news/insider-trading-news/global-gp-buys-99225-in-global-partners-stock-93CH-5083371",
-      "pubDate": "2026-12-12T08:00:58.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Why Did Goldman Kill Its &#8220;Boomer Candy&#8221; Bitcoin Fund? A Bloomberg Analyst Weighs In",
@@ -123,7 +123,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:16.000Z",
+      "pubDate": "2026-12-11T21:56:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
