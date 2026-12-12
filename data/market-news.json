@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-12T11:40:46.993Z",
+  "timestamp": "2026-12-12T11:45:47.514Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T11:34:00.000Z",
+      "pubDate": "2026-12-12T11:42:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -130,7 +130,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:16.000Z",
+      "pubDate": "2026-12-11T21:56:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -408,6 +408,13 @@
       "source": "Reuters"
     },
     {
+      "title": "EU institutions agree on legal framework for digital euro",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWS1meUlRTzhRaUUtTmQ0ekEwTTc0djYxTUVLajZCRUZuR0FxbzZqZFVocmx3WWJ5ZmN1bVBybktRYVAyeDUzcy1kUEJrMnRWWFhRUXJoZXBOUE1oQ25OdWEzWnRaa1BrbnpiYnBfdFo2RDJwQjVLd2d5aXhUSWhyUGdscFhKeEJlQU5fb2lwZkRhaTJzcC1KLWQwRGJpVlVtVkIyaG1hWmNmeHM?oc=5",
+      "pubDate": "2026-12-10T16:00:00.000Z",
+      "description": "EU institutions agree on legal framework for digital euro&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
       "pubDate": "2026-12-10T14:12:35.000Z",
@@ -637,13 +644,6 @@
       "pubDate": "2026-12-08T02:48:00.000Z",
       "description": "AI's trillion-dollar investment boom is bound to see a 'shakeout': Northern Trust CEO&nbsp;&nbsp;CNBC",
       "source": "Google News"
-    },
-    {
-      "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
-      "pubDate": "2026-12-08T01:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
