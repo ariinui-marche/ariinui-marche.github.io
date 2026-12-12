@@ -1,12 +1,47 @@
 {
-  "timestamp": "2026-12-12T01:50:46.327Z",
+  "timestamp": "2026-12-12T01:55:41.767Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T01:42:00.000Z",
+      "pubDate": "2026-12-12T01:51:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "US judge blocks Trump rule ending housing aid for mixed immigration status families",
+      "link": "https://www.investing.com/news/economy-news/us-judge-blocks-trump-rule-ending-housing-aid-for-mixed-immigration-status-families-5083028",
+      "pubDate": "2026-12-12T01:48:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "CrowdStrike CEO George Kurtz sells $2.39 million in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sells-239-million-in-company-stock-93CH-5083087",
+      "pubDate": "2026-12-12T01:46:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bluejay Diagnostics director sells $29 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/bluejay-diagnostics-director-sells-29-in-stock-93CH-5083086",
+      "pubDate": "2026-12-12T01:46:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Universal Technical Institute officer sells $236,168 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/universal-technical-institute-officer-sells-236168-in-stock-93CH-5083085",
+      "pubDate": "2026-12-12T01:45:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
+      "link": "https://www.investing.com/news/cryptocurrency-news/breaking-bitcoin-requires-computing-power-that-doesnt-exist-yet-5083077",
+      "pubDate": "2026-12-12T01:43:04.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Edwards Lifesciences director sells $357,046 in common stock",
@@ -44,41 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Q2 Holdings executive Kirk Coleman sells $443,257 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/q2-holdings-executive-kirk-coleman-sells-443257-in-common-stock-93CH-5083058",
-      "pubDate": "2026-12-12T01:15:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Q2 Holdings COO sells $240,789 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/q2-holdings-coo-sells-240789-in-common-stock-93CH-5083057",
-      "pubDate": "2026-12-12T01:15:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Linkhome Holdings Inc. director Xiaoyu Li resigns from board",
-      "link": "https://www.investing.com/news/sec-filings/linkhome-holdings-inc-director-xiaoyu-li-resigns-from-board-93CH-5083056",
-      "pubDate": "2026-12-12T01:15:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Saba Capital buys $163,863 in BNY Mellon Strategic Municipals",
-      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-163863-in-bny-mellon-strategic-municipals-93CH-5083055",
-      "pubDate": "2026-12-12T01:15:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cathie Wood’s ARK buys X-Energy stock, sells Shopify",
-      "link": "https://www.investing.com/news/company-news/cathie-woods-ark-buys-xenergy-stock-sells-shopify-93CH-5083054",
-      "pubDate": "2026-12-12T01:15:30.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
       "pubDate": "2026-12-12T00:14:57.000Z",
@@ -102,7 +102,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:17.000Z",
+      "pubDate": "2026-12-11T21:56:16.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
