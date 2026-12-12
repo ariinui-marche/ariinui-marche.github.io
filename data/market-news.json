@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-12T05:55:34.767Z",
+  "timestamp": "2026-12-12T06:01:13.659Z",
   "items": [
+    {
+      "title": "2026-12-12 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-12T05:56:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Oportun Financial controller sells $58,136 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/oportun-financial-controller-sells-58136-in-common-stock-93CH-5083287",
       "pubDate": "2026-12-12T05:46:03.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-12 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T05:46:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Tutor Perini executive chairman sells $4.33 million in stock",
@@ -102,7 +102,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:17.000Z",
+      "pubDate": "2026-12-11T21:56:16.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
