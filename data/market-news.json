@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-12T14:20:49.329Z",
+  "timestamp": "2026-12-12T14:25:35.915Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T14:11:01.000Z",
+      "pubDate": "2026-12-12T14:20:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Lattice Semiconductor SVP Erhaan Shaikh sells $214,127 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/lattice-semiconductor-svp-erhaan-shaikh-sells-214127-in-stock-93CH-5083576",
+      "pubDate": "2026-12-12T14:15:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "European airlines reel from wave of data breaches",
+      "link": "https://www.investing.com/news/stock-market-news/european-airlines-reel-from-wave-of-data-breaches-5083574",
+      "pubDate": "2026-12-12T14:08:19.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Earnings call transcript: Butler National posts strong Q2 2027 growth as shares fall",
@@ -61,20 +75,6 @@
       "title": "GeneDx CFO sells $79,352 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/genedx-cfo-sells-79352-in-common-stock-93CH-5083539",
       "pubDate": "2026-12-12T12:46:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BDT Capital Partners sells $346.5M of Alliance Laundry stock",
-      "link": "https://www.investing.com/news/insider-trading-news/bdt-capital-partners-sells-3465m-of-alliance-laundry-stock-93CH-5083538",
-      "pubDate": "2026-12-12T12:46:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ascent Solar CEO Paul Warley buys $6,144 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ascent-solar-ceo-paul-warley-buys-6144-in-company-stock-93CH-5083537",
-      "pubDate": "2026-12-12T12:46:02.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -137,7 +137,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:17.000Z",
+      "pubDate": "2026-12-11T21:56:16.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
