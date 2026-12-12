@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-12T07:15:49.563Z",
+  "timestamp": "2026-12-12T07:20:46.477Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T07:12:59.000Z",
+      "pubDate": "2026-12-12T07:12:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
+      "pubDate": "2026-12-12T07:06:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Skydance director Gerald Cardinale buys $11 million in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/skydance-director-gerald-cardinale-buys-11-million-in-stock-93CH-5083339",
+      "pubDate": "2026-12-12T07:01:12.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Why Did Goldman Kill Its &#8220;Boomer Candy&#8221; Bitcoin Fund? A Bloomberg Analyst Weighs In",
@@ -72,20 +86,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Nvidia CFO Colette Kress sells $980,904 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/nvidia-cfo-colette-kress-sells-980904-in-company-stock-93CH-5083307",
-      "pubDate": "2026-12-12T06:16:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Amprius Technologies director buys $373,995 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/amprius-technologies-director-buys-373995-in-stock-93CH-5083306",
-      "pubDate": "2026-12-12T06:15:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Texas Makes a Historic Gold Bet With $500 Million, and Other States Follow Suit",
       "link": "https://beincrypto.com/texas-buys-gold-bars-states-central-banks/",
       "pubDate": "2026-12-12T05:50:06.000Z",
@@ -116,7 +116,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:17.000Z",
+      "pubDate": "2026-12-11T21:56:16.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -154,6 +154,13 @@
       "pubDate": "2026-12-11T19:15:00.000Z",
       "description": "Speech At the New York Association for Business Economics, New York, New York",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+      "pubDate": "2026-12-11T19:12:03.000Z",
+      "description": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Nvidia Stock Hits a 2026 Low as Nearly $2.8 Trillion Vanishes Since October",
@@ -275,6 +282,13 @@
       "source": "Bank of England"
     },
     {
+      "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
+      "pubDate": "2026-12-11T09:20:53.000Z",
+      "description": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "Dollar crunch pushes Malawi's health system to the brink",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPekVKc0wyVVZjVFZJNnNuZUxNSjl2WTE2NDl3bE1jTVdhQ2g1MkRnRkxId204UzRwelFlV3FLSHNMdjJ3dU5xcDk1WVlGUlVCelMtZEl6cWpnR0VhNm5JT2dkS0t2VTliUkhjMHBwclBqMEd2NGtQMmRDOEpfeTJDNEEyc3ZEdXZ4cGk5dDZCOWhfVnM5aC00cUtMekNiYWthOU84X0FleVJFbk9IR25GVHBza1FuMG82R0VnMw?oc=5",
       "pubDate": "2026-12-11T08:53:44.000Z",
@@ -301,13 +315,6 @@
       "pubDate": "2026-12-11T08:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZwdkNfYlBWb1JGdjhNU0VXaVdYaUF1TE42U2tDWEo2bm5VSVkyaFg4TjZ4ODlDcGZtbjNlclF2cW12cWgxMzQtbmJhMHRJTWxrakJRX0NtdGM5MGE3NWpWYXU1akxSM29EeWt3YWE5OUxZY19jMFBWRTBENXFzT1NLY0JnZEZEOXM1TFZxQmFldTFVTFZxZ2J3QlcxNFlSejk40gGoAUFVX3lxTE5hc1pQV2hXYVBvaWpCNnlwLWs4VGpzZnZGU05ubUxyWm00VC13c0ExVWVSR1FiSFJDaHZBNDM2Q2g4T0tCWVVmM0dGLWlPOEI1X1FDS3l6VllHMThnVjgyMi1MVFpTa3d5VGFwRDY5NFlJalFFTVM5c1NiTkRSNlF0NjBCVWlrUVRoNGtJb2JRd1RjbDlOQU9USVZicWlVVEpOdzgyMkhnOA?oc=5",
-      "pubDate": "2026-12-11T06:56:14.000Z",
-      "description": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss&nbsp;&nbsp;CNBC",
-      "source": "Google News"
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
@@ -629,13 +636,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjV0RTZ5MVlzc0JWbldmajd6TUJBMFNXZW96M1JFcTZMZDFWTVlSeDdXSXVoVTFucTM3bW5GMXBseWY4WF96b1JTV2J0UTBxajVVZ1lBMFg1YmJRdldFckRnMmlPZFZRVnBzZHhkQkNHWmkzNGFRUlB2QUNTa3gxTEhVb1dqQUt5Mzd1ZlBFUERpaXRFQm5QSmtqMFJldFpyQi1nckZycG9uYUlSaUtDVlptLXpSUQ?oc=5",
       "pubDate": "2026-12-08T21:27:30.000Z",
       "description": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMG5DTVRGdWpNNkkzSGdSbEFKWGx4Y25sVlBVNDJla0dKRjVMYTROQUhBbWNYMEE1Wmk0WjZPdzhRb0tnOFR3QTZTNkRILUsxSFVtQzRRaTlnSDd5YXg0SUNxWnJKcXBWYVU1NUtaRG9ybGxpVFl3YlFFWEZidmtiUlk5Z3N1S1M3UDNNdDNJZ1hJMEYxV09Td3R0MHpYOXRoMDc4ZXJmaWhSUHB6UFU2MGtZVGxIYWY2cm1KRzh2dmk4VHI2dlkyYjQ2R1NvSDliNEpXQ1FR?oc=5",
-      "pubDate": "2026-12-08T13:06:00.000Z",
-      "description": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back&nbsp;&nbsp;MarketWatch",
       "source": "Google News"
     },
     {
