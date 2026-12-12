@@ -1456,9 +1456,9 @@ function candleRsiSvg(id, hist, g) {
 }
 // ===== Partie droite du graphique : jeux de bougies placés comme dans DTFX — 15m, 30m, 1h, 4h, journalier (de gauche à droite), les plus récentes à droite de chaque jeu, avec les bougies jaunes =====
 // Nombre de bougies réglable par jeu (roue ⚙, 1 à 100 (pas de 5 au-delà de 20), 5 par défaut, mémorisé sur l'appareil). Données : fichiers GitHub UNIQUEMENT (aucun appel Vercel).
-const CANDLE_SETS = [['15', '15m', 900], ['30', '30m', 1800], ['60', '1h', 3600], ['240', '4h', 14400], ['1D', 'D', 86400]];
+const CANDLE_SETS = [['5', '5m', 300], ['15', '15m', 900], ['30', '30m', 1800], ['60', '1h', 3600], ['240', '4h', 14400], ['1D', 'D', 86400]];
 const CANDLE_SET_GAP = 2, CANDLE_SET_MAX = 100, CANDLE_SET_LS = 'candleSetCountV1';
-const candleSetN = { 15: 5, 30: 5, 60: 5, 240: 5, '1D': 5 };
+const candleSetN = { 5: 5, 15: 5, 30: 5, 60: 5, 240: 5, '1D': 5 };
 try { const j = JSON.parse(localStorage.getItem(CANDLE_SET_LS) || '{}'); for (const [k] of CANDLE_SETS) if (j[k] >= 1 && j[k] <= CANDLE_SET_MAX) candleSetN[k] = Math.round(j[k]); } catch (e) { /* pas de stockage : 5 par jeu */ }
 // Jeux masqués (icône œil dans la roue ⚙), mémorisés sur l'appareil
 const CANDLE_SET_OFF_LS = 'candleSetHiddenV1', candleSetOff = new Set();
@@ -1488,6 +1488,7 @@ try {
 } catch (e) { /* pas de cache */ }
 function candleDayEnsure(id) { // charge les 1h, 4h, 1D et les 5 min récentes de la paire
   if (!id) return;
+  if (CANDLE_SMT_PAIR[id]) candleDayEnsure(CANDLE_SMT_PAIR[id]); // SMT
   candleHistEnsure(id, '60');
   candleHistEnsure(id, '240');
   candleHistEnsure(id, '1D'); // jeu journalier + PWH/PWL et PMH/PML (au plus toutes les 5 min)
@@ -1512,12 +1513,12 @@ function candleAgg(bars, sec, off) { // barres fines -> barres de "sec" secondes
   }
   return agg;
 }
-function candleTfBars(id, tf, sec, dly, rpCut, keep) { // série [t,o,h,l,c] d'un jeu ; replay : seules les barres closes avant la position (jamais le futur)
+function candleTfBars(id, tf, sec, dly, rpCut, keep, noLive) { // noLive : fichiers seuls (argent pour le SMT : ne pas toucher au direct) // série [t,o,h,l,c] d'un jeu ; replay : seules les barres closes avant la position (jamais le futur)
   // jeux identiques sur tous les tf (1m / 5m compris) : historique IC + dernières bougies en direct, découpage IC
-  const H =(k) => { const h = candleHistData[id + '|' + k], b = h && h.bars.length ? h.bars : null, t = !rpCut && window.CDV && window.CDV.tail ? window.CDV.tail(id, k, b) : b; return t && t.length ? t : null; }; // dernières bougies en direct si possible
-  const m = candleDay5[id], m5 = rpCut ? null : (window.CDV && window.CDV.m5 && window.CDV.m5(id)) || (m && m.bars.length ? m.bars : null);
+  const H =(k) => { const h = candleHistData[id + '|' + k], b = h && h.bars.length ? h.bars : null, t = !rpCut && !noLive && window.CDV && window.CDV.tail ? window.CDV.tail(id, k, b) : b; return t && t.length ? t : null; }; // dernières bougies en direct si possible
+  const m = candleDay5[id], m5 = rpCut ? null : (!noLive && window.CDV && window.CDV.m5 && window.CDV.m5(id)) || (m && m.bars.length ? m.bars : null);
   let bars;
-  if (tf === '15' || tf === '30') {
+  if (tf === '5' || tf === '15' || tf === '30') {
     let src = rpCut ? H('5') || (m && m.bars) || [] : m5 || [], h1 = H('60'), off = h1 ? h1[h1.length - 1][0] % sec : 60;
     const f5 = !rpCut && tf === '30' && candleSetN[tf] > 90 ? candleHistData[id + '|5'] : null; // fichier complet avant les 5 min récentes
     if (f5 && f5.bars.length && src.length) { const t0 = src[0][0]; src = f5.bars.filter((b) => b[0] < t0).concat(src); }
@@ -1638,7 +1639,7 @@ function candleRevSet(id, tf, series) {
   candleRevCache.set(series, { sig, set: out });
   return out;
 }
-const CANDLE_SWF_HTF = { '15': '60', '30': '60', '60': '240', '240': '1D', '1D': '1W' }, CANDLE_SWF_SEC = { '60': 3600, '240': 14400, '1D': 86400, '1W': 604800 }, candleSwfHtfCache = {};
+const CANDLE_SWF_HTF = { '5': '60', '15': '60', '30': '60', '60': '240', '240': '1D', '1D': '1W' }, CANDLE_SWF_SEC = { '60': 3600, '240': 14400, '1D': 86400, '1W': 604800 }, candleSwfHtfCache = {};
 const candleSwfHtfSig = (id, tf) => { const h = candleHistData[id + '|' + CANDLE_SWF_HTF[tf]]; return h && h.bars && h.bars.length ? h.bars.length + ':' + h.bars[h.bars.length - 1][4] : '0'; };
 function candleSwfHtfBias(id, tf, tEnd) { // BIAS du site (clôture >= EMA 8 ET EMA 21 -> 1 ; sous les deux -> -1 ; sinon 0) sur la dernière bougie du tf au-dessus close à tEnd
   const htf = CANDLE_SWF_HTF[tf], h = htf && candleHistData[id + '|' + htf];
@@ -1773,15 +1774,32 @@ function candleSetFvg(items, sec, rpCut) {
   }
   return out;
 }
+// SMT or / argent (jeux de XAUUSD) : la bougie jaune de l'or a pris le haut (ou le bas) de la précédente, la bougie XAGUSD de la même heure n'a PAS pris le sien.
+// Seulement sur les bougies closes et couvertes par les données argent (fichiers GitHub, 0 Vercel) ; pas en replay.
+const CANDLE_SMT_PAIR = { XAUUSD: 'XAGUSD' };
+function candleSmtOf(tf, sec, dly, rpCut, other) {
+  if (!other || rpCut) return null;
+  const bars = candleTfBars(other, tf, sec, (candleDaily || {})[other], 0, 0, true), m = candleDay5[other];
+  if (!bars || bars.length < 2 || !m || !m.bars.length) return null;
+  const until = m.bars[m.bars.length - 1][0] + 300, key = tf === '1D' ? (t) => Math.floor((t + 7200) / 86400) : (t) => Math.floor((t + sec / 2) / sec);
+  const at = new Map(bars.map((b, i) => [key(b[0]), i]));
+  return (b, bear) => { // bear : l'or a balayé le haut
+    const i = at.get(key(b[0]));
+    if (i === undefined || i < 1 || b[0] + sec > until) return false;
+    return bear ? !(bars[i][2] > bars[i - 1][2]) : !(bars[i][3] < bars[i - 1][3]);
+  };
+}
 function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [o,h,l,c], yl: niveau balayé ou null }] }]
   const now = Date.now() / 1000;
   // v321 : jeux de bougies = toutes les jaunes (règle d'origine) ; le filtre XAUUSD (tendance + sweep minimal) ne vaut que pour les graphiques 4h / D
   return candleSetsOn().map(([tf, name, sec]) => {
     const n = candleSetN[tf], bars = id ? candleTfBars(id, tf, sec, dly, rpCut) : [], items = [], swBy = id && candleZones ? candleSetSweeps(id, tf, sec, bars, dly, rpCut) : null;
+    const smt = candleSmtOf(tf, sec, dly, rpCut, CANDLE_SMT_PAIR[id]);
     const rvSet = id && tf === '240' && !rpCut ? candleRevSet(id, tf, candleSwfSeries(id, tf, bars)) : null;
     for (let j = 0; j < n; j++) {
       const i = bars.length - n + j, b = i >= 0 ? bars[i] : null;
-      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl: rpCut || b[0] + sec <= now ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null, sw: swBy && swBy[b[0]] || null, rv: !!(rvSet && rvSet.has(b[0])), crt: i >= 1 && (rpCut || b[0] + sec <= now) && candleCrtIs(id, tf, bars, i, sec) } : null);
+      const yl = b && (rpCut || b[0] + sec <= now) ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null;
+      items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl, smt: !!(smt && yl !== null && smt(b, b[4] < b[1])), sw: swBy && swBy[b[0]] || null, rv: !!(rvSet && rvSet.has(b[0])), crt: i >= 1 && (rpCut || b[0] + sec <= now) && candleCrtIs(id, tf, bars, i, sec) } : null);
     }
     return { tf, name, items, fvg: candleZones ? candleSetFvg(items, sec, rpCut) : [] };
   });
@@ -1797,11 +1815,11 @@ function candleSetsCandles(sets) { // positions (en unités) : un espace entre l
       let dnUp = 0;
       if (x && st.tf !== '1D' && ((x.sw && x.sw.length) || (x.yl !== null && x.yl !== undefined))) { // bougie de sweep (jaune) ou portant une boule / étoile : son heure (UTC-10) en libellé : 22h30 en 30 min, 03h en 1h, 04h en 4h
         const d = new Date((x.t - 36000) * 1000), hh = String(d.getUTCHours()).padStart(2, '0');
-        const step = st.tf === '15' ? 15 : st.tf === '30' ? 30 : 0;
+        const step = st.tf === '5' ? 5 : st.tf === '15' ? 15 : st.tf === '30' ? 30 : 0;
         dn = step ? hh + 'h' + String(Math.floor(d.getUTCMinutes() / step) * step).padStart(2, '0') : hh + 'h';
         if (x.sw && x.sw.length) dnUp = x.sw.some((m) => m.hi) ? (x.sw.some((m) => m.hi && (m.kind === 'W' || m.kind === 'M')) ? 24 : 11) : 0; // au-dessus de la boule / étoile posée sur le haut
       }
-      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, rv: !!(x && x.rv), crt: !!(x && x.crt), tf: st.tf });
+      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, rv: !!(x && x.rv), crt: !!(x && x.crt), smt: !!(x && x.smt), tf: st.tf });
       cur += 1;
     });
     cur += CANDLE_SET_GAP;
@@ -1816,7 +1834,7 @@ function candleFrameReady(id) {
   const has = (k) => { const h = candleHistData[id + '|' + k]; return !!(h && h.bars.length); };
   const on = new Set(candleSetsOn().map(([k]) => k));
   const ok = (candleHistTf === '0' || !!candleHistBars(id)) && (!on.has('60') || has('60')) && (!on.has('240') || has('240')) && (!on.has('1D') || has('1D'))
-    && (!(on.has('15') || on.has('30')) || !!((candleDay5[id] && candleDay5[id].bars.length) || (window.CDV && window.CDV.m5 && window.CDV.m5(id))));
+    && (!(on.has('5') || on.has('15') || on.has('30')) || !!((candleDay5[id] && candleDay5[id].bars.length) || (window.CDV && window.CDV.m5 && window.CDV.m5(id))));
   const k = id + '|' + candleHistTf;
   if (ok) { delete candleFrameWait[k]; return true; }
   if (id !== candleCurId()) { delete candleFrameWait[k]; return false; } // paire pas à l'écran : dessinée quand elle le devient (attente comptée à partir de là)
@@ -1888,6 +1906,7 @@ function candleSvg(day, dly, view, id) {
     const lf = Math.min(44, 11 * step / stepB, 0.95 * step * (x.tf !== '1D' && !nbLbl ? 2 : 1) / (0.62 * Math.max(2, String(x.dn).length))); // libellé jamais plus large que sa place
     return (vis && lf >= 3.5 && x.dn ? `<text x="${cx.toFixed(1)}" y="${Math.min(H - 6 * lf / 11, Math.max(1.3 * lf, y(h) - 0.55 * lf - (x.dnUp || 0))).toFixed(1)}" text-anchor="middle" class="pc-lbl" style="fill:${col};font-size:${lf.toFixed(1)}px">${x.dn}</text>` : '') +
       `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${y(h).toFixed(1)}" y2="${y(l).toFixed(1)}" stroke="${col}" stroke-width="0.9"/>` +
+      (yel && x.smt && vis ? `<text class="pc-smt" x="${cx.toFixed(1)}" y="${Math.min(H - 4, y(l) + (x.sw && x.sw.some((m) => !m.hi) ? 24 : 11)).toFixed(1)}" text-anchor="middle" style="fill:#ffffff;font-size:${Math.max(5, Math.min(9, step * 0.55)).toFixed(1)}px;font-weight:700;pointer-events:none">SMT</text>` : '') +
       (yel && !x.first ? `<line class="pc-yline" x1="${(cx - step).toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${y(x.yl).toFixed(1)}" y2="${y(x.yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>` : '') +
       candleSwfLines(x, cs, LEFT + xOff, step, bw, cx, y) + (x.sw && !RP ? x.sw.map((m, q) => { const yy = y(m.p) + (m.kind === 'W' || m.kind === 'M' ? (m.hi ? -1 : 1) * (12 + q * 4) : 0), cc = m.hi ? '#FF8A80' : '#00E676'; return candleSwfTag(m, cx, yy) + (m.kind === '4H' ? `<text class="pc-star" x="${cx.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${cc};font-size:15px;pointer-events:none">&#9733;</text>` : m.kind === 'D' ? `<circle class="pc-ball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${cc}" fill-opacity="0.9"/>` : `<circle class="pc-pball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="7" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 3).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${m.kind}</text>`); }).join('') : '') +
       `<rect class="pc-set pc-s${x.tf}${yel ? ' pc-yel' : crtS ? ' pc-crt' : ''}" x="${(cx - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${ht.toFixed(1)}" fill="${c >= o && !yel && !crtS ? '#0b0b0b' : col}" stroke="${col}" stroke-width="0.9"/>`;
@@ -2306,6 +2325,7 @@ function candleResetUpdate() {
   if (b) b.hidden = !id || candleViewIsDef(candleViewOf(id));
 }
 function candleRedraw(id, v) {
+  if (id === 'XAGUSD') candleRedraw('XAUUSD', candleViewOf('XAUUSD')); // le SMT des jeux de l'or dépend des bougies argent
   const ch = document.querySelector(`.cd-chart[data-pair="${id}"]`);
   if (ch && candleDays[id]) ch.innerHTML = candleSvg(candleDays[id], (candleDaily || {})[id], v, id);
 }
