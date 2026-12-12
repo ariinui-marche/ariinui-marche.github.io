@@ -1,12 +1,61 @@
 {
-  "timestamp": "2026-12-12T00:50:46.082Z",
+  "timestamp": "2026-12-12T00:55:35.593Z",
   "items": [
+    {
+      "title": "CMS Energy completes tender offer for $189M of 2027 senior notes",
+      "link": "https://www.investing.com/news/company-news/cms-energy-completes-tender-offer-for-189m-of-2027-senior-notes-93CH-5083027",
+      "pubDate": "2026-12-12T00:52:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Liberty Energy imposes blackout period on 401(k) plan after recordkeeper incident",
+      "link": "https://www.investing.com/news/sec-filings/liberty-energy-imposes-blackout-period-on-401k-plan-after-recordkeeper-incident-93CH-5083026",
+      "pubDate": "2026-12-12T00:51:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dominari Holdings elects directors and approves proposals at annual meeting",
+      "link": "https://www.investing.com/news/sec-filings/dominari-holdings-elects-directors-and-approves-proposals-at-annual-meeting-93CH-5083023",
+      "pubDate": "2026-12-12T00:48:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T00:49:59.000Z",
+      "pubDate": "2026-12-12T00:48:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Viking Therapeutics director sells $1.29M in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/viking-therapeutics-director-sells-129m-in-common-stock-93CH-5083022",
+      "pubDate": "2026-12-12T00:45:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TScan Therapeutics grants 1,095,000 restricted stock units to CEO MacBeath",
+      "link": "https://www.investing.com/news/sec-filings/tscan-therapeutics-grants-1095000-restricted-stock-units-to-ceo-macbeath-93CH-5083012",
+      "pubDate": "2026-12-12T00:44:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Paramount Gold Nevada shareholders elect board and approve auditor at annual meeting",
+      "link": "https://www.investing.com/news/sec-filings/paramount-gold-nevada-shareholders-elect-board-and-approve-auditor-at-annual-meeting-93CH-5083010",
+      "pubDate": "2026-12-12T00:40:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Leidos Holdings subsidiary faces $185 million judgment in Arkansas court case",
+      "link": "https://www.investing.com/news/sec-filings/leidos-holdings-subsidiary-faces-185-million-judgment-in-arkansas-court-case-93CH-5083009",
+      "pubDate": "2026-12-12T00:36:23.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "KKR Infrastructure Conglomerate expands board, appoints three new directors",
@@ -30,53 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "PMV Pharmaceuticals files to offer up to $75 million in common stock",
-      "link": "https://www.investing.com/news/sec-filings/pmv-pharmaceuticals-files-to-offer-up-to-75-million-in-common-stock-93CH-5082995",
-      "pubDate": "2026-12-12T00:28:13.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Kennametal names Elizabeth Spoust as vice president and corporate controller",
-      "link": "https://www.investing.com/news/sec-filings/kennametal-names-elizabeth-spoust-as-vice-president-and-corporate-controller-93CH-5082994",
-      "pubDate": "2026-12-12T00:24:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Yorkton Equity Group nears sale of Kelowna townhouse complex",
-      "link": "https://www.investing.com/news/company-news/yorkton-equity-group-nears-sale-of-kelowna-townhouse-complex-93CH-5082993",
-      "pubDate": "2026-12-12T00:24:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Everus Construction Group imposes blackout period on 401(k) plan after system incident",
-      "link": "https://www.investing.com/news/sec-filings/everus-construction-group-imposes-blackout-period-on-401k-plan-after-system-incident-93CH-5082991",
-      "pubDate": "2026-12-12T00:20:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Verisk Analytics officer sells $1.19M in company shares",
-      "link": "https://www.investing.com/news/insider-trading-news/verisk-analytics-officer-sells-119m-in-company-shares-93CH-5082988",
-      "pubDate": "2026-12-12T00:19:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump to delay Saudi nuclear deal over Israel normalization - WSJ",
-      "link": "https://www.investing.com/news/economy-news/trump-to-delay-saudi-nuclear-deal-over-israel-normalization--wsj-5082982",
-      "pubDate": "2026-12-12T00:18:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
-      "link": "https://www.investing.com/news/stock-market-news/gold-reserve-alleges-us-pressure-in-12-billion-suit-over-venezuela-mining-deal-5082981",
-      "pubDate": "2026-12-12T00:18:23.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
+      "pubDate": "2026-12-12T00:14:51.000Z",
+      "description": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Waller Backs a January Rate Hike After Deleting Trump&#039;s Email Demanding Cuts",
@@ -259,13 +266,6 @@
       "pubDate": "2026-12-11T10:00:00.000Z",
       "description": "Given at CLS FX Market Leaders Shaping FX event, London",
       "source": "Bank of England"
-    },
-    {
-      "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaWtFSE0tR2F2OXY2alVJRTZvNXVOZW03N2xOYWkxd2Y5RWo4QlFOZW5YTmhxVl9hbG9yLUYyeVhFV0VoLXhYWF8zMDU1bmNBcFVBd09Tb0RDNXBpenBXLXNTdWxEM2RzYzRpZW1wckRyS0tlaG5IWV9tbk9QQnFfa0ZjcExSU01yRVN1ZzVNT1JOQWw5UlhNMC03eVZqM2oxbDd5T1dzQ2JHZk15R3drYXNjMXR5WTBPQm5SX0R6cw?oc=5",
-      "pubDate": "2026-12-11T09:20:53.000Z",
-      "description": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Dollar crunch pushes Malawi's health system to the brink",
@@ -471,6 +471,13 @@
       "source": "Google News"
     },
     {
+      "title": "Rupee’s March Forecast Improves to 94 Per Dollar on Inflows, Cheaper Oil - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lRQjYyX2xvMlJheDlPRDNMdlNPU3JTcllJRVduR3FLSm94ZWx1ZGZSVW9xM05vUjV0TkZnRzkyX1RGY21NMGRhNndGZVhpTkJ6ZEFXX1FsazhqWjNwaXdDNy1Cc1VKWTgwZUg0MFBHc0NoVlFnc1R0aklyVFhjZlRsY3AzR1NCTXFBdjViOGxndHE2VUZBOGhNMzBWNFo4TS1sb0Y5d3VITXl6Q25xWnU2SGZwd21qX3dYOXdOcmc?oc=5",
+      "pubDate": "2026-12-10T02:31:00.000Z",
+      "description": "Rupee’s March Forecast Improves to 94 Per Dollar on Inflows, Cheaper Oil&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
       "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
@@ -664,13 +671,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
       "pubDate": "2026-12-07T23:22:00.000Z",
       "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Emerging-Market Stocks Decline for Second Day on Tech Concerns - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEYxVlI4S2ZIMC12YzVYQkZSdnA3bUZidFhUaWZZTGdQMFZPdzRnN2xISk9CWk4wUWFtcGQzOENmZUwtVVIxaFdjakdNX3dIYWg4bmNIdHV1Wm5kaFJHOVVuUFdhVlhwaVV2SzViekVES3gySGJtbFpmSmlJdEp1X1lxMlB0YzNmdVJHWjlvT0FHWFZ1bmp0b2ttOVowRl9lNGFUeHBlNWVWTk1zc09QdTBTNA?oc=5",
-      "pubDate": "2026-12-07T22:01:52.000Z",
-      "description": "Emerging-Market Stocks Decline for Second Day on Tech Concerns&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
