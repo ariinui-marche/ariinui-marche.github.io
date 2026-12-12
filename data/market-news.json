@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-12T06:50:52.510Z",
+  "timestamp": "2026-12-12T06:55:38.035Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T06:41:59.000Z",
+      "pubDate": "2026-12-12T06:53:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions",
+      "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
+      "pubDate": "2026-12-12T06:41:55.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Ethan Allen director Steve Oblak buys $70,780 in company stock",
@@ -72,13 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
-      "link": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
-      "pubDate": "2026-12-12T06:12:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Texas Makes a Historic Gold Bet With $500 Million, and Other States Follow Suit",
       "link": "https://beincrypto.com/texas-buys-gold-bars-states-central-banks/",
       "pubDate": "2026-12-12T05:50:06.000Z",
@@ -109,7 +109,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:16.000Z",
+      "pubDate": "2026-12-11T21:56:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
