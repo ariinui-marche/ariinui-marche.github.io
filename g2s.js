@@ -3,7 +3,8 @@
 // 2. l'extrême du balayage est dans un FVG M15 ou H1 déjà formé ;
 // 3. IFVG 1 min (plus de 5 min) après le balayage, dont la zone chevauche un de ces FVG ;
 // Entrée = clôture de la bougie inverse de l'IFVG (le CISD n'est plus attendu, 2026-12-11) ; il est seulement repéré (p.cisd : niveau = ouverture de la
-// série de bougies qui a conduit au balayage, franchi en clôture dans les 2 h). Stop = extrême du balayage, plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
+// série de bougies qui a conduit au balayage, franchi en clôture dans les 2 h).
+// Stop = début de la 1re bougie du FVG que forme la bougie inverse (la bougie juste avant elle : son bas à l'achat, son haut à la vente) ; plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
 (function () {
 'use strict';
 const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
@@ -116,12 +117,13 @@ function compute(bars) {
           if (s.iv) break;
         }
       }
-      if (s.iv && s.iv.i === i && Math.abs(c - s.ext) >= MIN_RISK) {
+      const stop = i ? (lg ? bars[i - 1][3] : bars[i - 1][2]) : s.ext; // 1re bougie du FVG formé par la bougie inverse
+      if (s.iv && s.iv.i === i && (lg ? c - stop : stop - c) >= MIN_RISK) {
         const fib = fibTouched(s.x, i);
         let done = false; // CISD déjà franchi avant ou sur la bougie d'entrée ?
         const cisd = { t1: s.lvlT, t2: null, v: s.lvl };
         for (let k = s.x + 1; k <= i && !done; k++) if (lg ? bars[k][4] > s.lvl : bars[k][4] < s.lvl) { cisd.t2 = bars[k][0]; done = true; }
-        const p = { cisd, fib, t0: t, ts: t, te: null, lg, e: c, s: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - s.ext) / 0.01, dec: 2, tf: '1',
+        const p = { cisd, fib, t0: t, ts: t, te: null, lg, e: c, s: stop, x: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - stop) / 0.01, dec: 2, tf: '1',
           ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : []), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
         if (!done) pending.push({ p, until: s.t + SWEEP_MAX * 60 });

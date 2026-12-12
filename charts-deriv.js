@@ -390,7 +390,7 @@
       }
       for (const p of g2s) { // petite boule du balayage 15 min (les autres niveaux ont déjà leurs boules / étoiles) : sur l'extrême qui a déclenché le plan
         if (!p.info || p.info.sw !== '15m') continue;
-        const i = Math.max(0, idxOf(p.t0) - p.info.swAge), x = xAt(i), yy = y(p.s) + (p.lg ? 3 : -3);
+        const i = Math.max(0, idxOf(p.t0) - p.info.swAge), x = xAt(i), yy = y(p.x) + (p.lg ? 3 : -3);
         if (hist[i][0] < first + 60 || x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
         out.marks += `<circle class="pc-ball15" cx="${f(x)}" cy="${f(yy)}" r="2.5" fill="${p.lg ? '#089981' : '#f23645'}"/>`;
       }
