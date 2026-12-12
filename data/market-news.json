@@ -1,12 +1,47 @@
 {
-  "timestamp": "2026-12-12T11:10:47.726Z",
+  "timestamp": "2026-12-12T11:15:46.259Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T11:03:00.000Z",
+      "pubDate": "2026-12-12T11:14:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Celsius Holdings: how InvestingPro called a 64% gain in 22 months",
+      "link": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
+      "pubDate": "2026-12-12T11:10:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+      "link": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
+      "pubDate": "2026-12-12T11:07:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+      "link": "https://www.investing.com/news/stock-market-news/european-stocks-risk-lagging-us-equities-in-2027-as-ai-trade-recovers-5083459",
+      "pubDate": "2026-12-12T11:04:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "How InvestingPro spotted Intapp’s 46% decline 20 months early",
+      "link": "https://www.investing.com/news/investment-ideas/how-investingpro-spotted-intapps-46-decline-20-months-early-93CH-5083458",
+      "pubDate": "2026-12-12T11:02:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan Post sells $1.37 million of Aflac stock",
+      "link": "https://www.investing.com/news/insider-trading-news/japan-post-sells-137-million-of-aflac-stock-93CH-5083457",
+      "pubDate": "2026-12-12T11:01:43.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Galaxy Gaming director buys $8,265 in common stock",
@@ -47,41 +82,6 @@
       "title": "Honest Company svp Etienne von Kunssberg sells $21,219 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/honest-company-svp-etienne-von-kunssberg-sells-21219-in-stock-93CH-5083430",
       "pubDate": "2026-12-12T10:15:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Health Catalyst general counsel sells $35,899 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/health-catalyst-general-counsel-sells-35899-in-stock-93CH-5083407",
-      "pubDate": "2026-12-12T09:45:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Europe’s demographic clock is ticking loudly",
-      "link": "https://www.investing.com/news/economy-news/europes-demographic-clock-is-ticking-loudly-5083401",
-      "pubDate": "2026-12-12T09:45:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Grove Collaborative director buys $54,072 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-54072-in-stock-93CH-5083399",
-      "pubDate": "2026-12-12T09:31:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stellantis could build European EV models in Canada under new subsidy deal",
-      "link": "https://www.investing.com/news/company-news/stellantis-could-build-european-ev-models-in-canada-under-new-subsidy-deal-5083390",
-      "pubDate": "2026-12-12T09:03:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-      "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
-      "pubDate": "2026-12-12T09:00:19.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -408,17 +408,17 @@
       "source": "Reuters"
     },
     {
+      "title": "EU institutions agree on legal framework for digital euro",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWS1meUlRTzhRaUUtTmQ0ekEwTTc0djYxTUVLajZCRUZuR0FxbzZqZFVocmx3WWJ5ZmN1bVBybktRYVAyeDUzcy1kUEJrMnRWWFhRUXJoZXBOUE1oQ25OdWEzWnRaa1BrbnpiYnBfdFo2RDJwQjVLd2d5aXhUSWhyUGdscFhKeEJlQU5fb2lwZkRhaTJzcC1KLWQwRGJpVlVtVkIyaG1hWmNmeHM?oc=5",
+      "pubDate": "2026-12-10T16:00:00.000Z",
+      "description": "EU institutions agree on legal framework for digital euro&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
       "pubDate": "2026-12-10T14:12:35.000Z",
       "description": "Gold set for biggest intraday drop in over one month as Fed outlook weighs&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnhIOEJPeTNHTHFoZ2FqYmROVC01ZE5lMnBMRV8xQzZCX2JzU2VjZ3hvMkxVRjNzQ3hNX3YxNDItNkprTGRIeHl0WUJCS3htVGlnaEVYc3p1Szc3QjZNRUVRb3k3QUpIdDRUWjdYOHZVMkNkUGdoa0VTT1p0YTdPSVNYd2NjWkxXYlFUaTREQXBjUEZiaUZGOU9YSWNFOHVHaEpfaVJPNUMxSXM?oc=5",
-      "pubDate": "2026-12-10T11:14:35.000Z",
-      "description": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
