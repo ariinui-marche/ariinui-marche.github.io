@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-12T13:50:48.711Z",
+  "timestamp": "2026-12-12T13:55:36.832Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T13:42:01.000Z",
+      "pubDate": "2026-12-12T13:52:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -137,7 +137,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:17.000Z",
+      "pubDate": "2026-12-11T21:56:16.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -590,6 +590,13 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "The WSJ Dollar Index Rises 0.09% to 99.43",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVF0TXM0eVF0dTBYWmxjaFVaTmVULUFrQ2gyM1hzQjVwaExIbU9iSzQxcmhranVnZkN6MXlQX0tNRENWRXhhRHdYeE8tVzVNLVUwbE1fcXFYRmFBRU52UDQ4dDhZZWdibW9lQ1E3TzRQaGNXY3otMmNad3BhLUdLT0N1TmV6UmJGNkEtMXRRREtqTklWT3c?oc=5",
+      "pubDate": "2026-12-08T22:57:00.000Z",
+      "description": "The WSJ Dollar Index Rises 0.09% to 99.43&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992 - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjV0RTZ5MVlzc0JWbldmajd6TUJBMFNXZW96M1JFcTZMZDFWTVlSeDdXSXVoVTFucTM3bW5GMXBseWY4WF96b1JTV2J0UTBxajVVZ1lBMFg1YmJRdldFckRnMmlPZFZRVnBzZHhkQkNHWmkzNGFRUlB2QUNTa3gxTEhVb1dqQUt5Mzd1ZlBFUERpaXRFQm5QSmtqMFJldFpyQi1nckZycG9uYUlSaUtDVlptLXpSUQ?oc=5",
       "pubDate": "2026-12-08T21:27:30.000Z",
@@ -637,13 +644,6 @@
       "pubDate": "2026-12-08T00:00:00.000Z",
       "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
-    },
-    {
-      "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-      "pubDate": "2026-12-07T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
