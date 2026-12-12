@@ -1,14 +1,14 @@
 // Plans « G2S » (XAUUSD 1 min) — règle validée le 2026-12-11, dans cet ordre :
 // 1. balayage d'une bougie 15m / 1H / 4H / D (détecté à la mèche, sans attendre la clôture de la période : aucun regard vers la suite) ;
 // 2. l'extrême du balayage est dans un FVG M15 ou H1 déjà formé ;
-// 3. IFVG 1 min / 5 min après le balayage, dont la zone chevauche un de ces FVG ;
+// 3. IFVG 1 min (plus de 5 min) après le balayage, dont la zone chevauche un de ces FVG ;
 // Entrée = clôture de la bougie inverse de l'IFVG (le CISD n'est plus attendu, 2026-12-11) ; il est seulement repéré (p.cisd : niveau = ouverture de la
 // série de bougies qui a conduit au balayage, franchi en clôture dans les 2 h). Stop = extrême du balayage, plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
 (function () {
 'use strict';
 const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
 
-const HTF = [900, 3600], LTF = [60, 300], HTF_KEEP = 300, SWEEP_MAX = 120, LIFE = 86400, MIN_RISK = 0.3;
+const HTF = [900, 3600], LTF = [60], HTF_KEEP = 300, SWEEP_MAX = 120, LIFE = 86400, MIN_RISK = 0.3;
 
 // agrégation au fil des barres : push() renvoie la bougie du tf quand elle vient de se terminer
 function agg(sec) {
@@ -80,7 +80,9 @@ function compute(bars) {
         q.c.push(bar); if (q.c.length > 3) q.c.shift();
         const g = gap(q.c);
         if (g) q.g.push(Object.assign(g, { at: t, sec: q.s }));
-        fresh.push({ q, close: bar[4] });
+        // IFVG : chaque zone n'est franchie qu'UNE fois, par la première clôture au-delà ; seule cette bougie peut donner une entrée
+        for (const z of q.g) if (z.inv === undefined && z.at < t && (z.bull ? bar[4] < z.bot : bar[4] > z.top)) z.inv = t;
+        fresh.push({ q });
       }
       while (q.g.length && t - q.g[0].mid > 3 * 3600) q.g.shift();
     }
@@ -107,8 +109,7 @@ function compute(bars) {
         for (const f of fresh) {
           for (let k = f.q.g.length - 1; k >= 0 && !s.iv; k--) {
             const g = f.q.g[k];
-            if (g.bull === lg || g.mid < s.t - 3600 || g.at >= t || g.top - g.bot < 0.3 * s.atr) continue;
-            if (!(lg ? f.close > g.top : f.close < g.bot)) continue;
+            if (g.bull === lg || g.mid < s.t - 3600 || g.inv !== t || g.top - g.bot < 0.3 * s.atr) continue;
             const z = s.zones.find((z) => g.bot <= z.top && g.top >= z.bot);
             if (z) s.iv = { i, t1: g.mid, t2: t, bot: g.bot, top: g.top, tf: g.sec / 60 };
           }

@@ -397,7 +397,7 @@
       for (const p of g2s) { // petite box limitée à l'IFVG (de sa bougie à la bougie inverse, sans extension à droite)
         const z = p.ifvg;
         if (z.t1 < first) continue;
-        const xa = xAt(idxOf(z.t1)) - hs / 2, xb = xAt(idxOf(z.t2)) + hs / 2;
+        const xa = xAt(idxOf(z.t1)) - hs / 2, xb = xAt(idxOf(z.t2)) + hs * 1.5; // s'arrête une bougie à droite de la bougie inverse
         if (xb < 0 || xa > xMax) continue;
         out.zones += rect(Math.max(-2, xa), y(z.top), Math.max(2, Math.min(xb, xMax) - Math.max(-2, xa)), y(z.bot) - y(z.top), p.lg ? '#00e676' : '#ff1744', 0.3, 1);
       }
