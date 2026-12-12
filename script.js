@@ -1042,9 +1042,9 @@ function candleHistEnsure(id, tfx) { // charge (au plus toutes les 25 s) les bou
   return staticFirst
     .then((sj) => sj) // plus de repli Vercel (économie du quota) : fichiers GitHub seulement
     .then((j) => {
-      if (j && j.bars && j.bars.length) { h.bars = since && !j.full ? h.bars.filter((b) => b[0] < since).concat(j.bars) : j.bars; h.upd = Date.parse(j.updated) || 0; h.light = !!j.light; h.pre = false; h.part = false; if (id === candleCurId()) candleFastSave(id); }
+      if (j && j.bars && j.bars.length) { h.bars = since && !j.full ? h.bars.filter((b) => b[0] < since).concat(j.bars) : (h.deep ? h.bars.filter((b) => b[0] < j.bars[0][0]) : []).concat(j.bars); h.upd = Date.parse(j.updated) || 0; h.light = !!j.light; h.pre = false; h.part = false; if (id === candleCurId()) candleFastSave(id); }
       if ((tf === candleHistTf || tf === '1D' || tf === '1W' || tf === '240' || tf === '60' || rp.on || (candleZones && tf === '5' && candleHistTf === '60') || ((candlePlans || candleZones) && tf === '1' && candleHistTf === '5')) && !(cg.mode)) candleRedraw(id, candleViewOf(id));
-      if (!since && tf === '1' && (id === 'EURUSD' || id === 'XAUUSD') && h.bars.length && !h.deep && !(window.CDV && window.CDV.covers(id))) candleDeepLoad(id, h); // historique profond MT5 1 min : EURUSD 250 000, XAUUSD 500 000 barres
+      if (!since && tf === '1' && id === 'XAUUSD' && h.bars.length && !h.deep) candleDeepLoad(id, h); // historique profond MT5 1 min : XAUUSD 500 000 barres, à gauche des bougies récentes (direct Deriv inchangé)
     })
     .catch(() => { /* on garde ce qui est affiché */ })
     .finally(() => { h.busy = false; h.at = Date.now(); });
@@ -1060,8 +1060,8 @@ async function candleDeepLoad(id, h) {
     const P = d.p, first = h.bars.length ? h.bars[0][0] : Infinity, out = [];
     let pt = 0, pc = 0;
     for (let i = 0; i < d.n; i++) {
-      const t = i ? pt + d.t[i] * 60 : d.t[0], o = pc + d.o[i], c = o + d.c[i], hi = Math.max(o, c) + d.h[i], lo = Math.min(o, c) - d.l[i];
-      if (t < first) out.push([t, o / P, hi / P, lo / P, c / P]);
+      const t = i ? pt + d.t[i] * 60 : d.t[0], tc = t - 60, o = pc + d.o[i], c = o + d.c[i], hi = Math.max(o, c) + d.h[i], lo = Math.min(o, c) - d.l[i];
+      if (tc < first) out.push([tc, o / P, hi / P, lo / P, c / P]);
       pt = t; pc = c;
     }
     if (out.length && h.bars.length) {
