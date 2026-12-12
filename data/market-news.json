@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-12T00:55:35.593Z",
+  "timestamp": "2026-12-12T01:01:17.635Z",
   "items": [
+    {
+      "title": "2026-12-12 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-12T00:54:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "CMS Energy completes tender offer for $189M of 2027 senior notes",
       "link": "https://www.investing.com/news/company-news/cms-energy-completes-tender-offer-for-189m-of-2027-senior-notes-93CH-5083027",
@@ -21,13 +28,6 @@
       "pubDate": "2026-12-12T00:48:09.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-12 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T00:48:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Viking Therapeutics director sells $1.29M in common stock",
@@ -81,8 +81,15 @@
     {
       "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
-      "pubDate": "2026-12-12T00:14:51.000Z",
+      "pubDate": "2026-12-12T00:14:57.000Z",
       "description": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Gold Reserve files Texas suit against three IHC units",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzlXd2J2NnZ1Nzk1djZhdHhBcXhTSDNMMnI2bkRCanNxVlJLTzVwXzJPLXF5Uld2akNDMzFWNjZZb09UMm1XbC01YWtwYVV6MExzQUNRLWVyT0ExaWRwSEltcWJ2NktXT1VXWDBjNjFJWjRKb1k1cmxSRDdkRHh4ZnU2Zkd6Zl9LYTF3dkxLNlp1cVRZbHhVRzRhRV9JQjUxMzlPZmhlWFAxZw?oc=5",
+      "pubDate": "2026-12-12T00:06:10.000Z",
+      "description": "Gold Reserve files Texas suit against three IHC units&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -665,13 +672,6 @@
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "The WSJ Dollar Index Falls 0.17% to 99.34",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
-      "pubDate": "2026-12-07T23:22:00.000Z",
-      "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
