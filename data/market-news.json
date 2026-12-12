@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-12T18:31:10.060Z",
+  "timestamp": "2026-12-12T18:35:38.191Z",
   "items": [
+    {
+      "title": "2026-12-12 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-12T18:32:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Belgium in crisis as government collapses amid months-long budget spat",
       "link": "https://www.investing.com/news/economy-news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-5083584",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-12T18:24:22.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-12 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T18:23:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Bitcoin in the AI age: How real is the attack vector?",
@@ -639,11 +639,11 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHA5QlFnUms3a2NzVm5jbUk4ZlJnQlhrTDAyRXlMNi0tLWJUOUJHcE1DdC1KbkY4MG1YbHlTQlJWRFBvbFgtbVB1WTNMa2h5SXdlbFVjTFFNR3FBcHJuajh3ZFUxcHVGTVN0ZWt2WHJnR2t4aXVpMVZ2QlhYVzRKaExfSXdyRmM?oc=5",
-      "pubDate": "2026-12-08T00:00:00.000Z",
-      "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "pubDate": "2026-12-07T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
