@@ -1444,11 +1444,11 @@ function candleRsiSvg(id, hist, g) {
   }
   return s;
 }
-// ===== Partie droite du graphique : jeux de bougies placés comme dans DTFX — 30m, 1h, 4h, journalier (de gauche à droite), les plus récentes à droite de chaque jeu, avec les bougies jaunes =====
-// Nombre de bougies réglable par jeu (roue ⚙, 1 à 20, 5 par défaut, mémorisé sur l'appareil). Données : fichiers GitHub UNIQUEMENT (aucun appel Vercel).
-const CANDLE_SETS = [['30', '30m', 1800], ['60', '1h', 3600], ['240', '4h', 14400], ['1D', 'D', 86400]];
-const CANDLE_SET_GAP = 2, CANDLE_SET_MAX = 20, CANDLE_SET_LS = 'candleSetCountV1';
-const candleSetN = { 30: 5, 60: 5, 240: 5, '1D': 5 };
+// ===== Partie droite du graphique : jeux de bougies placés comme dans DTFX — 15m, 30m, 1h, 4h, journalier (de gauche à droite), les plus récentes à droite de chaque jeu, avec les bougies jaunes =====
+// Nombre de bougies réglable par jeu (roue ⚙, 1 à 100 (pas de 5 au-delà de 20), 5 par défaut, mémorisé sur l'appareil). Données : fichiers GitHub UNIQUEMENT (aucun appel Vercel).
+const CANDLE_SETS = [['15', '15m', 900], ['30', '30m', 1800], ['60', '1h', 3600], ['240', '4h', 14400], ['1D', 'D', 86400]];
+const CANDLE_SET_GAP = 2, CANDLE_SET_MAX = 100, CANDLE_SET_LS = 'candleSetCountV1';
+const candleSetN = { 15: 5, 30: 5, 60: 5, 240: 5, '1D': 5 };
 try { const j = JSON.parse(localStorage.getItem(CANDLE_SET_LS) || '{}'); for (const [k] of CANDLE_SETS) if (j[k] >= 1 && j[k] <= CANDLE_SET_MAX) candleSetN[k] = Math.round(j[k]); } catch (e) { /* pas de stockage : 5 par jeu */ }
 // Jeux masqués (icône œil dans la roue ⚙), mémorisés sur l'appareil
 const CANDLE_SET_OFF_LS = 'candleSetHiddenV1', candleSetOff = new Set();
@@ -1482,6 +1482,7 @@ function candleDayEnsure(id) { // charge les 1h, 4h, 1D et les 5 min récentes d
   candleHistEnsure(id, '240');
   candleHistEnsure(id, '1D'); // jeu journalier + PWH/PWL et PMH/PML (au plus toutes les 5 min)
   if (candleZones && candleHistTf === '60') candleHistEnsure(id, '5'); // boules de sweep en 1h : calculées sur les 5 min (fichier GitHub)
+  if (candleSetN['30'] > 90 && !candleSetOff.has('30')) candleHistEnsure(id, '5'); // jeu 30m long : les 600 bougies 5 min récentes ne suffisent pas
   const m = candleDay5[id] || (candleDay5[id] = { bars: [], at: 0, busy: false });
   if (m.busy || Date.now() - m.at < 55000) return;
   m.busy = true;
@@ -1501,15 +1502,17 @@ function candleAgg(bars, sec, off) { // barres fines -> barres de "sec" secondes
   }
   return agg;
 }
-function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu ; replay : seules les barres closes avant la position (jamais le futur)
+function candleTfBars(id, tf, sec, dly, rpCut, keep) { // série [t,o,h,l,c] d'un jeu ; replay : seules les barres closes avant la position (jamais le futur)
   // jeux identiques sur tous les tf (1m / 5m compris) : historique IC + dernières bougies en direct, découpage IC
   const H =(k) => { const h = candleHistData[id + '|' + k], b = h && h.bars.length ? h.bars : null, t = !rpCut && window.CDV && window.CDV.tail ? window.CDV.tail(id, k, b) : b; return t && t.length ? t : null; }; // dernières bougies en direct si possible
   const m = candleDay5[id], m5 = rpCut ? null : (window.CDV && window.CDV.m5 && window.CDV.m5(id)) || (m && m.bars.length ? m.bars : null);
   let bars;
-  if (tf === '30') {
-    const src = rpCut ? H('5') || (m && m.bars) || [] : m5 || [], h1 = H('60'), off = h1 ? h1[h1.length - 1][0] % 1800 : 60;
+  if (tf === '15' || tf === '30') {
+    let src = rpCut ? H('5') || (m && m.bars) || [] : m5 || [], h1 = H('60'), off = h1 ? h1[h1.length - 1][0] % sec : 60;
+    const f5 = !rpCut && tf === '30' && candleSetN[tf] > 90 ? candleHistData[id + '|5'] : null; // fichier complet avant les 5 min récentes
+    if (f5 && f5.bars.length && src.length) { const t0 = src[0][0]; src = f5.bars.filter((b) => b[0] < t0).concat(src); }
     let part = src;
-    if (rpCut) { let a = 0, b = src.length; while (a < b) { const x = (a + b) >> 1; if (src[x][0] < rpCut) a = x + 1; else b = x; } part = src.slice(Math.max(0, a - (CANDLE_SET_MAX + 2) * 6), a); }
+    if (rpCut) { let a = 0, b = src.length; while (a < b) { const x = (a + b) >> 1; if (src[x][0] < rpCut) a = x + 1; else b = x; } part = src.slice(Math.max(0, a - (Math.max(20, candleSetN[tf]) + 2) * (sec / 300)), a); }
     const all = [...candleAgg(part, sec, off).values()];
     if (all.length && all[0].first - all[0].bar[0] > 360) all.shift(); // 1er groupe tronqué
     bars = all.map((g) => g.bar);
@@ -1524,7 +1527,7 @@ function candleTfBars(id, tf, sec, dly, rpCut) { // série [t,o,h,l,c] d'un jeu 
     }
   } else {
     bars = H(tf) || [];
-    if (!rpCut) bars = bars.slice(-80);
+    if (!rpCut) bars = bars.slice(-(keep || (candleSetN[tf] > 20 ? candleSetN[tf] + 60 : 80)));
     if (m5 && bars.length) { // remplace ou ajoute la dernière bougie du fichier et les suivantes avec les 5 min
       const lastT = bars[bars.length - 1][0], map = new Map(bars.map((b) => [b[0], b]));
       for (const [k, g] of candleAgg(m5, sec, lastT % sec)) if (k >= lastT && g.first - k <= 360) map.set(k, g.bar);
@@ -1625,7 +1628,7 @@ function candleRevSet(id, tf, series) {
   candleRevCache.set(series, { sig, set: out });
   return out;
 }
-const CANDLE_SWF_HTF = { '30': '60', '60': '240', '240': '1D', '1D': '1W' }, CANDLE_SWF_SEC = { '60': 3600, '240': 14400, '1D': 86400, '1W': 604800 }, candleSwfHtfCache = {};
+const CANDLE_SWF_HTF = { '15': '60', '30': '60', '60': '240', '240': '1D', '1D': '1W' }, CANDLE_SWF_SEC = { '60': 3600, '240': 14400, '1D': 86400, '1W': 604800 }, candleSwfHtfCache = {};
 const candleSwfHtfSig = (id, tf) => { const h = candleHistData[id + '|' + CANDLE_SWF_HTF[tf]]; return h && h.bars && h.bars.length ? h.bars.length + ':' + h.bars[h.bars.length - 1][4] : '0'; };
 function candleSwfHtfBias(id, tf, tEnd) { // BIAS du site (clôture >= EMA 8 ET EMA 21 -> 1 ; sous les deux -> -1 ; sinon 0) sur la dernière bougie du tf au-dessus close à tEnd
   const htf = CANDLE_SWF_HTF[tf], h = htf && candleHistData[id + '|' + htf];
@@ -1722,7 +1725,7 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   const K = window.CDX.brokerKeys; // même découpage sur tous les tf
   const SM = window.CDXP.sweepMarks, sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
   const per = (b, key) => { const k0 = key(b[0][0]), f = b.find((x) => key(x[0]) >= k0 + 2); return f ? SM(b, 0, f[0], key, false) : []; };
-  const src = tf === '240' ? candleTfBars(id, '60', 3600, dly, 0) || bars : bars, marks = [];
+  const src = tf === '240' ? candleTfBars(id, '60', 3600, dly, 0, candleSetN['240'] > 20 ? candleSetN['240'] * 4 + 60 : 80) || bars : bars, marks = [];
   const add = (list, kind) => { for (const m of list || []) marks.push({ t: m.t, p: m.p, hi: m.hi, kind }); };
   try {
     if (tf === '1D') { add(SM(bars, 0, bars[2][0], (t) => t, false), 'D'); add(per(bars, (t) => candleWeekKey(t + 7200)), 'W'); add(per(bars, (t) => candleMonthKey(t + 7200)), 'M'); }
@@ -1763,7 +1766,8 @@ function candleSetsCandles(sets) { // positions (en unités) : un espace entre l
       let dnUp = 0;
       if (x && st.tf !== '1D' && ((x.sw && x.sw.length) || (x.yl !== null && x.yl !== undefined))) { // bougie de sweep (jaune) ou portant une boule / étoile : son heure (UTC-10) en libellé : 22h30 en 30 min, 03h en 1h, 04h en 4h
         const d = new Date((x.t - 36000) * 1000), hh = String(d.getUTCHours()).padStart(2, '0');
-        dn = st.tf === '30' ? hh + 'h' + String(Math.floor(d.getUTCMinutes() / 30) * 30).padStart(2, '0') : hh + 'h';
+        const step = st.tf === '15' ? 15 : st.tf === '30' ? 30 : 0;
+        dn = step ? hh + 'h' + String(Math.floor(d.getUTCMinutes() / step) * step).padStart(2, '0') : hh + 'h';
         if (x.sw && x.sw.length) dnUp = x.sw.some((m) => m.hi) ? (x.sw.some((m) => m.hi && (m.kind === 'W' || m.kind === 'M')) ? 24 : 11) : 0; // au-dessus de la boule / étoile posée sur le haut
       }
       out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, rv: !!(x && x.rv), crt: !!(x && x.crt), tf: st.tf });
@@ -1781,7 +1785,7 @@ function candleFrameReady(id) {
   const has = (k) => { const h = candleHistData[id + '|' + k]; return !!(h && h.bars.length); };
   const on = new Set(candleSetsOn().map(([k]) => k));
   const ok = (candleHistTf === '0' || !!candleHistBars(id)) && (!on.has('60') || has('60')) && (!on.has('240') || has('240')) && (!on.has('1D') || has('1D'))
-    && (!on.has('30') || !!((candleDay5[id] && candleDay5[id].bars.length) || (window.CDV && window.CDV.m5 && window.CDV.m5(id))));
+    && (!(on.has('15') || on.has('30')) || !!((candleDay5[id] && candleDay5[id].bars.length) || (window.CDV && window.CDV.m5 && window.CDV.m5(id))));
   const k = id + '|' + candleHistTf;
   if (ok) { delete candleFrameWait[k]; return true; }
   if (id !== candleCurId()) { delete candleFrameWait[k]; return false; } // paire pas à l'écran : dessinée quand elle le devient (attente comptée à partir de là)
@@ -2664,7 +2668,9 @@ document.getElementById('candleCounts')?.addEventListener('click', (e) => { // l
   const b = e.target.closest('[data-set]');
   if (!b || b.disabled) return;
   const k = b.dataset.set;
-  candleSetN[k] = candleClamp(candleSetN[k] + +b.dataset.d, 1, CANDLE_SET_MAX);
+  const n0 = candleSetN[k], up = +b.dataset.d > 0, step = (up ? n0 >= 20 : n0 > 20) ? 5 : 1; // au-delà de 20 : pas de 5
+  candleSetN[k] = candleClamp(n0 + (up ? step : -step), 1, CANDLE_SET_MAX);
+  candleDayEnsure(candleCurId());
   try { localStorage.setItem(CANDLE_SET_LS, JSON.stringify(candleSetN)); } catch (err) { /* pas de stockage */ }
   candleCountsRender();
   if (candlePoh && !rp.on) candleRefreshInPlace();
