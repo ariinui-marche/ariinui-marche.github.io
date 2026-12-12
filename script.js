@@ -1859,7 +1859,7 @@ function candleSvg(day, dly, view, id) {
     return (st.fvg || []).map((z) => {
       const x1 = LEFT + xOff + step * own[z.i].pos, x2 = LEFT + xOff + step * (own[own.length - 1].pos + 0.37), col = z.up ? CANDLE_FVG_UP : CANDLE_FVG_DN, yy = y((z.lo + z.hi) / 2).toFixed(1);
       return `<rect class="pc-setfvg" x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="${col}" fill-opacity="0.3"/>` +
-        (z.mit ? `<line class="pc-setfvg50" x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="${col}" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 3"/>` : '');
+        (z.mit ? `<line class="pc-setfvg50" x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 3"/>` : '');
     }).join('');
   }).join('');
   const body = fvgSvg + cs.map((x, i) => {
