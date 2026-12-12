@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-12T09:10:47.041Z",
+  "timestamp": "2026-12-12T09:15:45.122Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T09:01:00.000Z",
+      "pubDate": "2026-12-12T09:13:04.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Stellantis could build European EV models in Canada under new subsidy deal",
+      "link": "https://www.investing.com/news/company-news/stellantis-could-build-european-ev-models-in-canada-under-new-subsidy-deal-5083390",
+      "pubDate": "2026-12-12T09:03:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+      "pubDate": "2026-12-12T09:00:19.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Exclusive-Bridgewater China stumbles, investor letters show, as ’all-weather’ strategy tested",
@@ -30,10 +44,10 @@
       "source": "Investing.com"
     },
     {
-      "title": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong&#039;s Case vs. Coinbase&#039;s Data",
+      "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong&#039;s Case vs. Coinbase&#039;s Data",
       "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/",
       "pubDate": "2026-12-12T08:16:15.000Z",
-      "description": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.\nThe post Will AI Agents Ever Pay in Bitcoin? Brian Armstrong&#039;s Case vs. Coinbase&#039;s Data appeared fir",
+      "description": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.\nThe post Will AI Agents Ever Pay in Crypto? Brian Armstrong&#039;s Case vs. Coinbase&#039;s Data appeared firs",
       "source": "BeInCrypto"
     },
     {
@@ -79,20 +93,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions",
-      "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
-      "pubDate": "2026-12-12T06:41:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ethan Allen director Steve Oblak buys $70,780 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ethan-allen-director-steve-oblak-buys-70780-in-company-stock-93CH-5083319",
-      "pubDate": "2026-12-12T06:31:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Texas Makes a Historic Gold Bet With $500 Million, and Other States Follow Suit",
       "link": "https://beincrypto.com/texas-buys-gold-bars-states-central-banks/",
       "pubDate": "2026-12-12T05:50:06.000Z",
@@ -123,7 +123,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:17.000Z",
+      "pubDate": "2026-12-11T21:56:16.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
