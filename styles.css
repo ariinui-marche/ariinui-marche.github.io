@@ -831,6 +831,9 @@ body.cc-lock { overflow: hidden; }
 .cc-setmenu button small { color: #787b86; font-size: 12px; }
 .cc-setmenu button:disabled { opacity: .4; cursor: default; }
 .cc-setmenu button[aria-checked="true"] { color: #00a3e0; }
+.cc-setmenu .cc-sess { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; flex: none; padding: 4px 0; }
+.cc-setmenu .cc-sess button { align-items: center; padding: 8px 2px; background: #14161a; border: 1px solid #2a2d33; }
+.cc-setmenu .cc-sess small { font-size: 10px; white-space: nowrap; }
 .cc-setmenu button:not(:disabled):active { background: #2a2a2e; }
 #candleBody:not(.collapsed) .cd-head .cd-name { pointer-events: auto; cursor: pointer; }
 #candleBody.rp-mode .cc-top, #candleBody.rp-mode .cc-bottom { display: none; }
