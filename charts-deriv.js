@@ -388,7 +388,7 @@
         out.zones += rect(Math.max(-2, xa), y(z.top), Math.max(2, Math.min(xb, xMax) - Math.max(-2, xa)), y(z.bot) - y(z.top), p.lg ? '#00e676' : '#ff1744', 0.3, 1);
       }
     }
-    const shown = all.filter((p) => p.vis && p.t0 >= first); // comme le Pine : un plan apparaît après 0,5R
+    const shown = all.filter((p) => p.vis && p.t0 >= first && (p.g2s || candleLotOn)); // comme le Pine : un plan apparaît après 0,5R
     const own = shown.filter((p) => p.te === null).sort((a, b) => b.t0 - a.t0)[0];
     for (const p of shown) {
       const i0 = idxOf(p.t0), xs = xAt(i0) - hs / 2;

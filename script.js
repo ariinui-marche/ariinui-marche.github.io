@@ -714,6 +714,8 @@ function candleSlotClosed(dayStr, k) { // tranche POH terminée (jamais pendant 
 let candleDaily = null; // { PAIR: [[t,o,h,l,c], ...4 derniers jours D3..D0] }
 // Historique 1 min / 5 min à gauche des POH (flèches ‹ › dans l'en-tête) : '0' = POH seuls (vue habituelle), '1' / '5' = bougies 1 min / 5 min
 let candleHistTf = '0';
+let candleLotOn = false; // bouton « Plans LOT » de la roue : affiche les plans CDX SW (éteint par défaut ; les plans G2S restent toujours)
+try { candleLotOn = localStorage.getItem('candleLotOn') === '1'; } catch (e) { /* pas de stockage */ }
 let candleHistOn = false; // bouton « Historique » de la roue : archive 500 000 bougies + anciens plans (XAUUSD 1 min), éteint par défaut (fluidité)
 try { candleHistOn = localStorage.getItem('candleHistOn') === '1'; } catch (e) { /* pas de stockage */ }
 let candleMini = false; // vue « 4 candles » retirée des réglages : toujours désactivée (même si elle était enregistrée sur l'appareil)
@@ -2653,6 +2655,8 @@ function candleSetMenuUpdate() {
   if (bbb) bbb.setAttribute('aria-checked', String(candleBb));
   const rsb = m.querySelector('[data-a="rsi"]');
   if (rsb) rsb.setAttribute('aria-checked', String(candleRsi));
+  const ltb = m.querySelector('[data-a="lot"]');
+  if (ltb) ltb.setAttribute('aria-checked', String(candleLotOn));
   const hsb = m.querySelector('[data-a="hist"]');
   if (hsb) hsb.setAttribute('aria-checked', String(candleHistOn));
   if (ai) ai.disabled = candleMini;
@@ -2734,6 +2738,12 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
     try { localStorage.setItem('candleRsi', candleRsi ? '1' : '0'); } catch (err) { /* pas de stockage */ }
     candleSetMenuUpdate();
     if (candlePoh) candleRender(); // la hauteur de tous les graphiques change
+  } else if (a.dataset.a === 'lot') {
+    candleLotOn = !candleLotOn;
+    try { localStorage.setItem('candleLotOn', candleLotOn ? '1' : '0'); } catch (err) { /* pas de stockage */ }
+    candleSetMenuUpdate();
+    const id = candleCurId();
+    if (id) candleRedraw(id, candleViewOf(id));
   } else if (a.dataset.a === 'hist') {
     candleHistOn = !candleHistOn;
     try { localStorage.setItem('candleHistOn', candleHistOn ? '1' : '0'); } catch (err) { /* pas de stockage */ }
