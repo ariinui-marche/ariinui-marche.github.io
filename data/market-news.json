@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-12T10:50:47.922Z",
+  "timestamp": "2026-12-12T10:55:38.161Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T10:43:59.000Z",
+      "pubDate": "2026-12-12T10:53:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -114,13 +114,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-12T00:10:42.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Gold Reserve files Texas suit against three IHC units",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzlXd2J2NnZ1Nzk1djZhdHhBcXhTSDNMMnI2bkRCanNxVlJLTzVwXzJPLXF5Uld2akNDMzFWNjZZb09UMm1XbC01YWtwYVV6MExzQUNRLWVyT0ExaWRwSEltcWJ2NktXT1VXWDBjNjFJWjRKb1k1cmxSRDdkRHh4ZnU2Zkd6Zl9LYTF3dkxLNlp1cVRZbHhVRzRhRV9JQjUxMzlPZmhlWFAxZw?oc=5",
       "pubDate": "2026-12-12T00:06:10.000Z",
@@ -133,6 +126,13 @@
       "pubDate": "2026-12-11T22:00:00.000Z",
       "description": "Fed's Waller says more rate hikes may be needed, backs a January move, and says he deleted Trump's rate-cut email.\nThe post Waller Backs a January Rate Hike After Deleting Trump&#039;s Email Demanding Cuts appeared first on BeInCrypto.",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-11T21:56:16.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win - Bloomberg",
