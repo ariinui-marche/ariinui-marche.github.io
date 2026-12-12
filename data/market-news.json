@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T12:15:47.504Z",
+  "timestamp": "2026-12-12T12:20:50.267Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,20 @@
       "pubDate": "2026-12-12T12:14:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Mondelez evp Gustavo Carlos Valle sells $989,849 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/mondelez-evp-gustavo-carlos-valle-sells-989849-in-company-stock-93CH-5083505",
+      "pubDate": "2026-12-12T12:01:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "XPO chief executive Mario Harik sells $379,760 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/xpo-chief-executive-mario-harik-sells-379760-in-company-stock-93CH-5083504",
+      "pubDate": "2026-12-12T12:01:02.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Anthropic’s first major investor calls for pause on training new AI models - FT",
@@ -72,20 +86,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "How InvestingPro spotted Intapp’s 46% decline 20 months early",
-      "link": "https://www.investing.com/news/investment-ideas/how-investingpro-spotted-intapps-46-decline-20-months-early-93CH-5083458",
-      "pubDate": "2026-12-12T11:02:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan Post sells $1.37 million of Aflac stock",
-      "link": "https://www.investing.com/news/insider-trading-news/japan-post-sells-137-million-of-aflac-stock-93CH-5083457",
-      "pubDate": "2026-12-12T11:01:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Why Is Arthur Hayes Buying Altcoins Days After a Fed Rate Hike?",
       "link": "https://beincrypto.com/arthur-hayes-altcoin-bets-picks-fall/",
       "pubDate": "2026-12-12T10:26:45.000Z",
@@ -137,7 +137,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:16.000Z",
+      "pubDate": "2026-12-11T21:56:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
