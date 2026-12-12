@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-12T19:35:40.269Z",
+  "timestamp": "2026-12-12T19:40:47.803Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T19:26:01.000Z",
+      "pubDate": "2026-12-12T19:35:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -233,13 +233,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "pubDate": "2026-12-11T16:00:00.000Z",
-      "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve"
-    },
-    {
       "title": "ECB considers 'cryptographic agility' to protect digital euro",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZGRxMzFNN2V5Q05ldFRyX3RVbDQ3dXZqYzRJdjgtLXNVcG12NXM4X2pzNG5LR1lLVEtONWQwemZZV0xLRm9FVUExTWpiS19STGk1dVZhZnM1THI1QklIUElaa3BNYWJsWWlfYXo0c2lTbE50cVR6MXg0RGFpNld0TFhQVUtwbFphcGo1WjkwSXlBMVMwblAzdVpTSG9HcV9Ba3ppclllc2tlNklpV0E?oc=5",
       "pubDate": "2026-12-11T14:41:41.000Z",
@@ -401,13 +394,6 @@
       "source": "Google News"
     },
     {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "pubDate": "2026-12-10T16:45:00.000Z",
-      "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "source": "Federal Reserve"
-    },
-    {
       "title": "2026-12-10 - Speech - Introductory remarks, news conference",
       "link": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20261210_mslanmargpe",
       "pubDate": "2026-12-10T09:00:00.000Z",
@@ -513,20 +499,6 @@
       "source": "Google News"
     },
     {
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "pubDate": "2026-12-09T19:00:00.000Z",
-      "description": "Federal Reserve issues FOMC statement",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "pubDate": "2026-12-09T19:00:00.000Z",
-      "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "source": "Federal Reserve"
-    },
-    {
       "title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
       "pubDate": "2026-12-09T17:50:14.000Z",
@@ -625,13 +597,6 @@
       "source": "Google News"
     },
     {
-      "title": "AI's trillion-dollar investment boom is bound to see a 'shakeout': Northern Trust CEO",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXVTWmVkWFl3YWFmQXN1SWVSWGpMTFRwOTdXVUxWVURsX3lLVVVXOU5XdHVqbGVtYlRxaUJJVmxlYUZlUkNWZ2w2ZEpha1puU1VfaDJOOXZRT2xzdGxVOHRkTFhEUzktdmdJTjBzbUhmLWdIdTZUQnJjbTdxMVlLUmo5dVhUZ3k1ZFNEOVJrX3RwUXdLRWhRT0VyWVJWLXZaakJSeDFDZzZsQQ?oc=5",
-      "pubDate": "2026-12-08T02:48:00.000Z",
-      "description": "AI's trillion-dollar investment boom is bound to see a 'shakeout': Northern Trust CEO&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
       "title": "Warning against Scams Using the Bank of Japan's Name",
       "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "pubDate": "2026-12-08T01:00:00.000Z",
@@ -644,6 +609,13 @@
       "pubDate": "2026-12-07T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "The WSJ Dollar Index Falls 0.17% to 99.34",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
+      "pubDate": "2026-12-07T23:22:00.000Z",
+      "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
@@ -679,6 +651,34 @@
       "pubDate": "2026-12-01T10:00:54.000Z",
       "description": "The Bank of Canada has announced the five finalist teams in the 2026-27 edition of The Governor’s Challenge, a competition where university students simulate the role of advisor to the Bank’s Governing Council.",
       "source": "Bank of Canada"
+    },
+    {
+      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+      "pubDate": "2026-11-25T12:25:00.000Z",
+      "description": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Cook, The U.S. Economy in Global Context",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+      "pubDate": "2026-11-20T17:15:00.000Z",
+      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Waller, Opening Remarks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+      "pubDate": "2026-11-20T13:25:00.000Z",
+      "description": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+      "pubDate": "2026-11-19T14:25:00.000Z",
+      "description": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America:  Progress, Challenges, and the Road Ahead,” Bras&iacute;lia, Brazil",
+      "source": "Federal Reserve"
     },
     {
       "title": "Bank of Canada Governor Tiff Macklem to step down in June 2027",
