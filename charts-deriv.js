@@ -332,13 +332,22 @@
 
   // repères dessinés dans le repère de CHARTS : { zones (derrière les bougies), marks (devant), hits (plans cliquables) }
   // plans 1 min XAUUSD anciens (avant les 4 jours du direct) : fichier statique `plans/XAUUSD_1.json` de la branche candle-data (scripts/build-plans.mjs), relu au plus toutes les 30 min
-  let oldPlans = [], oldAt = 0;
+  let oldPlans = [], oldG2s = [], oldAt = 0;
+  let g2sKey = '', g2sLive = []; // plans « G2S » (g2s.js) sur les barres récentes, recalculés à chaque nouvelle bougie close
+  function g2sNow(hist) {
+    let end = hist.length;
+    if (end && hist[end - 1][0] + 60 > now()) end -= 1;
+    if (end < 300 || !window.G2S) return [];
+    const key = hist[end - 1][0] + '|' + end;
+    if (key !== g2sKey) { g2sKey = key; try { g2sLive = window.G2S.compute(hist.slice(Math.max(0, end - 30000), end)); } catch (e) { g2sLive = []; } }
+    return g2sLive;
+  }
   function oldPlansLoad() {
     if (Date.now() - oldAt < 1800000) return;
     oldAt = Date.now();
     fetch('https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/plans/XAUUSD_1.json', { signal: AbortSignal.timeout(30000) })
       .then((r) => (r.ok ? r.json() : null))
-      .then((j) => { if (j && j.plans) { oldPlans = j.plans; dirty = true; } })
+      .then((j) => { if (j && j.plans) { oldPlans = j.plans; oldG2s = j.g2s || []; dirty = true; } })
       .catch(() => { oldAt = Date.now() - 1740000; }); // nouvel essai dans 1 min
   }
 
@@ -362,10 +371,22 @@
     }
 
     let all = res.plans;
-    if (candleHistOn && id === 'XAUUSD' && tfNow() === 1) {
-      oldPlansLoad();
+    if (id === 'XAUUSD' && tfNow() === 1) {
       const cut = hist[hist.length - 1][0] - WIN_DAYS * 86400; // à partir d'ici : plans du direct uniquement
-      all = oldPlans.filter((p) => p.t0 < cut && p.te !== null).concat(res.plans.filter((p) => p.t0 >= cut));
+      let g2s = g2sNow(hist).filter((p) => p.t0 >= cut);
+      if (candleHistOn) {
+        oldPlansLoad();
+        all = oldPlans.filter((p) => p.t0 < cut && p.te !== null).concat(res.plans.filter((p) => p.t0 >= cut));
+        g2s = oldG2s.filter((p) => p.t0 < cut).concat(g2s);
+      }
+      all = all.concat(g2s);
+      for (const p of g2s) { // petite box limitée à l'IFVG (de sa bougie à la bougie inverse, sans extension à droite)
+        const z = p.ifvg;
+        if (z.t1 < first) continue;
+        const xa = xAt(idxOf(z.t1)) - hs / 2, xb = xAt(idxOf(z.t2)) + hs / 2;
+        if (xb < 0 || xa > xMax) continue;
+        out.zones += rect(Math.max(-2, xa), y(z.top), Math.max(2, Math.min(xb, xMax) - Math.max(-2, xa)), y(z.bot) - y(z.top), p.lg ? '#00e676' : '#ff1744', 0.3, 1);
+      }
     }
     const shown = all.filter((p) => p.vis && p.t0 >= first); // comme le Pine : un plan apparaît après 0,5R
     const own = shown.filter((p) => p.te === null).sort((a, b) => b.t0 - a.t0)[0];
@@ -377,7 +398,7 @@
       const yE = y(p.e), yS = y(p.s), yT = y(p.e + (p.lg ? 1 : -1) * R * p.pic);
       out.zones += rect(x0, Math.min(yE, yS), w, Math.abs(yS - yE), RISK_COL, 0.15, 0.45) + rect(x0, Math.min(yE, yT), w, Math.abs(yT - yE), SESS_COL[p.sid] || SESS_COL[0], 0.15, 0.45);
       const perLot = perLotOf(id, R, hist[hist.length - 1][4]), zap = p.dx || /daily|weekly/.test((p.info && p.info.sw) || '');
-      const lot = (zap ? '⚡ ' : '') + 'LOT ' + (perLot > 0 ? Math.round(RISK_USD / perLot * 100) / 100 : '-');
+      const lot = (zap && !p.g2s ? '⚡ ' : '') + (p.g2s ? 'G2S ' : 'LOT ') + (perLot > 0 ? Math.round(RISK_USD / perLot * 100) / 100 : '-');
       if (Math.abs(yS - yE) >= 11 && w >= lot.length * 6) out.marks += text(x0 + w / 2, (yE + yS) / 2 + 3.5, lot, 'rgba(255,255,255,0.75)', 'middle');
       out.marks += text(Math.min(x0 + w, xMax) - 2, yT - 3, '+' + p.pic.toFixed(2) + 'R', '#35c6ff', 'end');
       out.hits.push({ x0, x1: x0 + w, y0: Math.min(yE, yS, yT), y1: Math.max(yE, yS, yT), p });

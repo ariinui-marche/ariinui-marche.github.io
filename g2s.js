@@ -1,0 +1,124 @@
+// Plans « G2S » (XAUUSD 1 min) — règle validée le 2026-12-11, dans cet ordre :
+// 1. balayage d'un niveau POH / 4H / D (détecté à la mèche, sans attendre la clôture de la période : aucun regard vers la suite) ;
+// 2. l'extrême du balayage est dans un FVG M15 ou H1 déjà formé ;
+// 3. IFVG 1 min / 5 min après le balayage, dont la zone chevauche un de ces FVG ;
+// 4. CISD à la même bougie ou après l'IFVG (clôture au-delà de l'ouverture de la série qui a conduit au balayage).
+// Entrée = clôture qui valide le CISD, stop = extrême du balayage, plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
+(function () {
+'use strict';
+const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
+
+const HTF = [900, 3600], LTF = [60, 300], HTF_KEEP = 300, SWEEP_MAX = 120, LIFE = 86400, MIN_RISK = 0.3;
+
+// agrégation au fil des barres : push() renvoie la bougie du tf quand elle vient de se terminer
+function agg(sec) {
+  let cur = null;
+  return (b) => {
+    const k = Math.floor(b[0] / sec) * sec;
+    let done = null;
+    if (cur && cur[0] !== k) { done = cur; cur = null; } // trou de cotation : la bougie précédente se ferme ici
+    if (!cur) cur = [k, b[1], b[2], b[3], b[4]];
+    else { cur[2] = Math.max(cur[2], b[2]); cur[3] = Math.min(cur[3], b[3]); cur[4] = b[4]; }
+    if (b[0] + 60 >= k + sec) { const now = cur; cur = null; return done ? [done, now] : [now]; }
+    return done ? [done] : [];
+  };
+}
+// FVG formé par les 3 dernières bougies : sens + zone
+function gap(a) {
+  const n = a.length;
+  if (n < 3) return null;
+  const x = a[n - 3], m = a[n - 2], y = a[n - 1];
+  if (y[3] > x[2]) return { bull: true, bot: x[2], top: y[3], mid: m[0] };
+  if (y[2] < x[3]) return { bull: false, bot: y[2], top: x[3], mid: m[0] };
+  return null;
+}
+
+function compute(bars) {
+  const CDX = root.CDX, K = CDX.brokerKeys;
+  const keys = [['POH', CDX.pohIx], ['4H', K.h4], ['D', K.d1]].map(([nm, f]) => ({ nm, f, k: null, h: 0, l: 0, ph: null, pl: null }));
+  const htf = HTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
+  const ltf = LTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
+  const plans = [], open = [];
+  const setups = { 1: null, '-1': null };
+  let atr = 0;
+
+  for (let i = 0; i < bars.length; i++) {
+    const b = bars[i], t = b[0], o = b[1], h = b[2], l = b[3], c = b[4];
+    atr = i ? atr + (h - l - atr) / Math.min(i + 1, 14) : h - l;
+
+    for (let j = open.length - 1; j >= 0; j--) { // plans en cours
+      const p = open[j], R = Math.abs(p.e - p.s);
+      if (p.lg ? l <= p.s : h >= p.s) { p.te = t; p.end = 'stop'; }
+      else { p.pic = Math.max(p.pic, (p.lg ? h - p.e : p.e - l) / R); if (t - p.t0 >= LIFE) { p.te = t; p.end = 'time'; } }
+      if (p.end) open.splice(j, 1);
+    }
+    for (const k of keys) { // niveaux de la période précédente
+      const id = k.f(t);
+      k.bh = id === k.k ? k.h : -Infinity; k.bl = id === k.k ? k.l : Infinity; // extrêmes de la période AVANT cette barre
+      if (id !== k.k) { if (k.k !== null) { k.ph = k.h; k.pl = k.l; } k.k = id; k.h = h; k.l = l; }
+      else { if (h > k.h) k.h = h; if (l < k.l) k.l = l; }
+    }
+    const fresh = []; // FVG 1 min / 5 min terminés avec cette barre
+    for (const q of ltf) {
+      for (const bar of q.push(b)) {
+        q.c.push(bar); if (q.c.length > 3) q.c.shift();
+        const g = gap(q.c);
+        if (g) q.g.push(Object.assign(g, { at: t, sec: q.s }));
+        fresh.push({ q, close: bar[4] });
+      }
+      while (q.g.length && t - q.g[0].mid > 3 * 3600) q.g.shift();
+    }
+
+    for (const d of [1, -1]) {
+      const lg = d === 1, ext = lg ? l : h;
+      let s = setups[d];
+      const taken = keys.filter((k) => (lg ? k.pl !== null && l < k.pl && l < k.bl : k.ph !== null && h > k.ph && h > k.bh)); // niveau précédent dépassé ET nouvel extrême de la période : pas de nouveau plan tant que le prix ne va pas plus loin
+      if (taken.length && (!s || (lg ? ext < s.ext : ext > s.ext))) { // nouveau balayage, ou extrême repoussé plus loin
+        const against = (x) => (lg ? x[4] < x[1] : x[4] > x[1]);
+        let a = i; while (a > 0 && i - a < 60 && !against(bars[a])) a--;
+        while (a > 0 && i - a < 120 && against(bars[a - 1])) a--;
+        const zones = [];
+        for (const q of htf) for (const g of q.g) if (ext <= g.top && ext >= g.bot && g.top - g.bot >= atr) zones.push(g);
+        const top = taken[taken.length - 1];
+        s = setups[d] = { x: i, t, ext, nm: top.nm, lvl: bars[a][1], zones, iv: null, cisd: null, atr };
+        continue;
+      }
+      if (!s) continue;
+      if (i - s.x > SWEEP_MAX || (lg ? l < s.ext : h > s.ext) || !s.zones.length) { setups[d] = null; continue; }
+      if (s.cisd === null && (lg ? c > s.lvl : c < s.lvl)) s.cisd = i;
+      if (!s.iv) {
+        for (const f of fresh) {
+          for (let k = f.q.g.length - 1; k >= 0 && !s.iv; k--) {
+            const g = f.q.g[k];
+            if (g.bull === lg || g.mid < s.t - 3600 || g.at >= t || g.top - g.bot < 0.3 * s.atr) continue;
+            if (!(lg ? f.close > g.top : f.close < g.bot)) continue;
+            const z = s.zones.find((z) => g.bot <= z.top && g.top >= z.bot);
+            if (z) s.iv = { i, t1: g.mid, t2: t, bot: g.bot, top: g.top, tf: g.sec / 60 };
+          }
+          if (s.iv) break;
+        }
+      }
+      if (s.cisd !== null && s.iv === null) continue;
+      if (s.cisd !== null && s.cisd < s.iv.i) { setups[d] = null; continue; } // CISD avant l'IFVG : refusé (ordre strict)
+      if (s.cisd === i && s.iv && Math.abs(c - s.ext) >= MIN_RISK) {
+        const p = { t0: t, ts: t, te: null, lg, e: c, s: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - s.ext) / 0.01, dec: 2, tf: '1',
+          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm', 'CISD'] } };
+        plans.push(p); open.push(p);
+        setups[d] = null;
+      }
+    }
+
+    for (const q of htf) { // FVG M15 / H1 : ajoutés APRÈS le balayage de cette barre (formés avant lui)
+      for (const bar of q.push(b)) {
+        q.c.push(bar); if (q.c.length > 3) q.c.shift();
+        const g = gap(q.c);
+        if (g) q.g.push(g);
+      }
+      while (q.g.length && t - q.g[0].mid > HTF_KEEP * q.s) q.g.shift();
+    }
+  }
+  return plans;
+}
+const API = { compute };
+if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.G2S = API;
+})();

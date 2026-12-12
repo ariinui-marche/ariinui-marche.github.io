@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const DATA = process.env.DATA || 'data-branch', OUT = process.env.OUT || 'out';
 const ctx = { console }; ctx.self = ctx.window = ctx; vm.createContext(ctx);
-for (const f of ['cdx-engine.js', 'cdx-plans.js']) vm.runInContext(readFileSync(new URL('../' + f, import.meta.url), 'utf8'), ctx, { filename: f });
+for (const f of ['cdx-engine.js', 'cdx-plans.js', 'g2s.js']) vm.runInContext(readFileSync(new URL('../' + f, import.meta.url), 'utf8'), ctx, { filename: f });
 
 const d = JSON.parse(gunzipSync(readFileSync(`${DATA}/deep/XAUUSD_1.cd.gz`)));
 const recent = JSON.parse(readFileSync(`${DATA}/1/XAUUSD.json`, 'utf8')).bars;
@@ -21,6 +21,8 @@ const res = ctx.CDXP.compute(bars, null, '1', { digits: 2, bbMult: 2 }); // opti
 const last = bars[bars.length - 1][0];
 const plans = res.plans.filter((p) => p.vis);
 if (plans.length < 100) throw new Error('trop peu de plans : ' + plans.length);
+const g2s = ctx.G2S.compute(bars);
+console.log(`G2S : ${g2s.length} plans`);
 mkdirSync(`${OUT}/plans`, { recursive: true });
-writeFileSync(`${OUT}/plans/XAUUSD_1.json`, JSON.stringify({ pair: 'XAUUSD', tf: 1, until: last, plans }));
+writeFileSync(`${OUT}/plans/XAUUSD_1.json`, JSON.stringify({ pair: 'XAUUSD', tf: 1, until: last, plans, g2s }));
 console.log(`${bars.length} barres -> ${plans.length} plans (${new Date(plans[0].t0 * 1000).toISOString()} -> ${new Date(plans[plans.length - 1].t0 * 1000).toISOString()})`);

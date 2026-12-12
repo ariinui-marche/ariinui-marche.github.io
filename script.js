@@ -2936,9 +2936,9 @@ function candlePlanOpen(p) { // infobulle d'un plan : prix, résultat, sweep, ni
   const esc = (t) => String(t).replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m])), pad = (n) => String(n).padStart(2, '0');
   const dt = (t) => { const d = new Date((t - 36000) * 1000); return `${pad(d.getUTCDate())} ${CANDLE_MON[d.getUTCMonth()]} '${String(d.getUTCFullYear()).slice(2)} ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}`; };
   const row = (k, v, cls) => `<div class="ce-r"><span>${k}</span><b${cls ? ` class="${cls}"` : ''}>${v}</b></div>`;
-  const SESSN = { 0: 'Off session', 1: 'Asia', 2: 'London', 3: 'NY AM', 4: 'NY Lunch' }, KIND = { fvg: 'Yellow FVG on a level', rouge: 'Red IFVG', pz: 'Sweep + IFVG / BPR' };
+  const SESSN = { 0: 'Off session', 1: 'Asia', 2: 'London', 3: 'NY AM', 4: 'NY Lunch' }, KIND = { fvg: 'Yellow FVG on a level', rouge: 'Red IFVG', pz: 'Sweep + IFVG / BPR', g2s: 'G2S' };
   const inf = p.info || {}, tfm = +p.tf || 1, f = (v) => v.toFixed(p.dec);
-  const res = p.end === null ? 'Active' : p.end === 'stop' ? 'Stopped ' + alerteTime(p.te) : p.end === '07h' ? 'Closed at 07h' : 'Opposite plan ' + alerteTime(p.te);
+  const res = p.end === null ? 'Active' : p.end === 'stop' ? 'Stopped ' + alerteTime(p.te) : p.end === '07h' ? 'Closed at 07h' : p.end === 'time' ? 'Closed after 24h' : 'Opposite plan ' + alerteTime(p.te);
   const swTxt = inf.sw ? `${esc(inf.sw)}${inf.swAge !== null && inf.swAge !== undefined ? ' · ' + inf.swAge * tfm + ' min before' : ''}` : '—';
   const rows = row('Entry', f(p.e)) + row('Stop', `${f(p.s)} <small>(${p.pips.toFixed(1)} pips)</small>`, 'ce-neg') +
     row('Peak', p.vis ? Math.min(p.pic, 99).toFixed(1) + 'R' : '< 0.5R', p.vis ? 'ce-pos' : 'ce-neu') + row('Result', res) + row('Sweep', swTxt) +
