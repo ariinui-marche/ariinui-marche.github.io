@@ -714,8 +714,10 @@ function candleSlotClosed(dayStr, k) { // tranche POH terminée (jamais pendant 
 let candleDaily = null; // { PAIR: [[t,o,h,l,c], ...4 derniers jours D3..D0] }
 // Historique 1 min / 5 min à gauche des POH (flèches ‹ › dans l'en-tête) : '0' = POH seuls (vue habituelle), '1' / '5' = bougies 1 min / 5 min
 let candleHistTf = '0';
-let candleLotOn = false; // bouton « Plans LOT » de la roue : affiche les plans CDX SW (éteint par défaut ; les plans G2S restent toujours)
+let candleLotOn = false; // bouton « Plans LOT » de la roue : affiche les plans CDX SW (éteint par défaut)
 try { candleLotOn = localStorage.getItem('candleLotOn') === '1'; } catch (e) { /* pas de stockage */ }
+let candleG2sOn = true; // bouton « Plans G2S » : plans G2S et box IFVG (allumé par défaut)
+try { candleG2sOn = localStorage.getItem('candleG2sOn') !== '0'; } catch (e) { /* pas de stockage */ }
 let candleHistOn = false; // bouton « Historique » de la roue : archive 500 000 bougies + anciens plans (XAUUSD 1 min), éteint par défaut (fluidité)
 try { candleHistOn = localStorage.getItem('candleHistOn') === '1'; } catch (e) { /* pas de stockage */ }
 let candleMini = false; // vue « 4 candles » retirée des réglages : toujours désactivée (même si elle était enregistrée sur l'appareil)
@@ -2657,6 +2659,8 @@ function candleSetMenuUpdate() {
   if (rsb) rsb.setAttribute('aria-checked', String(candleRsi));
   const ltb = m.querySelector('[data-a="lot"]');
   if (ltb) ltb.setAttribute('aria-checked', String(candleLotOn));
+  const g2b = m.querySelector('[data-a="g2s"]');
+  if (g2b) g2b.setAttribute('aria-checked', String(candleG2sOn));
   const hsb = m.querySelector('[data-a="hist"]');
   if (hsb) hsb.setAttribute('aria-checked', String(candleHistOn));
   if (ai) ai.disabled = candleMini;
@@ -2741,6 +2745,12 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
   } else if (a.dataset.a === 'lot') {
     candleLotOn = !candleLotOn;
     try { localStorage.setItem('candleLotOn', candleLotOn ? '1' : '0'); } catch (err) { /* pas de stockage */ }
+    candleSetMenuUpdate();
+    const id = candleCurId();
+    if (id) candleRedraw(id, candleViewOf(id));
+  } else if (a.dataset.a === 'g2s') {
+    candleG2sOn = !candleG2sOn;
+    try { localStorage.setItem('candleG2sOn', candleG2sOn ? '1' : '0'); } catch (err) { /* pas de stockage */ }
     candleSetMenuUpdate();
     const id = candleCurId();
     if (id) candleRedraw(id, candleViewOf(id));

@@ -379,6 +379,7 @@
         all = oldPlans.filter((p) => p.t0 < cut && p.te !== null).concat(res.plans.filter((p) => p.t0 >= cut));
         g2s = oldG2s.filter((p) => p.t0 < cut).concat(g2s);
       }
+      if (!candleG2sOn) g2s = []; // plans et box IFVG masqués ensemble
       all = all.concat(g2s);
       for (const p of g2s) { // petite box limitée à l'IFVG (de sa bougie à la bougie inverse, sans extension à droite)
         const z = p.ifvg;
