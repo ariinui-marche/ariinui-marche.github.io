@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-12T22:15:46.313Z",
+  "timestamp": "2026-12-12T22:21:30.671Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T22:08:59.000Z",
+      "pubDate": "2026-12-12T22:17:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-12T21:46:26.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Primis Financial director buys $37,179 in stock",
@@ -147,13 +154,6 @@
       "pubDate": "2026-12-12T00:14:57.000Z",
       "description": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-12T00:10:42.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Gold Reserve files Texas suit against three IHC units",
