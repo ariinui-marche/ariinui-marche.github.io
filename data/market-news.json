@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T03:55:36.412Z",
+  "timestamp": "2026-12-12T04:01:26.352Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,41 @@
       "pubDate": "2026-12-12T03:54:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Lightspeed entities sell $11.7M in Navan stock",
+      "link": "https://www.investing.com/news/insider-trading-news/lightspeed-entities-sell-117m-in-navan-stock-93CH-5083192",
+      "pubDate": "2026-12-12T03:46:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Live Nation director Jeffrey Hinson sells $193,480 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/live-nation-director-jeffrey-hinson-sells-193480-in-stock-93CH-5083191",
+      "pubDate": "2026-12-12T03:46:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Saba Capital buys $183,475 in Ellsworth Growth & Income Fund",
+      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-183475-in-ellsworth-growth--income-fund-93CH-5083190",
+      "pubDate": "2026-12-12T03:45:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Hewlett Packard Enterprise officer sells $385,966 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/hewlett-packard-enterprise-officer-sells-385966-in-common-stock-93CH-5083189",
+      "pubDate": "2026-12-12T03:45:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Suspected cyberattack disrupts health insurance in nine U.S. states - WSJ",
+      "link": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184",
+      "pubDate": "2026-12-12T03:44:00.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Hewlett Packard Enterprise executive sells $170,265 in common stock",
@@ -44,41 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Public Policy Holding Company officer sells $37,860 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/public-policy-holding-company-officer-sells-37860-in-stock-93CH-5083141",
-      "pubDate": "2026-12-12T02:46:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "public policy holding company CEO sells $184,182 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/public-policy-holding-company-ceo-sells-184182-in-stock-93CH-5083140",
-      "pubDate": "2026-12-12T02:46:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Paysign executive sells $81,827 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/paysign-executive-sells-81827-in-common-stock-93CH-5083139",
-      "pubDate": "2026-12-12T02:45:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-      "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
-      "pubDate": "2026-12-12T02:36:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US judge blocks Trump rule ending housing aid for mixed immigration status families",
-      "link": "https://www.investing.com/news/economy-news/us-judge-blocks-trump-rule-ending-housing-aid-for-mixed-immigration-status-families-5083028",
-      "pubDate": "2026-12-12T02:36:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
       "pubDate": "2026-12-12T00:14:57.000Z",
@@ -102,7 +102,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:16.000Z",
+      "pubDate": "2026-12-11T21:56:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
