@@ -388,6 +388,12 @@
         if (xb < 0 || xa > xMax) continue;
         out.marks += `<line x1="${f(Math.max(-2, xa))}" x2="${f(Math.min(xb, xMax))}" y1="${f(y(q.v))}" y2="${f(y(q.v))}" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="4 3" class="pc-cisd"/>`;
       }
+      for (const p of g2s) { // petite boule du balayage 15 min (les autres niveaux ont déjà leurs boules / étoiles) : sur l'extrême qui a déclenché le plan
+        if (!p.info || p.info.sw !== '15m') continue;
+        const i = Math.max(0, idxOf(p.t0) - p.info.swAge), x = xAt(i), yy = y(p.s) + (p.lg ? 3 : -3);
+        if (hist[i][0] < first + 60 || x < -10 || x > xMax + 10 || yy < TOP - 20 || yy > H) continue;
+        out.marks += `<circle class="pc-ball15" cx="${f(x)}" cy="${f(yy)}" r="2.5" fill="${p.lg ? '#089981' : '#f23645'}"/>`;
+      }
       for (const p of g2s) { // petite box limitée à l'IFVG (de sa bougie à la bougie inverse, sans extension à droite)
         const z = p.ifvg;
         if (z.t1 < first) continue;
