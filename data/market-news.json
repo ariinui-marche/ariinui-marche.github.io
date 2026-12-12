@@ -1,24 +1,38 @@
 {
-  "timestamp": "2026-12-12T11:35:37.080Z",
+  "timestamp": "2026-12-12T11:40:46.993Z",
   "items": [
     {
       "title": "2026-12-12 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-12T11:32:01.000Z",
+      "pubDate": "2026-12-12T11:34:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Celsius Holdings: how InvestingPro called a 64% gain in 22 months",
-      "link": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
-      "pubDate": "2026-12-12T11:10:31.000Z",
+      "title": "WisdomTree officer sells $40,950 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482",
+      "pubDate": "2026-12-12T11:31:17.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "AI upends mathematics as machines tackle problems once reserved for humans",
       "link": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
-      "pubDate": "2026-12-12T11:07:01.000Z",
+      "pubDate": "2026-12-12T11:18:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Vivmark residential director sells $6.55 million in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/vivmark-residential-director-sells-655-million-in-stock-93CH-5083473",
+      "pubDate": "2026-12-12T11:16:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Celsius Holdings: how InvestingPro called a 64% gain in 22 months",
+      "link": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
+      "pubDate": "2026-12-12T11:10:31.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -72,20 +86,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
-      "link": "https://www.investing.com/news/stock-market-news/alice-huang-remained-involved-in-megaspeed-after-stepping-down--reuters-5083432",
-      "pubDate": "2026-12-12T10:24:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Honest Company svp Etienne von Kunssberg sells $21,219 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/honest-company-svp-etienne-von-kunssberg-sells-21219-in-stock-93CH-5083430",
-      "pubDate": "2026-12-12T10:15:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong&#039;s Case vs. Coinbase&#039;s Data",
       "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/",
       "pubDate": "2026-12-12T08:16:15.000Z",
@@ -130,7 +130,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-11T21:56:17.000Z",
+      "pubDate": "2026-12-11T21:56:16.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -408,13 +408,6 @@
       "source": "Reuters"
     },
     {
-      "title": "EU institutions agree on legal framework for digital euro",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWS1meUlRTzhRaUUtTmQ0ekEwTTc0djYxTUVLajZCRUZuR0FxbzZqZFVocmx3WWJ5ZmN1bVBybktRYVAyeDUzcy1kUEJrMnRWWFhRUXJoZXBOUE1oQ25OdWEzWnRaa1BrbnpiYnBfdFo2RDJwQjVLd2d5aXhUSWhyUGdscFhKeEJlQU5fb2lwZkRhaTJzcC1KLWQwRGJpVlVtVkIyaG1hWmNmeHM?oc=5",
-      "pubDate": "2026-12-10T16:00:00.000Z",
-      "description": "EU institutions agree on legal framework for digital euro&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
       "pubDate": "2026-12-10T14:12:35.000Z",
@@ -644,6 +637,13 @@
       "pubDate": "2026-12-08T02:48:00.000Z",
       "description": "AI's trillion-dollar investment boom is bound to see a 'shakeout': Northern Trust CEO&nbsp;&nbsp;CNBC",
       "source": "Google News"
+    },
+    {
+      "title": "Warning against Scams Using the Bank of Japan's Name",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "pubDate": "2026-12-08T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
