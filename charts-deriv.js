@@ -381,6 +381,13 @@
       }
       if (!candleG2sOn) g2s = []; // plans et box IFVG masqués ensemble
       all = all.concat(g2s);
+      for (const p of g2s) { // repère CISD : pointillé blanc sur les bougies, du début de la série jusqu'à la clôture qui le franchit
+        const q = p.cisd;
+        if (!q || q.t1 < first) continue;
+        const xa = xAt(idxOf(q.t1)) - hs / 2, xb = q.t2 ? xAt(idxOf(q.t2)) + hs / 2 : xAt(idxOf(Math.min(q.t1 + 7200, hist[hist.length - 1][0]))) + hs / 2;
+        if (xb < 0 || xa > xMax) continue;
+        out.marks += `<line x1="${f(Math.max(-2, xa))}" x2="${f(Math.min(xb, xMax))}" y1="${f(y(q.v))}" y2="${f(y(q.v))}" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="4 3" class="pc-cisd"/>`;
+      }
       for (const p of g2s) { // petite box limitée à l'IFVG (de sa bougie à la bougie inverse, sans extension à droite)
         const z = p.ifvg;
         if (z.t1 < first) continue;

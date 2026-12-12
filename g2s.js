@@ -2,8 +2,8 @@
 // 1. balayage d'une bougie 1H / 4H / D (détecté à la mèche, sans attendre la clôture de la période : aucun regard vers la suite) ;
 // 2. l'extrême du balayage est dans un FVG M15 ou H1 déjà formé ;
 // 3. IFVG 1 min / 5 min après le balayage, dont la zone chevauche un de ces FVG ;
-// 4. CISD à la même bougie ou après l'IFVG (clôture au-delà de l'ouverture de la série qui a conduit au balayage).
-// Entrée = clôture qui valide le CISD, stop = extrême du balayage, plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
+// Entrée = clôture de la bougie inverse de l'IFVG (le CISD n'est plus attendu, 2026-12-11) ; il est seulement repéré (p.cisd : niveau = ouverture de la
+// série de bougies qui a conduit au balayage, franchi en clôture dans les 2 h). Stop = extrême du balayage, plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
 (function () {
 'use strict';
 const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
@@ -38,7 +38,7 @@ function compute(bars) {
   const keys = [['1H', (t) => Math.floor(t / 3600)], ['4H', K.h4], ['D', K.d1]].map(([nm, f]) => ({ nm, f, k: null, h: 0, l: 0, ph: null, pl: null }));
   const htf = HTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
   const ltf = LTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
-  const plans = [], open = [];
+  const plans = [], open = [], pending = []; // pending : plans dont le CISD n'est pas encore franchi
   const setups = { 1: null, '-1': null };
   let atr = 0;
   let dk = null, day = null, prevDay = null; // journée en cours et veille (découpage du courtier), pour les Fibo 38 / 50 / 61 %
@@ -62,6 +62,11 @@ function compute(bars) {
       if (p.lg ? l <= p.s : h >= p.s) { p.te = t; p.end = 'stop'; }
       else { p.pic = Math.max(p.pic, (p.lg ? h - p.e : p.e - l) / R); if (t - p.t0 >= LIFE) { p.te = t; p.end = 'time'; } }
       if (p.end) open.splice(j, 1);
+    }
+    for (let j = pending.length - 1; j >= 0; j--) { // CISD franchi après l'entrée : on complète le repère
+      const q = pending[j], p = q.p;
+      if (t > q.until) { pending.splice(j, 1); continue; }
+      if (t > p.t0 && (p.lg ? c > p.cisd.v : c < p.cisd.v)) { p.cisd.t2 = t; p.info.conf.push('CISD'); pending.splice(j, 1); }
     }
     for (const k of keys) { // niveaux de la période précédente
       const id = k.f(t);
@@ -91,12 +96,11 @@ function compute(bars) {
         const zones = [];
         for (const q of htf) for (const g of q.g) if (ext <= g.top && ext >= g.bot && g.top - g.bot >= atr) zones.push(g);
         const top = taken[taken.length - 1];
-        s = setups[d] = { x: i, t, ext, nm: top.nm, lvl: bars[a][1], zones, iv: null, cisd: null, atr };
+        s = setups[d] = { x: i, t, ext, nm: top.nm, lvl: bars[a][1], lvlT: bars[a][0], zones, iv: null, atr };
         continue;
       }
       if (!s) continue;
       if (i - s.x > SWEEP_MAX || (lg ? l < s.ext : h > s.ext) || !s.zones.length) { setups[d] = null; continue; }
-      if (s.cisd === null && (lg ? c > s.lvl : c < s.lvl)) s.cisd = i;
       if (!s.iv) {
         for (const f of fresh) {
           for (let k = f.q.g.length - 1; k >= 0 && !s.iv; k--) {
@@ -109,13 +113,15 @@ function compute(bars) {
           if (s.iv) break;
         }
       }
-      if (s.cisd !== null && s.iv === null) continue;
-      if (s.cisd !== null && s.cisd < s.iv.i) { setups[d] = null; continue; } // CISD avant l'IFVG : refusé (ordre strict)
-      if (s.cisd === i && s.iv && Math.abs(c - s.ext) >= MIN_RISK) {
+      if (s.iv && s.iv.i === i && Math.abs(c - s.ext) >= MIN_RISK) {
         const fib = fibTouched(s.x, i);
-        const p = { fib, t0: t, ts: t, te: null, lg, e: c, s: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - s.ext) / 0.01, dec: 2, tf: '1',
-          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm', 'CISD'], levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
+        let done = false; // CISD déjà franchi avant ou sur la bougie d'entrée ?
+        const cisd = { t1: s.lvlT, t2: null, v: s.lvl };
+        for (let k = s.x + 1; k <= i && !done; k++) if (lg ? bars[k][4] > s.lvl : bars[k][4] < s.lvl) { cisd.t2 = bars[k][0]; done = true; }
+        const p = { cisd, fib, t0: t, ts: t, te: null, lg, e: c, s: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - s.ext) / 0.01, dec: 2, tf: '1',
+          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : []), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
+        if (!done) pending.push({ p, until: s.t + SWEEP_MAX * 60 });
         setups[d] = null;
       }
     }
