@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-13T10:01:14.223Z",
+  "timestamp": "2026-12-13T10:05:37.898Z",
   "items": [
     {
       "title": "2026-12-13 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-13T09:52:00.000Z",
+      "pubDate": "2026-12-13T10:00:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -114,18 +114,18 @@
       "source": "Google News"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-12T21:46:26.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
       "link": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/",
       "pubDate": "2026-12-12T20:00:00.000Z",
       "description": "Bitcoin miners are earning less for their work than at any point in history. Meanwhile, Bitcoin remains under heavy pressure near $46,550 amid a prolonged sell-off. Record-low pay could push more miners to sell coins, adding fresh pressure ",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-12T19:32:18.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Why Is CZ Praising an AI Agent That Moved $37.6 Million in Kaspa (KAS)?",
@@ -408,13 +408,6 @@
       "source": "European Central Bank"
     },
     {
-      "title": "Appointments to the Payments System Board",
-      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "pubDate": "2026-12-10T05:45:00.000Z",
-      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "source": "Reserve Bank of Australia"
-    },
-    {
       "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczVPWW1zak91VE9zQmtJZDdIbHZ0RnUyVl9ZRHZPVHNpbnQzZEl1T1BueWZYQUdydElVaUlLZmx6SG1YakhrZGw3NGlDalBrSU5lMEI0VTh2dDlybnY1bGVBRFQ2cnhKZmlRcHhlc0NWQjluV1lhSDdfRTFtdHRyTjBBZ1FTVE45RTZmcWtpQm9RZVFyZEFTa2d3SDN2bHFwZFQtWl96SmtaWFU5OUp3?oc=5",
       "pubDate": "2026-12-10T05:23:00.000Z",
@@ -643,6 +636,13 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
       "pubDate": "2026-12-07T12:06:00.000Z",
       "description": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?&nbsp;&nbsp;MarketWatch",
+      "source": "Google News"
+    },
+    {
+      "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCWmpwU1Rxc3lDRmpXSkc1bnpnVHNuX3pLN3ViTUZEcDNUMGJyOWtxRmx1UTkxWWxQS1pXUnlMeVltVF92WmJObUFLMDAyRjU5MElSdEUxaUhhMFNLdEg5Qi05WnNKYWdhU2ZFTURaYjdVcVnSAXhBVV95cUxNNzhhVzBqalY4N3Q4Z1JTOW4zM2U4NE1WRW5hMWxEclhUbk1abjBOQ2VXZThCWWRiblNqaUMxRFFZWWNzZjB3UEdkREQzcnFEcDhVbEE0TXktT2V0S2xsOXVsZmhBaE96eGh6YWdzV2c1ZFZWQkxHSS0?oc=5",
+      "pubDate": "2026-12-07T11:01:00.000Z",
+      "description": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
