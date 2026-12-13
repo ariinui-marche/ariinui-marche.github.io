@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-13T17:10:51.567Z",
+  "timestamp": "2026-12-13T17:15:48.301Z",
   "items": [
+    {
+      "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+      "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
+      "pubDate": "2026-12-13T17:12:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-13 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-13T17:03:00.000Z",
+      "pubDate": "2026-12-13T17:10:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York’s archbishop",
+      "link": "https://www.investing.com/news/commodities-news/pope-leo-to-appoint-seven-new-cardinals-in-february-including-new-york-archbishop-5083935",
+      "pubDate": "2026-12-13T17:06:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan Post Holdings trims Aflac stake for $1.29 million",
+      "link": "https://www.investing.com/news/insider-trading-news/japan-post-holdings-trims-aflac-stake-for-129-million-93CH-5084031",
+      "pubDate": "2026-12-13T17:00:56.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Fed’s Kashkari says he is not seeing signs AI industry is a bubble",
@@ -33,13 +54,6 @@
       "title": "Artivion officer Amy Horton sells $125,401 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/artivion-officer-amy-horton-sells-125401-in-company-stock-93CH-5084019",
       "pubDate": "2026-12-13T16:15:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
-      "link": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
-      "pubDate": "2026-12-13T15:42:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -75,20 +89,6 @@
       "title": "Customers Bancorp CEO buys $359,844 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/customers-bancorp-ceo-buys-359844-in-stock-93CH-5084004",
       "pubDate": "2026-12-13T15:15:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Renasant director Sean Suggs sells $340,909 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/renasant-director-sean-suggs-sells-340909-in-common-stock-93CH-5084000",
-      "pubDate": "2026-12-13T15:00:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-      "link": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
-      "pubDate": "2026-12-13T15:00:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -142,18 +142,18 @@
       "source": "Google News"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-12T21:46:26.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
       "link": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/",
       "pubDate": "2026-12-12T20:00:00.000Z",
       "description": "Bitcoin miners are earning less for their work than at any point in history. Meanwhile, Bitcoin remains under heavy pressure near $46,550 amid a prolonged sell-off. Record-low pay could push more miners to sell coins, adding fresh pressure ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-12T19:45:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
