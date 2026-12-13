@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T14:15:48.639Z",
+  "timestamp": "2026-12-13T14:20:48.794Z",
   "items": [
     {
       "title": "2026-12-13 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,27 @@
       "pubDate": "2026-12-13T14:11:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Armani could seal by year-end deal for initial 15% stake sale, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/armani-could-seal-by-yearend-deal-for-initial-15-stake-sale-sources-say-5083985",
+      "pubDate": "2026-12-13T14:06:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cullinan’s CLN-049 shows 52.6% response rate in AML trial",
+      "link": "https://www.investing.com/news/company-news/cullinans-cln049-shows-526-response-rate-in-aml-trial-93CH-5083984",
+      "pubDate": "2026-12-13T14:04:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Investors seek balm in tech earnings after bruising week",
+      "link": "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-bruising-week-5083981",
+      "pubDate": "2026-12-13T14:00:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Kroger treasurer Carin Fike sells $445,901 in company stock",
@@ -58,27 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.35%",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-035-5083957",
-      "pubDate": "2026-12-13T12:45:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BofA says buy this market given concerns about the AI capex cycle",
-      "link": "https://www.investing.com/news/stock-market-news/bofa-says-buy-this-market-given-concerns-about-the-ai-capex-cycle-5083956",
-      "pubDate": "2026-12-13T12:35:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Donaldson chief legal officer sells $1.72M in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/donaldson-chief-legal-officer-sells-172m-in-stock-93CH-5083954",
-      "pubDate": "2026-12-13T12:31:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "BlackRock&#039;s Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
       "link": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/",
       "pubDate": "2026-12-13T11:48:14.000Z",
@@ -121,18 +121,18 @@
       "source": "Google News"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-12T21:46:26.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
       "link": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/",
       "pubDate": "2026-12-12T20:00:00.000Z",
       "description": "Bitcoin miners are earning less for their work than at any point in history. Meanwhile, Bitcoin remains under heavy pressure near $46,550 amid a prolonged sell-off. Record-low pay could push more miners to sell coins, adding fresh pressure ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-12T19:45:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
