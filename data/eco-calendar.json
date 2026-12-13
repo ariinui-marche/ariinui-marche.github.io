@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T23:50:44.925Z",
+  "timestamp": "2026-12-13T23:55:35.286Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -16914,7 +16914,7 @@
       "impact": "Low",
       "forecast": "26",
       "previous": "24",
-      "actual": ""
+      "actual": "27"
     },
     {
       "title": "Tankan Non-Manufacturing Index",
@@ -16923,7 +16923,7 @@
       "impact": "Low",
       "forecast": "35",
       "previous": "35",
-      "actual": ""
+      "actual": "36"
     },
     {
       "title": "Rightmove HPI m/m",
