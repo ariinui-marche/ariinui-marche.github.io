@@ -1,19 +1,12 @@
 {
-  "timestamp": "2026-12-13T20:15:47.530Z",
+  "timestamp": "2026-12-13T20:20:47.133Z",
   "items": [
     {
       "title": "2026-12-13 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-13T20:08:59.000Z",
+      "pubDate": "2026-12-13T20:18:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T19:55:09.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Sensus Healthcare director buys $89,783 in common stock",
@@ -84,6 +77,13 @@
       "pubDate": "2026-12-13T17:32:26.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T17:21:08.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "'Six Million Dollar Man' star Lee Majors dies at 87, reports say",
