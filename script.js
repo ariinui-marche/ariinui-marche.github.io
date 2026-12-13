@@ -718,6 +718,8 @@ let candleLotOn = false; // bouton « Plans LOT » de la roue : affiche les plan
 try { candleLotOn = localStorage.getItem('candleLotOn') === '1'; } catch (e) { /* pas de stockage */ }
 let candleG2sOn = true; // bouton « Plans G2S » : plans G2S et box IFVG (allumé par défaut)
 try { candleG2sOn = localStorage.getItem('candleG2sOn') !== '0'; } catch (e) { /* pas de stockage */ }
+let candlePivOn = true; // bouton « Pivots sessions » : haut / bas de chaque session en 1 / 5 min (allumé par défaut)
+try { candlePivOn = localStorage.getItem('candlePivOn') !== '0'; } catch (e) { /* pas de stockage */ }
 const candleSessOn = [true, true, true, true, true]; // boutons de session de la roue (0 = hors session, 1 Asia, 2 London, 3 NY AM, 4 NY Lunch) : masquent les plans G2S et LOT
 try { for (const k of (localStorage.getItem('candleSessOff') || '').split(',')) if (k !== '') candleSessOn[+k] = false; } catch (e) { /* pas de stockage */ }
 let candleHistOn = false; // bouton « Historique » de la roue : archive 500 000 bougies + anciens plans (XAUUSD 1 min), éteint par défaut (fluidité)
@@ -1844,6 +1846,38 @@ function candleFrameReady(id) {
   candleFrameReady['t' + id] = setTimeout(() => { if (!cg.mode && !cg.pts.size) candleRedraw(id, candleViewOf(id)); }, 200);
   return false;
 }
+// Pivots de session (repris de « ICT Killzone Pivots » d'Arii SNIPER) : haut et bas de chaque session (heures UTC-10), prolongés jusqu'à la première bougie qui les dépasse ;
+// journée de trading en cours (depuis 12 h) et la précédente. Calcul sur les bougies affichées, aucun appel serveur.
+const CANDLE_PIV = [[1, 14, 17, '#2962ff'], [2, 22, 2, '#f23645'], [3, 2, 3, '#089981'], [4, 3, 7, '#ffeb3b']]; // Asia, London, NY AM, NY Lunch
+function candlePivots(hist) {
+  const n = hist.length;
+  if (!n) return [];
+  const cut = Math.floor((hist[n - 1][0] - 36000 - 43200) / 86400) * 86400 + 36000 + 43200 - 86400; // midi UTC-10 de la journée précédente
+  let a = 0, b = n;
+  while (a < b) { const m = (a + b) >> 1; if (hist[m][0] < cut - 14400) a = m + 1; else b = m; }
+  const out = [];
+  let open = [], cur = null, prevSid = 0, prevT = 0;
+  for (let i = a; i < n; i++) {
+    const [t, , h, l] = hist[i], hr = Math.floor((((t - 36000) % 86400) + 86400) % 86400 / 3600);
+    const ses = CANDLE_PIV.find(([, x, z]) => (x < z ? hr >= x && hr < z : hr >= x || hr < z)), sid = ses ? ses[0] : 0;
+    for (const p of open) if (p.end === null && (p.hi ? h > p.p : l < p.p)) p.end = i;
+    open = open.filter((p) => p.end === null);
+    if (sid && (sid !== prevSid || t - prevT > 14400)) {
+      if (cur) open.push(...cur);
+      cur = [{ hi: true, p: h, i, col: ses[3], end: null }, { hi: false, p: l, i, col: ses[3], end: null }];
+      out.push(...cur);
+    } else if (sid) { // session en cours : les niveaux suivent le plus haut / le plus bas
+      if (h > cur[0].p) { cur[0].p = h; cur[0].i = i; }
+      if (l < cur[1].p) { cur[1].p = l; cur[1].i = i; }
+    } else if (cur) { // première bougie après la session : ses niveaux peuvent déjà être dépassés
+      for (const p of cur) if (p.hi ? h > p.p : l < p.p) p.end = i;
+      open.push(...cur.filter((p) => p.end === null));
+      cur = null;
+    }
+    prevSid = sid; prevT = t;
+  }
+  return out.filter((p) => hist[p.i][0] >= cut);
+}
 function candleSvg(day, dly, view, id) {
   const rpx = candleRpPoh(id); // replay : POH / daily calculés à la position du replay
   if (!rpx && !candleFrameReady(id)) return '';
@@ -2140,6 +2174,14 @@ function candleSvg(day, dly, view, id) {
       if (up.length > 1) {
         zoneSvg += `<polygon class="pc-bbfill" points="${up.concat(low.slice().reverse()).join(' ')}" fill="#2196F3" fill-opacity="0.05"/>`;
         for (const [pts, col] of [[mid, '#2962FF'], [up, '#F23645'], [low, '#089981']]) hb += `<polyline class="pc-bb" points="${pts.join(' ')}" fill="none" stroke="${col}" stroke-width="0.9" stroke-linejoin="round"/>`;
+      }
+    }
+    if (candlePivOn && (candleHistTf === '1' || candleHistTf === '5')) { // pivots de session, derrière les bougies
+      const n = hist.length, xOfK = (k) => edge - (Math.floor((n - 1 - k) / sg) + 0.5) * hs;
+      for (const p of candlePivots(hist)) {
+        const x1 = Math.max(-2, xOfK(p.i)), x2 = Math.min(p.end === null ? edge : xOfK(p.end), W - AX), yy = y(p.p);
+        if (x2 <= x1 || yy < TOP || yy > H) continue;
+        zoneSvg += `<line class="pc-kzp" x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${p.col}" stroke-width="1"/>`;
       }
     }
     if (dvx && candleZones) { // Arii CDX SW calculé sur les bougies Deriv, dessiné comme sur TradingView (bouton « Zones »)
@@ -2681,6 +2723,8 @@ function candleSetMenuUpdate() {
   if (rsb) rsb.setAttribute('aria-checked', String(candleRsi));
   const ltb = m.querySelector('[data-a="lot"]');
   if (ltb) ltb.setAttribute('aria-checked', String(candleLotOn));
+  const pvb = m.querySelector('[data-a="pivots"]');
+  if (pvb) pvb.setAttribute('aria-checked', String(candlePivOn));
   const g2b = m.querySelector('[data-a="g2s"]');
   if (g2b) g2b.setAttribute('aria-checked', String(candleG2sOn));
   m.querySelectorAll('[data-sess]').forEach((b) => b.setAttribute('aria-checked', String(candleSessOn[+b.dataset.sess])));
@@ -2768,6 +2812,12 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
   } else if (a.dataset.a === 'lot') {
     candleLotOn = !candleLotOn;
     try { localStorage.setItem('candleLotOn', candleLotOn ? '1' : '0'); } catch (err) { /* pas de stockage */ }
+    candleSetMenuUpdate();
+    const id = candleCurId();
+    if (id) candleRedraw(id, candleViewOf(id));
+  } else if (a.dataset.a === 'pivots') {
+    candlePivOn = !candlePivOn;
+    try { localStorage.setItem('candlePivOn', candlePivOn ? '1' : '0'); } catch (err) { /* pas de stockage */ }
     candleSetMenuUpdate();
     const id = candleCurId();
     if (id) candleRedraw(id, candleViewOf(id));
