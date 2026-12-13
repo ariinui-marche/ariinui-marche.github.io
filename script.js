@@ -720,6 +720,8 @@ let candleG2sOn = true; // bouton « Plans G2S » : plans G2S et box IFVG (allum
 try { candleG2sOn = localStorage.getItem('candleG2sOn') !== '0'; } catch (e) { /* pas de stockage */ }
 let candlePivOn = true; // bouton « Pivots sessions » : haut / bas de chaque session en 1 / 5 min (allumé par défaut)
 try { candlePivOn = localStorage.getItem('candlePivOn') !== '0'; } catch (e) { /* pas de stockage */ }
+let candlePivDays = 7; // nombre de jours de trading affichés par les pivots (réglage de la roue)
+try { const v = +localStorage.getItem('candlePivDays'); if (v >= 1 && v <= 15) candlePivDays = v; } catch (e) { /* pas de stockage */ }
 const candleSessOn = [true, true, true, true, true]; // boutons de session de la roue (0 = hors session, 1 Asia, 2 London, 3 NY AM, 4 NY Lunch) : masquent les plans G2S et LOT
 try { for (const k of (localStorage.getItem('candleSessOff') || '').split(',')) if (k !== '') candleSessOn[+k] = false; } catch (e) { /* pas de stockage */ }
 let candleHistOn = false; // bouton « Historique » de la roue : archive 500 000 bougies + anciens plans (XAUUSD 1 min), éteint par défaut (fluidité)
@@ -1847,14 +1849,14 @@ function candleFrameReady(id) {
   return false;
 }
 // Pivots de session (repris de « ICT Killzone Pivots » d'Arii SNIPER) : haut et bas de chaque session (heures UTC-10), prolongés jusqu'à la première bougie qui les dépasse ;
-// journée de trading en cours (depuis 12 h) et la précédente. Calcul sur les bougies affichées, aucun appel serveur.
+// nombre de jours de trading réglable (jour = depuis 12 h UTC-10, seuls comptent les jours qui ont une session). Calcul sur les bougies affichées, aucun appel serveur.
 const CANDLE_PIV = [[1, 14, 17, '#2962ff'], [2, 22, 2, '#f23645'], [3, 2, 3, '#089981'], [4, 3, 7, '#ffeb3b']]; // Asia, London, NY AM, NY Lunch
 function candlePivots(hist) {
   const n = hist.length;
   if (!n) return [];
-  const cut = Math.floor((hist[n - 1][0] - 36000 - 43200) / 86400) * 86400 + 36000 + 43200 - 86400; // midi UTC-10 de la journée précédente
+  const cut = hist[n - 1][0] - (candlePivDays * 2 + 4) * 86400; // fenêtre large : week-ends et jours fériés compris
   let a = 0, b = n;
-  while (a < b) { const m = (a + b) >> 1; if (hist[m][0] < cut - 14400) a = m + 1; else b = m; }
+  while (a < b) { const m = (a + b) >> 1; if (hist[m][0] < cut) a = m + 1; else b = m; }
   const out = [];
   let open = [], cur = null, prevSid = 0, prevT = 0;
   for (let i = a; i < n; i++) {
@@ -1864,7 +1866,8 @@ function candlePivots(hist) {
     open = open.filter((p) => p.end === null);
     if (sid && (sid !== prevSid || t - prevT > 14400)) {
       if (cur) open.push(...cur);
-      cur = [{ hi: true, p: h, i, col: ses[3], end: null }, { hi: false, p: l, i, col: ses[3], end: null }];
+      const d = Math.floor((t - 36000 - 43200) / 86400); // journée de trading de la session
+      cur = [{ hi: true, p: h, i, d, col: ses[3], end: null }, { hi: false, p: l, i, d, col: ses[3], end: null }];
       out.push(...cur);
     } else if (sid) { // session en cours : les niveaux suivent le plus haut / le plus bas
       if (h > cur[0].p) { cur[0].p = h; cur[0].i = i; }
@@ -1876,7 +1879,8 @@ function candlePivots(hist) {
     }
     prevSid = sid; prevT = t;
   }
-  return out.filter((p) => hist[p.i][0] >= cut);
+  const first = [...new Set(out.map((p) => p.d))].slice(-candlePivDays)[0];
+  return out.filter((p) => p.d >= first);
 }
 function candleSvg(day, dly, view, id) {
   const rpx = candleRpPoh(id); // replay : POH / daily calculés à la position du replay
@@ -2725,6 +2729,8 @@ function candleSetMenuUpdate() {
   if (ltb) ltb.setAttribute('aria-checked', String(candleLotOn));
   const pvb = m.querySelector('[data-a="pivots"]');
   if (pvb) pvb.setAttribute('aria-checked', String(candlePivOn));
+  const pdn = m.querySelector('#candlePivN');
+  if (pdn) pdn.textContent = candlePivDays;
   const g2b = m.querySelector('[data-a="g2s"]');
   if (g2b) g2b.setAttribute('aria-checked', String(candleG2sOn));
   m.querySelectorAll('[data-sess]').forEach((b) => b.setAttribute('aria-checked', String(candleSessOn[+b.dataset.sess])));
@@ -2784,6 +2790,16 @@ document.getElementById('candleCounts')?.addEventListener('click', (e) => { // l
   try { localStorage.setItem(CANDLE_SET_LS, JSON.stringify(candleSetN)); } catch (err) { /* pas de stockage */ }
   candleCountsRender();
   if (candlePoh && !rp.on) candleRefreshInPlace();
+});
+document.getElementById('candlePivRow')?.addEventListener('click', (e) => { // nombre de jours des pivots ; le menu reste ouvert
+  e.stopPropagation();
+  const b = e.target.closest('[data-pd]');
+  if (!b) return;
+  candlePivDays = candleClamp(candlePivDays + +b.dataset.pd, 1, 15);
+  try { localStorage.setItem('candlePivDays', String(candlePivDays)); } catch (err) { /* pas de stockage */ }
+  candleSetMenuUpdate();
+  const id = candleCurId();
+  if (id) candleRedraw(id, candleViewOf(id));
 });
 document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
   const a = e.target.closest('[data-a]');
