@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-13T04:50:44.574Z",
+  "timestamp": "2026-12-13T04:55:37.099Z",
   "items": [
     {
       "title": "2026-12-13 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-13T04:50:01.000Z",
+      "pubDate": "2026-12-13T04:51:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Hasbro CFO Gina Goetter sells $325,535 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/hasbro-cfo-gina-goetter-sells-325535-in-company-stock-93CH-5083800",
+      "pubDate": "2026-12-13T04:46:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Donegal Mutual buys $355,817 in Donegal Group stock",
+      "link": "https://www.investing.com/news/insider-trading-news/donegal-mutual-buys-355817-in-donegal-group-stock-93CH-5083799",
+      "pubDate": "2026-12-13T04:45:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "India’s $814 billion stock market rebound faces major tests in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/indias-814-billion-stock-market-rebound-faces-major-tests-in-2027-5083797",
+      "pubDate": "2026-12-13T04:32:18.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Trump says Putin will join G20 summit virtually, excludes Zelenskyy",
@@ -58,25 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Retractable Technologies CEO buys $5,656 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/retractable-technologies-ceo-buys-5656-in-company-stock-93CH-5083739",
-      "pubDate": "2026-12-13T00:15:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "What can the ‘Dot-com’ dollar teach us about the ‘AI Dollar’?",
-      "link": "https://www.investing.com/news/stock-market-news/what-can-the-dotcom-dollar-teach-us-about-the-ai-dollar-5083736",
-      "pubDate": "2026-12-12T23:56:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil States International director sells $125,136 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
-      "pubDate": "2026-12-12T23:31:06.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-12T21:46:26.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
@@ -84,13 +91,6 @@
       "pubDate": "2026-12-12T20:00:00.000Z",
       "description": "Bitcoin miners are earning less for their work than at any point in history. Meanwhile, Bitcoin remains under heavy pressure near $46,550 amid a prolonged sell-off. Record-low pay could push more miners to sell coins, adding fresh pressure ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-12T19:45:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Why Is CZ Praising an AI Agent That Moved $37.6 Million in Kaspa (KAS)?",
