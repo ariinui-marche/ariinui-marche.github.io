@@ -1,12 +1,82 @@
 {
-  "timestamp": "2026-12-14T13:25:41.318Z",
+  "timestamp": "2026-12-14T13:31:10.762Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T13:20:00.000Z",
+      "pubDate": "2026-12-14T13:30:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "AI needs public trust to make a profit, Bank of England’s Bailey says",
+      "link": "https://www.investing.com/news/economy-news/ai-needs-public-trust-to-make-a-profit-bank-of-englands-bailey-says-5085330",
+      "pubDate": "2026-12-14T13:24:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AJ Bell shares slide after suspected cyberattack hits customer data",
+      "link": "https://www.investing.com/news/stock-market-news/aj-bell-shares-slide-after-suspected-cyberattack-hits-customer-data-93CH-5085329",
+      "pubDate": "2026-12-14T13:23:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Erasca appoints John Lo to board of directors as Class III director",
+      "link": "https://www.investing.com/news/sec-filings/erasca-appoints-john-lo-to-board-of-directors-as-class-iii-director-93CH-5085328",
+      "pubDate": "2026-12-14T13:22:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Panasonic investor day KPIs in line with consensus, says Citi",
+      "link": "https://www.investing.com/news/company-news/panasonic-investor-day-kpis-in-line-with-consensus-says-citi-93CH-5085327",
+      "pubDate": "2026-12-14T13:20:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Treasuries hold near two-week highs as traders brace for global rate-hike blitz",
+      "link": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
+      "pubDate": "2026-12-14T13:20:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Argentina’s inflation forecast to have moderated in November: Reuters poll",
+      "link": "https://www.investing.com/news/economy-news/argentinas-inflation-forecast-to-have-moderated-in-november-reuters-poll-5085313",
+      "pubDate": "2026-12-14T13:18:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
+      "link": "https://www.investing.com/news/economy-news/with-markets-reeling-and-investors-in-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-5085298",
+      "pubDate": "2026-12-14T13:18:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TSX futures muted amid cautious trade ahead of jam-packed week",
+      "link": "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151",
+      "pubDate": "2026-12-14T13:18:10.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Superplanet purchases eight Bitcoin over three-day period at $47,467 each",
+      "link": "https://www.investing.com/news/sec-filings/superplanet-purchases-eight-bitcoin-over-threeday-period-at-47467-each-93CH-5085312",
+      "pubDate": "2026-12-14T13:17:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is HP stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-hp-stock-sliding-today-93CH-5085309",
+      "pubDate": "2026-12-14T13:15:54.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up",
@@ -14,76 +84,6 @@
       "pubDate": "2026-12-14T13:10:19.000Z",
       "description": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Virgin Galactic and Abu Dhabi Investment Office sign term sheet to explore spaceflight operations",
-      "link": "https://www.investing.com/news/sec-filings/virgin-galactic-and-abu-dhabi-investment-office-sign-term-sheet-to-explore-spaceflight-operations-93CH-5085254",
-      "pubDate": "2026-12-14T13:02:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cabaletta Bio shares drop 40% after patient death in trial",
-      "link": "https://www.investing.com/news/stock-market-news/cabaletta-bio-shares-drop-40-after-patient-death-in-trial-93CH-5085243",
-      "pubDate": "2026-12-14T13:00:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US stock futures rise as AI shares claw back some losses",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
-      "pubDate": "2026-12-14T13:00:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oppenheimer reiterates Coherus Biosciences stock rating ahead of 2027 catalysts",
-      "link": "https://www.investing.com/news/analyst-ratings/oppenheimer-reiterates-coherus-biosciences-stock-rating-ahead-of-2027-catalysts-93CH-5085231",
-      "pubDate": "2026-12-14T12:54:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia’s corporate regulator proposes tougher rules for private credit funds",
-      "link": "https://www.investing.com/news/stock-market-news/australias-corporate-regulator-proposes-tougher-rules-for-private-credit-funds-5084185",
-      "pubDate": "2026-12-14T12:54:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights",
-      "link": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
-      "pubDate": "2026-12-14T12:54:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Capstone Holding extends credit facility maturity and amends loan terms",
-      "link": "https://www.investing.com/news/sec-filings/capstone-holding-extends-credit-facility-maturity-and-amends-loan-terms-93CH-5085230",
-      "pubDate": "2026-12-14T12:54:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "AJ Bell shares fall over 3% after security breach affects customers",
-      "link": "https://www.investing.com/news/company-news/aj-bell-shares-fall-over-3-after-security-breach-affects-customers-5085229",
-      "pubDate": "2026-12-14T12:54:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Oruka Therapeutics stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-oruka-therapeutics-stock-surging-today-93CH-5085220",
-      "pubDate": "2026-12-14T12:51:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Athene Holding reports cybersecurity incident detected on December 9",
-      "link": "https://www.investing.com/news/sec-filings/athene-holding-reports-cybersecurity-incident-detected-on-december-9-93CH-5085217",
-      "pubDate": "2026-12-14T12:50:34.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "India's goods trade deficit widens to record on oil, gold imports",
