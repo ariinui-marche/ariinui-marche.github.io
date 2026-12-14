@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-14T00:35:38.261Z",
+  "timestamp": "2026-12-14T00:40:49.797Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T00:27:00.000Z",
+      "pubDate": "2026-12-14T00:36:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Microsoft flags outage in Azure services",
+      "link": "https://www.investing.com/news/stock-market-news/microsoft-flags-outage-in-azure-services-5084153",
+      "pubDate": "2026-12-14T00:20:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Saba Capital sells $1.56M of BlackRock ESG Capital allocation",
+      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-156m-of-blackrock-esg-capital-allocation-93CH-5084151",
+      "pubDate": "2026-12-14T00:15:47.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Climb Bio reports 53% platelet response rate in ITP drug trial",
@@ -72,20 +86,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Uber CEO buys $10 million in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/uber-ceo-buys-10-million-in-company-stock-93CH-5084125",
-      "pubDate": "2026-12-13T23:01:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Primis Financial director buys $24,961 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/primis-financial-director-buys-24961-in-stock-93CH-5084124",
-      "pubDate": "2026-12-13T23:00:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Why Wall Street Sees Just 1.3% Upside in Apple&#039;s Largest-Ever Product Cycle",
       "link": "https://beincrypto.com/apple-stock-2027-product-cycle-upside/",
       "pubDate": "2026-12-13T23:00:00.000Z",
@@ -135,18 +135,18 @@
       "source": "Google News"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T19:55:09.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T17:21:08.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
