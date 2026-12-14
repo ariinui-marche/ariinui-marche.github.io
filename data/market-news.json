@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-14T10:10:53.488Z",
+  "timestamp": "2026-12-14T10:15:51.198Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T10:06:00.000Z",
+      "pubDate": "2026-12-14T10:08:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -42,6 +42,13 @@
       "pubDate": "2026-12-14T09:45:49.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Are Stablecoins Ready for Everyday Payments? Crypto&#039;s 2027 Test",
+      "link": "https://beincrypto.com/stablecoin-payments-2027-business-finance-ai-agents/",
+      "pubDate": "2026-12-14T09:41:50.000Z",
+      "description": "Stablecoins move billions of dollars across blockchains every day. Only a small share of it goes to everyday payments. A new report from the European Banking Authority (EBA) shows how wide that gap is. It cites estimates of around $400 bill",
+      "source": "BeInCrypto"
     },
     {
       "title": "Why is Vanda Pharmaceuticals stock sliding today?",
@@ -115,7 +122,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -128,10 +135,10 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Singapore Dollar Steady as Risk Appetite Offers Support",
+      "title": "Dollar Stays Firm on U.S. Rate-Rise Expectations",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdllETWdUVzJCS0ZnTTQ1RUczNEQtQ0cwb2ZxUXNRbzJUdUVBZDFCNHNNRTcySW1CcG1ocjBYbmZCOE4yRk85MEVUNHVITFNQU2lENUFrRWZfeS1GMGhQcHR4LWxDUGJhNXZVUVAwTlhTNkJvaWxtSGNQb1FhRG9aU0tLQkI3bWxTcEdadktib0RkOUFNLW9lemJ1ZG00dVJOVlR2bEl4eUFpbUJLMk16cEEzbw?oc=5",
       "pubDate": "2026-12-14T07:31:00.000Z",
-      "description": "Singapore Dollar Steady as Risk Appetite Offers Support&nbsp;&nbsp;WSJ",
+      "description": "Dollar Stays Firm on U.S. Rate-Rise Expectations&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
@@ -219,22 +226,15 @@
       "source": "Google News"
     },
     {
-      "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
-      "link": "https://beincrypto.com/stock-futures-rise-oracle-earnings/",
-      "pubDate": "2026-12-14T01:13:04.000Z",
-      "description": "Stock futures rise as traders await Oracle earnings, inflation data, and Lutnick's Senate testimony on Nvidia chips.\nThe post Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Bank of Japan Accounts (December 10)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "pubDate": "2026-12-14T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Tankan (Dec.): Summary and Outline",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "pubDate": "2026-12-13T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -374,7 +374,7 @@
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -451,7 +451,7 @@
     },
     {
       "title": "Basic Figures on Fails (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "pubDate": "2026-12-10T07:30:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -493,21 +493,21 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Corporate Goods Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -584,7 +584,7 @@
     },
     {
       "title": "Trends in the Money Market in Japan",
-      "link": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
       "pubDate": "2026-12-09T04:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -598,7 +598,7 @@
     },
     {
       "title": "Money Stock (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "pubDate": "2026-12-08T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
