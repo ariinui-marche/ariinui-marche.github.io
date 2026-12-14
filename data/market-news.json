@@ -1,6 +1,20 @@
 {
-  "timestamp": "2026-12-14T09:15:55.538Z",
+  "timestamp": "2026-12-14T09:20:53.205Z",
   "items": [
+    {
+      "title": "2026-12-14 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-14T09:19:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "Why is Latecoere stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-latecoere-stock-sliding-today-93CH-5084692",
+      "pubDate": "2026-12-14T09:11:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Gold falls as rising oil prices stoke rate hike fears",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
@@ -9,11 +23,46 @@
       "source": "Reuters"
     },
     {
-      "title": "2026-12-14 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T09:10:00.000Z",
+      "title": "Oracle to report; G20 summit to begin - what’s moving markets",
+      "link": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
+      "pubDate": "2026-12-14T09:07:16.000Z",
       "description": "",
-      "source": "Swiss National Bank"
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+      "link": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180",
+      "pubDate": "2026-12-14T09:06:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Global bonds catch breath ahead of central bank gauntlet",
+      "link": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
+      "pubDate": "2026-12-14T09:04:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "What do Q3 earnings calls reveal about U.S. corporate health?",
+      "link": "https://www.investing.com/news/stock-market-news/what-do-q3-earnings-calls-reveal-about-us-corporate-health-5084682",
+      "pubDate": "2026-12-14T09:02:13.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Grove Collaborative director buys $248 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-248-in-stock-93CH-5084671",
+      "pubDate": "2026-12-14T09:00:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan passes two-year food tax cut in win for PM Takaichi",
+      "link": "https://www.investing.com/news/economy-news/japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items-5084307",
+      "pubDate": "2026-12-14T09:00:25.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "2026-12-14 - Data portal - Important monetary policy data, 14 December 2026",
@@ -23,72 +72,23 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Anthropic stock initiated with Buy rating, $160 target by UBS",
-      "link": "https://www.investing.com/news/analyst-ratings/anthropic-stock-initiated-with-buy-rating-160-target-by-ubs-93CH-5084637",
-      "pubDate": "2026-12-14T08:52:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Melrose Industries stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-melrose-industries-stock-rallying-today-93CH-5084636",
-      "pubDate": "2026-12-14T08:52:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Latecoere stock drops after company cuts 2026 profit outlook",
-      "link": "https://www.investing.com/news/stock-market-news/latecoere-stock-drops-after-company-cuts-2026-profit-outlook-93CH-5084635",
-      "pubDate": "2026-12-14T08:52:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Savers Value Village stock rating upgraded by Goldman Sachs on earnings growth outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/savers-value-village-stock-rating-upgraded-by-goldman-sachs-on-earnings-growth-outlook-93CH-5084632",
-      "pubDate": "2026-12-14T08:46:45.000Z",
+      "title": "AbbVie and Genmab cancer drug cuts risk in lymphoma trial",
+      "link": "https://www.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-5084658",
+      "pubDate": "2026-12-14T08:58:36.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "Meta’s Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
       "link": "https://www.investing.com/news/stock-market-news/instagram-whatsapp-other-meta-products-down-for-thousands-of-us-users-downdetector-shows-5084363",
-      "pubDate": "2026-12-14T08:42:41.000Z",
+      "pubDate": "2026-12-14T08:54:18.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Medtronic stock rating upgraded by Raymond James on earnings growth outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/medtronic-stock-rating-upgraded-by-raymond-james-on-earnings-growth-outlook-93CH-5084631",
-      "pubDate": "2026-12-14T08:42:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Engie sells 30% of Storengy France to Caisse des Depots",
-      "link": "https://www.investing.com/news/stock-market-news/engie-sells-30-of-storengy-france-to-caisse-des-depots-93CH-5084629",
-      "pubDate": "2026-12-14T08:41:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Melrose shares rise 2.2% on report of Apollo and CVC interest - report",
-      "link": "https://www.investing.com/news/stock-market-news/melrose-shares-rise-22-on-report-of-apollo-and-cvc-interest--report-93CH-5084626",
-      "pubDate": "2026-12-14T08:39:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European shares open higher on strength in banks, autos; Puma falls",
-      "link": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-banksautos-puma-falls-5084622",
-      "pubDate": "2026-12-14T08:36:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Puma stock crashing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-puma-stock-crashing-today-93CH-5084606",
-      "pubDate": "2026-12-14T08:32:40.000Z",
+      "title": "Anthropic stock initiated with Buy rating, $160 target by UBS",
+      "link": "https://www.investing.com/news/analyst-ratings/anthropic-stock-initiated-with-buy-rating-160-target-by-ubs-93CH-5084637",
+      "pubDate": "2026-12-14T08:52:44.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -240,18 +240,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T19:55:09.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T17:21:08.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
