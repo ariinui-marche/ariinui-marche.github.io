@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-14T05:55:38.079Z",
+  "timestamp": "2026-12-14T06:01:18.701Z",
   "items": [
+    {
+      "title": "2026-12-14 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-14T05:56:01.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Jefferies initiates Anthropic stock at Buy, sees 36% upside",
       "link": "https://www.investing.com/news/analyst-ratings/jefferies-initiates-anthropic-stock-at-buy-sees-36-upside-93CH-5084354",
@@ -28,13 +35,6 @@
       "pubDate": "2026-12-14T05:48:22.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-14 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T05:46:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "J.Jill CFO Mark W. Webb sells $102,482 in company stock",
@@ -212,18 +212,18 @@
       "source": "BeInCrypto"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T19:55:09.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T17:21:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
