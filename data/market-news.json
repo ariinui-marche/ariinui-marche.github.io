@@ -1,82 +1,96 @@
 {
-  "timestamp": "2026-12-14T21:15:48.985Z",
+  "timestamp": "2026-12-14T21:20:47.646Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T21:10:59.000Z",
+      "pubDate": "2026-12-14T21:16:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "SLM stock hits 52-week low at $14.86",
-      "link": "https://www.investing.com/news/company-news/slm-stock-hits-52week-low-at-1486-93CH-5085826",
-      "pubDate": "2026-12-14T20:53:20.000Z",
+      "title": "Amdocs expands NVIDIA collaboration for telecom AI agents",
+      "link": "https://www.investing.com/news/company-news/amdocs-expands-nvidia-collaboration-for-telecom-ai-agents-93CH-5085881",
+      "pubDate": "2026-12-14T21:13:41.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Magnificent 7 scorecard: Alphabet leads, Tesla and Apple lag on valuation",
-      "link": "https://www.investing.com/news/stock-market-news/magnificent-7-scorecard-alphabet-leads-tesla-and-apple-lag-on-valuation-93CH-5085825",
-      "pubDate": "2026-12-14T20:50:11.000Z",
+      "title": "Metagenomi shares MGX-001 hemophilia A preclinical data at ASH",
+      "link": "https://www.investing.com/news/company-news/metagenomi-shares-mgx001-hemophilia-a-preclinical-data-at-ash-93CH-5085880",
+      "pubDate": "2026-12-14T21:13:38.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Teck, Freeport and Southern Copper compared as copper nears 52-week lows",
-      "link": "https://www.investing.com/news/stock-market-news/teck-freeport-and-southern-copper-compared-as-copper-nears-52week-lows-93CH-5085824",
-      "pubDate": "2026-12-14T20:50:08.000Z",
+      "title": "Liberty Defense names GVIC founder Jeff Geygan to its board",
+      "link": "https://www.investing.com/news/company-news/liberty-defense-names-gvic-founder-jeff-geygan-to-its-board-93CH-5085879",
+      "pubDate": "2026-12-14T21:13:35.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "CBOE vs CME pairs trade: valuation comparison and relative-value case",
-      "link": "https://www.investing.com/news/stock-market-news/cboe-vs-cme-pairs-trade-valuation-comparison-and-relativevalue-case-93CH-5085823",
-      "pubDate": "2026-12-14T20:49:22.000Z",
+      "title": "Desperate for electricity, Venezuelans hope barges will ease power cuts",
+      "link": "https://www.investing.com/news/commodities-news/desperate-for-electricity-venezuelans-hope-barges-will-ease-power-cuts-5084918",
+      "pubDate": "2026-12-14T21:13:25.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Apple stock outlook for 2027: overvalued at current price, analysts see limited upside",
-      "link": "https://www.investing.com/news/stock-market-news/apple-stock-outlook-for-2027-overvalued-at-current-price-analysts-see-limited-upside-93CH-5085822",
-      "pubDate": "2026-12-14T20:49:15.000Z",
+      "title": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+      "link": "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
+      "pubDate": "2026-12-14T21:13:12.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+      "link": "https://www.investing.com/news/stock-market-news/apple-indefinitely-delays-launch-of-some-aipowered-smartwatch-features-bloomberg-news-reports-5085877",
+      "pubDate": "2026-12-14T21:13:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump says he will sign trade deal with India after months of negotiations",
+      "link": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
+      "pubDate": "2026-12-14T21:12:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street ends in a sea of red as morning rebound attempt loses steam",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
+      "pubDate": "2026-12-14T21:12:14.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oracle earnings beat by $0.15, revenue topped estimates",
+      "link": "https://www.investing.com/news/earnings/oracle-earnings-beat-by-015-revenue-topped-estimates-5085873",
+      "pubDate": "2026-12-14T21:11:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fifth Third Bancorp stock gets Outperform rating resumed by Raymond James, $56 target",
+      "link": "https://www.investing.com/news/analyst-ratings/fifth-third-bancorp-stock-gets-outperform-rating-resumed-by-raymond-james-56-target-93CH-5085872",
+      "pubDate": "2026-12-14T21:11:17.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWg0UGhMN2RHTVFfbGlYVDlXTkhRaFRYTUMwYUNyUnJYdzFNQTJpQm1JRFhxSkk2Q3F6bHR2dW1jX1F0MFdQalpYbTBwYmZlNExQQmFDZV9NemRaN2t0bVlrUmQ4eU1aU0hkSWdMN1NIaGM5bkVIUHBHTnBlNDktVDkzOEZMZnB4SGhzejl0ZDFYYkVXZlVRUkViY3phMm1Wd05CMFZRVlBBWjdn?oc=5",
+      "pubDate": "2026-12-14T20:37:09.000Z",
+      "description": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Dollar edges higher as traders await spate of key central bank decisions",
-      "link": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
-      "pubDate": "2026-12-14T20:43:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Gold, golf and a grilling for Putin: Takeaways from Trump’s G20 summit in Florida",
-      "link": "https://www.investing.com/news/economic-indicators/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida-5085809",
-      "pubDate": "2026-12-14T20:43:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Eight states sue Trump administration over deal to cancel offshore wind lease",
-      "link": "https://www.investing.com/news/stock-market-news/eight-states-sues-trump-administration-over-deal-to-cancel-offshore-wind-lease-5085800",
-      "pubDate": "2026-12-14T20:43:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Chipotle to remove nonstick grill surfaces after online backlash, Bloomberg News reports",
-      "link": "https://www.investing.com/news/stock-market-news/chipotle-to-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-reports-5085818",
-      "pubDate": "2026-12-14T20:43:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US CFTC to start twice-weekly Commitments of Traders reports this week",
-      "link": "https://www.investing.com/news/economic-indicators/us-cftc-to-start-twiceweekly-commitments-of-traders-reports-this-week-5085810",
-      "pubDate": "2026-12-14T20:42:51.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
+      "pubDate": "2026-12-14T20:37:05.000Z",
+      "description": "Dollar edges higher as traders await spate of key central bank decisions&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -132,6 +146,13 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
       "pubDate": "2026-12-14T19:19:33.000Z",
       "description": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Gold-colored Trump statue greets visitors at G20 venue in Florida",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkttOUoyRk80VnFaTlo3RS1qOHlvYk9tX2RkRFZETS1DSzZtd2c3amViZnRpVXF0SHA2NndQbk5hNURxQWJQbTZGMGRNcXJqTHM4VXRObWRhNlNPOXhlZ0N6SHlFUGw2M1JDOHBiQXhaZUx0X0xBVk5VWmd2dWd1d2hJQnNmdkZwb1NNU1NiSHhnWEJsSmc?oc=5",
+      "pubDate": "2026-12-14T18:49:49.000Z",
+      "description": "Gold-colored Trump statue greets visitors at G20 venue in Florida&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -602,27 +623,6 @@
       "pubDate": "2026-12-10T05:23:00.000Z",
       "description": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
-    },
-    {
-      "title": "Dollar strengthens as higher U.S. rates support gains",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxX3dXMVhxejhCY25JV1lpeTAydWJGd0FrclRDX0g3NlY5MlhIdHFjVDFrU2JRN0hvZGRLWmdhNXpmMXowRkJrSFh1a19WeTdjQWJSTEdFV09jT29UaHJFcktUbFFVaWJwUEIxNVFrTmw3T21tUUlz0gF8QVVfeXFMUFkzdEFpMXBTd0diNkpiY3VOZEFPXzRGWHMwb1p3RDlOa1pwcTBlWlNxd1NyYTZPdXUxbkJvZm9Ra3lxRkZYOGhBV2g2V1J4V3MxazItQWVEVVl5dnA4bVR4bUdIRUFUYi1VX2IwTTRTTGNtbjJlVmY4OHlONQ?oc=5",
-      "pubDate": "2026-12-10T05:22:52.000Z",
-      "description": "Dollar strengthens as higher U.S. rates support gains&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Rupee’s March Forecast Improves to 94 Per Dollar on Inflows, Cheaper Oil - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3lRQjYyX2xvMlJheDlPRDNMdlNPU3JTcllJRVduR3FLSm94ZWx1ZGZSVW9xM05vUjV0TkZnRzkyX1RGY21NMGRhNndGZVhpTkJ6ZEFXX1FsazhqWjNwaXdDNy1Cc1VKWTgwZUg0MFBHc0NoVlFnc1R0aklyVFhjZlRsY3AzR1NCTXFBdjViOGxndHE2VUZBOGhNMzBWNFo4TS1sb0Y5d3VITXl6Q25xWnU2SGZwd21qX3dYOXdOcmc?oc=5",
-      "pubDate": "2026-12-10T02:31:00.000Z",
-      "description": "Rupee’s March Forecast Improves to 94 Per Dollar on Inflows, Cheaper Oil&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
-      "pubDate": "2026-12-10T02:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
