@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-14T15:31:06.113Z",
+  "timestamp": "2026-12-14T15:35:39.016Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T15:29:46.000Z",
+      "pubDate": "2026-12-14T15:29:47.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Frontier Nuclear regains Nasdaq compliance on minimum bid price",
+      "link": "https://www.investing.com/news/company-news/frontier-nuclear-regains-nasdaq-compliance-on-minimum-bid-price-93CH-5085602",
+      "pubDate": "2026-12-14T15:28:30.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns",
@@ -26,6 +33,13 @@
       "title": "Under Armour stock hits 52-week low at 4.21 USD",
       "link": "https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-421-usd-93CH-5085599",
       "pubDate": "2026-12-14T15:21:15.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US Supreme Court leaves rulings allowing Ten Commandments in public schools in place",
+      "link": "https://www.investing.com/news/world-news/us-supreme-court-leaves-rulings-allowing-ten-commandments-in-public-schools-in-place-5085567",
+      "pubDate": "2026-12-14T15:18:34.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -58,20 +72,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 1.44%",
-      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-144-5085587",
-      "pubDate": "2026-12-14T15:10:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin back below $47k as rates, security jitters persist",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5084231",
-      "pubDate": "2026-12-14T15:07:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Why Is Hyperliquid (HYPE) Price Flat While ETF Money Returns?",
       "link": "https://beincrypto.com/hyperliquid-etf-inflows-second-week/",
       "pubDate": "2026-12-14T15:00:00.000Z",
@@ -84,13 +84,6 @@
       "pubDate": "2026-12-14T15:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-14T14:57:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "The Vault&#039;s technology is certified to ISO/IEC 27001",
@@ -315,6 +308,13 @@
       "pubDate": "2026-12-13T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T19:55:09.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
