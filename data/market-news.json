@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-14T18:50:48.418Z",
+  "timestamp": "2026-12-14T18:55:38.878Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T18:45:00.000Z",
+      "pubDate": "2026-12-14T18:54:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Gold-colored Trump statue greets visitors at G20 venue in Florida",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkttOUoyRk80VnFaTlo3RS1qOHlvYk9tX2RkRFZETS1DSzZtd2c3amViZnRpVXF0SHA2NndQbk5hNURxQWJQbTZGMGRNcXJqTHM4VXRObWRhNlNPOXhlZ0N6SHlFUGw2M1JDOHBiQXhaZUx0X0xBVk5VWmd2dWd1d2hJQnNmdkZwb1NNU1NiSHhnWEJsSmc?oc=5",
+      "pubDate": "2026-12-14T18:49:49.000Z",
+      "description": "Gold-colored Trump statue greets visitors at G20 venue in Florida&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
@@ -154,6 +161,13 @@
       "pubDate": "2026-12-14T15:52:33.000Z",
       "description": "Stocks rise, euro extends decline as G20 summit gets under way&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Gold Extends Retreat as Rate Expectations, Dollar Weigh",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdnB1M194YUNMRG5BeGJuQzRsbjBadHBWOTZsTWVZNl9QQmgxTzlIY3AtOG5uVVhpNjFFX3MxNTBMcnBMNmEyMEp0cjNFYTNCZkhsWFhiTmZaUVU2VDByWnJGRHNCTkVkY0FuVEVXdEFHWXdhaHJSWUpRM2dFWElQcDdRUHlYS1JnUUkxU2pHalBGODI5VEM4RkFZX2tub0Z2MERtdktVWHJQcWlsTnZ1WHZOWjRtNlh0MVlObnFZSQ?oc=5",
+      "pubDate": "2026-12-14T15:49:00.000Z",
+      "description": "Gold Extends Retreat as Rate Expectations, Dollar Weigh&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation - Bloomberg",
@@ -607,20 +621,6 @@
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
       "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
-      "pubDate": "2026-12-10T02:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Corporate Goods Price Index (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
