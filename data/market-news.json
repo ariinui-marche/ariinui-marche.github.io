@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-14T15:45:49.048Z",
+  "timestamp": "2026-12-14T15:50:49.578Z",
   "items": [
+    {
+      "title": "2026-12-14 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-14T15:48:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Nasdaq rises nearly 1% as U.S. stocks kick off busy trading week with gains",
       "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
@@ -28,13 +35,6 @@
       "pubDate": "2026-12-14T15:39:33.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-14 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T15:39:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed?",
