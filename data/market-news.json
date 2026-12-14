@@ -1,12 +1,47 @@
 {
-  "timestamp": "2026-12-14T08:15:50.768Z",
+  "timestamp": "2026-12-14T08:20:49.646Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T08:10:00.000Z",
+      "pubDate": "2026-12-14T08:19:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "European shares edge off two-week lows as central bank ’super week’ looms",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-edge-off-twoweek-lows-as-central-bank-super-week-looms-5084543",
+      "pubDate": "2026-12-14T08:10:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Slide Insurance stock rating upgraded by Morgan Stanley on growth outlook",
+      "link": "https://www.investing.com/news/analyst-ratings/slide-insurance-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5084591",
+      "pubDate": "2026-12-14T08:09:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Puma shares sink 9% as it warns of wider 2026 operating loss on U.S. impairment",
+      "link": "https://www.investing.com/news/earnings/puma-shares-sink-9-as-it-warns-of-wider-2026-operating-loss-on-us-impairment-5084589",
+      "pubDate": "2026-12-14T08:08:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Tarsus Pharmaceuticals officer sells $1.22M in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-officer-sells-122m-in-stock-93CH-5084559",
+      "pubDate": "2026-12-14T08:01:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Zimmer Biomet officer Chad Phipps sells $295,050 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/zimmer-biomet-officer-chad-phipps-sells-295050-in-stock-93CH-5084558",
+      "pubDate": "2026-12-14T08:00:51.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
@@ -23,6 +58,20 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "BoE preview: Economists expect a December hike but split on 2027 path",
+      "link": "https://www.investing.com/news/economy-news/boe-preview-economists-expect-a-december-hike-but-split-on-2027-path-5084545",
+      "pubDate": "2026-12-14T07:55:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade pact",
+      "link": "https://www.investing.com/news/stock-market-news/vietnam-announces-boeing-deals-approval-of-trump-tower-ahead-of-us-trade-agreement-5084355",
+      "pubDate": "2026-12-14T07:55:08.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Factbox-India’s trade push: major deals sealed under Modi",
       "link": "https://www.investing.com/news/economy-news/factboxindias-trade-push-major-deals-sealed-under-modi-5084544",
       "pubDate": "2026-12-14T07:54:53.000Z",
@@ -30,65 +79,9 @@
       "source": "Investing.com"
     },
     {
-      "title": "Morgan Stanley initiates Anthropic stock coverage with Overweight rating, $175 target",
-      "link": "https://www.investing.com/news/analyst-ratings/morgan-stanley-initiates-anthropic-stock-coverage-with-overweight-rating-175-target-93CH-5084520",
-      "pubDate": "2026-12-14T07:48:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade pact",
-      "link": "https://www.investing.com/news/stock-market-news/vietnam-announces-boeing-deals-approval-of-trump-tower-ahead-of-us-trade-agreement-5084355",
-      "pubDate": "2026-12-14T07:48:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Tarsus Pharmaceuticals COO sells $387,940 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-coo-sells-387940-in-stock-93CH-5084517",
-      "pubDate": "2026-12-14T07:46:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Relay Therapeutics CEO Sanjiv Patel sells $912,889 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/relay-therapeutics-ceo-sanjiv-patel-sells-912889-in-stock-93CH-5084516",
-      "pubDate": "2026-12-14T07:45:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dell marketing chief sells $2.85 million in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/dell-marketing-chief-sells-285-million-in-company-stock-93CH-5084515",
-      "pubDate": "2026-12-14T07:45:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil rebounds from 4-month lows on fear of more Houthi attacks",
-      "link": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180",
-      "pubDate": "2026-12-14T07:42:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "How Unilever is quietly carving out a corner of the luxury beauty market",
-      "link": "https://www.investing.com/news/stock-market-news/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-5084410",
-      "pubDate": "2026-12-14T07:42:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-      "link": "https://www.investing.com/news/commodities-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthirun-agency-says-5084508",
-      "pubDate": "2026-12-14T07:36:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Berkshire-backed Itochu, Mitsubishi among trading houses interested in TEPCO deal, sources say",
       "link": "https://www.investing.com/news/economy-news/berkshirebacked-itochu-mitsubishi-among-trading-houses-interested-in-tepco-deal-sources-say-5084449",
-      "pubDate": "2026-12-14T07:36:24.000Z",
+      "pubDate": "2026-12-14T07:54:40.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -161,13 +154,6 @@
       "pubDate": "2026-12-14T03:25:00.000Z",
       "description": "Goldman says tankers will not run short, but its fleet forecast points to a possible surplus of ships by 2028.\nThe post Goldman Says Oil Won&#039;t Run Out of Tankers. 2028 Could Bring Too Many appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Oil to support rupee's underlying trend, dollar strength a headwind",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlItUXRxRURFNngxRXI5M203a25SYzUxMUJ1a2FYLUNianZBVy1QZzktczltRTdfZWlVM1VPS09QX3prMmtWbzE5Y2NkY2txVU9GRGVXakh4cTdDVXcwUG9XaE5DUjVYdFBHdGljbWJzd2ZsNi1UdmpsQ3hrM1FPVEhsTGVGcjJ1Z1lpbmdnNEZ1eDVpYVdDclYya1Z0aVJFSmI2Mk9sQldIZG9v?oc=5",
-      "pubDate": "2026-12-14T03:17:39.000Z",
-      "description": "Oil to support rupee's underlying trend, dollar strength a headwind&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea &#8216;Silly&#039;",
@@ -643,6 +629,20 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHA5QlFnUms3a2NzVm5jbUk4ZlJnQlhrTDAyRXlMNi0tLWJUOUJHcE1DdC1KbkY4MG1YbHlTQlJWRFBvbFgtbVB1WTNMa2h5SXdlbFVjTFFNR3FBcHJuajh3ZFUxcHVGTVN0ZWt2WHJnR2t4aXVpMVZ2QlhYVzRKaExfSXdyRmM?oc=5",
       "pubDate": "2026-12-08T00:00:00.000Z",
       "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "pubDate": "2026-12-07T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "The WSJ Dollar Index Falls 0.17% to 99.34",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
+      "pubDate": "2026-12-07T23:22:00.000Z",
+      "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
