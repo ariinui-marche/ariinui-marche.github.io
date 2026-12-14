@@ -1,12 +1,61 @@
 {
-  "timestamp": "2026-12-14T16:05:40.780Z",
+  "timestamp": "2026-12-14T16:10:47.922Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T15:58:00.000Z",
+      "pubDate": "2026-12-14T16:08:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "PepsiCo shares climb as potential CEO shakeup fuels turnaround hopes",
+      "link": "https://www.investing.com/news/stock-market-news/pepsico-shares-climb-as-potential-ceo-shakeup-fuels-turnaround-hopes-5085634",
+      "pubDate": "2026-12-14T16:00:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Boeing shares slide as GE engine fix raises fresh 777X delay fears",
+      "link": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572",
+      "pubDate": "2026-12-14T16:00:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Norway stocks higher at close of trade; Oslo OBX up 1.01%",
+      "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-101-5085632",
+      "pubDate": "2026-12-14T15:55:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Israel stocks higher at close of trade; TA 35 up 1.93%",
+      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-193-5085631",
+      "pubDate": "2026-12-14T15:55:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oruka Therapeutics stock price target raised to $180 by Stifel on psoriasis data",
+      "link": "https://www.investing.com/news/analyst-ratings/oruka-therapeutics-stock-price-target-raised-to-180-by-stifel-on-psoriasis-data-93CH-5085630",
+      "pubDate": "2026-12-14T15:54:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Chipotle’s new AI-powered tool predicts how much food to cook at restaurants",
+      "link": "https://www.investing.com/news/stock-market-news/chipotles-new-aipowered-tool-predicts-how-much-food-to-cook-at-restaurants-5085610",
+      "pubDate": "2026-12-14T15:54:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Stocks rise, euro extends decline as G20 summit gets under way",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159",
+      "pubDate": "2026-12-14T15:54:22.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -16,30 +65,23 @@
       "source": "Bank of Canada"
     },
     {
-      "title": "Nasdaq rises nearly 1% as U.S. stocks kick off busy trading week with gains",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
-      "pubDate": "2026-12-14T15:43:03.000Z",
+      "title": "Dentsply Sirona stock hits 52-week low at 7.77 USD",
+      "link": "https://www.investing.com/news/company-news/dentsply-sirona-stock-hits-52week-low-at-777-usd-93CH-5085628",
+      "pubDate": "2026-12-14T15:50:52.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "US Supreme Court turns down Apple Watch import ban case",
-      "link": "https://www.investing.com/news/stock-market-news/us-supreme-court-turns-down-apple-watch-import-ban-case-5085569",
-      "pubDate": "2026-12-14T15:42:17.000Z",
+      "title": "Greece stocks lower at close of trade; Athens General Composite down 3.33%",
+      "link": "https://www.investing.com/news/stock-market-news/greece-stocks-lower-at-close-of-trade-athens-general-composite-down-333-5085627",
+      "pubDate": "2026-12-14T15:50:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Immunome stock hits 52-week low at 15.41 USD",
-      "link": "https://www.investing.com/news/company-news/immunome-stock-hits-52week-low-at-1541-usd-93CH-5085623",
-      "pubDate": "2026-12-14T15:41:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "WesBanco stock hits 52-week low at 23.88 USD",
-      "link": "https://www.investing.com/news/company-news/wesbanco-stock-hits-52week-low-at-2388-usd-93CH-5085622",
-      "pubDate": "2026-12-14T15:39:33.000Z",
+      "title": "Wall St up as megacaps, chip stocks recoup losses",
+      "link": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
+      "pubDate": "2026-12-14T15:48:18.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -49,48 +91,6 @@
       "pubDate": "2026-12-14T15:37:46.000Z",
       "description": "Bitcoin is approaching a weekly death cross, a closely watched technical signal. Analysts expect it could form in early January if prices stay near current levels. However, the last similar signal led to a surprising outcome, and traders no",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Hims & Hers stock falls 6% as Barclays slashes price target to $14",
-      "link": "https://www.investing.com/news/stock-market-news/hims--hers-stock-falls-6-as-barclays-slashes-price-target-to-14-5085618",
-      "pubDate": "2026-12-14T15:37:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Fed’s Cook not under Justice Department criminal investigation, White House aide says",
-      "link": "https://www.investing.com/news/economy-news/feds-cook-not-under-justice-department-criminal-investigation-white-house-aide-says-5085621",
-      "pubDate": "2026-12-14T15:36:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic and AMD among market cap stock movers on Monday",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-and-amd-among-market-cap-stock-movers-on-monday-93CH-5085620",
-      "pubDate": "2026-12-14T15:36:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Eastman Kodak stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-eastman-kodak-stock-surging-today-93CH-5085619",
-      "pubDate": "2026-12-14T15:36:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Alcoa stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-alcoa-stock-sliding-today-93CH-5085617",
-      "pubDate": "2026-12-14T15:35:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Southern Copper stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-southern-copper-stock-sliding-today-93CH-5085616",
-      "pubDate": "2026-12-14T15:35:01.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Peter Schiff Urges Investors to Flee US Assets as Debt Nears $41 Trillion",
