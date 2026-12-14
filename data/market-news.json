@@ -1,17 +1,66 @@
 {
-  "timestamp": "2026-12-14T16:20:51.165Z",
+  "timestamp": "2026-12-14T16:25:41.123Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T16:18:00.000Z",
+      "pubDate": "2026-12-14T16:19:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "Stanley Black & Decker flags employees’ retirement plan blackout tied to Principal outage",
+      "link": "https://www.investing.com/news/stock-market-news/stanley-black--decker-flags-employees-retirement-plan-blackout-tied-to-principal-outage-5085146",
+      "pubDate": "2026-12-14T16:18:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oruka Therapeutics stock rating reiterated Buy by TD Cowen on strong trial data",
+      "link": "https://www.investing.com/news/analyst-ratings/oruka-therapeutics-stock-rating-reiterated-buy-by-td-cowen-on-strong-trial-data-93CH-5085643",
+      "pubDate": "2026-12-14T16:14:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "PepsiCo shares climb as potential CEO shakeup fuels turnaround hopes",
       "link": "https://www.investing.com/news/stock-market-news/pepsico-shares-climb-as-potential-ceo-shakeup-fuels-turnaround-hopes-5085634",
-      "pubDate": "2026-12-14T16:00:42.000Z",
+      "pubDate": "2026-12-14T16:13:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "link": "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889",
+      "pubDate": "2026-12-14T16:13:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "India, US likely to sign trade deal on Monday afternoon, ANI reports",
+      "link": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
+      "pubDate": "2026-12-14T16:13:08.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "J&J names CFO Joe Wolk as vice chairman, medtech chief retires",
+      "link": "https://www.investing.com/news/stock-market-news/jj-names-cfo-joe-wolk-as-vice-chairman-medtech-chief-retires-5085608",
+      "pubDate": "2026-12-14T16:12:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Stellantis to cut production at nine North American plants in early 2027",
+      "link": "https://www.investing.com/news/stock-market-news/stellantis-to-cut-production-at-nine-north-american-plants-in-early-2027-5085639",
+      "pubDate": "2026-12-14T16:12:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BTIG names its top 10 themes to watch in the utility sector for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/btig-names-its-top-10-themes-to-watch-in-the-utility-sector-for-2027-5085637",
+      "pubDate": "2026-12-14T16:04:10.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -30,34 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Israel stocks higher at close of trade; TA 35 up 1.93%",
-      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-193-5085631",
-      "pubDate": "2026-12-14T15:55:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oruka Therapeutics stock price target raised to $180 by Stifel on psoriasis data",
-      "link": "https://www.investing.com/news/analyst-ratings/oruka-therapeutics-stock-price-target-raised-to-180-by-stifel-on-psoriasis-data-93CH-5085630",
-      "pubDate": "2026-12-14T15:54:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Chipotle’s new AI-powered tool predicts how much food to cook at restaurants",
-      "link": "https://www.investing.com/news/stock-market-news/chipotles-new-aipowered-tool-predicts-how-much-food-to-cook-at-restaurants-5085610",
-      "pubDate": "2026-12-14T15:54:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stocks rise, euro extends decline as G20 summit gets under way",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159",
-      "pubDate": "2026-12-14T15:54:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
       "pubDate": "2026-12-14T15:54:16.000Z",
@@ -65,25 +86,11 @@
       "source": "Bank of Canada"
     },
     {
-      "title": "Dentsply Sirona stock hits 52-week low at 7.77 USD",
-      "link": "https://www.investing.com/news/company-news/dentsply-sirona-stock-hits-52week-low-at-777-usd-93CH-5085628",
-      "pubDate": "2026-12-14T15:50:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Greece stocks lower at close of trade; Athens General Composite down 3.33%",
-      "link": "https://www.investing.com/news/stock-market-news/greece-stocks-lower-at-close-of-trade-athens-general-composite-down-333-5085627",
-      "pubDate": "2026-12-14T15:50:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall St up as megacaps, chip stocks recoup losses",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
-      "pubDate": "2026-12-14T15:48:18.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "Stocks rise, euro extends decline as G20 summit gets under way",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
+      "pubDate": "2026-12-14T15:52:33.000Z",
+      "description": "Stocks rise, euro extends decline as G20 summit gets under way&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed?",
@@ -636,13 +643,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDFzaWxaOXQtQnMwZWlJdEdmaEQxbTAwTHFMektSNGx2cFNVSTg0ZkVabzFYN2lnZWpVR3hCVDc4VDUzWjhySTNidVJILXNtQVpHQjZ2aDZyUFJUYml6Q0lNZXF2VW9xQ1V3VUpwYVNmWUtSMzhTVXlaNC10SGV4RWN3YnRWWnBmb1I3d0hlbmJhTFpsNmV6ZDUwX0RhU1dOWkNIYjZNSE1EX1UwLTdaeEpn?oc=5",
       "pubDate": "2026-12-09T14:44:32.000Z",
       "description": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "U.S. dollar jumps against yen after Fed delivers hawkish rate hike",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcWFxV1NqeW9jX0QyY3p3SDFmM2ktSHZod2FDSVNqTG9rZ1cwV2dZTm9qakZYTW9LZXVIY3d6UmwxSFhZS3FyLU1URUNLRkRsUTh5UGdXTzFMT1FxLWZwVlh0SkM3SDcyc004ZXlubHE2dzRWbEY2ODdjcTVZdDhrQdIBhgFBVV95cUxORUNHd095QnhtN21lQ0xGMGRmZnY3OWk2WVI2R3lObEVKY01KTEJFQTJyTzgxd3N4ZXNqQnFCTjFJclgtUEdLYlM5eWx6cWx2cnVQQTFNcUZIQWNWSmtKQzgzLTRCSjBPaXdlTnFUZVBZckc3WnNUUDhDZkEzb0xrLTRuR2VMdw?oc=5",
-      "pubDate": "2026-12-09T06:06:42.000Z",
-      "description": "U.S. dollar jumps against yen after Fed delivers hawkish rate hike&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
