@@ -1,73 +1,80 @@
 {
-  "timestamp": "2026-12-14T07:35:38.058Z",
+  "timestamp": "2026-12-14T07:40:50.246Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T07:30:17.000Z",
+      "pubDate": "2026-12-14T07:39:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Romania’s annual inflation drops to 6.74% in November",
-      "link": "https://www.investing.com/news/economic-indicators/romanias-annual-inflation-drops-to-674-in-november-93CH-5084452",
-      "pubDate": "2026-12-14T07:13:37.000Z",
+      "title": "Meta’s Instagram, Facebook and WhatsApp hit by widespread outage",
+      "link": "https://www.investing.com/news/stock-market-news/metas-instagram-facebook-and-whatsapp-hit-by-widespread-outage-5084505",
+      "pubDate": "2026-12-14T07:32:16.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "South Korea to launch free homegrown AI service taking on foreign rivals",
-      "link": "https://www.investing.com/news/stock-market-news/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals-5084366",
-      "pubDate": "2026-12-14T07:12:53.000Z",
+      "title": "Goldman Sachs initiates Anthropic stock with Buy rating, $164 target",
+      "link": "https://www.investing.com/news/analyst-ratings/goldman-sachs-initiates-anthropic-stock-with-buy-rating-164-target-93CH-5084504",
+      "pubDate": "2026-12-14T07:30:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Prospect Capital CEO buys $2.7M in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/prospect-capital-ceo-buys-27m-in-common-stock-93CH-5084503",
+      "pubDate": "2026-12-14T07:30:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dell human resources chief sells $13.1M in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/dell-human-resources-chief-sells-131m-in-stock-93CH-5084502",
+      "pubDate": "2026-12-14T07:30:43.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "Berkshire-backed Itochu, Mitsubishi among trading houses interested in TEPCO deal, sources say",
       "link": "https://www.investing.com/news/economy-news/berkshirebacked-itochu-mitsubishi-among-trading-houses-interested-in-tepco-deal-sources-say-5084449",
-      "pubDate": "2026-12-14T07:12:40.000Z",
+      "pubDate": "2026-12-14T07:30:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TD Cowen initiates Anthropic stock with Buy rating, $175 price target",
+      "link": "https://www.investing.com/news/analyst-ratings/td-cowen-initiates-anthropic-stock-with-buy-rating-175-price-target-93CH-5084494",
+      "pubDate": "2026-12-14T07:25:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Evernorth Holdings stock initiated at Market Outperform by Citizens, price target $15",
+      "link": "https://www.investing.com/news/analyst-ratings/evernorth-holdings-stock-initiated-at-market-outperform-by-citizens-price-target-15-93CH-5084493",
+      "pubDate": "2026-12-14T07:25:17.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "M&T Bank stock rating upgraded by Baird to Outperform on valuation, capital strength",
+      "link": "https://www.investing.com/news/analyst-ratings/mt-bank-stock-rating-upgraded-by-baird-to-outperform-on-valuation-capital-strength-93CH-5084491",
+      "pubDate": "2026-12-14T07:24:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Apollo Global Management stock rating cut by TD Cowen to Hold on earnings quality concerns",
+      "link": "https://www.investing.com/news/analyst-ratings/apollo-global-management-stock-rating-cut-by-td-cowen-to-hold-on-earnings-quality-concerns-93CH-5084492",
+      "pubDate": "2026-12-14T07:24:55.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "Only one more to go? Five questions for the ECB",
       "link": "https://www.investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5084451",
-      "pubDate": "2026-12-14T07:12:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Top 5 European capital goods stocks for 2027, according to UBS",
-      "link": "https://www.investing.com/news/stock-market-news/top-5-european-capital-goods-stocks-for-2027-according-to-ubs-5084450",
-      "pubDate": "2026-12-14T07:10:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "How Unilever is quietly carving out a corner of the luxury beauty market",
-      "link": "https://www.investing.com/news/stock-market-news/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-5084410",
-      "pubDate": "2026-12-14T07:06:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "MGE Energy stock rating cut by JPMorgan on valuation concerns",
-      "link": "https://www.investing.com/news/analyst-ratings/mge-energy-stock-rating-cut-by-jpmorgan-on-valuation-concerns-93CH-5084444",
-      "pubDate": "2026-12-14T07:04:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan passes two-year food tax cut in win for PM Takaichi",
-      "link": "https://www.investing.com/news/economy-news/japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items-5084307",
-      "pubDate": "2026-12-14T07:00:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan stocks higher at close of trade; Nikkei 225 up 2.00%",
-      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-200-5084435",
-      "pubDate": "2026-12-14T07:00:04.000Z",
+      "pubDate": "2026-12-14T07:24:51.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -77,13 +84,6 @@
       "pubDate": "2026-12-14T06:58:13.000Z",
       "description": "The US dollar has been one of the few winners in markets this autumn. It has climbed for seven weeks in a row while stocks, gold, and Bitcoin (BTC) fell. Its next test comes from abroad. Europe and Japan are both expected to raise rates thi",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
-      "link": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
-      "pubDate": "2026-12-14T06:56:02.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
