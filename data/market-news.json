@@ -1,12 +1,82 @@
 {
-  "timestamp": "2026-12-14T11:10:48.424Z",
+  "timestamp": "2026-12-14T11:15:51.173Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T11:03:01.000Z",
+      "pubDate": "2026-12-14T11:14:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "link": "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889",
+      "pubDate": "2026-12-14T11:13:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Explainer-Five questions US lawmakers are likely to ask Lutnick",
+      "link": "https://www.investing.com/news/economy-news/explainerfive-questions-us-lawmakers-are-likely-to-ask-lutnick-5084886",
+      "pubDate": "2026-12-14T11:13:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Exclusive-India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe",
+      "link": "https://www.investing.com/news/stock-market-news/exclusiveindia-warns-walmart-unit-myntra-tiger-global-of-penalties-in-ecommerce-probe-5084855",
+      "pubDate": "2026-12-14T11:13:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street goes all-in on Anthropic as IPO quiet period ends",
+      "link": "https://www.investing.com/news/stock-market-news/wall-street-goes-allin-on-anthropic-as-ipo-quiet-period-ends-5084885",
+      "pubDate": "2026-12-14T11:13:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
+      "link": "https://www.investing.com/news/economy-news/trump-white-house-plots-to-run-out-clock-on-democratic-investigations-sources-say-5084854",
+      "pubDate": "2026-12-14T11:12:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Kymera Therapeutics stock initiated at Market Perform by William Blair on pipeline value",
+      "link": "https://www.investing.com/news/analyst-ratings/kymera-therapeutics-stock-initiated-at-market-perform-by-william-blair-on-pipeline-value-93CH-5084884",
+      "pubDate": "2026-12-14T11:12:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Regency Centers announces temporary trading suspension for 401(k) plan participants",
+      "link": "https://www.investing.com/news/sec-filings/regency-centers-announces-temporary-trading-suspension-for-401k-plan-participants-93CH-5084883",
+      "pubDate": "2026-12-14T11:12:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US stock futures muted as AI stocks steady after selloff",
+      "link": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
+      "pubDate": "2026-12-14T11:12:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Analysis-With capital rules years in the making, US banks now face swift implementation",
+      "link": "https://www.investing.com/news/stock-market-news/analysiswith-capital-rules-years-in-the-making-us-banks-now-face-swift-implementation-5084853",
+      "pubDate": "2026-12-14T11:12:30.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Compass Minerals surged 63% after InvestingPro’s Fair Value call",
+      "link": "https://www.investing.com/news/investment-ideas/compass-minerals-surged-63-after-investingpros-fair-value-call-93CH-5084881",
+      "pubDate": "2026-12-14T11:11:18.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "India's goods trade deficit widens to record on oil, gold imports",
@@ -14,76 +84,6 @@
       "pubDate": "2026-12-14T10:55:01.000Z",
       "description": "India's goods trade deficit widens to record on oil, gold imports&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Anthropic shares dip premarket as big lockup expiry looms",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250",
-      "pubDate": "2026-12-14T10:54:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nasdaq futures waver ahead of busy trading week",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
-      "pubDate": "2026-12-14T10:53:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oppenheimer sees S&P 500 index hitting 8,550 by end of 2027",
-      "link": "https://www.investing.com/news/economy-news/oppenheimer-sees-sp-500-index-hitting-8550-by-end-of-2027-5084788",
-      "pubDate": "2026-12-14T10:49:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "A year after selling BofA’s revival, Moynihan confronts a tougher reality",
-      "link": "https://www.investing.com/news/economy-news/a-year-after-sellingbofas-revival-moynihan-confronts-a-tougher-reality-5084737",
-      "pubDate": "2026-12-14T10:49:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
-      "link": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180",
-      "pubDate": "2026-12-14T10:49:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "India’s November retail inflation at 6.17% on-year",
-      "link": "https://www.investing.com/news/economy-news/indias-november-retail-inflation-at-617-onyear-5084784",
-      "pubDate": "2026-12-14T10:48:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "French government survives latest no-confidence vote",
-      "link": "https://www.investing.com/news/economy-news/french-government-survives-latest-noconfidence-vote-5084785",
-      "pubDate": "2026-12-14T10:42:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China’s new yuan loans rebound more than expected on policy support",
-      "link": "https://www.investing.com/news/economy-news/chinas-newyuan-loans-rebound-more-than-expected-on-policy-support-5084780",
-      "pubDate": "2026-12-14T10:36:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Volkswagen stock gains after India court rejects $1.2 bln tax challenge",
-      "link": "https://www.investing.com/news/stock-market-news/volkswagen-stock-gains-after-india-court-rejects-12-bln-tax-challenge-5084779",
-      "pubDate": "2026-12-14T10:35:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "India stocks lower at close of trade; Nifty 50 down 0.14%",
-      "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-014-5084775",
-      "pubDate": "2026-12-14T10:30:05.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Coinbase&#039;s Fund Arm Overtakes BlackRock in Tokenized Funds",
@@ -177,6 +177,13 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Dollar Stays Firm on U.S. Rate-Rise Expectations",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdllETWdUVzJCS0ZnTTQ1RUczNEQtQ0cwb2ZxUXNRbzJUdUVBZDFCNHNNRTcySW1CcG1ocjBYbmZCOE4yRk85MEVUNHVITFNQU2lENUFrRWZfeS1GMGhQcHR4LWxDUGJhNXZVUVAwTlhTNkJvaWxtSGNQb1FhRG9aU0tLQkI3bWxTcEdadktib0RkOUFNLW9lemJ1ZG00dVJOVlR2bEl4eUFpbUJLMk16cEEzbw?oc=5",
+      "pubDate": "2026-12-14T07:31:00.000Z",
+      "description": "Dollar Stays Firm on U.S. Rate-Rise Expectations&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "Why This Week Matters for the Dollar&#039;s Seven-Week Winning Streak",
       "link": "https://beincrypto.com/dollar-streak-ecb-boj-rate-hikes/",
       "pubDate": "2026-12-14T06:58:13.000Z",
@@ -261,18 +268,18 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T19:55:09.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T17:21:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
@@ -629,13 +636,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVF0TXM0eVF0dTBYWmxjaFVaTmVULUFrQ2gyM1hzQjVwaExIbU9iSzQxcmhranVnZkN6MXlQX0tNRENWRXhhRHdYeE8tVzVNLVUwbE1fcXFYRmFBRU52UDQ4dDhZZWdibW9lQ1E3TzRQaGNXY3otMmNad3BhLUdLT0N1TmV6UmJGNkEtMXRRREtqTklWT3c?oc=5",
       "pubDate": "2026-12-08T22:57:00.000Z",
       "description": "The WSJ Dollar Index Rises 0.09% to 99.43&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjV0RTZ5MVlzc0JWbldmajd6TUJBMFNXZW96M1JFcTZMZDFWTVlSeDdXSXVoVTFucTM3bW5GMXBseWY4WF96b1JTV2J0UTBxajVVZ1lBMFg1YmJRdldFckRnMmlPZFZRVnBzZHhkQkNHWmkzNGFRUlB2QUNTa3gxTEhVb1dqQUt5Mzd1ZlBFUERpaXRFQm5QSmtqMFJldFpyQi1nckZycG9uYUlSaUtDVlptLXpSUQ?oc=5",
-      "pubDate": "2026-12-08T21:27:30.000Z",
-      "description": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
