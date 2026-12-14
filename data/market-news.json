@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-14T19:31:07.208Z",
+  "timestamp": "2026-12-14T19:35:38.910Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T19:29:59.000Z",
+      "pubDate": "2026-12-14T19:33:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Olympic gold medalist Liz Lemley to sit out 2026-27 moguls season",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdk9nS3VkWGMyQUJxVEtDN09WVVo2aGVlcndweUd6VTE1ZlNCelpBSlJ5bElwWVhUY2RBU3BYVzU4U3ludjlyZWZqQXlGbzJieVdITFItWmQ0b3RvRkJJWjltQ053NTVMR0N4RHQ3clg2Q2NHQWNhYUZNWWR3M21DMVNWRHhGZGZDU1lKcG5OemVIQTJMcFc5SjU2aFVmZ2pQYUo1UzhXM09RREs3RFdN?oc=5",
+      "pubDate": "2026-12-14T19:25:01.000Z",
+      "description": "Olympic gold medalist Liz Lemley to sit out 2026-27 moguls season&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Trump says US working on deal to send oil to China",
@@ -613,13 +620,6 @@
     {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
       "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
-      "pubDate": "2026-12-10T02:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
