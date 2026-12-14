@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-14T03:10:46.577Z",
+  "timestamp": "2026-12-14T03:15:47.523Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T03:01:59.000Z",
+      "pubDate": "2026-12-14T03:11:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Boeing says Vietnam’s Sun PhuQuoc Airways orders up to 20 777-9 jets",
+      "link": "https://www.investing.com/news/stock-market-news/boeing-signs-deals-with-vietnamese-carriers-bloomberg-news-reports-5084064",
+      "pubDate": "2026-12-14T03:06:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin stalls at $47k as rates, security jitters persist",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5084231",
+      "pubDate": "2026-12-14T03:04:41.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Prosperity Bancshares director Ned S. Holmes sells $78,566 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/prosperity-bancshares-director-ned-s-holmes-sells-78566-in-stock-93CH-5084230",
+      "pubDate": "2026-12-14T03:00:59.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Dycom CEO acquires $252,246 in company stock",
@@ -58,32 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Ambiq Micro director Ker Zhang sells $10,530 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ambiq-micro-director-ker-zhang-sells-10530-in-common-stock-93CH-5084207",
-      "pubDate": "2026-12-14T02:30:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "HODL or Homework? Jim Cramer&#039;s Rule Challenges a Crypto Habit",
       "link": "https://beincrypto.com/jim-cramer-buy-and-hold-hodl/",
       "pubDate": "2026-12-14T02:30:00.000Z",
       "description": "Jim Cramer calls buy and hold lazy. His homework rule poses a hard question for crypto HODLers and their tokens.\nThe post HODL or Homework? Jim Cramer&#039;s Rule Challenges a Crypto Habit appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "+451%, +125%, +120%: How AI picks keep winning as the market falls",
-      "link": "https://www.investing.com/news/stock-market-news/451-125-120-how-ai-picks-keep-winning-as-the-market-falls-5084200",
-      "pubDate": "2026-12-14T02:28:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates",
-      "link": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
-      "pubDate": "2026-12-14T02:18:36.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "JPMorgan Is Bullish on Memory Stocks but Starts Pricing in the Downturn",
@@ -177,18 +177,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T19:55:09.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T17:21:08.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
