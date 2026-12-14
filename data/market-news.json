@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-14T13:45:49.404Z",
+  "timestamp": "2026-12-14T13:50:50.961Z",
   "items": [
+    {
+      "title": "2026-12-14 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-14T13:50:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Canada’s annual inflation rate falls sharply to 2.4% in November",
       "link": "https://www.investing.com/news/economy-news/canadas-annual-inflation-rate-falls-sharply-to-24-in-november-5085378",
@@ -35,13 +42,6 @@
       "pubDate": "2026-12-14T13:36:10.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-14 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T13:36:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "MP Materials stock price target raised to $65 by DA Davidson on production outlook",
@@ -233,6 +233,13 @@
       "source": "BeInCrypto"
     },
     {
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "pubDate": "2026-12-14T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "2026-12-14 - Data portal - IMF SDDS Plus, 14 December 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261214_sddsplus",
       "pubDate": "2026-12-14T08:00:00.000Z",
@@ -280,6 +287,20 @@
       "pubDate": "2026-12-14T03:27:44.000Z",
       "description": "Shields sets sights on winning third Olympic gold at LA Games&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Japan Accounts (December 10)",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "pubDate": "2026-12-14T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Tankan (Dec.): Summary and Outline",
+      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "pubDate": "2026-12-13T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -415,6 +436,13 @@
       "source": "Google News"
     },
     {
+      "title": "Semiannual Report on Currency and Monetary Control (Summary)",
+      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "pubDate": "2026-12-11T05:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "US dollar set for eighth straight weekly gain against euro",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SUGZJT3N2cXBFbG5ma0liYmlBckV6OEZhQzNRZ1NEbUpRdms1Rlg3VFU3elVzVGxYUXVaMF9HYm1BWnEtTmdyU3gzczQzZlYyUXRrV1JYMnlSc2VXYU1UNjZUVEtYMEl1NzM4bXFOLV9oYmE3MzhPMUt1N1ZTd9IBgwFBVV95cUxPb0lVVHpubVpCOEVFVkNJSEM3SGEzOHJ0RGZPT2IyczV4bkU2N0NGbGxZaXFtOF80b3d3anBTZHM4R1ctNURBclRiWC1JQ1FLVjZaOWpCMkFRWWZnNnZ6MlpIVDJXV1J0V0JqSUtPZkRmeE1rRlJYNHFZcjRXTHZMZ2E2aw?oc=5",
       "pubDate": "2026-12-11T03:40:00.000Z",
@@ -485,6 +513,13 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Basic Figures on Fails (Nov.)",
+      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "pubDate": "2026-12-10T07:30:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Frank Elderson: Interview with Milano Finanza",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "pubDate": "2026-12-10T07:00:00.000Z",
@@ -518,6 +553,27 @@
       "pubDate": "2026-12-10T02:31:00.000Z",
       "description": "Rupee’s March Forecast Improves to 94 Per Dollar on Inflows, Cheaper Oil&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
+      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "pubDate": "2026-12-10T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
+      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "pubDate": "2026-12-10T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Corporate Goods Price Index (Nov.)",
+      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "pubDate": "2026-12-09T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "RBNZ Wary Sustained Low Currency May Fan Inflation, Silk Says",
@@ -569,10 +625,10 @@
       "source": "Bank of England"
     },
     {
-      "title": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol",
+      "title": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDFzaWxaOXQtQnMwZWlJdEdmaEQxbTAwTHFMektSNGx2cFNVSTg0ZkVabzFYN2lnZWpVR3hCVDc4VDUzWjhySTNidVJILXNtQVpHQjZ2aDZyUFJUYml6Q0lNZXF2VW9xQ1V3VUpwYVNmWUtSMzhTVXlaNC10SGV4RWN3YnRWWnBmb1I3d0hlbmJhTFpsNmV6ZDUwX0RhU1dOWkNIYjZNSE1EX1UwLTdaeEpn?oc=5",
       "pubDate": "2026-12-09T14:44:32.000Z",
-      "description": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol&nbsp;&nbsp;Bloomberg.com",
+      "description": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
@@ -583,67 +639,11 @@
       "source": "Google News"
     },
     {
-      "title": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzRtRDhIWTByRlZtS3BJOFFEWHBYX3RmbWxXY1ljN3MtVXhIRUMyRTh4NmVPSW5DQXVNczFzMTRLMHo4VlRfdExsUDlLS2xkZzRIbEFzUi1nX21LbEJCbmJFWXM5dzVudVE4WHRvOXplNVNMRGc5T2hHYXk4ZVBPQkNLV2lkX2pTYUFWN3pQQmNqLUE0ak9xYnZYYXdZMURBX3Z2MlZBMlphWFNOeHJj?oc=5",
-      "pubDate": "2026-12-09T04:39:00.000Z",
-      "description": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Japan Rewrites Its Playbook for Defending the Yen From Bears - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlBTenFlWXk2ZmtRV3NRRVVHT2FIQVp6VzdGVy1udUQ5YUJEQndHUmd1RVBfUTFRVExBelRTYVRpUVFJblpEMVBNNEg5RjVhblB2b0RLSW1DOS1IcHI4eFVJY2o4ZHFpV1J4M2UxTkhWOF9fdDJtcWk5T2pLT1hoUGFDLTZnVTA3Z1NFZkVmdTZjcGRmUlB0RHVyaFAwdWRLeEtQUUVaRi0yMVZUUlRVUw?oc=5",
-      "pubDate": "2026-12-09T00:00:00.000Z",
-      "description": "Japan Rewrites Its Playbook for Defending the Yen From Bears&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "The WSJ Dollar Index Rises 0.09% to 99.43",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVF0TXM0eVF0dTBYWmxjaFVaTmVULUFrQ2gyM1hzQjVwaExIbU9iSzQxcmhranVnZkN6MXlQX0tNRENWRXhhRHdYeE8tVzVNLVUwbE1fcXFYRmFBRU52UDQ4dDhZZWdibW9lQ1E3TzRQaGNXY3otMmNad3BhLUdLT0N1TmV6UmJGNkEtMXRRREtqTklWT3c?oc=5",
-      "pubDate": "2026-12-08T22:57:00.000Z",
-      "description": "The WSJ Dollar Index Rises 0.09% to 99.43&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjV0RTZ5MVlzc0JWbldmajd6TUJBMFNXZW96M1JFcTZMZDFWTVlSeDdXSXVoVTFucTM3bW5GMXBseWY4WF96b1JTV2J0UTBxajVVZ1lBMFg1YmJRdldFckRnMmlPZFZRVnBzZHhkQkNHWmkzNGFRUlB2QUNTa3gxTEhVb1dqQUt5Mzd1ZlBFUERpaXRFQm5QSmtqMFJldFpyQi1nckZycG9uYUlSaUtDVlptLXpSUQ?oc=5",
-      "pubDate": "2026-12-08T21:27:30.000Z",
-      "description": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSE1iczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5",
-      "pubDate": "2026-12-08T09:10:00.000Z",
-      "description": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "Philip R. Lane: Interview with Le Monde",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "pubDate": "2026-12-08T07:30:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "U.S. dollar holds near 21-month high as markets await Fed decision",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zaWlKbXRCa2VfNTNZcHZDcEIzM1FVVGtzT2xveTFGNVdWZV9nMnFERS1kbGJUenlZdVNYR3A0SlJKNVJVTm1GclREanpoT1lyVk91Um1Wdnh4Z2xWLVZFU01tRHptSjJ6RzRzamtyZVF3TTR0c29veEZUWjNaSVXSAYQBQVVfeXFMUHBmRzk3R0g0cXMyckhwWmxaRHVwTXJfcDY0dTV2YzNna2wzS3lLbldsZXBnZ1RLUkE5dmg1N3c0eG16dW9CMThwdFh4Q3FYa0ZYQWtXTTlXaldPbDBoZEs2dTBtQ1M3RDRKOVdjSVlSNW5TeVdYZEJmTU1WamNrbkkyZGE4?oc=5",
-      "pubDate": "2026-12-08T05:46:50.000Z",
-      "description": "U.S. dollar holds near 21-month high as markets await Fed decision&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "AI's trillion-dollar investment boom is bound to see a 'shakeout': Northern Trust CEO",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXVTWmVkWFl3YWFmQXN1SWVSWGpMTFRwOTdXVUxWVURsX3lLVVVXOU5XdHVqbGVtYlRxaUJJVmxlYUZlUkNWZ2w2ZEpha1puU1VfaDJOOXZRT2xzdGxVOHRkTFhEUzktdmdJTjBzbUhmLWdIdTZUQnJjbTdxMVlLUmo5dVhUZ3k1ZFNEOVJrX3RwUXdLRWhRT0VyWVJWLXZaakJSeDFDZzZsQQ?oc=5",
-      "pubDate": "2026-12-08T02:48:00.000Z",
-      "description": "AI's trillion-dollar investment boom is bound to see a 'shakeout': Northern Trust CEO&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHA5QlFnUms3a2NzVm5jbUk4ZlJnQlhrTDAyRXlMNi0tLWJUOUJHcE1DdC1KbkY4MG1YbHlTQlJWRFBvbFgtbVB1WTNMa2h5SXdlbFVjTFFNR3FBcHJuajh3ZFUxcHVGTVN0ZWt2WHJnR2t4aXVpMVZ2QlhYVzRKaExfSXdyRmM?oc=5",
-      "pubDate": "2026-12-08T00:00:00.000Z",
-      "description": "Watch Dollar Tree CEO on Staying Relevant, Setting Prices, Tariff Pressures&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
     },
     {
       "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
