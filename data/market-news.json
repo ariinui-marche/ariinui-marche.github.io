@@ -1,47 +1,89 @@
 {
-  "timestamp": "2026-12-14T10:15:51.198Z",
+  "timestamp": "2026-12-14T10:21:29.101Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T10:08:00.000Z",
+      "pubDate": "2026-12-14T10:18:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Dollar nudges higher as traders await slew of key central bank decisions",
-      "link": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
-      "pubDate": "2026-12-14T09:54:58.000Z",
+      "title": "Kennametal vice president sells $293,115 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/kennametal-vice-president-sells-293115-in-company-stock-93CH-5084742",
+      "pubDate": "2026-12-14T10:15:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "CECONOMY FY 2025/26 slides: EBIT surges 27%, FCF doubles target",
+      "link": "https://www.investing.com/news/company-news/ceconomy-fy-202526-slides-ebit-surges-27-fcf-doubles-target-93CH-5084741",
+      "pubDate": "2026-12-14T10:15:26.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
       "link": "https://www.investing.com/news/stock-market-news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-5084729",
-      "pubDate": "2026-12-14T09:54:23.000Z",
+      "pubDate": "2026-12-14T10:12:51.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Rio Tinto unveils $12 billion capital release plan, targets faster copper grow",
-      "link": "https://www.investing.com/news/company-news/rio-tinto-unveils-12-billion-capital-release-plan-targets-faster-copper-grow-5084728",
-      "pubDate": "2026-12-14T09:50:11.000Z",
+      "title": "Global stocks rise, euro stays near 21-month low ahead of central bank meetings",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159",
+      "pubDate": "2026-12-14T10:12:41.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights",
-      "link": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
-      "pubDate": "2026-12-14T09:48:21.000Z",
+      "title": "A year after selling BofA’s revival, Moynihan confronts a tougher reality",
+      "link": "https://www.investing.com/news/economy-news/a-year-after-sellingbofas-revival-moynihan-confronts-a-tougher-reality-5084737",
+      "pubDate": "2026-12-14T10:12:23.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Verizon executive sells $54,978 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/verizon-executive-sells-54978-in-company-stock-93CH-5084726",
-      "pubDate": "2026-12-14T09:45:49.000Z",
+      "title": "Five things to watch in markets in the week ahead",
+      "link": "https://www.investing.com/news/economy-news/five-things-to-watch-in-markets-in-the-week-ahead-5084738",
+      "pubDate": "2026-12-14T10:08:32.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Analysis-Doubt abounds in Asia’s once-hot AI trade as governments step in",
+      "link": "https://www.investing.com/news/stock-market-news/analysisdoubt-abounds-in-asias-oncehot-ai-trade-as-governments-step-in-5084140",
+      "pubDate": "2026-12-14T10:06:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Kremlin says no reaction from US on proposed fund for war-affected regions",
+      "link": "https://www.investing.com/news/economy-news/kremlin-says-no-reaction-from-us-on-proposed-fund-for-waraffected-regions-5084736",
+      "pubDate": "2026-12-14T10:06:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Earnings call transcript: Ceconomy posts strong Q4 2026 results, lifts outlook",
+      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-ceconomy-posts-strong-q4-2026-results-lifts-outlook-93CH-5084734",
+      "pubDate": "2026-12-14T10:04:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Saba Capital sells $229,733 in PIMCO Dynamic Income Strategy Fund",
+      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-229733-in-pimco-dynamic-income-strategy-fund-93CH-5084733",
+      "pubDate": "2026-12-14T10:01:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dollar nudges higher as traders await slew of key central bank decisions",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
+      "pubDate": "2026-12-14T09:50:58.000Z",
+      "description": "Dollar nudges higher as traders await slew of key central bank decisions&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Are Stablecoins Ready for Everyday Payments? Crypto&#039;s 2027 Test",
@@ -49,41 +91,6 @@
       "pubDate": "2026-12-14T09:41:50.000Z",
       "description": "Stablecoins move billions of dollars across blockchains every day. Only a small share of it goes to everyday payments. A new report from the European Banking Authority (EBA) shows how wide that gap is. It cites estimates of around $400 bill",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Why is Vanda Pharmaceuticals stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-vanda-pharmaceuticals-stock-sliding-today-93CH-5084723",
-      "pubDate": "2026-12-14T09:40:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Rhythm Pharmaceuticals stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-rhythm-pharmaceuticals-stock-surging-today-93CH-5084722",
-      "pubDate": "2026-12-14T09:38:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Sherwin-Williams stock rating cut by BMO Capital on muted EPS growth outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/sherwinwilliams-stock-rating-cut-by-bmo-capital-on-muted-eps-growth-outlook-93CH-5084720",
-      "pubDate": "2026-12-14T09:32:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "German economy ministry sees only modest recovery at year-end",
-      "link": "https://www.investing.com/news/economic-indicators/german-economy-ministry-sees-only-modest-recovery-at-yearend-5084719",
-      "pubDate": "2026-12-14T09:30:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.18%",
-      "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-018-5084717",
-      "pubDate": "2026-12-14T09:30:04.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Gold falls as rising oil prices stoke rate hike fears",
@@ -133,13 +140,6 @@
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "Dollar Stays Firm on U.S. Rate-Rise Expectations",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdllETWdUVzJCS0ZnTTQ1RUczNEQtQ0cwb2ZxUXNRbzJUdUVBZDFCNHNNRTcySW1CcG1ocjBYbmZCOE4yRk85MEVUNHVITFNQU2lENUFrRWZfeS1GMGhQcHR4LWxDUGJhNXZVUVAwTlhTNkJvaWxtSGNQb1FhRG9aU0tLQkI3bWxTcEdadktib0RkOUFNLW9lemJ1ZG00dVJOVlR2bEl4eUFpbUJLMk16cEEzbw?oc=5",
-      "pubDate": "2026-12-14T07:31:00.000Z",
-      "description": "Dollar Stays Firm on U.S. Rate-Rise Expectations&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Why This Week Matters for the Dollar&#039;s Seven-Week Winning Streak",
@@ -240,18 +240,18 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T19:55:09.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T17:21:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
