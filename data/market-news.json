@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-14T16:15:51.197Z",
+  "timestamp": "2026-12-14T16:20:51.165Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T16:09:00.000Z",
+      "pubDate": "2026-12-14T16:18:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -170,13 +170,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
-      "pubDate": "2026-12-14T13:10:19.000Z",
-      "description": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "MicroStrategy Buys More Bitcoin Under $48,000 Despite a $24 Billion Paper Loss",
       "link": "https://beincrypto.com/microstrategy-500-bitcoin-24-billion-loss/",
       "pubDate": "2026-12-14T13:09:10.000Z",
@@ -276,7 +269,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -311,14 +304,14 @@
     },
     {
       "title": "Bank of Japan Accounts (December 10)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "pubDate": "2026-12-14T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Tankan (Dec.): Summary and Outline",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "pubDate": "2026-12-13T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -451,7 +444,7 @@
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -528,7 +521,7 @@
     },
     {
       "title": "Basic Figures on Fails (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "pubDate": "2026-12-10T07:30:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -570,21 +563,21 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "pubDate": "2026-12-10T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Corporate Goods Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "pubDate": "2026-12-09T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -643,6 +636,13 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDFzaWxaOXQtQnMwZWlJdEdmaEQxbTAwTHFMektSNGx2cFNVSTg0ZkVabzFYN2lnZWpVR3hCVDc4VDUzWjhySTNidVJILXNtQVpHQjZ2aDZyUFJUYml6Q0lNZXF2VW9xQ1V3VUpwYVNmWUtSMzhTVXlaNC10SGV4RWN3YnRWWnBmb1I3d0hlbmJhTFpsNmV6ZDUwX0RhU1dOWkNIYjZNSE1EX1UwLTdaeEpn?oc=5",
       "pubDate": "2026-12-09T14:44:32.000Z",
       "description": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "U.S. dollar jumps against yen after Fed delivers hawkish rate hike",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcWFxV1NqeW9jX0QyY3p3SDFmM2ktSHZod2FDSVNqTG9rZ1cwV2dZTm9qakZYTW9LZXVIY3d6UmwxSFhZS3FyLU1URUNLRkRsUTh5UGdXTzFMT1FxLWZwVlh0SkM3SDcyc004ZXlubHE2dzRWbEY2ODdjcTVZdDhrQdIBhgFBVV95cUxORUNHd095QnhtN21lQ0xGMGRmZnY3OWk2WVI2R3lObEVKY01KTEJFQTJyTzgxd3N4ZXNqQnFCTjFJclgtUEdLYlM5eWx6cWx2cnVQQTFNcUZIQWNWSmtKQzgzLTRCSjBPaXdlTnFUZVBZckc3WnNUUDhDZkEzb0xrLTRuR2VMdw?oc=5",
+      "pubDate": "2026-12-09T06:06:42.000Z",
+      "description": "U.S. dollar jumps against yen after Fed delivers hawkish rate hike&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
