@@ -1,19 +1,89 @@
 {
-  "timestamp": "2026-12-14T18:35:38.558Z",
+  "timestamp": "2026-12-14T18:40:55.024Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T18:35:00.000Z",
+      "pubDate": "2026-12-14T18:40:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
+      "link": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster-5085746",
+      "pubDate": "2026-12-14T18:37:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Stellantis plans winter factory cuts to reduce inventory glut",
+      "link": "https://www.investing.com/news/stock-market-news/stellantis-to-cut-production-at-nine-north-american-plants-in-early-2027-5085639",
+      "pubDate": "2026-12-14T18:36:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AMREP stock price target cut to $21 from $22 by Freedom Broker on margin miss",
+      "link": "https://www.investing.com/news/analyst-ratings/amrep-stock-price-target-cut-to-21-from-22-by-freedom-broker-on-margin-miss-93CH-5085744",
+      "pubDate": "2026-12-14T18:36:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump Media shareholders approve fusion energy merger, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/trump-media-shareholders-approve-fusion-energy-merger-sources-say-5085743",
+      "pubDate": "2026-12-14T18:36:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-14T18:33:15.000Z",
+      "pubDate": "2026-12-14T18:35:56.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
+    },
+    {
+      "title": "Sarepta Therapeutics stock hits 52-week low at 13.24 USD",
+      "link": "https://www.investing.com/news/company-news/sarepta-therapeutics-stock-hits-52week-low-at-1324-usd-93CH-5085742",
+      "pubDate": "2026-12-14T18:33:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Explainer-What could come next in the UN leadership crisis?",
+      "link": "https://www.investing.com/news/stock-market-news/explainerwhat-could-come-next-in-the-un-leadership-crisis-5085741",
+      "pubDate": "2026-12-14T18:30:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "FDA issues complete response letter for Vanda’s imsidolimab application",
+      "link": "https://www.investing.com/news/sec-filings/fda-issues-complete-response-letter-for-vandas-imsidolimab-application-93CH-5085738",
+      "pubDate": "2026-12-14T18:22:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lakefront Biotherapeutics stock rating upgraded by Raymond James on ASH data",
+      "link": "https://www.investing.com/news/analyst-ratings/lakefront-biotherapeutics-stock-rating-upgraded-by-raymond-james-on-ash-data-93CH-5085737",
+      "pubDate": "2026-12-14T18:21:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Google launches Gemini AI assistant to handle emails and errands",
+      "link": "https://www.investing.com/news/stock-market-news/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-5085732",
+      "pubDate": "2026-12-14T18:18:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Zumiez appoints Aline de Best as chief financial officer, effective January 13",
+      "link": "https://www.investing.com/news/sec-filings/zumiez-appoints-aline-de-best-as-chief-financial-officer-effective-january-13-93CH-5085733",
+      "pubDate": "2026-12-14T18:12:50.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Risk of Correction in Dollar Seems to Be Growing",
@@ -23,81 +93,11 @@
       "source": "Google News"
     },
     {
-      "title": "Senator probes if firms made White House ballroom donations for favorable treatment",
-      "link": "https://www.investing.com/news/stock-market-news/senator-probes-if-firms-made-white-house-ballroom-donations-for-favorable-treatment-5085724",
-      "pubDate": "2026-12-14T18:00:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Quantumscape stock hits 52-week low at 2.61 USD",
-      "link": "https://www.investing.com/news/company-news/quantumscape-stock-hits-52week-low-at-261-usd-93CH-5085723",
-      "pubDate": "2026-12-14T17:55:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Fed’s Cook not under DOJ investigation, White House economic adviser says",
-      "link": "https://www.investing.com/news/economy-news/feds-cook-not-under-justice-department-criminal-investigation-white-house-aide-says-5085621",
-      "pubDate": "2026-12-14T17:55:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
-      "link": "https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586",
-      "pubDate": "2026-12-14T17:55:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall St erases gains as AI fears resurface; chips slide",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
-      "pubDate": "2026-12-14T17:54:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Apollo’s £5.7 billion easyJet bid set to win easy EU antitrust nod, European Commission filing indicates",
-      "link": "https://www.investing.com/news/stock-market-news/apollos-57-billion-easyjet-bid-set-to-win-easy-eu-antitrust-nod-european-commission-filing-indicates-5085722",
-      "pubDate": "2026-12-14T17:54:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European shares edge lower as miners, defence stocks drag; Puma tumbles",
-      "link": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-banksautos-puma-falls-5084622",
-      "pubDate": "2026-12-14T17:49:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Boeing to lay off 835 workers in Washington state next year, notice shows",
-      "link": "https://www.investing.com/news/stock-market-news/boeing-to-lay-off-835-workers-in-washington-state-next-year-notice-shows-5085721",
-      "pubDate": "2026-12-14T17:48:28.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Birds, rivers to feature on new euro banknotes after makeover",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWhIdkVOczBobU5pcE1zbWRUaHM1Q0ZodFk2TVhQUWQwbWFHc3FwNHZSb2RfdHpWcVlfNmEwY0FBU1loZmpmQzNjckh4cVRqVXJoTXRrb3VlX25HQk5XN3VSeWVMeUJ6RUh2N2R5N3ZmcWFST1ZfRnFtRGl3SkxldnJJRkt4c1R2d1FpT2VyTHBUUWlIMHZINlF0UlJBRVVqMHJicF90VGM?oc=5",
       "pubDate": "2026-12-14T17:47:08.000Z",
       "description": "Birds, rivers to feature on new euro banknotes after makeover&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Texas gave Musk’s companies $1.9 billion. Democrats have questions",
-      "link": "https://www.investing.com/news/stock-market-news/texas-gave-musks-companies-19-billion-democrats-have-questions-5085388",
-      "pubDate": "2026-12-14T17:42:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BP’s US shale unit sells some natural gas assets to SOCAR",
-      "link": "https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
-      "pubDate": "2026-12-14T17:42:22.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "US Exchange Kraken Tells Users to Ignore Real Emails From Its Support Team",
