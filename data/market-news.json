@@ -1,12 +1,47 @@
 {
-  "timestamp": "2026-12-14T02:50:47.691Z",
+  "timestamp": "2026-12-14T02:55:35.058Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T02:43:59.000Z",
+      "pubDate": "2026-12-14T02:52:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Dycom CEO acquires $252,246 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/dycom-ceo-acquires-252246-in-company-stock-93CH-5084223",
+      "pubDate": "2026-12-14T02:45:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Harmony Biosciences officer sells $1.45M in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/harmony-biosciences-officer-sells-145m-in-company-stock-93CH-5084222",
+      "pubDate": "2026-12-14T02:45:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Del Monte Pacific 2Q FY2027 slides: profit up, restructuring ongoing",
+      "link": "https://www.investing.com/news/company-news/del-monte-pacific-2q-fy2027-slides-profit-up-restructuring-ongoing-93CH-5084215",
+      "pubDate": "2026-12-14T02:44:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "GE Aerospace to revise engine seal design for Boeing 777X, The Air Current reports",
+      "link": "https://www.investing.com/news/stock-market-news/ge-aerospace-to-revise-engine-seal-design-for-boeing-777x-the-air-current-reports-5084214",
+      "pubDate": "2026-12-14T02:42:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Earnings call transcript: Del Monte Pacific posts higher profit in Q2 2027",
+      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-del-monte-pacific-posts-higher-profit-in-q2-2027-93CH-5084212",
+      "pubDate": "2026-12-14T02:35:06.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Ambiq Micro president Sean Chen sells $857,557 in company stock",
@@ -30,51 +65,16 @@
       "source": "Investing.com"
     },
     {
+      "title": "+451%, +125%, +120%: How AI picks keep winning as the market falls",
+      "link": "https://www.investing.com/news/stock-market-news/451-125-120-how-ai-picks-keep-winning-as-the-market-falls-5084200",
+      "pubDate": "2026-12-14T02:28:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates",
       "link": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156",
       "pubDate": "2026-12-14T02:18:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
-      "link": "https://www.investing.com/news/economic-indicators/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-in-iran-5084197",
-      "pubDate": "2026-12-14T02:18:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Pitney Bowes evp Deborah Pfeiffer sells $342,239 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/pitney-bowes-evp-deborah-pfeiffer-sells-342239-in-stock-93CH-5084196",
-      "pubDate": "2026-12-14T02:16:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Amplitude officer Nathaniel Crook sells $3.9M in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/amplitude-officer-nathaniel-crook-sells-39m-in-company-stock-93CH-5084195",
-      "pubDate": "2026-12-14T02:15:47.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia’s corporate regulator proposes tougher rules for private credit funds",
-      "link": "https://www.investing.com/news/stock-market-news/australias-corporate-regulator-proposes-tougher-rules-for-private-credit-funds-5084185",
-      "pubDate": "2026-12-14T02:06:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
-      "link": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5084173",
-      "pubDate": "2026-12-14T02:06:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "+112%, +62%, +52% in 2026: Get the AI’s picks at 55% off before the sale ends",
-      "link": "https://www.investing.com/news/stock-market-news/112-62-52-in-2026-get-the-ais-picks-at-55-off-before-the-sale-ends-5084188",
-      "pubDate": "2026-12-14T02:04:09.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -170,18 +170,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T19:55:09.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T17:21:08.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
