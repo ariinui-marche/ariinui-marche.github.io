@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-14T23:20:50.652Z",
+  "timestamp": "2026-12-14T23:25:36.627Z",
   "items": [
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T23:19:00.000Z",
+      "pubDate": "2026-12-14T23:22:04.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -77,6 +77,13 @@
       "pubDate": "2026-12-14T23:06:19.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027",
+      "link": "https://beincrypto.com/wall-street-sp-500-targets-2027/",
+      "pubDate": "2026-12-14T23:00:00.000Z",
+      "description": "Wall Street's 2027 S&#038;P 500 targets run from 7,800 to 9,000. See why Bank of America is the most cautious bank.\nThe post Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027 appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -275,13 +282,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bitrue Has Something Special for Crypto Holders This Christmas",
-      "link": "https://beincrypto.com/bitrue-has-something-special-for-crypto-holders-this-christmas/",
-      "pubDate": "2026-12-14T14:45:05.000Z",
-      "description": "Bitrue has something special for crypto holders this Christmas, and they can unwrap the surprise on Dec. 17. The global cryptocurrency exchange will open Christmas Trading Wonderland, a holiday campaign with a 120,000 USDT trading prize poo",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
       "pubDate": "2026-12-14T13:59:04.000Z",
@@ -353,7 +353,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -388,14 +388,14 @@
     },
     {
       "title": "Bank of Japan Accounts (December 10)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "pubDate": "2026-12-14T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Tankan (Dec.): Summary and Outline",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "pubDate": "2026-12-13T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -528,7 +528,7 @@
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -605,7 +605,7 @@
     },
     {
       "title": "Basic Figures on Fails (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "pubDate": "2026-12-10T07:30:00.000Z",
       "description": "",
       "source": "Bank of Japan"
