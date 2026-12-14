@@ -1,12 +1,54 @@
 {
-  "timestamp": "2026-12-14T06:15:55.970Z",
+  "timestamp": "2026-12-14T06:21:30.496Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T06:06:01.000Z",
+      "pubDate": "2026-12-14T06:16:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
+      "link": "https://www.investing.com/news/stock-market-news/instagram-whatsapp-other-meta-products-down-for-thousands-of-us-users-downdetector-shows-5084363",
+      "pubDate": "2026-12-14T06:12:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Jefferies downgrades Costco stock rating to Hold on valuation",
+      "link": "https://www.investing.com/news/analyst-ratings/jefferies-downgrades-costco-stock-rating-to-hold-on-valuation-93CH-5084368",
+      "pubDate": "2026-12-14T06:08:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Abaxx Technologies stock rating cut by BMO Capital on slower revenue outlook",
+      "link": "https://www.investing.com/news/analyst-ratings/abaxx-technologies-stock-rating-cut-by-bmo-capital-on-slower-revenue-outlook-93CH-5084367",
+      "pubDate": "2026-12-14T06:08:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+      "link": "https://www.investing.com/news/stock-market-news/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals-5084366",
+      "pubDate": "2026-12-14T06:06:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade agreement",
+      "link": "https://www.investing.com/news/stock-market-news/vietnam-announces-boeing-deals-approval-of-trump-tower-ahead-of-us-trade-agreement-5084355",
+      "pubDate": "2026-12-14T06:06:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.38%",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-038-5084357",
+      "pubDate": "2026-12-14T06:00:04.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Dollar advances as traders await slew of key central bank decisions",
@@ -37,60 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
-      "link": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
-      "pubDate": "2026-12-14T05:48:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "J.Jill CFO Mark W. Webb sells $102,482 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/jjill-cfo-mark-w-webb-sells-102482-in-company-stock-93CH-5084339",
-      "pubDate": "2026-12-14T05:46:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ormat Technologies stock rating upgraded by JPMorgan on pullback, geothermal outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/ormat-technologies-stock-rating-upgraded-by-jpmorgan-on-pullback-geothermal-outlook-93CH-5084332",
-      "pubDate": "2026-12-14T05:45:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Chinese EV stocks rise on hopes of more govt support",
-      "link": "https://www.investing.com/news/stock-market-news/chinese-ev-stocks-rise-on-hopes-of-more-govt-support-5084326",
-      "pubDate": "2026-12-14T05:40:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away",
       "link": "https://beincrypto.com/quantum-leaders-give-back-price-gains/",
       "pubDate": "2026-12-14T05:39:38.000Z",
       "description": "Bitunix&#8217;s Token Pulse Weekly found that only one in five tokens rose after the Fed&#8217;s rate hike, and fresh market data shows quantum-resistant leaders among them are falling. Bitcoin traded near $47,300 on Monday, little changed ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "KPN stock rating upgraded to Buy by UBS on FCF growth outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/kpn-stock-rating-upgraded-to-buy-by-ubs-on-fcf-growth-outlook-93CH-5084325",
-      "pubDate": "2026-12-14T05:38:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "UBS upgrades Aegon stock rating to Buy on 12% yield outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/ubs-upgrades-aegon-stock-rating-to-buy-on-12-yield-outlook-93CH-5084324",
-      "pubDate": "2026-12-14T05:38:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
-      "link": "https://www.investing.com/news/stock-market-news/evercore-cuts-nvidia-price-target-on-rising-neocloud-financing-risks-5084321",
-      "pubDate": "2026-12-14T05:36:33.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Buy Korea Now, President Lee Urges as Kospi Sits 40% Below Peak",
@@ -230,13 +223,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkhPVmNnNkY0NUIxOWpEMkp2RTJrYUtUUjZ1eWFBSVh3NEtoT0M2X3hJWVUxVUY4N25XWFZfckpYdW9oYmtrMjJJbXFkUmxsYUZlNGxDb2puV2RiSUticHh0NVFUeXN1VlU4MFJEWllVZmRONjdES3cyeHMyN0llV0VscWhvQTNOa3BEaUVmWHFuNTdjaEVCZ0tyMGpxV1FIbUU4dEk2Z2pQdmJNTTZYSWk5WDI?oc=5",
       "pubDate": "2026-12-13T16:34:01.000Z",
       "description": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87&nbsp;&nbsp;Forbes",
-      "source": "Google News"
-    },
-    {
-      "title": "The WSJ Dollar Index Falls 0.10% to 99.33",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeks5RXRBbWNpbEZJd2Y1U0R4X3F3SHdYbmtGeEJGMG9IenQwTVRJdTJULVpuVUE1VWpiSjQwdHIwd011VWY4dXZaU19DX2JDOXlSSmU1cEFfTFdjVjNmajEwYnc1dDlfR0xtaXpsLTIwMGJFVmFfYzl1LUNEVlp3SGQ1UUcwT2FGdndQN1BueW53Zw?oc=5",
-      "pubDate": "2026-12-12T23:25:42.000Z",
-      "description": "The WSJ Dollar Index Falls 0.10% to 99.33&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
@@ -643,6 +629,20 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTF9BRlVzQ19ma05kZVpLXzEyNVdlZXNGeXZTSlJmWXp1VmZMUjVlcVFqNE5lRlJwekZxZjZFT2ZIZ3N6ZnE0M1ItTmZfOUtXZ1E5YmE1M0wtMGJoOE5rN0pYbTh6UXpidm5sUTM1aDVoSlFnYk1xd0E0RWRPNnVTNTJkZldWOEZtQ3RfVGM0S2o?oc=5",
       "pubDate": "2026-12-07T23:22:00.000Z",
       "description": "The WSJ Dollar Index Falls 0.17% to 99.34&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Emerging-Market Stocks Decline for Second Day on Tech Concerns - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcEYxVlI4S2ZIMC12YzVYQkZSdnA3bUZidFhUaWZZTGdQMFZPdzRnN2xISk9CWk4wUWFtcGQzOENmZUwtVVIxaFdjakdNX3dIYWg4bmNIdHV1Wm5kaFJHOVVuUFdhVlhwaVV2SzViekVES3gySGJtbFpmSmlJdEp1X1lxMlB0YzNmdVJHWjlvT0FHWFZ1bmp0b2ttOVowRl9lNGFUeHBlNWVWTk1zc09QdTBTNA?oc=5",
+      "pubDate": "2026-12-07T22:01:52.000Z",
+      "description": "Emerging-Market Stocks Decline for Second Day on Tech Concerns&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "BofA Says Buy Dollar Dips as FX Positioning Remains Light",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOencxR01zRnI2cjJLdDdfNkhXM2M4a1JZQmxZYWVncjhaM2tVWjVYbU9LUzlnMnBNVXFaQzNVRUxYS1U3dHgwWWJST3VwWmctQS1QTi1ob21aSzdWVzZpZUFJWW5NTjNUWnZybHJBUnV5Qmd0SnJyV2dvdmV6Y093RzBnZ293aXl1TXpaZ2p0N1ZHN2lUZUtxS0VOX0k4eExqVnQySXFXdGVHeHBN?oc=5",
+      "pubDate": "2026-12-07T19:34:37.000Z",
+      "description": "BofA Says Buy Dollar Dips as FX Positioning Remains Light&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
