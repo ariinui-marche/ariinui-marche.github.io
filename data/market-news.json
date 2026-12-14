@@ -1,12 +1,75 @@
 {
-  "timestamp": "2026-12-14T07:15:49.537Z",
+  "timestamp": "2026-12-14T07:20:48.341Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T07:09:59.000Z",
+      "pubDate": "2026-12-14T07:19:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Romania’s annual inflation drops to 6.74% in November",
+      "link": "https://www.investing.com/news/economic-indicators/romanias-annual-inflation-drops-to-674-in-november-93CH-5084452",
+      "pubDate": "2026-12-14T07:13:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "South Korea to launch free homegrown AI service taking on foreign rivals",
+      "link": "https://www.investing.com/news/stock-market-news/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals-5084366",
+      "pubDate": "2026-12-14T07:12:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Berkshire-backed Itochu, Mitsubishi among trading houses interested in TEPCO deal, sources say",
+      "link": "https://www.investing.com/news/economy-news/berkshirebacked-itochu-mitsubishi-among-trading-houses-interested-in-tepco-deal-sources-say-5084449",
+      "pubDate": "2026-12-14T07:12:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Only one more to go? Five questions for the ECB",
+      "link": "https://www.investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5084451",
+      "pubDate": "2026-12-14T07:12:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Top 5 European capital goods stocks for 2027, according to UBS",
+      "link": "https://www.investing.com/news/stock-market-news/top-5-european-capital-goods-stocks-for-2027-according-to-ubs-5084450",
+      "pubDate": "2026-12-14T07:10:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "How Unilever is quietly carving out a corner of the luxury beauty market",
+      "link": "https://www.investing.com/news/stock-market-news/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-5084410",
+      "pubDate": "2026-12-14T07:06:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "MGE Energy stock rating cut by JPMorgan on valuation concerns",
+      "link": "https://www.investing.com/news/analyst-ratings/mge-energy-stock-rating-cut-by-jpmorgan-on-valuation-concerns-93CH-5084444",
+      "pubDate": "2026-12-14T07:04:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan passes two-year food tax cut in win for PM Takaichi",
+      "link": "https://www.investing.com/news/economy-news/japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items-5084307",
+      "pubDate": "2026-12-14T07:00:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan stocks higher at close of trade; Nikkei 225 up 2.00%",
+      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-200-5084435",
+      "pubDate": "2026-12-14T07:00:04.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Why This Week Matters for the Dollar&#039;s Seven-Week Winning Streak",
@@ -23,74 +86,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "How Unilever is quietly carving out a corner of the luxury beauty market",
-      "link": "https://www.investing.com/news/stock-market-news/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-5084410",
-      "pubDate": "2026-12-14T06:54:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan passes two-year food tax cut in win for PM Takaichi",
-      "link": "https://www.investing.com/news/economy-news/japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items-5084307",
-      "pubDate": "2026-12-14T06:54:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-      "link": "https://www.investing.com/news/stock-market-news/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals-5084366",
-      "pubDate": "2026-12-14T06:54:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asia stocks rise as chipmakers rebound; AI concerns remain",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-5084249",
-      "pubDate": "2026-12-14T06:53:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
       "pubDate": "2026-12-14T06:49:30.000Z",
       "description": "Gold slips on Fed rate-hike fears; inflation data in focus&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Oil ticks higher after hitting 4-mth lows as oversupply concerns dominate",
-      "link": "https://www.investing.com/news/commodities-news/oil-ticks-higher-after-hitting-4mth-lows-as-oversupply-concerns-dominate-5084179",
-      "pubDate": "2026-12-14T06:48:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "IDEX stock gets Neutral rating, $242 price target from JPMorgan",
-      "link": "https://www.investing.com/news/analyst-ratings/idex-stock-gets-neutral-rating-242-price-target-from-jpmorgan-93CH-5084409",
-      "pubDate": "2026-12-14T06:47:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bernstein SocGen initiates Anthropic stock with Outperform, $140 target",
-      "link": "https://www.investing.com/news/analyst-ratings/bernstein-socgen-initiates-anthropic-stock-with-outperform-140-target-93CH-5084408",
-      "pubDate": "2026-12-14T06:46:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic shares fall as big lockup expiry looms; BMO initiates with \"Outperform\"",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250",
-      "pubDate": "2026-12-14T06:44:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Global watchdog calls for more oversight of hedge funds",
-      "link": "https://www.investing.com/news/economy-news/global-watchdog-calls-for-more-oversight-of-hedge-funds-5084399",
-      "pubDate": "2026-12-14T06:42:53.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Dollar advances as traders await slew of key central bank decisions",
@@ -212,18 +212,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T19:55:09.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T17:21:08.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
