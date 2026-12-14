@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-14T08:31:07.315Z",
+  "timestamp": "2026-12-14T08:35:41.143Z",
   "items": [
     {
       "title": "2026-12-14 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-14T08:30:18.000Z",
+      "pubDate": "2026-12-14T08:30:11.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -14,6 +14,13 @@
       "pubDate": "2026-12-14T08:30:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Ethereum Climbs Off Its Lows, Yet 3 Signals Point to Lingering Pressure",
+      "link": "https://beincrypto.com/ethereum-price-binance-inflows-etf-outflows/",
+      "pubDate": "2026-12-14T08:16:07.000Z",
+      "description": "Ethereum (ETH) has spent the past week climbing out of its deepest slump since early 2023. The buying behind that recovery looks thin, though, and many holders still appear ready to sell. The token now trades near $1,473, a little over a we",
+      "source": "BeInCrypto"
     },
     {
       "title": "European shares edge off two-week lows as central bank ’super week’ looms",
@@ -219,25 +226,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Vitalik Could Lose 90% in an AI &#8216;Apocalypse,&#039; but Takes a Hard Stance Like Michael Saylor",
-      "link": "https://beincrypto.com/vitalik-saylor-ai-apocalypse-wont-sell/",
-      "pubDate": "2026-12-13T21:32:25.000Z",
-      "description": "Vitalik Buterin says an AI attack on Ethereum would wipe out 90% of his wealth. He and Saylor still refuse to sell.\nThe post Vitalik Could Lose 90% in an AI &#8216;Apocalypse,&#039; but Takes a Hard Stance Like Michael Saylor appeared first",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-13T19:55:09.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
       "pubDate": "2026-12-13T17:48:47.000Z",
       "description": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-13T17:21:08.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87",
