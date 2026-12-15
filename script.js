@@ -2301,14 +2301,14 @@ function candleSweep(dly, day) {
   const d1 = a[a.length - 2]; // [t, o, h, l, c]
   // Sur la journée entière, bougies POH dans l'ordre (plusieurs sweeps possibles dans la journée) : un Sweep High naît quand une bougie dépasse le haut de D1 et clôture dessous ;
   // il reste valide tant que le prix reste revenu sous ce haut — une clôture au-dessus du haut l'annule (le prix a accepté la cassure), un nouveau sweep peut ensuite le recréer. Sweep Low : inverse avec le bas de D1.
-  let hi = false, lo = false;
-  for (const [k] of CANDLE_SLOTS) {
+  let hi = false, lo = false, hiT = '', loT = ''; // hiT / loT = heure (UTC-10) de la tranche POH où le sweep s'est produit
+  for (const [k, kl] of CANDLE_SLOTS) {
     const c = day && day.c && day.c[k]; if (!c) continue; // [o, h, l, c]
-    if (c[1] > d1[2] && c[3] < d1[2]) hi = true; else if (c[3] > d1[2]) hi = false;
-    if (c[2] < d1[3] && c[3] > d1[3]) lo = true; else if (c[3] < d1[3]) lo = false;
+    if (c[1] > d1[2] && c[3] < d1[2]) { hi = true; hiT = kl; } else if (c[3] > d1[2]) hi = false;
+    if (c[2] < d1[3] && c[3] > d1[3]) { lo = true; loT = kl; } else if (c[3] < d1[3]) lo = false;
   }
   // bas = bleu, haut = rouge (les deux si D0 a pris les deux côtés)
-  return (lo ? '<span class="cd-sweep cd-sweep-lo">Sweep</span>' : '') + (hi ? '<span class="cd-sweep cd-sweep-hi">Sweep</span>' : '');
+  return (lo ? `<span class="cd-sweep cd-sweep-lo">Sweep<span class="cd-sweep-t">${loT}</span></span>` : '') + (hi ? `<span class="cd-sweep cd-sweep-hi">Sweep<span class="cd-sweep-t">${hiT}</span></span>` : '');
 }
 // Boutons Fibo / Sweep : affichent immédiatement les paires concernées (les deux actifs = les deux conditions)
 const candleF = { fibo: false, sweep: false, both: false, bias: false, yellow: false }; // bias = paires dont le biais D1, H4 et H1 est aligné (5e bouton)
