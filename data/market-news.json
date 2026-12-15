@@ -1,82 +1,82 @@
 {
-  "timestamp": "2026-12-15T14:10:52.135Z",
+  "timestamp": "2026-12-15T14:15:53.286Z",
   "items": [
-    {
-      "title": "ChoiceOne Financial president Michael J. Burke Jr. buys $4,815 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/choiceone-financial-president-michael-j-burke-jr-buys-4815-in-stock-93CH-5087640",
-      "pubDate": "2026-12-15T14:04:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "EnWave signs REV technology deal with major snack food company",
-      "link": "https://www.investing.com/news/company-news/enwave-signs-rev-technology-deal-with-major-snack-food-company-93CH-5087639",
-      "pubDate": "2026-12-15T14:04:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Disc Medicine EPP drug meets all Phase 3 endpoints, NDA filing due",
-      "link": "https://www.investing.com/news/company-news/disc-medicine-epp-drug-meets-all-phase-3-endpoints-nda-filing-due-93CH-5087637",
-      "pubDate": "2026-12-15T14:04:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "CoStar Group names new chief economist at Zonda unit",
-      "link": "https://www.investing.com/news/company-news/costar-group-names-new-chief-economist-at-zonda-unit-93CH-5087638",
-      "pubDate": "2026-12-15T14:04:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Vaxart, MVC strike norovirus vaccine deal for Asian markets",
-      "link": "https://www.investing.com/news/company-news/vaxart-mvc-strike-norovirus-vaccine-deal-for-asian-markets-93CH-5087636",
-      "pubDate": "2026-12-15T14:04:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Greenland Mines signs energy LoI with Iceland’s HS Orka",
-      "link": "https://www.investing.com/news/company-news/greenland-mines-signs-energy-loi-with-icelands-hs-orka-93CH-5087633",
-      "pubDate": "2026-12-15T14:04:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Arrow Electronics partners with Google Cloud to expand AI for SMBs",
-      "link": "https://www.investing.com/news/company-news/arrow-electronics-partners-with-google-cloud-to-expand-ai-for-smbs-93CH-5087634",
-      "pubDate": "2026-12-15T14:04:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Kestra Medical Technologies stock tumbling today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-kestra-medical-technologies-stock-tumbling-today-93CH-5087635",
-      "pubDate": "2026-12-15T14:04:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "SS&C WorkHQ gains FedRAMP Class D certification for federal use",
-      "link": "https://www.investing.com/news/company-news/ssc-workhq-gains-fedramp-class-d-certification-for-federal-use-93CH-5087632",
-      "pubDate": "2026-12-15T14:04:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Jinxin Technology reports RMB 22M GMV for AI companion product",
-      "link": "https://www.investing.com/news/company-news/jinxin-technology-reports-rmb-22m-gmv-for-ai-companion-product-93CH-5087631",
-      "pubDate": "2026-12-15T14:04:30.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T14:03:00.000Z",
+      "pubDate": "2026-12-15T14:14:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Helios unit launches modular coupling for data center cooling",
+      "link": "https://www.investing.com/news/company-news/helios-unit-launches-modular-coupling-for-data-center-cooling-93CH-5087677",
+      "pubDate": "2026-12-15T14:12:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oracle rises as cloud growth eases funding worries, but AI fears linger",
+      "link": "https://www.investing.com/news/stock-market-news/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger-5087678",
+      "pubDate": "2026-12-15T14:12:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BlackBerry wins FIPS 140-3 validation for post-quantum encryption",
+      "link": "https://www.investing.com/news/company-news/blackberry-wins-fips-1403-validation-for-postquantum-encryption-93CH-5087674",
+      "pubDate": "2026-12-15T14:12:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Caterpillar holds quarterly dividend at $1.63 per share",
+      "link": "https://www.investing.com/news/company-news/caterpillar-holds-quarterly-dividend-at-163-per-share-93CH-5087675",
+      "pubDate": "2026-12-15T14:12:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Arrive AI releases 2026 year in review, revenue still early stage",
+      "link": "https://www.investing.com/news/company-news/arrive-ai-releases-2026-year-in-review-revenue-still-early-stage-93CH-5087676",
+      "pubDate": "2026-12-15T14:12:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lam Research partners with ASU on semiconductor education",
+      "link": "https://www.investing.com/news/company-news/lam-research-partners-with-asu-on-semiconductor-education-93CH-5087671",
+      "pubDate": "2026-12-15T14:12:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AEVEX wins $37.3M deal to boost unmanned aircraft manufacturing",
+      "link": "https://www.investing.com/news/company-news/aevex-wins-373m-deal-to-boost-unmanned-aircraft-manufacturing-93CH-5087672",
+      "pubDate": "2026-12-15T14:12:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "First Bancorp declares $0.24 per share cash dividend",
+      "link": "https://www.investing.com/news/company-news/first-bancorp-declares-024-per-share-cash-dividend-93CH-5087673",
+      "pubDate": "2026-12-15T14:12:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Chime names Adam Meister as CFO, effective January 2027",
+      "link": "https://www.investing.com/news/company-news/chime-names-adam-meister-as-cfo-effective-january-2027-93CH-5087668",
+      "pubDate": "2026-12-15T14:12:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Klarna offers one-day Max-tier cashback on December 17",
+      "link": "https://www.investing.com/news/company-news/klarna-offers-oneday-maxtier-cashback-on-december-17-93CH-5087669",
+      "pubDate": "2026-12-15T14:12:26.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Nvidia Stock&#039;s New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022",
@@ -112,6 +112,13 @@
       "pubDate": "2026-12-15T12:51:55.000Z",
       "description": "The crypto industry lost more money to hackers in 2026 than in any year on record. But what made this year so costly? Much of the money went out through stolen keys and the systems that control them. DefiLlama&#8217;s hack data shows what t",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "China’s Record Dollar Receipts Signal Source of Yuan Support - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3VHai1lV2toaU12aHJnLWNKRndTVjRadHIxWU1KRGFicFpMWDBZam5aUU1lZUpEdTU2UnNmWUtUM3dxV29QRzhLRFlpY0ozczRSTVBfM3dsM0JWTXhueUtmTHZoMXJLc1pLeG82VktReFNCeUNwQ2s3Zi1SZmk2VndBODVZbU5LYl9lYzRMbmRMSVU5d1ZCbUFWSmlITVNSeEZYOTlzNWZuQjZ3MTZiYQ?oc=5",
+      "pubDate": "2026-12-15T12:45:53.000Z",
+      "description": "China’s Record Dollar Receipts Signal Source of Yuan Support&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
     },
     {
       "title": "Dollar rises into slew of central bank meetings",
@@ -283,7 +290,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -465,7 +472,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -521,14 +528,14 @@
     },
     {
       "title": "Bank of Japan Accounts (December 10)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "pubDate": "2026-12-14T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Tankan (Dec.): Summary and Outline",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "pubDate": "2026-12-13T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -576,13 +583,6 @@
       "source": "Google News"
     },
     {
-      "title": "What Netflix’s Multi-Billion Dollar World Cup Deal Means For U.S. Soccer Fans",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0l3RjNNR3l3MnRnNW4zWXhfR0xaMktBZXBwcktsVFdacnFxMXRRbUk2d2hNdW0wdXlybG03OE1pa2ZyNjBCNlMtcDY1NUpvNlMzU3VhWUNoTGNCVzhjZnBuYTZJaHF0empmcXdoVzQ4c3NqUE1heENQSjRXZGNBQlg5ZVFMUlJhTGZIN1pEZE82VTFWZFJBN1dPSjZySkJiQ0FwLWZrRl9wdWJubWlOemRNS1NnYURsdU80?oc=5",
-      "pubDate": "2026-12-11T18:02:21.000Z",
-      "description": "What Netflix’s Multi-Billion Dollar World Cup Deal Means For U.S. Soccer Fans&nbsp;&nbsp;Forbes",
-      "source": "Google News"
-    },
-    {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "pubDate": "2026-12-11T16:00:00.000Z",
@@ -605,7 +605,7 @@
     },
     {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
