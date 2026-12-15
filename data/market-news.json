@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-15T09:05:40.862Z",
+  "timestamp": "2026-12-15T09:10:51.258Z",
   "items": [
+    {
+      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-15T09:07:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets",
       "link": "https://www.investing.com/news/economy-news/oracle-cloud-sales-jump-ppi-ahead-bitcoin-drops--whats-moving-markets-5086781",
@@ -42,13 +49,6 @@
       "pubDate": "2026-12-15T08:58:51.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T08:58:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Sterling hits lowest since April 2025 as dollar clings to 21-month peak",
