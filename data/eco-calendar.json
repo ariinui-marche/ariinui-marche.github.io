@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T23:50:46.998Z",
+  "timestamp": "2026-12-15T23:55:42.619Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17364,7 +17364,7 @@
       "impact": "Low",
       "forecast": "1.6%",
       "previous": "-0.3%",
-      "actual": ""
+      "actual": "0.5%"
     },
     {
       "title": "Trade Balance",
@@ -17373,7 +17373,7 @@
       "impact": "Low",
       "forecast": "-0.78T",
       "previous": "-0.77T",
-      "actual": ""
+      "actual": "-0.75T"
     },
     {
       "title": "Flash Manufacturing PMI",
