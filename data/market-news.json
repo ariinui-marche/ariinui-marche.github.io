@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-15T20:45:47.314Z",
+  "timestamp": "2026-12-15T20:50:47.225Z",
   "items": [
+    {
+      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-15T20:46:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Microsoft Copilot hits 80M weekly users, more than doubling YoY",
       "link": "https://www.investing.com/news/stock-market-news/microsoft-copilot-hits-80m-weekly-users-more-than-doubling-yoy-5088187",
@@ -28,13 +35,6 @@
       "pubDate": "2026-12-15T20:39:53.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T20:38:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Core & Main acquires Texas HDPE pipe distributor Gajeske",
