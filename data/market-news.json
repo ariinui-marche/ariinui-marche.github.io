@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-15T09:55:42.519Z",
+  "timestamp": "2026-12-15T10:01:24.601Z",
   "items": [
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T09:55:00.000Z",
+      "pubDate": "2026-12-15T09:53:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "European shares retreat as AI doubts linger, dollar firms",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+      "pubDate": "2026-12-15T09:51:03.000Z",
+      "description": "European shares retreat as AI doubts linger, dollar firms&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Deutsche Bank initiates this Italian insurance stock, sees 11% earnings growth",
@@ -93,6 +100,13 @@
       "source": "Google News"
     },
     {
+      "title": "Gold gains 1% as US yields ease ahead of inflation data",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+      "pubDate": "2026-12-15T09:15:28.000Z",
+      "description": "Gold gains 1% as US yields ease ahead of inflation data&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Is the AI IPO Boom Fading? OpenAI and DeepSeek Will Test It in 2027",
       "link": "https://beincrypto.com/openai-ipo-wary-ai-investors/",
       "pubDate": "2026-12-15T08:29:13.000Z",
@@ -112,13 +126,6 @@
       "pubDate": "2026-12-15T07:38:00.000Z",
       "description": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
-    },
-    {
-      "title": "Gold prices climb with US inflation data in focus",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-      "pubDate": "2026-12-15T06:44:42.000Z",
-      "description": "Gold prices climb with US inflation data in focus&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Oracle&#039;s Q2 Earnings Beat Estimates. One Number Went the Wrong Way",
@@ -177,10 +184,10 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes - Bloomberg",
+      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
       "pubDate": "2026-12-15T04:14:00.000Z",
-      "description": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes&nbsp;&nbsp;Bloomberg",
+      "description": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -262,7 +269,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -430,7 +437,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -493,14 +500,14 @@
     },
     {
       "title": "Bank of Japan Accounts (December 10)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "pubDate": "2026-12-14T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Tankan (Dec.): Summary and Outline",
-      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "pubDate": "2026-12-13T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -590,15 +597,8 @@
       "source": "Bank of England"
     },
     {
-      "title": "2026-12-11 - Press release\t - Direct Investment, 2025 edition",
-      "link": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261211_1",
-      "pubDate": "2026-12-11T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "link": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"

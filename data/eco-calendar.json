@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T09:55:42.519Z",
+  "timestamp": "2026-12-15T10:01:24.601Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17175,7 +17175,7 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "0.2%",
-      "actual": ""
+      "actual": "0.2%"
     },
     {
       "title": "German ZEW Economic Sentiment",
@@ -17184,7 +17184,7 @@
       "impact": "Low",
       "forecast": "31.5",
       "previous": "35.6",
-      "actual": ""
+      "actual": "24.0"
     },
     {
       "title": "ZEW Economic Sentiment",
@@ -17193,7 +17193,7 @@
       "impact": "Low",
       "forecast": "23.3",
       "previous": "26.5",
-      "actual": ""
+      "actual": "21.6"
     },
     {
       "title": "Housing Starts",
