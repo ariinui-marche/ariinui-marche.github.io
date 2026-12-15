@@ -1712,8 +1712,9 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
     if (tf === '1D') { add(SM(bars, 0, bars[2][0], (t) => t, false), 'D'); add(per(bars, (t) => candleWeekKey(t + 7200)), 'W'); add(per(bars, (t) => candleMonthKey(t + 7200)), 'M'); }
     else { add(sm(src, K.d1), 'D'); add(sm(src, K.h4), '4H'); if (tf === '60' || tf === '240') { add(per(src, candleWeekKey), 'W'); add(per(src, candleMonthKey), 'M'); } }
   } catch (e) { return null; }
-  const by = {};
+  const by = {}, wT = bars[Math.max(0, bars.length - (candleSetN[tf] || 5))][0]; // seules les bougies affichées du jeu portent des marques : les marques plus anciennes ne sont ni vérifiées ni gardées (même résultat, calcul bien plus court)
   for (const m of marks) {
+    if (m.t < wT) continue;
     let a = 0, b = bars.length - 1; while (a < b) { const q = (a + b + 1) >> 1; if (bars[q][0] <= m.t) a = q; else b = q - 1; }
     if (m.t >= bars[a][0] + sec) continue; // trou dans les barres du jeu
     if (tf === '5' || tf === '15' || tf === '30') { (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m); continue; } // jeux 5m / 15m / 30m : les mêmes boules (D) et étoiles (4H) que le graphique 1m / 5m, sans filtre de bande ni tri (demande 2026-12-15)
