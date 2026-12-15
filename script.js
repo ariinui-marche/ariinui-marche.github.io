@@ -2242,8 +2242,8 @@ function candleSvg(day, dly, view, id) {
   const fl = RP ? null : candleFibLevels(dly);
   if (fl && d1x) {
     const x0 = Math.min(xNow, LEFT + xOff + step * d1x.pos); // comme PDH / PDL : jusqu'à la bougie courante, à travers tous les jeux
-    const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }; // bleu / rouge / gris, opacité 8 % (50 %, 30 %, 15 % puis 8 % le 2026-12-15)
-    fib = candleFibBands(fl, dly, hist).map((z) => `<rect x="${x0.toFixed(1)}" y="${y(z.zh).toFixed(1)}" width="${Math.max(0, W - AX - x0).toFixed(1)}" height="${Math.max(0, y(z.zl) - y(z.zh)).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.08" pointer-events="none"/>`).join('');
+    const FB = { up: '#4da6ff', dn: '#ff5252', x: '#b0b7c3' }; // bleu / rouge / gris plus clairs, opacité 20 % (50 %, 30 %, 15 %, 8 % puis 20 % le 2026-12-15 : 8 % invisible sur fond noir)
+    fib = candleFibBands(fl, dly, hist).map((z) => `<rect x="${x0.toFixed(1)}" y="${y(z.zh).toFixed(1)}" width="${Math.max(0, W - AX - x0).toFixed(1)}" height="${Math.max(0, y(z.zl) - y(z.zh)).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.2" pointer-events="none"/>`).join('');
     const zoneBox = [...zoneSvg.matchAll(/<rect\b[^>]*?\bx="(-?[\d.]+)"[^>]*?\by="(-?[\d.]+)"[^>]*?\bwidth="([\d.]+)"[^>]*?\bheight="([\d.]+)"/g)].map((m) => `<rect x="${m[1]}" y="${m[2]}" width="${m[3]}" height="${m[4]}" fill="#000"/>`); // zones du graphique de gauche (FVG, IFVG, BPR, plans) : leur couleur prime aussi
     const maskBox = fvgBox.concat(zoneBox);
     if (fib && maskBox.length) { const mid = 'pcFvgMk' + (candleMaskN = (candleMaskN + 1) % 1e9); fib = `<mask id="${mid}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H + P}"><rect x="0" y="0" width="${W}" height="${H + P}" fill="#fff"/>${maskBox.join('')}</mask><g mask="url(#${mid})">${fib}</g>`; } // la couleur du FVG prime : bande Fibo non dessinée sous un FVG
