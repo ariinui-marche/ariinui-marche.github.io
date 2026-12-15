@@ -241,7 +241,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   const y = (v) => TOP + (1 - (v - lo) / (hi - lo)) * (H - TOP - BOT), step = (W - AX - LEFT) / units, bw = step * 0.74;
   const dec = hi >= 1000 ? 2 : hi >= 10 ? 3 : 5;
   let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="#0b0b0b"/>`;
-  svg += `<text x="14" y="30" style="fill:#d1d4dc;font:700 20px DejaVu Sans,Arial,sans-serif">${esc(pair)}</text>`;
+  svg += `<text x="14" y="30" style="fill:#d1d4dc;font:700 20px DejaVu Sans,Arial,sans-serif">${esc(pair)}<tspan dx="10" style="fill:#f5b700">${SETS.map(([, n]) => n.toUpperCase()).join(' · ')}</tspan></text>`; // timeframe(s) du jeu affiché à droite du nom (demandé 2026-12-15)
   if (title) svg += `<text x="14" y="52" style="fill:#9598a1;font:13px DejaVu Sans,Arial,sans-serif">${esc(title.length > 70 ? title.slice(0, 68) + '…' : title)}</text>`;
   const raw = (hi - lo) / 6, p10 = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map((k) => k * p10).find((k) => k >= raw) || raw;
   const grid = []; // prix de l'échelle : écrits à la fin, sauf s'ils touchent une étiquette Fibo / PDH... (2026-12-02)
