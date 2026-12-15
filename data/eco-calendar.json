@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T21:55:44.465Z",
+  "timestamp": "2026-12-15T22:01:22.984Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17337,7 +17337,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "48.7",
-      "actual": ""
+      "actual": "45.7"
     },
     {
       "title": "Flash Services PMI",
@@ -17346,7 +17346,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "46.2",
-      "actual": ""
+      "actual": "42.4"
     },
     {
       "title": "MI Leading Index m/m",
