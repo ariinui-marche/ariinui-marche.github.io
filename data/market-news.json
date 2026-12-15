@@ -1,12 +1,40 @@
 {
-  "timestamp": "2026-12-15T00:35:39.112Z",
+  "timestamp": "2026-12-15T00:40:47.922Z",
   "items": [
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T00:28:02.000Z",
+      "pubDate": "2026-12-15T00:37:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Trump signs trade deal with India, says it is worth $500 billion",
+      "link": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
+      "pubDate": "2026-12-15T00:30:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street indexes fall 1% as AI concerns persist",
+      "link": "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
+      "pubDate": "2026-12-15T00:30:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
+      "pubDate": "2026-12-15T00:20:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gold, golf and a grilling for Putin: Takeaways from Trump’s G20 summit in Florida",
+      "link": "https://www.investing.com/news/economic-indicators/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida-5085809",
+      "pubDate": "2026-12-15T00:18:40.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Energy Services Of America earnings missed by $0.13, revenue fell short of estimates",
@@ -65,39 +93,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
-      "link": "https://www.investing.com/news/stock-market-news/trump-invites-tech-ceos-to-g20-dinner-but-jensen-huang-will-not-attend-source-says-5086085",
-      "pubDate": "2026-12-14T23:43:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia consumer sentiment bounces from deep lows in December",
-      "link": "https://www.investing.com/news/economy-news/australia-consumer-sentiment-bounces-from-deep-lows-in-december-5086084",
-      "pubDate": "2026-12-14T23:43:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US states sue to block new federal rule governing prediction markets",
-      "link": "https://www.investing.com/news/economy-news/us-states-sue-to-block-new-federal-rule-governing-prediction-markets-5086053",
-      "pubDate": "2026-12-14T23:42:30.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High",
       "link": "https://beincrypto.com/jpmorgan-stock-nears-bear-market/",
       "pubDate": "2026-12-14T23:40:03.000Z",
       "description": "JPMorgan Chase (JPM) stock is one bad session or two away from a bear market. Shares fell 2.9% on Monday to about $294, leaving America&#8217;s largest bank nearly 19% below its August record. The slide is part of a wider retreat from U.S. ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Orange County Bancorp imposes blackout period for executives after 401(k) plan administrator outage",
-      "link": "https://www.investing.com/news/sec-filings/orange-county-bancorp-imposes-blackout-period-for-executives-after-401k-plan-administrator-outage-93CH-5086083",
-      "pubDate": "2026-12-14T23:37:51.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Birds, rivers to feature on new euro banknotes after makeover",
@@ -154,13 +154,6 @@
       "pubDate": "2026-12-14T21:00:00.000Z",
       "description": "Morgan Stanley sets a $175 Anthropic stock target and names it a top pick, while forecasting a 2027 operating loss.\nThe post Morgan Stanley Sees Anthropic Stock Up 44% Despite an Expected $20 Billion Loss in 2027 appeared first on BeInCrypt",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWg0UGhMN2RHTVFfbGlYVDlXTkhRaFRYTUMwYUNyUnJYdzFNQTJpQm1JRFhxSkk2Q3F6bHR2dW1jX1F0MFdQalpYbTBwYmZlNExQQmFDZV9NemRaN2t0bVlrUmQ4eU1aU0hkSWdMN1NIaGM5bkVIUHBHTnBlNDktVDkzOEZMZnB4SGhzejl0ZDFYYkVXZlVRUkViY3phMm1Wd05CMFZRVlBBWjdn?oc=5",
-      "pubDate": "2026-12-14T20:37:09.000Z",
-      "description": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Dollar edges higher as traders await spate of key central bank decisions",
@@ -609,6 +602,13 @@
       "pubDate": "2026-12-10T08:30:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Basic Figures on Fails (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "pubDate": "2026-12-10T07:30:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Frank Elderson: Interview with Milano Finanza",
