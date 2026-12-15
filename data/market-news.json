@@ -1,12 +1,47 @@
 {
-  "timestamp": "2026-12-15T10:05:45.474Z",
+  "timestamp": "2026-12-15T10:10:51.910Z",
   "items": [
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T10:03:00.000Z",
+      "pubDate": "2026-12-15T10:05:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Volkswagen set for tense talks with workers over German cuts",
+      "link": "https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458",
+      "pubDate": "2026-12-15T10:00:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "U.S. stock futures advance as Oracle earnings beat underpins tech gains",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
+      "pubDate": "2026-12-15T09:55:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "European shares retreat as AI doubts linger, dollar firms",
+      "link": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
+      "pubDate": "2026-12-15T09:54:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Factbox-Major deals involving US drugmakers and biotechs over the past decade",
+      "link": "https://www.investing.com/news/stock-market-news/factboxmajor-deals-involving-us-drugmakers-and-biotechs-over-the-past-decade-5086839",
+      "pubDate": "2026-12-15T09:54:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "First Advantage stock rating upgraded by Jefferies on labor demand outlook",
+      "link": "https://www.investing.com/news/analyst-ratings/first-advantage-stock-rating-upgraded-by-jefferies-on-labor-demand-outlook-93CH-5086837",
+      "pubDate": "2026-12-15T09:52:45.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "European shares retreat as AI doubts linger, dollar firms",
@@ -16,72 +51,37 @@
       "source": "Reuters"
     },
     {
-      "title": "Deutsche Bank initiates this Italian insurance stock, sees 11% earnings growth",
-      "link": "https://www.investing.com/news/analyst-ratings/deutsche-bank-initiates-this-italian-insurance-stock-sees-11-earnings-growth-5086822",
-      "pubDate": "2026-12-15T09:40:23.000Z",
+      "title": "Abivax holds NDA timeline steady as Q3 cash reserves reach €1.04 bln; shares gain",
+      "link": "https://www.investing.com/news/earnings/abivax-holds-nda-timeline-steady-as-q3-cash-reserves-reach-104-billion-5085939",
+      "pubDate": "2026-12-15T09:48:12.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal",
-      "link": "https://www.investing.com/news/stock-market-news/astrazeneca-agrees-to-acquire-obesity-drugmaker-rhythm-for-112-billion-5086581",
-      "pubDate": "2026-12-15T09:36:20.000Z",
+      "title": "European defence stocks: Morgan Stanley names winners and losers for 2027",
+      "link": "https://www.investing.com/news/analyst-ratings/european-defence-stocks-morgan-stanley-names-winners-and-losers-for-2027-5086833",
+      "pubDate": "2026-12-15T09:47:08.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
-      "link": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
-      "pubDate": "2026-12-15T09:30:57.000Z",
+      "title": "Neonc Technologies CEO buys $22,430 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/neonc-technologies-ceo-buys-22430-in-company-stock-93CH-5086832",
+      "pubDate": "2026-12-15T09:45:58.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Azenta CFO Lawrence Y. Lin buys $27,000 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/azenta-cfo-lawrence-y-lin-buys-27000-in-company-stock-93CH-5086818",
-      "pubDate": "2026-12-15T09:30:53.000Z",
+      "title": "Mid Penn Bancorp director John E. Noone buys $65,978 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/mid-penn-bancorp-director-john-e-noone-buys-65978-in-stock-93CH-5086831",
+      "pubDate": "2026-12-15T09:45:48.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "General American Investors chairman buys $29,739 in preferred stock",
-      "link": "https://www.investing.com/news/insider-trading-news/general-american-investors-chairman-buys-29739-in-preferred-stock-93CH-5086817",
-      "pubDate": "2026-12-15T09:30:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
-      "link": "https://www.investing.com/news/economy-news/global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows-5086811",
-      "pubDate": "2026-12-15T09:30:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin slumps to $44k as AI, rate jitters batter crypto appetite",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-sinks-to-455k-as-ai-rate-jitters-subdue-crypto-appetite-5086192",
-      "pubDate": "2026-12-15T09:30:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil prices edge lower on surplus concerns, even as Saudi Arabia cuts output",
-      "link": "https://www.investing.com/news/commodities-news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-5086101",
-      "pubDate": "2026-12-15T09:30:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.97%",
-      "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-097-5086814",
-      "pubDate": "2026-12-15T09:30:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Jefferies picks its European tech winners for 2027: Softcat up, Capgemini down",
-      "link": "https://www.investing.com/news/analyst-ratings/jefferies-picks-its-european-tech-winners-for-2027-softcat-up-capgemini-down-5086813",
-      "pubDate": "2026-12-15T09:25:58.000Z",
+      "title": "Ovintiv stock rating cut to Neutral by Goldman Sachs, price target lowered to $61",
+      "link": "https://www.investing.com/news/analyst-ratings/ovintiv-stock-rating-cut-to-neutral-by-goldman-sachs-price-target-lowered-to-61-93CH-5086824",
+      "pubDate": "2026-12-15T09:45:00.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -226,10 +226,10 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD - Bloomberg",
+      "title": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHlJYmZmeUhJMFRhS1AwQ01yNUpBelhZazg4dG9LZDh3N19uVzdic0hjdmxUOGNqTlBPV2V3MkJpZ21Xa2JvMG5QbE1TRzc2VnVMZG4wRDF1Qi1aQnZ0ekgzMUZGZTZnMUlvMWw1ODNfa0k5cV9LZ2tVN2N6aWdoSWxSNHNyaHFUV08xdnhvRHBJUkpucTUwbUI2V2paeEJjb0d0V24xOGZZdGQzX3g3MHhMeEY?oc=5",
       "pubDate": "2026-12-15T02:34:00.000Z",
-      "description": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD&nbsp;&nbsp;Bloomberg",
+      "description": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -266,6 +266,13 @@
       "pubDate": "2026-12-15T00:23:00.000Z",
       "description": "Singapore Dollar Hits One-Year Low as MAS Seen Holding Policy&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Tankan (Dec.): Comprehensive Data Set",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "pubDate": "2026-12-14T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Birds, rivers to feature on new euro banknotes after makeover",
@@ -429,6 +436,13 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "pubDate": "2026-12-14T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "2026-12-14 - Data portal - IMF SDDS Plus, 14 December 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261214_sddsplus",
       "pubDate": "2026-12-14T08:00:00.000Z",
@@ -483,6 +497,20 @@
       "pubDate": "2026-12-14T01:23:00.000Z",
       "description": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Bank of Japan Accounts (December 10)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "pubDate": "2026-12-14T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Tankan (Dec.): Summary and Outline",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "pubDate": "2026-12-13T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
@@ -569,39 +597,11 @@
       "source": "Bank of England"
     },
     {
-      "title": "2026-12-11 - Press release\t - Direct Investment, 2025 edition",
-      "link": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261211_1",
-      "pubDate": "2026-12-11T08:00:00.000Z",
+      "title": "Semiannual Report on Currency and Monetary Control (Summary)",
+      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "pubDate": "2026-12-11T05:00:00.000Z",
       "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-11 - Statistics - Direct Investment, 2025",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/direct-investment/2026/direktinvestitionen_2025",
-      "pubDate": "2026-12-11T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-11 - Data portal - Direct Investment, 2025",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261211_fdi",
-      "pubDate": "2026-12-11T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZwdkNfYlBWb1JGdjhNU0VXaVdYaUF1TE42U2tDWEo2bm5VSVkyaFg4TjZ4ODlDcGZtbjNlclF2cW12cWgxMzQtbmJhMHRJTWxrakJRX0NtdGM5MGE3NWpWYXU1akxSM29EeWt3YWE5OUxZY19jMFBWRTBENXFzT1NLY0JnZEZEOXM1TFZxQmFldTFVTFZxZ2J3QlcxNFlSejk40gGoAUFVX3lxTE5hc1pQV2hXYVBvaWpCNnlwLWs4VGpzZnZGU05ubUxyWm00VC13c0ExVWVSR1FiSFJDaHZBNDM2Q2g4T0tCWVVmM0dGLWlPOEI1X1FDS3l6VllHMThnVjgyMi1MVFpTa3d5VGFwRDY5NFlJalFFTVM5c1NiTkRSNlF0NjBCVWlrUVRoNGtJb2JRd1RjbDlOQU9USVZicWlVVEpOdzgyMkhnOA?oc=5",
-      "pubDate": "2026-12-11T06:56:14.000Z",
-      "description": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "US dollar set for eighth straight weekly gain against euro",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SUGZJT3N2cXBFbG5ma0liYmlBckV6OEZhQzNRZ1NEbUpRdms1Rlg3VFU3elVzVGxYUXVaMF9HYm1BWnEtTmdyU3gzczQzZlYyUXRrV1JYMnlSc2VXYU1UNjZUVEtYMEl1NzM4bXFOLV9oYmE3MzhPMUt1N1ZTd9IBgwFBVV95cUxPb0lVVHpubVpCOEVFVkNJSEM3SGEzOHJ0RGZPT2IyczV4bkU2N0NGbGxZaXFtOF80b3d3anBTZHM4R1ctNURBclRiWC1JQ1FLVjZaOWpCMkFRWWZnNnZ6MlpIVDJXV1J0V0JqSUtPZkRmeE1rRlJYNHFZcjRXTHZMZ2E2aw?oc=5",
-      "pubDate": "2026-12-11T03:40:00.000Z",
-      "description": "US dollar set for eighth straight weekly gain against euro&nbsp;&nbsp;CNBC",
-      "source": "Google News"
+      "source": "Bank of Japan"
     },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
