@@ -1716,6 +1716,7 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   for (const m of marks) {
     let a = 0, b = bars.length - 1; while (a < b) { const q = (a + b + 1) >> 1; if (bars[q][0] <= m.t) a = q; else b = q - 1; }
     if (m.t >= bars[a][0] + sec) continue; // trou dans les barres du jeu
+    if (tf === '5' || tf === '15' || tf === '30') { (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m); continue; } // jeux 5m / 15m / 30m : les mêmes boules (D) et étoiles (4H) que le graphique 1m / 5m, sans filtre de bande ni tri (demande 2026-12-15)
     if (swf) { const r = candleSwfCheck(id, tf, sec, S, m); if (r) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(Object.assign({}, m, { sam: r.sam, why: r.why, risk: r.risk || '', ses: tf === '1D' ? candleSwfSesD(id, m) : candleSwfSes(m.t) })); continue; }
     const bb = candleBbAt(bars, a);
     if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m);
