@@ -1702,7 +1702,7 @@ const candleSetSwCache = {};
 function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   if (rpCut || !window.CDXP || !window.CDX || !bars || bars.length < 22) return null;
   const swf = candleSwfOn(id), S = swf ? candleSwfSeries(id, tf, bars) : null; // test : tri tendance / BB+RSI / Samurai
-  const lb = bars[bars.length - 1], k = bars.length + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length + '|' + ((candleHistData[id + '|60'] || {}).bars || []).length : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
+  const lb = bars[bars.length - 1], k = bars.length + '|' + candleSetN[tf] + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length + '|' + ((candleHistData[id + '|60'] || {}).bars || []).length : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
   if (c && c.k === k) return c.by;
   const K = window.CDX.brokerKeys; // même découpage sur tous les tf
   const SM = window.CDXP.sweepMarks, sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
