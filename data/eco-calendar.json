@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T06:55:37.021Z",
+  "timestamp": "2026-12-15T07:01:28.997Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17121,7 +17121,7 @@
       "impact": "High",
       "forecast": "4.6%",
       "previous": "4.6%",
-      "actual": ""
+      "actual": "4.7%"
     },
     {
       "title": "German WPI m/m",
@@ -17130,7 +17130,7 @@
       "impact": "Low",
       "forecast": "0.5%",
       "previous": "0.4%",
-      "actual": ""
+      "actual": "-0.4%"
     },
     {
       "title": "Average Earnings Index 3m/y",
@@ -17139,7 +17139,7 @@
       "impact": "Medium",
       "forecast": "3.4%",
       "previous": "3.6%",
-      "actual": ""
+      "actual": "3.3%"
     },
     {
       "title": "Claimant Count Change",
@@ -17148,7 +17148,7 @@
       "impact": "Low",
       "forecast": "25.3K",
       "previous": "33.2K",
-      "actual": ""
+      "actual": "16.5K"
     },
     {
       "title": "HMRC Payrolls Change",
@@ -18315,6 +18315,16 @@
       "impact": "High",
       "forecast": "",
       "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "GDP MoM",
+      "country": "GBP",
+      "date": "2027-01-15T07:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0%",
       "actual": "",
       "src": "tv"
     }
