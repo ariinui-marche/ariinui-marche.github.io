@@ -39,11 +39,12 @@ if (process.argv.includes('--test')) { // essai : UN message de test, sans touch
   if (rich) console.log(`paire de test : ${rich.pair} (${rich.yellow} jaune(s), ${rich.marks} boule(s) / étoile(s))`);
   const tp = process.env.TEST_PAIR || (rich && rich.pair) || 'EURUSD';
   let png = null;
-  try { png = renderSetsPng ? renderSetsPng(tp, rich ? `Exemple : ${rich.yellow} bougie(s) jaune(s), ${rich.marks} boule(s) / étoile(s)` : "Exemple d'image jointe aux alertes") : null; } catch { png = null; }
+  const lastY = sw && Array.isArray(sw.day) ? sw.day.filter((x) => x.pair === tp && TF[x.tf]).sort((u, v) => v.close - u.close)[0] : null; // le test montre UN seul jeu : celui de la dernière bougie jaune de la paire (comme une vraie alerte)
+  try { png = renderSetsPng ? renderSetsPng(tp, rich ? `Exemple : ${rich.yellow} bougie(s) jaune(s), ${rich.marks} boule(s) / étoile(s)` : "Exemple d'image jointe aux alertes", { tfs: [lastY ? String(lastY.tf) : '60'] }) : null; } catch { png = null; }
   console.log(png ? `image de test ${tp} : ${png.length} octets` : 'image de test impossible : message texte seul');
   const sendOk = async (p) => { // même envoi que les vraies alertes
     const text = '✅ Test : les alertes Yellow (forex, BTCUSD, XAUUSD) sont actives (ceci est un message de test).' + (p ? `
-Image : jeux de bougies actuels de ${tp} (30m, 1h, 4h, D), paire choisie pour montrer bougies jaunes, boules et étoiles.` : '');
+Image : seul le jeu concerné de ${tp} (${lastY ? TF[lastY.tf] : '1h'}), comme dans une vraie alerte.` : '');
     try {
       if (p) { const fd = new FormData(); fd.append('chat_id', CHAT); fd.append('caption', text); fd.append('photo', new Blob([p], { type: 'image/png' }), 'jeux.png'); return await fetch(`https://api.telegram.org/bot${TOKEN}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30000) }); }
       return await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text }), signal: AbortSignal.timeout(15000) });
