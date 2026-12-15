@@ -1758,9 +1758,21 @@ function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   return by;
 }
 // FVG des jeux (bouton Zones) : 3 bougies du jeu, la 3e close. Rectangle dès la formation ; mitigé (une mèche suivante entre dans la zone) = ligne 50 % pointillée en plus ;
-// cassé (une bougie suivante close au-delà de toute la zone) = effacé. Vert = haussier, rouge = baissier, 30 %. i = 1re des 3 bougies.
-const CANDLE_FVG_UP = '#00c853', CANDLE_FVG_DN = '#ff1744';
-function candleSetFvg(items, sec, rpCut) {
+// cassé (une bougie suivante close au-delà de toute la zone) = effacé. Couleur = session (hors session gris), 30 %. i = 1re des 3 bougies.
+// session du FVG = heure de la bougie du milieu ; 4h et D (h1 fourni) : heure de la bougie 1h de cette période qui a le plus traversé la zone.
+function candleFvgSess(t, sec, lo, hi, h1) {
+  if (sec >= 14400) {
+    const from = sec >= 86400 ? Math.floor((t + 7200) / 86400) * 86400 - 7200 : t;
+    let a = 0, b = h1 ? h1.length : 0, best = 0;
+    while (a < b) { const m = (a + b) >> 1; if (h1[m][0] < from) a = m + 1; else b = m; }
+    t = null;
+    for (let i = a; h1 && i < h1.length && h1[i][0] < from + sec; i++) { const o = Math.min(h1[i][2], hi) - Math.max(h1[i][3], lo); if (o > best) { best = o; t = h1[i][0]; } }
+    if (t === null) return 0; // pas de bougies 1h pour cette période
+  }
+  const hr = Math.floor((((t - 36000) % 86400) + 86400) % 86400 / 3600), ses = CANDLE_PIV.find(([, x, z]) => (x < z ? hr >= x && hr < z : hr >= x || hr < z));
+  return ses ? ses[0] : 0;
+}
+function candleSetFvg(items, sec, rpCut, h1) {
   const now = Date.now() / 1000, done = (x) => !!rpCut || x.t + sec <= now, out = [];
   for (let k = 2; k < items.length; k++) {
     const a = items[k - 2], b = items[k];
@@ -1774,7 +1786,7 @@ function candleSetFvg(items, sec, rpCut) {
       if (up ? x.c[2] < hi : x.c[1] > lo) mit = true;
       if (done(x) && (up ? x.c[3] < lo : x.c[3] > hi)) dead = true;
     }
-    if (!dead) out.push({ i: k - 2, up, lo, hi, mit });
+    if (!dead) out.push({ i: k - 2, up, lo, hi, mit, sid: candleFvgSess(items[k - 1].t, sec, lo, hi, h1) });
   }
   return out;
 }
@@ -1805,7 +1817,7 @@ function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [
       const yl = b && (rpCut || b[0] + sec <= now) ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null;
       items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl, smt: !!(smt && yl !== null && smt(b, b[4] < b[1])), sw: swBy && swBy[b[0]] || null, rv: !!(rvSet && rvSet.has(b[0])), crt: i >= 1 && (rpCut || b[0] + sec <= now) && candleCrtIs(id, tf, bars, i, sec) } : null);
     }
-    return { tf, name, items, fvg: candleZones ? candleSetFvg(items, sec, rpCut) : [] };
+    return { tf, name, items, fvg: candleZones ? candleSetFvg(items, sec, rpCut, id && sec >= 14400 ? candleTfBars(id, '60', 3600, dly, rpCut, 4000) : null) : [] };
   });
 }
 function candleSetsCandles(sets) { // positions (en unités) : un espace entre les bougies, un plus grand entre les jeux
@@ -1923,7 +1935,7 @@ function candleSvg(day, dly, view, id) {
   const fvgSvg = sets.map((st, g) => { // derrière les bougies, limité au jeu
     const own = cs.filter((x) => x.set === g);
     return (st.fvg || []).map((z) => {
-      const x1 = LEFT + xOff + step * own[z.i].pos, x2 = LEFT + xOff + step * (own[own.length - 1].pos + 0.37), col = z.up ? CANDLE_FVG_UP : CANDLE_FVG_DN, yy = y((z.lo + z.hi) / 2).toFixed(1);
+      const x1 = LEFT + xOff + step * own[z.i].pos, x2 = LEFT + xOff + step * (own[own.length - 1].pos + 0.37), col = CANDLE_PLAN_SESS[z.sid], yy = y((z.lo + z.hi) / 2).toFixed(1);
       return `<rect class="pc-setfvg" x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="${col}" fill-opacity="0.3"/>` +
         (z.mit ? `<line class="pc-setfvg50" x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-opacity="1" stroke-width="1" stroke-dasharray="3 3"/>` : '');
     }).join('');
