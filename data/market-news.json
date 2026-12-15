@@ -1,6 +1,27 @@
 {
-  "timestamp": "2026-12-15T19:25:42.561Z",
+  "timestamp": "2026-12-15T19:31:11.109Z",
   "items": [
+    {
+      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-15T19:28:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "Argentina monthly inflation slows to 1.5% in November",
+      "link": "https://www.investing.com/news/economy-news/argentina-monthly-inflation-slows-to-15-in-november-5088099",
+      "pubDate": "2026-12-15T19:24:15.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Argentina’s monthly inflation hits lowest since Milei took office",
+      "link": "https://www.investing.com/news/economy-news/argentinas-monthly-inflation-hits-lowest-since-milei-took-office-5088100",
+      "pubDate": "2026-12-15T19:24:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
@@ -9,79 +30,58 @@
       "source": "Bank of Canada"
     },
     {
-      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T19:19:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Nucor raises quarterly dividend to $0.58 per share",
-      "link": "https://www.investing.com/news/company-news/nucor-raises-quarterly-dividend-to-058-per-share-93CH-5088085",
-      "pubDate": "2026-12-15T19:04:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stepstone Group stock hits 52-week low at 38.8 USD",
-      "link": "https://www.investing.com/news/company-news/stepstone-group-stock-hits-52week-low-at-388-usd-93CH-5088084",
-      "pubDate": "2026-12-15T19:03:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: Triunfo shares rise on Concebra reset in Q3 2026",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-triunfo-shares-rise-on-concebra-reset-in-q3-2026-93CH-5088083",
-      "pubDate": "2026-12-15T19:02:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Retail sales, PMIs, and oil inventories among key economic data due Wednesday",
-      "link": "https://www.investing.com/news/stock-market-news/retail-sales-pmis-and-oil-inventories-among-key-economic-data-due-wednesday-93CH-5088081",
-      "pubDate": "2026-12-15T19:01:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Jabil, Lennar, Toro, and more set to report earnings Wednesday",
-      "link": "https://www.investing.com/news/stock-market-news/jabil-lennar-toro-and-more-set-to-report-earnings-wednesday-93CH-5088080",
-      "pubDate": "2026-12-15T19:00:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nasdaq turns red for the year in another failed comeback attempt for Wall Street",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
-      "pubDate": "2026-12-15T18:58:13.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BP flags up to $4 billion in share buybacks, likely from end-2027",
-      "link": "https://www.investing.com/news/stock-market-news/bp-flags-return-to-share-buybacks-possibly-from-end2027-5087301",
-      "pubDate": "2026-12-15T18:54:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Democratic senators wants airline CEOs to detail ticket refund, flight issues",
       "link": "https://www.investing.com/news/stock-market-news/democratic-senators-wants-airline-ceos-to-detail-ticket-refund-flight-issues-5087982",
-      "pubDate": "2026-12-15T18:54:21.000Z",
+      "pubDate": "2026-12-15T19:18:24.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data",
-      "link": "https://www.investing.com/news/forex-news/canadian-dollar-ticks-up-as-greenback-dips-on-mixed-us-producer-inflation-data-5088074",
-      "pubDate": "2026-12-15T18:53:41.000Z",
+      "title": "Fed’s Williams says tariffs hit U.S. inflation rate",
+      "link": "https://www.investing.com/news/economy-news/feds-williams-says-tariffs-his-us-inflation-rate-5088098",
+      "pubDate": "2026-12-15T19:18:24.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-      "link": "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-takeover-bid-from-altria-and-japan-tobacco-ft-reports-5088018",
-      "pubDate": "2026-12-15T18:48:50.000Z",
+      "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers",
+      "link": "https://www.investing.com/news/stock-market-news/mexico-leaves-g20-without-us-trade-deal-as-tariffs-weigh-on-manufacturers-5087966",
+      "pubDate": "2026-12-15T19:13:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Triunfo 3Q26 slides: settlement cuts debt as revenue falls 57%",
+      "link": "https://www.investing.com/news/company-news/triunfo-3q26-slides-settlement-cuts-debt-as-revenue-falls-57-93CH-5088097",
+      "pubDate": "2026-12-15T19:12:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Canadian yields mixed as traders digest U.S. PPI data, stock market weakness",
+      "link": "https://www.investing.com/news/stock-market-news/canadian-yields-mixed-as-traders-digest-us-ppi-data-stock-market-weakness-5088096",
+      "pubDate": "2026-12-15T19:12:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Hub Group stock hits 52-week low at 19.56 USD",
+      "link": "https://www.investing.com/news/company-news/hub-group-stock-hits-52week-low-at-1956-usd-93CH-5088089",
+      "pubDate": "2026-12-15T19:08:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Core & Main stock hits 52-week low at 37.81 USD",
+      "link": "https://www.investing.com/news/company-news/core--main-stock-hits-52week-low-at-3781-usd-93CH-5088088",
+      "pubDate": "2026-12-15T19:07:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "CeriBell Inc stock hits 52-week high at 30.41 USD",
+      "link": "https://www.investing.com/news/company-news/ceribell-inc-stock-hits-52week-high-at-3041-usd-93CH-5088087",
+      "pubDate": "2026-12-15T19:07:57.000Z",
       "description": "",
       "source": "Investing.com"
     },
