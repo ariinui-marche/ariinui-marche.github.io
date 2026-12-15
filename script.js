@@ -58,6 +58,15 @@ const CORR_ALL_PAIRS = [
 const CANDLE_EXTRA = [['US30', 'US30', 'Index'], ['USTEC', 'US100', 'Index'], ['US500', 'US500', 'Index'], ['DE40', 'DAX 40', 'Index'], ['UK100', 'UK100', 'Index'], ['JP225', 'JP225', 'Index'],
   ['XAGUSD', 'XAG/USD', 'Metal'], ['XTIUSD', 'WTI', 'Energy'], ['XBRUSD', 'BRENT', 'Energy'], ['SOLUSD', 'SOL/USD', 'Crypto'], ['XRPUSD', 'XRP/USD', 'Crypto']].map(([id, label, category]) => ({ id, label, category }));
 const CANDLE_PAIRS = CORR_ALL_PAIRS.concat(CANDLE_EXTRA);
+const candleAlpha = (a, b) => a.label.localeCompare(b.label, 'en'); // ordre alphabétique fixe des symboles
+// couleur par devise dans la liste des symboles : EUR vert, USD jaune, GBP rouge, JPY bleu ; une paire = 2 couleurs (une par devise)
+const CANDLE_CCY_COL = { EUR: '#4caf50', USD: '#ffd600', GBP: '#f44336', JPY: '#2196f3', AUD: '#ff9800', NZD: '#26c6da', CAD: '#ab47bc', CHF: '#f48fb1', XAU: '#d4af37', XAG: '#b0bec5', BTC: '#ff7043', ETH: '#9fa8da', SOL: '#00bfa5', XRP: '#90a4ae' };
+const CANDLE_ONE_COL = { WTI: '#8d6e63', BRENT: '#8d6e63', 'DAX 40': 'EUR', UK100: 'GBP', JP225: 'JPY', US30: 'USD', US100: 'USD', US500: 'USD' }; // symboles sans 2 devises : une seule couleur (indices = devise du marché)
+function candleLblHtml(p) {
+  const m = /^([A-Z]{3})\/([A-Z]{3})$/.exec(p.label);
+  if (m) return `<span style="color:${CANDLE_CCY_COL[m[1]] || 'inherit'}">${m[1]}</span><span style="color:${CANDLE_CCY_COL[m[2]] || 'inherit'}">/${m[2]}</span>`;
+  const c = CANDLE_ONE_COL[p.label]; return c ? `<span style="color:${CANDLE_CCY_COL[c] || c}">${p.label}</span>` : p.label;
+}
 const candleLbl = (id) => (CANDLE_PAIRS.find((p) => p.id === id) || { label: id }).label;
 const CANDLE_IDX_CCY = { US30: 'USD', USTEC: 'USD', US500: 'USD', DE40: 'EUR', UK100: 'GBP', JP225: 'JPY' }; // devise des news affichées sur les indices
 const candleDec = (v) => (v >= 1000 ? 2 : v >= 20 ? 3 : 5); // décimales affichées
@@ -2485,7 +2494,7 @@ function candleRender() {
   if (!candlePoh) { list.innerHTML = '<div class="charts-intro">POH candles unavailable right now.</div>'; return; }
   const rows = CANDLE_PAIRS.filter((p) => candlePoh[p.id] && (!candleF.fibo || candleInfo(p.id).fibo) && (!candleF.sweep || candleInfo(p.id).sweep) && (!candleF.both || candleInfo(p.id).both) && (!candleF.bias || candleInfo(p.id).bias) && (!candleF.yellow || candleInfo(p.id).yellow))
     .map((p) => ({ p, s: chartsCandles ? chartsScore(p.id) : { group: 2, move: 0 } }))
-    .sort((x, y) => x.s.group - y.s.group || y.s.move - x.s.move); // filtre Bollinger : du signal le plus récent au plus ancien
+    .sort((x, y) => candleAlpha(x.p, y.p)); // ordre FIXE : alphabétique (demande 2026-12-15), plus de tri par bougies
   let date = '';
   const wasMini = !!list.querySelector(':scope > .cd-mini'); // la liste affichée est encore celle des 4 bougies : sa position ne dit rien sur la paire
   const keep = candleMini || wasMini ? 0 : candleIndex(), keepId = candleMini ? null : (!wasMini && list.clientWidth ? candleCurId() : null) || candleLastId(), keepTop = candleMini ? list.scrollTop : 0, Wm = Math.max(300, Math.round(window.innerWidth));
@@ -2543,14 +2552,14 @@ function candleNamesRender() {
   const curId = candleCurId();
   const ids = candleNamesOpen === 'all' ? [...candleSlides()].map((r) => CANDLE_PAIRS.find((p) => p.id === r.dataset.id)).filter(Boolean) : CANDLE_PAIRS.filter((p) => candlePoh && candlePoh[p.id])
     .map((p) => ({ p, s: chartsCandles ? chartsScore(p.id) : { group: 2, move: 0 } }))
-    .sort((x, y) => x.s.group - y.s.group || y.s.move - x.s.move)
+    .sort((x, y) => candleAlpha(x.p, y.p))
     .map((x) => x.p).filter((p) => candleInfo(p.id)[candleNamesOpen]);
   box.innerHTML = ids.length ? ids.map((p) => {
     let cls = '';
     if (candleNamesOpen === 'sweep' || candleNamesOpen === 'both') { const h = candleSweep((candleDaily || {})[p.id], ((candlePoh[p.id] || []).filter((d) => Object.keys(d.c).length).slice(-1)[0])); cls = (h.includes('cd-sweep-lo') ? ' lo' : '') + (h.includes('cd-sweep-hi') ? ' hi' : ''); }
     if (candleNamesOpen === 'all' && p.id === curId) cls += ' cur';
     if (candleWatch.includes(p.id)) cls += ' w';
-    return `<button type="button" class="cc-name${cls}" data-go="${p.id}">${p.label}</button>`;
+    return `<button type="button" class="cc-name${cls}" data-go="${p.id}">${candleLblHtml(p)}</button>`;
   }).join('') : '<span class="cc-none">No pair</span>';
   box.hidden = false;
 }
