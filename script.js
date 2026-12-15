@@ -723,6 +723,25 @@ function candleSlotClosed(dayStr, k) { // tranche POH terminée (jamais pendant 
 let candleDaily = null; // { PAIR: [[t,o,h,l,c], ...4 derniers jours D3..D0] }
 // Historique 1 min / 5 min à gauche des POH (flèches ‹ › dans l'en-tête) : '0' = POH seuls (vue habituelle), '1' / '5' = bougies 1 min / 5 min
 let candleHistTf = '0';
+// Alertes Telegram 5m / 15m / 30m (XAUUSD) : réglage « alerts-config.json » de la branche candle-data, lu par scripts/notify-telegram.mjs (GitHub Actions). 0 Vercel.
+// Le bouton écrit ce fichier avec l'API GitHub ; il faut un jeton GitHub (fine-grained, dépôt ariinui-marche.github.io, Contents : lecture et écriture) collé une seule fois, gardé sur cet appareil.
+const TG_REPO = 'ariinui-marche/ariinui-marche.github.io', TG_CFG = 'alerts-config.json', TG_BR = 'candle-data';
+let candleTgFine = false;
+try { candleTgFine = localStorage.getItem('candleTgFine') === '1'; } catch (e) { /* pas de stockage */ }
+async function candleTgFineSet(on) { // écrit { fine: on } sur GitHub ; renvoie '' si réussi, sinon le message d'erreur
+  let tok = ''; try { tok = localStorage.getItem('candleGhTok') || ''; } catch (e) { /* ignoré */ }
+  if (!tok) { tok = (window.prompt('Jeton GitHub (fine-grained, dépôt ' + TG_REPO + ', Contents : Read and write), collé une seule fois :') || '').trim(); if (!tok) return 'annulé'; }
+  const url = `https://api.github.com/repos/${TG_REPO}/contents/${TG_CFG}`, H = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' };
+  try {
+    let sha; const g = await fetch(url + '?ref=' + TG_BR, { headers: H, cache: 'no-store', signal: AbortSignal.timeout(15000) });
+    if (g.ok) sha = (await g.json()).sha; else if (g.status !== 404) { if (g.status === 401 || g.status === 403) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'GitHub a refusé le jeton (' + g.status + ')'; }
+    const r = await fetch(url, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'Alertes 5/15/30m : ' + (on ? 'activées' : 'désactivées'), branch: TG_BR, sha, content: btoa(JSON.stringify({ fine: on })) }), signal: AbortSignal.timeout(15000) });
+    if (!r.ok) { if (r.status === 401 || r.status === 403 || r.status === 404) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'écriture refusée (' + r.status + ') : jeton sans droit Contents en écriture sur le dépôt ?'; }
+    try { localStorage.setItem('candleGhTok', tok); } catch (e) { /* ignoré */ }
+    return '';
+  } catch (e) { return 'GitHub injoignable'; }
+}
+fetch(`https://raw.githubusercontent.com/${TG_REPO}/${TG_BR}/${TG_CFG}`, { cache: 'no-store', signal: AbortSignal.timeout(10000) }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && typeof j.fine === 'boolean') { candleTgFine = j.fine; try { localStorage.setItem('candleTgFine', j.fine ? '1' : '0'); } catch (e) { /* ignoré */ } if (typeof candleSetMenuUpdate === 'function') candleSetMenuUpdate(); } }).catch(() => {}); // état réel, lu sur GitHub
 let candleLotOn = false; // bouton « Plans LOT » de la roue : affiche les plans CDX SW (éteint par défaut)
 try { candleLotOn = localStorage.getItem('candleLotOn') === '1'; } catch (e) { /* pas de stockage */ }
 let candleG2sOn = true; // bouton « Plans G2S » : plans G2S et box IFVG (allumé par défaut)
@@ -2723,6 +2742,8 @@ function candleSetMenuUpdate() {
 
   const rsb = m.querySelector('[data-a="rsi"]');
   if (rsb) rsb.setAttribute('aria-checked', String(candleRsi));
+  const tgb = m.querySelector('[data-a="tgfine"]');
+  if (tgb) tgb.setAttribute('aria-checked', String(candleTgFine));
   const ltb = m.querySelector('[data-a="lot"]');
   if (ltb) ltb.setAttribute('aria-checked', String(candleLotOn));
   const pvb = m.querySelector('[data-a="pivots"]');
@@ -2817,6 +2838,16 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
     try { localStorage.setItem('candleRsi', candleRsi ? '1' : '0'); } catch (err) { /* pas de stockage */ }
     candleSetMenuUpdate();
     if (candlePoh) candleRender(); // la hauteur de tous les graphiques change
+  } else if (a.dataset.a === 'tgfine') {
+    const want = !candleTgFine;
+    a.disabled = true;
+    candleTgFineSet(want).then((err) => {
+      a.disabled = false;
+      if (err) { if (err !== 'annulé') window.alert('Alertes 5/15/30m non modifiées : ' + err); return; }
+      candleTgFine = want;
+      try { localStorage.setItem('candleTgFine', want ? '1' : '0'); } catch (e) { /* ignoré */ }
+      candleSetMenuUpdate();
+    });
   } else if (a.dataset.a === 'lot') {
     candleLotOn = !candleLotOn;
     try { localStorage.setItem('candleLotOn', candleLotOn ? '1' : '0'); } catch (err) { /* pas de stockage */ }

@@ -11,6 +11,7 @@ const renderSetsPng = await import('./render-sets.mjs').then((m) => m.renderSets
 const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
 const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
+const cfg = rd('alerts-config.json'), FINE_ON = !!(cfg && cfg.fine === true); // bouton « Telegram alerts 5m / 15m / 30m » du site (éteint par défaut)
 const sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
 // Module « NOW » du site (2026-12-02) : out/now.json = paire -> heure de sa dernière alerte envoyée + types (BB / BB+RSI / Yellow). Le site l'affiche jusqu'à ce que l'utilisateur l'enlève (effacement gardé sur l'appareil).
 const nowFile = `${OUT}/now.json`, KIND = { Y: 'Yellow' }, alerted = new Map();
@@ -28,7 +29,7 @@ const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas =
 // toutes les marques actuelles : clé de dédoublonnage -> { pair, text, ts }
 const cur = new Map();
 const add = (key, pair, text, ts, tf) => { if (!cur.has(key)) cur.set(key, { pair, text, ts, tf }); };
-if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf] && ALERT_OK(x.pair)) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow : ${x.bull ? 'sweep du bas précédent, clôture haussière' : 'sweep du haut précédent, clôture baissière'}
+if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf] && ALERT_OK(x.pair) && (FINE_ON || +x.tf >= 60 || x.tf === '1D')) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow : ${x.bull ? 'sweep du bas précédent, clôture haussière' : 'sweep du haut précédent, clôture baissière'}
 ${candle(x.tf, x.t)}`, x.close, x.tf);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
