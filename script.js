@@ -2242,8 +2242,8 @@ function candleSvg(day, dly, view, id) {
   const fl = RP ? null : candleFibLevels(dly);
   if (fl && d1x) {
     const x0 = Math.min(xNow, LEFT + xOff + step * d1x.pos); // comme PDH / PDL : jusqu'à la bougie courante, à travers tous les jeux
-    const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }; // bleu / rouge / gris, opacité 30 % (50 % avant le 2026-12-15)
-    fib = candleFibBands(fl, dly, hist).map((z) => `<rect x="${x0.toFixed(1)}" y="${y(z.zh).toFixed(1)}" width="${Math.max(0, W - AX - x0).toFixed(1)}" height="${Math.max(0, y(z.zl) - y(z.zh)).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.3" pointer-events="none"/>`).join('');
+    const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }; // bleu / rouge / gris, opacité 15 % (50 % puis 30 % le 2026-12-15)
+    fib = candleFibBands(fl, dly, hist).map((z) => `<rect x="${x0.toFixed(1)}" y="${y(z.zh).toFixed(1)}" width="${Math.max(0, W - AX - x0).toFixed(1)}" height="${Math.max(0, y(z.zl) - y(z.zh)).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.15" pointer-events="none"/>`).join('');
     if (fib && fvgBox.length) { const mid = 'pcFvgMk' + (candleMaskN = (candleMaskN + 1) % 1e9); fib = `<mask id="${mid}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H + P}"><rect x="0" y="0" width="${W}" height="${H + P}" fill="#fff"/>${fvgBox.join('')}</mask><g mask="url(#${mid})">${fib}</g>`; } // la couleur du FVG prime : bande Fibo non dessinée sous un FVG
     fib += fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" class="pc-fibline" stroke="${CANDLE_FIB_COL}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
   }
