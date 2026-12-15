@@ -1,19 +1,68 @@
 {
-  "timestamp": "2026-12-15T02:15:51.974Z",
+  "timestamp": "2026-12-15T02:20:50.259Z",
   "items": [
+    {
+      "title": "Chinese industrial production grows less than expected in Nov, retail sales lag",
+      "link": "https://www.investing.com/news/economic-indicators/chinese-industrial-production-grows-less-than-expected-in-nov-retail-sales-lag-5086108",
+      "pubDate": "2026-12-15T02:13:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T02:14:00.000Z",
+      "pubDate": "2026-12-15T02:13:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Gold, golf and a grilling for Putin: Takeaways from Trump’s G20 summit in Florida",
-      "link": "https://www.investing.com/news/economic-indicators/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida-5085809",
-      "pubDate": "2026-12-15T01:54:21.000Z",
+      "title": "Colombia announces further spending cuts to tackle widening fiscal deficit",
+      "link": "https://www.investing.com/news/economic-indicators/colombia-announces-further-spending-cuts-to-tackle-widening-fiscal-deficit-5086107",
+      "pubDate": "2026-12-15T02:12:57.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "China’s factory output slows in November, retail sales pick up slightly",
+      "link": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103",
+      "pubDate": "2026-12-15T02:12:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+      "link": "https://www.investing.com/news/economy-news/ai-reality-check-shifts-asia-2027-ipo-spotlight-to-safer-bets-5086105",
+      "pubDate": "2026-12-15T02:12:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Champions Oncology earnings beat by $0.04, revenue fell short of estimates",
+      "link": "https://www.investing.com/news/earnings/champions-oncology-earnings-beat-by-004-revenue-fell-short-of-estimates-5086104",
+      "pubDate": "2026-12-15T02:12:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gold, golf and a grilling for Putin: Takeaways from Trump’s G20 summit in Florida",
+      "link": "https://www.investing.com/news/economic-indicators/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida-5085809",
+      "pubDate": "2026-12-15T02:06:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Asia stocks near 3-week low as Oracle offers little relief to AI worries",
+      "link": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
+      "pubDate": "2026-12-15T02:06:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Kaspa Targets a PQAI Hard Fork in January as Crypto Races to Go Quantum-Safe",
+      "link": "https://beincrypto.com/kaspa-pqai-hard-fork-quantum-resistant/",
+      "pubDate": "2026-12-15T01:54:47.000Z",
+      "description": "Kaspa developers are targeting late January 2027 for a hard fork to shield the network from quantum attacks. The upgrade, dubbed PQAI, would add hash-based signatures and replace MuHash, the scheme that commits to unspent coins. Kaspa is jo",
+      "source": "BeInCrypto"
     },
     {
       "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
@@ -37,46 +86,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivejapan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say-5086098",
-      "pubDate": "2026-12-15T01:42:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Macquarie Technology signs Anthropic lease for $709.5 million data centre; shares jump",
-      "link": "https://www.investing.com/news/stock-market-news/australias-macquarie-technology-signs-anthropic-lease-for-7095-million-data-centre-5086095",
-      "pubDate": "2026-12-15T01:36:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil holds near 4-mth lows as supply glut fears outweigh Middle East risks",
-      "link": "https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-as-supply-glut-fears-outweigh-middle-east-risks-5086097",
-      "pubDate": "2026-12-15T01:31:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Dollar at one-year high; pressure ahead from central bank rate moves",
-      "link": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096",
-      "pubDate": "2026-12-15T01:30:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cathie Wood’s ARK buys CRISPR stock, sells NVIDIA",
-      "link": "https://www.investing.com/news/company-news/cathie-woods-ark-buys-crispr-stock-sells-nvidia-93CH-5086094",
-      "pubDate": "2026-12-15T01:14:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Inghams stock plunging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-inghams-stock-plunging-today-93CH-5086093",
-      "pubDate": "2026-12-15T01:07:05.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
+      "pubDate": "2026-12-15T01:24:41.000Z",
+      "description": "Dollar at one-year high; pressure ahead from central bank rate moves&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes - Bloomberg",
@@ -294,13 +308,6 @@
       "pubDate": "2026-12-14T15:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Why Is Hyperliquid (HYPE) Price Flat While ETF Money Returns?",
-      "link": "https://beincrypto.com/hyperliquid-etf-inflows-second-week/",
-      "pubDate": "2026-12-14T15:00:00.000Z",
-      "description": "Altcoin ETF investors spent last week heading for the exit, except in one corner of the market. Hyperliquid (HYPE) funds drew fresh money for a second week as XRP, Ethereum (ETH), and Solana (SOL) funds bled. The inflow was modest, at about",
-      "source": "BeInCrypto"
     },
     {
       "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
@@ -600,13 +607,6 @@
       "title": "2026-12-10 - Speech - Introductory remarks, news conference",
       "link": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20261210_mslanmargpe",
       "pubDate": "2026-12-10T09:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-10 - Press release\t - Monetary policy assessment of 10 December 2026",
-      "link": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
-      "pubDate": "2026-12-10T08:30:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
