@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-15T11:50:57.820Z",
+  "timestamp": "2026-12-15T11:55:44.742Z",
   "items": [
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T11:47:59.000Z",
+      "pubDate": "2026-12-15T11:46:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "No Quantum Computer Needed: Researchers Recovered 410,000 Crypto Private Keys",
+      "link": "https://beincrypto.com/researchers-recover-400000-crypto-private-keys/",
+      "pubDate": "2026-12-15T11:44:32.000Z",
+      "description": "A team of German researchers has recovered more than 410,000 crypto private keys using only publicly available data. The exposed keys controlled assets worth about $6.6 million. The flaw didn&#8217;t require a quantum computer, but it could",
+      "source": "BeInCrypto"
     },
     {
       "title": "Factbox-Airlines strained by Iran-war fuel price shock",
@@ -230,13 +237,6 @@
       "link": "https://beincrypto.com/cloudflare-ceo-bitcoin-quantum-scare-ai/",
       "pubDate": "2026-12-15T03:45:00.000Z",
       "description": "Cloudflare's CEO says AI is making the internet safer after the Bitcoin quantum scare, but expects two years of disruption.\nThe post After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Upbit Finally Lists BNB, Yet 2 Smaller Altcoins Take the Gains",
-      "link": "https://beincrypto.com/upbit-bnb-listing-bank-zest/",
-      "pubDate": "2026-12-15T03:10:18.000Z",
-      "description": "Upbit, South Korea&#8217;s largest crypto exchange, announced that it will list BNB (BNB) against the won, Bitcoin (BTC), and Tether (USDT). Two smaller tokens on the same notice drew a much stronger reaction from traders. Lorenzo Protocol ",
       "source": "BeInCrypto"
     },
     {
