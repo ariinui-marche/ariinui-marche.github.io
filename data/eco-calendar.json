@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T20:01:35.044Z",
+  "timestamp": "2026-12-15T20:05:46.052Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17301,7 +17301,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "89.5",
-      "actual": ""
+      "actual": "91.4"
     },
     {
       "title": "TIC Long-Term Purchases",
