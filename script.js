@@ -1463,7 +1463,7 @@ function candleDayEnsure(id) { // charge les 1h, 4h, 1D et les 5 min récentes d
   candleHistEnsure(id, '240');
   candleHistEnsure(id, '1D'); // jeu journalier + PWH/PWL et PMH/PML (au plus toutes les 5 min)
   if (candleZones && candleHistTf === '60') candleHistEnsure(id, '5'); // boules de sweep en 1h : calculées sur les 5 min (fichier GitHub)
-  if (candleSetN['30'] > 90 && !candleSetOff.has('30')) candleHistEnsure(id, '5'); // jeu 30m long : les 600 bougies 5 min récentes ne suffisent pas
+  if ((candleSetN['30'] > 90 && !candleSetOff.has('30')) || ['5', '15', '30'].some((k) => !candleSetOff.has(k))) candleHistEnsure(id, '5'); // jeu 30m long : les 600 bougies 5 min récentes ne suffisent pas ; marques des jeux 5m / 15m / 30m : série 5 min stable (candleSetBase5)
   const m = candleDay5[id] || (candleDay5[id] = { bars: [], at: 0, busy: false });
   if (m.busy || Date.now() - m.at < 55000) return;
   m.busy = true;
@@ -1698,16 +1698,28 @@ function candleSwfLines(x, cs, x0, step, bw, cx, y) { // jeux : ligne Samurai to
   return s;
 }
 // Boules / étoiles de sweep des jeux de bougies : seules celles dont l'extrême balayé sort de la bande de Bollinger (SMA 20, 2 écarts-types) de la bougie du jeu qui le porte (sans condition de RSI). Calcul dans le navigateur, aucun appel serveur.
+// Série 5 min STABLE pour les boules / étoiles des jeux 5m / 15m / 30m : la fenêtre glissante des 600 dernières bougies 5 min (≈ 2 jours) ne convient pas, car la règle de sweep
+// exige 2 jours d'amorçage depuis la 1re barre : les marques ne duraient que ~2 h puis disparaissaient. Ici : fichier 5 min GitHub + 5 min récentes, début ancré sur une journée du courtier (6 jours), donc stable toute la journée.
+function candleSetBase5(id) {
+  const f = candleHistData[id + '|5'], fb = f && f.bars;
+  if (!fb || fb.length < 2000 || !window.CDX) return null;
+  const m = (window.CDV && window.CDV.m5 && window.CDV.m5(id)) || (candleDay5[id] && candleDay5[id].bars) || [], lastF = fb[fb.length - 1][0], d1 = window.CDX.brokerKeys.d1;
+  let q = m.length; while (q > 0 && m[q - 1][0] > lastF) q--; // 5 min récentes plus récentes que le fichier
+  const all = fb.slice(-3000).concat(m.slice(q)), dk = d1(all[all.length - 1][0]) - 6;
+  let i0 = all.length - 1; while (i0 > 0 && d1(all[i0 - 1][0]) >= dk) i0--;
+  return all.slice(i0);
+}
 const candleSetSwCache = {};
 function candleSetSweeps(id, tf, sec, bars, dly, rpCut) {
   if (rpCut || !window.CDXP || !window.CDX || !bars || bars.length < 22) return null;
   const swf = candleSwfOn(id), S = swf ? candleSwfSeries(id, tf, bars) : null; // test : tri tendance / BB+RSI / Samurai
-  const lb = bars[bars.length - 1], k = bars.length + '|' + candleSetN[tf] + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length + '|' + ((candleHistData[id + '|60'] || {}).bars || []).length : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
+  const base = tf === '5' || tf === '15' || tf === '30' ? candleSetBase5(id) : null, bk = base ? base.length + ':' + base[0][0] + ':' + base[base.length - 1][0] + ':' + base[base.length - 1][4] : '';
+  const lb = bars[bars.length - 1], k = bk + '|' + bars.length + '|' + candleSetN[tf] + '|' + lb[0] + '|' + lb[2] + '|' + lb[3] + '|' + lb[4] + (S ? '|' + candleSwfKey(S) + '|' + candleSwfHtfSig(id, tf) + '|' + candleEcoEv.length + '|' + ((candleHistData[id + '|60'] || {}).bars || []).length : ''), ck = id + '|' + tf, c = candleSetSwCache[ck];
   if (c && c.k === k) return c.by;
   const K = window.CDX.brokerKeys; // même découpage sur tous les tf
   const SM = window.CDXP.sweepMarks, sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
   const per = (b, key) => { const k0 = key(b[0][0]), f = b.find((x) => key(x[0]) >= k0 + 2); return f ? SM(b, 0, f[0], key, false) : []; };
-  const src = tf === '240' ? candleTfBars(id, '60', 3600, dly, 0, candleSetN['240'] > 20 ? candleSetN['240'] * 4 + 60 : 80) || bars : bars, marks = [];
+  const src = base || (tf === '240' ? candleTfBars(id, '60', 3600, dly, 0, candleSetN['240'] > 20 ? candleSetN['240'] * 4 + 60 : 80) || bars : bars), marks = [];
   const add = (list, kind) => { for (const m of list || []) marks.push({ t: m.t, p: m.p, hi: m.hi, kind }); };
   try {
     if (tf === '1D') { add(SM(bars, 0, bars[2][0], (t) => t, false), 'D'); add(per(bars, (t) => candleWeekKey(t + 7200)), 'W'); add(per(bars, (t) => candleMonthKey(t + 7200)), 'M'); }
