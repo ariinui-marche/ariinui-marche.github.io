@@ -1860,6 +1860,7 @@ function candlePivots(hist) {
   const first = [...new Set(out.map((p) => p.d))].slice(-candlePivDays)[0];
   return out.filter((p) => p.d >= first);
 }
+let candleMaskN = 0;
 function candleSvg(day, dly, view, id) {
   const rpx = candleRpPoh(id); // replay : POH / daily calculés à la position du replay
   if (!rpx && !candleFrameReady(id)) return '';
@@ -1898,10 +1899,12 @@ function candleSvg(day, dly, view, id) {
   const last = RP ? { c: [hl[1], hl[2], hl[3], hl[4]] } : [...cs].reverse().find((x) => x.c) || (live ? { c: live.slice(1, 5) } : null);
   if (!last) return '';
   const lastC = last.c[3], lastCol = last.c[3] >= last.c[0] ? '#089981' : '#f23645'; // ligne du dernier prix : verte si haussière, rouge si baissière
+  const fvgBox = []; // rectangles des FVG des jeux : la couleur du FVG prime sur les bandes Fibo (2026-12-15)
   const fvgSvg = sets.map((st, g) => { // derrière les bougies, limité au jeu
     const own = cs.filter((x) => x.set === g);
     return (st.fvg || []).map((z) => {
       const x1 = LEFT + xOff + step * own[z.i].pos, x2 = LEFT + xOff + step * (own[own.length - 1].pos + 0.37), col = CANDLE_PLAN_SESS[z.sid], yy = y((z.lo + z.hi) / 2).toFixed(1);
+      fvgBox.push(`<rect x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="#000"/>`);
       return `<rect class="pc-setfvg" x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="${col}" fill-opacity="0.3"/>` +
         (z.mit ? `<line class="pc-setfvg50" x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-opacity="1" stroke-width="1" stroke-dasharray="3 3"/>` : '');
     }).join('');
@@ -2239,8 +2242,9 @@ function candleSvg(day, dly, view, id) {
   const fl = RP ? null : candleFibLevels(dly);
   if (fl && d1x) {
     const x0 = Math.min(xNow, LEFT + xOff + step * d1x.pos); // comme PDH / PDL : jusqu'à la bougie courante, à travers tous les jeux
-    const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }; // bleu / rouge / gris, opacité 50 %
-    fib = candleFibBands(fl, dly, hist).map((z) => `<rect x="${x0.toFixed(1)}" y="${y(z.zh).toFixed(1)}" width="${Math.max(0, W - AX - x0).toFixed(1)}" height="${Math.max(0, y(z.zl) - y(z.zh)).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.5" pointer-events="none"/>`).join('');
+    const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }; // bleu / rouge / gris, opacité 30 % (50 % avant le 2026-12-15)
+    fib = candleFibBands(fl, dly, hist).map((z) => `<rect x="${x0.toFixed(1)}" y="${y(z.zh).toFixed(1)}" width="${Math.max(0, W - AX - x0).toFixed(1)}" height="${Math.max(0, y(z.zl) - y(z.zh)).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.3" pointer-events="none"/>`).join('');
+    if (fib && fvgBox.length) { const mid = 'pcFvgMk' + (candleMaskN = (candleMaskN + 1) % 1e9); fib = `<mask id="${mid}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H + P}"><rect x="0" y="0" width="${W}" height="${H + P}" fill="#fff"/>${fvgBox.join('')}</mask><g mask="url(#${mid})">${fib}</g>`; } // la couleur du FVG prime : bande Fibo non dessinée sous un FVG
     fib += fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" class="pc-fibline" stroke="${CANDLE_FIB_COL}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
   }
   // PDH / PDL : plus haut / plus bas de D1, comme Arii SNIPER (jaune #F5B700 opacité 0,85, pointillé 1 px, étiquette à droite), depuis la bougie courante
