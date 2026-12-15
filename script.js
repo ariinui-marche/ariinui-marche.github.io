@@ -1307,8 +1307,8 @@ function candleDtfxGet(key, bars) {
 }
 // ===== Bandes de Bollinger (copie de « Bollinger.txt », réglages par défaut) : SMA 20 de la clôture, 2 écarts-types, en 1h / 4h / D. Calcul dans le navigateur (aucun appel serveur). =====
 const CANDLE_BB_LEN = 20, CANDLE_BB_MULT = 2, CANDLE_BB_TF = { 60: 1, 240: 1, '1D': 1 };
-let candleBb = true; // roue > « BB » (enregistré)
-try { candleBb = localStorage.getItem('candleBb') !== '0'; } catch (e) { /* pas de stockage */ }
+const candleBb = false; // bandes de Bollinger sur le graphique : bouton retiré de la roue le 2026-12-15 (dessin désactivé)
+
 function candleBbAt(bars, i) { // { m, u, l } à la barre i, ou null tant qu'il n'y a pas 20 barres ; écart-type de population, comme ta.stdev
   const n = CANDLE_BB_LEN;
   if (i < n - 1 || i >= bars.length) return null;
@@ -2689,8 +2689,8 @@ function candleSetMenuUpdate() {
   if (zn) zn.setAttribute('aria-checked', String(candleZones));
   const dtb = m.querySelector('[data-a="dtfx"]');
   if (dtb) dtb.setAttribute('aria-checked', String(candleDtfx));
-  const bbb = m.querySelector('[data-a="bb"]');
-  if (bbb) bbb.setAttribute('aria-checked', String(candleBb));
+
+
   const rsb = m.querySelector('[data-a="rsi"]');
   if (rsb) rsb.setAttribute('aria-checked', String(candleRsi));
   const ltb = m.querySelector('[data-a="lot"]');
@@ -2782,12 +2782,6 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
     candleSetMenuUpdate();
     const id = candleCurId();
     if (id) { candleHistEnsure(id); candleRedraw(id, candleViewOf(id)); }
-  } else if (a.dataset.a === 'bb') {
-    candleBb = !candleBb;
-    try { localStorage.setItem('candleBb', candleBb ? '1' : '0'); } catch (err) { /* pas de stockage */ }
-    candleSetMenuUpdate();
-    const id = candleCurId();
-    if (id) candleRedraw(id, candleViewOf(id));
   } else if (a.dataset.a === 'rsi') {
     candleRsi = !candleRsi;
     try { localStorage.setItem('candleRsi', candleRsi ? '1' : '0'); } catch (err) { /* pas de stockage */ }
