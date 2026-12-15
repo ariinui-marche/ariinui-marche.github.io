@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-15T19:15:50.776Z",
+  "timestamp": "2026-12-15T19:20:47.144Z",
   "items": [
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-15T19:20:21.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T19:11:00.000Z",
+      "pubDate": "2026-12-15T19:19:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -322,13 +329,6 @@
       "pubDate": "2026-12-14T22:30:00.000Z",
       "description": "The WSJ Dollar Index Rises 0.34% to 100.30&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-14T22:26:20.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Amber Energy asks US court to deny Gold Reserve's request to reopen Citgo auction",
