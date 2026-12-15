@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T20:20:52.220Z",
+  "timestamp": "2026-12-15T20:25:42.002Z",
   "items": [
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
@@ -100,6 +100,13 @@
       "source": "Bank of Canada"
     },
     {
+      "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+      "pubDate": "2026-12-15T19:19:22.000Z",
+      "description": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Egypt awards 26 mineral exploration blocks, including 17 for gold",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWdzVW52T01oOTlZMEhVYXViUk1LMllNS2Q5RDBVQ1o0VjRuYmFZUXQ1cnNnLTNjcFRLODdvaGVDZXlmSmw0MWNqcm9hbmVlOW91UmhlUmN5a21uZXNqdlhSRU1jOTVUeVd0Yk9tdEp0b1JGaGppN0Z4eTFTUjJyaG5keFNUWTFXZXhsck9GOGhJTzhlcTVDMi1LclRieFpLNTNtek1KNmRkRjlPVXc?oc=5",
       "pubDate": "2026-12-15T18:12:10.000Z",
@@ -168,13 +175,6 @@
       "pubDate": "2026-12-15T14:34:37.000Z",
       "description": "Gate has announced the successful deployment of its platform token, GateToken (GT), across four external blockchain networks: Ethereum, BNB Chain (BSC), Solana, and Robinhood Chain. Alongside these deployments, Gate is advancing on-chain li",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold pares gains as inflation fears keep Fed hike bets alive",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-      "pubDate": "2026-12-15T14:29:39.000Z",
-      "description": "Gold pares gains as inflation fears keep Fed hike bets alive&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Bitrue AI Has Something Special for Traders as BTC Eyes Double Bottom",
@@ -583,6 +583,13 @@
       "source": "Google News"
     },
     {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "pubDate": "2026-12-11T16:00:00.000Z",
+      "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
       "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
       "pubDate": "2026-12-11T10:00:00.000Z",
@@ -604,6 +611,13 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "pubDate": "2026-12-10T16:45:00.000Z",
+      "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Frank Elderson: Interview with Milano Finanza",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "pubDate": "2026-12-10T07:00:00.000Z",
@@ -616,6 +630,13 @@
       "pubDate": "2026-12-10T05:45:00.000Z",
       "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
       "source": "Reserve Bank of Australia"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "pubDate": "2026-12-09T19:00:00.000Z",
+      "description": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve"
     },
     {
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
@@ -658,27 +679,6 @@
       "pubDate": "2026-12-01T10:00:54.000Z",
       "description": "The Bank of Canada has announced the five finalist teams in the 2026-27 edition of The Governor’s Challenge, a competition where university students simulate the role of advisor to the Bank’s Governing Council.",
       "source": "Bank of Canada"
-    },
-    {
-      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-      "pubDate": "2026-11-25T12:25:00.000Z",
-      "description": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Cook, The U.S. Economy in Global Context",
-      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-      "pubDate": "2026-11-20T17:15:00.000Z",
-      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Waller, Opening Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-      "pubDate": "2026-11-20T13:25:00.000Z",
-      "description": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
-      "source": "Federal Reserve"
     },
     {
       "title": "Bank of Canada Governor Tiff Macklem to step down in June 2027",
