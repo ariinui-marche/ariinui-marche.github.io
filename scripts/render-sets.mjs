@@ -1,4 +1,5 @@
-// Image des jeux de bougies (30m, 1h, 4h, D) d'une paire, pour les alertes Telegram : renderSetsPng(pair) -> Buffer PNG, ou null.
+// Image des jeux de bougies d'une paire, pour les alertes Telegram : renderSetsPng(pair, titre, { tfs }) -> Buffer PNG, ou null.
+// 2026-12-15 : seuls les jeux CONCERNÉS par l'alerte sont dessinés (opts.tfs ; sans tfs : 30m, 1h, 4h, D comme avant) ; FVG de couleur de session avec ligne médiane (mitigé) ; bandes Fibo à 20 % ; boules / étoiles de sweep.
 // Dessin refait d'après le site (candleSetsOf / candleSetSweeps / candleSvg de script.js) : 5 bougies par jeu, mêmes couleurs, bougies jaunes,
 // boules D / étoiles 4H / W / M seulement si l'extrême balayé sort de la bande de Bollinger (SMA 20, 2 sd) de la bougie du jeu, heure UTC-10 des bougies de sweep.
 // Données : fichiers IC du workflow (OUT/5, OUT/60, OUT/240, data/candles/1D), comme les alertes. Aucun appel Vercel.
@@ -10,8 +11,10 @@ const load = (file, name) => { const m = { exports: {} }; new Function('module',
 const { sweepMarks: SM } = load('cdx-plans.js', 'sweepMarks');
 const { brokerKeys: K } = load('cdx-engine.js', 'brokerKeys');
 
-const OUT = process.env.OUT || 'out', N = 5, GAP = 2;
-const SETS = [['30', '30m', 1800], ['60', '1h', 3600], ['240', '4h', 14400], ['1D', 'D', 86400]];
+const OUT = process.env.OUT || 'out', GAP = 2;
+const ALL_SETS = [['5', '5m', 300], ['15', '15m', 900], ['30', '30m', 1800], ['60', '1h', 3600], ['240', '4h', 14400], ['1D', 'D', 86400]], DEFAULT_TFS = ['30', '60', '240', '1D'];
+const PLAN_SESS = { 0: '#787b86', 1: '#2962ff', 2: '#f23645', 3: '#089981', 4: '#f5b642' }; // couleur de session des FVG (comme le site) : hors session, Asia, London, NY AM, NY Lunch
+const PIV = [[1, 14, 17], [2, 22, 2], [3, 2, 3], [4, 3, 7]]; // sessions en heures UTC-10 : Asia, London, NY AM, NY Lunch
 const UP = '#00a3e0', DN = '#ffffff', YEL = '#ffe500', YEL_LINE = '#b22833';
 const DAYFR = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];
 const weekKey = (t) => Math.floor((Math.floor((t + 7200) / 86400) + 3) / 7);
@@ -53,11 +56,47 @@ function completeDaily(daily, h1) { // daily (fichier toutes les 4 h) complété
   }
   return out;
 }
-function setSweeps(tf, sec, bars, h1) { // = candleSetSweeps
+function fvgSess(t, sec, lo, hi, h1) { // = candleFvgSess : session du FVG = heure de la bougie du milieu ; 4h et D : heure de la bougie 1h de la période qui traverse le plus la zone
+  if (sec >= 14400) {
+    const from = sec >= 86400 ? Math.floor((t + 7200) / 86400) * 86400 - 7200 : t;
+    let a = 0, b = h1 ? h1.length : 0, best = 0;
+    while (a < b) { const m = (a + b) >> 1; if (h1[m][0] < from) a = m + 1; else b = m; }
+    t = null;
+    for (let i = a; h1 && i < h1.length && h1[i][0] < from + sec; i++) { const o = Math.min(h1[i][2], hi) - Math.max(h1[i][3], lo); if (o > best) { best = o; t = h1[i][0]; } }
+    if (t === null) return 0;
+  }
+  const hr = Math.floor((((t - 36000) % 86400) + 86400) % 86400 / 3600), ses = PIV.find(([, x, z]) => (x < z ? hr >= x && hr < z : hr >= x || hr < z));
+  return ses ? ses[0] : 0;
+}
+function fvgOf(items, sec, h1) { // = candleSetFvg : 3 bougies du jeu, la 3e close ; mitigé = une mèche suivante entre dans la zone ; effacé = une bougie suivante clôture au-delà de toute la zone
+  const now = Date.now() / 1000, done = (x) => x.t + sec <= now, out = [];
+  for (let k = 2; k < items.length; k++) {
+    const a = items[k - 2], b = items[k];
+    if (!a || !b || !a.c || !b.c || !done(b)) continue;
+    const up = b.c[2] > a.c[1];
+    if (!up && !(b.c[1] < a.c[2])) continue;
+    const lo = up ? a.c[1] : b.c[1], hi = up ? b.c[2] : a.c[2];
+    let mit = false, dead = false;
+    for (let j = k + 1; j < items.length && !dead; j++) {
+      const x = items[j]; if (!x || !x.c) continue;
+      if (up ? x.c[2] < hi : x.c[1] > lo) mit = true;
+      if (done(x) && (up ? x.c[3] < lo : x.c[3] > hi)) dead = true;
+    }
+    if (!dead) out.push({ i: k - 2, up, lo, hi, mit, sid: fvgSess(items[k - 1].t, sec, lo, hi, h1) });
+  }
+  return out;
+}
+function baseMarks(m5) { // série 5 min STABLE pour les marques des jeux 5m / 15m / 30m (comme le site) : début ancré sur une journée du courtier, 6 jours
+  if (!m5 || m5.length < 600) return null;
+  const dk = K.d1(m5[m5.length - 1][0]) - 6;
+  let i0 = m5.length - 1; while (i0 > 0 && K.d1(m5[i0 - 1][0]) >= dk) i0--;
+  return m5.slice(i0);
+}
+function setSweeps(tf, sec, bars, h1, base5) { // = candleSetSweeps
   if (!bars || bars.length < 22) return {};
   const sm = (b, key) => SM(b, 0, b[0][0] + 2 * 86400, key, false);
   const per = (b, key) => { const k0 = key(b[0][0]), f = b.find((x) => key(x[0]) >= k0 + 2); return f ? SM(b, 0, f[0], key, false) : []; };
-  const src = tf === '240' ? h1 : bars, marks = [];
+  const fine = tf === '5' || tf === '15' || tf === '30', src = fine && base5 ? base5 : tf === '240' ? h1 : bars, marks = [];
   const add = (list, kind) => { for (const m of list || []) marks.push({ t: m.t, p: m.p, hi: m.hi, kind }); };
   try {
     if (tf === '1D') { add(SM(bars, 0, bars[2][0], (t) => t, false), 'D'); add(per(bars, (t) => weekKey(t + 7200)), 'W'); add(per(bars, (t) => monthKey(t + 7200)), 'M'); }
@@ -67,6 +106,7 @@ function setSweeps(tf, sec, bars, h1) { // = candleSetSweeps
   for (const m of marks) {
     let a = 0, b = bars.length - 1; while (a < b) { const q = (a + b + 1) >> 1; if (bars[q][0] <= m.t) a = q; else b = q - 1; }
     if (m.t >= bars[a][0] + sec) continue;
+    if (fine) { (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m); continue; } // jeux 5m / 15m / 30m : toutes les boules D et étoiles 4H, comme le graphique et le site
     const bb = bbAt(bars, a);
     if (bb && (m.hi ? m.p > bb.u : m.p < bb.l)) (by[bars[a][0]] || (by[bars[a][0]] = [])).push(m);
   }
@@ -144,8 +184,11 @@ function periodLevels(bars, d0t) { // = candlePeriodLevels (script.js) : PWH/PWL
 }
 function seriesOf(pair) {
   const m5 = read(`${OUT}/5/${pair}.json`), h1 = read(`${OUT}/60/${pair}.json`), h4 = read(`${OUT}/240/${pair}.json`);
-  const off = h1[h1.length - 1][0] % 1800, a30 = agg(m5.slice(-(N + 25) * 6 - 6), 1800, off);
-  if (a30.length && a30[0].first - a30[0].bar[0] > 360) a30.shift(); // 1er groupe tronqué
+  const fineBars = (sec) => { // jeux 5m / 15m / 30m : 5 min agrégées, calées comme le site
+    const g = agg(m5.slice(-1500), sec, h1[h1.length - 1][0] % sec);
+    if (g.length && g[0].first - g[0].bar[0] > 360) g.shift(); // 1er groupe tronqué
+    return g.map((x) => x.bar);
+  };
   const withM5 = (bars, sec) => { // dernière bougie en formation complétée par les 5 min, comme le site
     const lastT = bars[bars.length - 1][0], map = new Map(bars.map((b) => [b[0], b]));
     for (const g of agg(m5.filter((b) => b[0] >= lastT), sec, lastT % sec)) if (g.bar[0] >= lastT && g.first - g.bar[0] <= 360) map.set(g.bar[0], g.bar);
@@ -158,7 +201,7 @@ function seriesOf(pair) {
   const fl = fibLevels(d1), fib = fl ? { fl, bands: fibBands(fl, d1, m5) } : null; // Fibo du site (2026-12-02)
   const pd = d1.length > 1 ? d1[d1.length - 2] : null; // PDH / PDL = plus haut / plus bas de D-1 (jaune), puis PWH/PWL et PMH/PML (2026-12-02)
   const levels = (pd ? [[pd[2], 'PDH', '#F5B700'], [pd[3], 'PDL', '#F5B700']] : []).concat(periodLevels(d1, d1[d1.length - 1][0]));
-  return { '30': a30.map((g) => g.bar), '60': withM5(h1.slice(-80), 3600), '240': withM5(h4.slice(-80), 14400), '1D': d1, h1, bias, fib, levels };
+  return { '5': fineBars(300), '15': fineBars(900), '30': fineBars(1800), base5: baseMarks(m5), '60': withM5(h1.slice(-80), 3600), '240': withM5(h4.slice(-80), 14400), '1D': d1, h1, bias, fib, levels };
 }
 const star = (cx, cy, r) => Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, q = k % 2 ? r * 0.42 : r; return (cx + q * Math.cos(a)).toFixed(1) + ',' + (cy + q * Math.sin(a)).toFixed(1); }).join(' ');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -168,20 +211,25 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   let S;
   try { S = seriesOf(pair); } catch { return null; }
   if (opts.biasOnly) return S.bias; // essai : BIAS seul (comparaison avec le site)
-  const now = Date.now() / 1000, cs = [];
+  const tfs = Array.isArray(opts.tfs) && opts.tfs.length ? opts.tfs.map(String) : DEFAULT_TFS, SETS = ALL_SETS.filter(([tf]) => tfs.includes(tf));
+  if (!SETS.length) return null;
+  const N = opts.n || (SETS.length === 1 ? 12 : SETS.length === 2 ? 8 : 5); // un seul jeu concerné : plus de bougies, bien lisibles (FVG visibles)
+  const now = Date.now() / 1000, cs = [], fvgs = [];
   let pos = 1;
   SETS.forEach(([tf, name, sec], g) => {
-    const bars = S[tf] || [], sw = setSweeps(tf, sec, bars, S.h1);
+    const bars = S[tf] || [], sw = setSweeps(tf, sec, bars, S.h1, S.base5), items = [];
     for (let j = 0; j < N; j++) {
       const i = bars.length - N + j, b = i >= 0 ? bars[i] : null;
+      items.push(b ? { t: b[0], c: b.slice(1, 5) } : null);
       const yl = b && b[0] + sec <= now ? yellowLevel(bars[i - 1], b, bars[i - 2]) : null, marks = b ? sw[b[0]] || null : null;
       let dn = '';
       if (b && tf === '1D') dn = DAYFR[new Date((b[0] + 7200) * 1000).getUTCDay()];
       if (b && tf === '60' && [12, 14, 17, 22, 2, 7].includes(+hh(b[0]))) dn = hh(b[0]) + 'h';
-      if (b && tf !== '1D' && (marks || yl !== null)) dn = tf === '30' ? hh(b[0]) + 'h' + String(Math.floor(new Date((b[0] - 36000) * 1000).getUTCMinutes() / 30) * 30).padStart(2, '0') : hh(b[0]) + 'h';
+      if (b && tf !== '1D' && (marks || yl !== null)) dn = ['5', '15', '30'].includes(tf) ? hh(b[0]) + 'h' + String(Math.floor(new Date((b[0] - 36000) * 1000).getUTCMinutes() / (sec / 60)) * (sec / 60)).padStart(2, '0') : hh(b[0]) + 'h';
       cs.push({ g, name, tf, pos: pos + 0.5, first: j === 0, c: b ? b.slice(1, 5) : null, yl, sw: marks, dn });
       pos += 1;
     }
+    fvgs.push(fvgOf(items, sec, S.h1));
     pos += GAP;
   });
   const vals = cs.filter((x) => x.c);
@@ -200,11 +248,15 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   for (let v = Math.ceil(lo / st) * st; v <= hi; v += st) { svg += `<line x1="${LEFT}" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#1c1f26"/>`; grid.push(v); }
   const tags = []; // étiquettes de l'échelle de prix (Fibo, PDH/PDL, PWH/PWL, PMH/PML) : dessinées à la fin, écartées si elles se chevauchent (la ligne reste à sa place)
   if (S.fib) { // Fibo sur toute la largeur des 4 jeux, sous les bougies ; niveau ou zone hors de l'échelle : non affiché (échelle inchangée, comme le site)
-    const FB = { up: '#3b82f6', dn: '#ef4444', x: '#9ca3af' }, yT = TOP, yB = H - BOT, X0 = LEFT, X1 = W - AX;
+    const FB = { up: '#4da6ff', dn: '#ff5252', x: '#b0b7c3' }, yT = TOP, yB = H - BOT, X0 = LEFT, X1 = W - AX; // comme le site : couleurs claires, opacité 20 %
+    const boxes = [];
+    fvgs.forEach((list, g) => { const own = cs.filter((x) => x.g === g); for (const z of list) { const x1 = LEFT + step * own[z.i].pos, x2 = LEFT + step * (own[own.length - 1].pos + 0.37); boxes.push(`<rect x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="#000"/>`); } });
+    let bandSvg = '';
     for (const z of S.fib.bands) {
       const a = Math.max(yT, y(z.zh)), b = Math.min(yB, y(z.zl));
-      if (b > a) svg += `<rect x="${X0}" y="${a.toFixed(1)}" width="${X1 - X0}" height="${(b - a).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.5"/>`;
+      if (b > a) bandSvg += `<rect x="${X0}" y="${a.toFixed(1)}" width="${X1 - X0}" height="${(b - a).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.2"/>`;
     }
+    svg += boxes.length && bandSvg ? `<mask id="fm" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect x="0" y="0" width="${W}" height="${H}" fill="#fff"/>${boxes.join('')}</mask><g mask="url(#fm)">${bandSvg}</g>` : bandSvg; // la couleur du FVG prime sur la bande Fibo
     for (const fv of S.fib.fl) {
       if (fv.v < lo || fv.v > hi) continue;
       const yy = y(fv.v).toFixed(1);
@@ -218,6 +270,14 @@ export function renderSetsPng(pair, title = '', opts = {}) {
     svg += `<line x1="${LEFT}" x2="${W - AX}" y1="${yy}" y2="${yy}" stroke="${c}" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="1.5 4"/>`;
     tags.push({ y: +yy, t, c });
   }
+  fvgs.forEach((list, g) => { // FVG : rectangle de la couleur de session (30 %), du début du FVG jusqu'à la fin du jeu ; mitigé = ligne médiane pointillée blanche
+    const own = cs.filter((x) => x.g === g);
+    for (const z of list) {
+      const x1 = LEFT + step * own[z.i].pos, x2 = LEFT + step * (own[own.length - 1].pos + 0.37), yy = y((z.lo + z.hi) / 2).toFixed(1);
+      svg += `<rect x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="${PLAN_SESS[z.sid]}" fill-opacity="0.3"/>`;
+      if (z.mit) svg += `<line x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="4 4"/>`;
+    }
+  });
   for (const x of cs) {
     if (!x.c) continue;
     const cx = LEFT + step * x.pos, [o, h, l, c] = x.c, yel = x.yl !== null;

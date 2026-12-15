@@ -27,9 +27,9 @@ const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas =
 
 // toutes les marques actuelles : clé de dédoublonnage -> { pair, text, ts }
 const cur = new Map();
-const add = (key, pair, text, ts) => { if (!cur.has(key)) cur.set(key, { pair, text, ts }); };
+const add = (key, pair, text, ts, tf) => { if (!cur.has(key)) cur.set(key, { pair, text, ts, tf }); };
 if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf] && ALERT_OK(x.pair)) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow : ${x.bull ? 'sweep du bas précédent, clôture haussière' : 'sweep du haut précédent, clôture baissière'}
-${candle(x.tf, x.t)}`, x.close);
+${candle(x.tf, x.t)}`, x.close, x.tf);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
   if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
@@ -102,7 +102,7 @@ for (const [pair, items] of byPair) {
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
   if (!canSend) continue;
   let png = null;
-  try { png = renderSetsPng ? renderSetsPng(pair, items.map((i) => i.text.split('\n')[0]).join(' · ').slice(0, 110)) : null; } catch { png = null; }
+  try { png = renderSetsPng ? renderSetsPng(pair, items.map((i) => i.text.split('\n')[0]).join(' · ').slice(0, 110), { tfs: [...new Set(items.map((i) => String(i.tf)).filter((t) => t && t !== 'undefined'))] }) /* seuls les jeux concernés par l'alerte */ : null; } catch { png = null; }
   if (!png && renderSetsPng) console.log(pair, ': image impossible, texte seul');
   let done = await send(text, png);
   if (!done && png) done = await send(text); // image refusée : l'alerte part quand même en texte
