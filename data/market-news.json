@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-15T10:20:52.377Z",
+  "timestamp": "2026-12-15T10:25:43.224Z",
   "items": [
+    {
+      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-15T10:24:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "The Dollar Is Confounding Bears as Higher Rates Fuel Demand",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmRaVF9hUHhaZk8zZ0VMc3BSNkhkeEtOdHluQ1VScTkyeWhIMHFkd0dOOU5XZnlhTVJzcmxreFN3bHNmejRuQ0JsdEZJQUI1R0p2MjJxaUItWC04Ulg0Njg0Wm9oM0g3Z2VFMi03Z0RfS1JQcDB2Znc3YkVneE9LaWluWExkS2RZMFJMeHJacGtndHJlM3lJS1RxNFo1dEVhMUVNRUlKNFVxRjIwLXFYQ0Znaw?oc=5",
@@ -9,18 +16,25 @@
       "source": "Google News"
     },
     {
-      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T10:15:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
       "title": "Volkswagen set for tense talks with workers over German cuts",
       "link": "https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458",
       "pubDate": "2026-12-15T10:00:21.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Phemex Marks 7th Anniversary with Post-Quantum Security Preparations",
+      "link": "https://beincrypto.com/phemex-marks-7th-anniversary-post-quantum-security/",
+      "pubDate": "2026-12-15T10:00:00.000Z",
+      "description": "&#160;Phemex, a user-first crypto exchange, is advancing post-quantum security preparations as it marks its seventh anniversary under the theme &#8220;Intelligence For You&#8221;. Its latest steps include API migration preparations, wallet-",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Why Is Litecoin Holding Up Better Than Bitcoin in December?",
+      "link": "https://beincrypto.com/litecoin-sharks-etf-futures-rally/",
+      "pubDate": "2026-12-15T09:57:25.000Z",
+      "description": "Litecoin (LTC) has kept its December rebound better than Bitcoin (BTC), and its sharks may explain why. Litecoin sharks kept adding coins through weeks of falling prices, well before the bounce began. Few other buyers have followed them, wi",
+      "source": "BeInCrypto"
     },
     {
       "title": "U.S. stock futures advance as Oracle earnings beat underpins tech gains",
@@ -233,13 +247,6 @@
       "source": "Google News"
     },
     {
-      "title": "Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally",
-      "link": "https://beincrypto.com/arthur-hayes-santa-rally-march-2027/",
-      "pubDate": "2026-12-15T02:30:00.000Z",
-      "description": "The Arthur Hayes Santa rally call depends on a US debt ceiling cash drain he expects to help crypto until March.\nThe post Arthur Hayes Puts a March 2027 Expiry Date on His Crypto Santa Rally appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "US-India trade deal to lift rupee; ballooning trade deficit, dollar pose risks",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1RFbTRQSmlBTVhVakFPRnNVVEV1ZG40SG4xSEtIeVhwRWVEcTZESkFhS2U1bUI3MWhWQ3lCWTZaV2lKNldiVG4tc2tuTTljTkhaRXF6NDJYWnlpSy1BUWZBQ0Nwdy12OEt6VEQtTGNkY0V4TlFiVHVtZTU1U1B0SFZQcTB2WXhURkNMbjRlOHpxOUVSTmViYnB2NVVraU40UTYydFB2RHJMUVlzbVNDWHlhTVdCZUdaVk45U0xR?oc=5",
       "pubDate": "2026-12-15T02:22:50.000Z",
@@ -252,13 +259,6 @@
       "pubDate": "2026-12-15T02:01:04.000Z",
       "description": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Kaspa Targets a PQAI Hard Fork in January as Crypto Races to Go Quantum-Safe",
-      "link": "https://beincrypto.com/kaspa-pqai-hard-fork-quantum-resistant/",
-      "pubDate": "2026-12-15T01:54:47.000Z",
-      "description": "Kaspa developers are targeting late January 2027 for a hard fork to shield the network from quantum attacks. The upgrade, dubbed PQAI, would add hash-based signatures and replace MuHash, the scheme that commits to unspent coins. Kaspa is jo",
-      "source": "BeInCrypto"
     },
     {
       "title": "Singapore Dollar Hits One-Year Low as MAS Seen Holding Policy",
@@ -408,10 +408,10 @@
       "source": "Reuters"
     },
     {
-      "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar - Bloomberg",
+      "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaG9zRVhjQ0pGZUJVd2RWRDE0YzN2em9kOXZ3MDB4WnU0MHF1RXJzZW9OWmk3ZUtQRGVUSEN1SjVrcUFFa2x0THNEOEM0RmtKRVF3dzlmOWFyUFJOaEpsbUpoTm54cW5ZdTJrVjFBS1lmTGpITm5OTVFscmNzUUtXaWhwdnc0QktiYkx6cENjcFcyN0kxZTlRUExXSXJ6UkRYWVpNdkNnay16MFM3YUlpQldn?oc=5",
       "pubDate": "2026-12-14T11:01:19.000Z",
-      "description": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar&nbsp;&nbsp;Bloomberg",
+      "description": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
