@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T13:15:49.167Z",
+  "timestamp": "2026-12-15T13:20:54.779Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17202,7 +17202,7 @@
       "impact": "Low",
       "forecast": "248K",
       "previous": "245K",
-      "actual": ""
+      "actual": "258K"
     },
     {
       "title": "ADP Weekly Employment Change",
@@ -17211,7 +17211,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "9.0K",
-      "actual": ""
+      "actual": "1.3K"
     },
     {
       "title": "Wholesale Sales m/m",
