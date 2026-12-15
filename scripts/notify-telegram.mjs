@@ -16,12 +16,12 @@ const sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
 const nowFile = `${OUT}/now.json`, KIND = { Y: 'Yellow' }, alerted = new Map();
 const noteNow = (pair, items) => alerted.set(pair, [...new Set(items.map((i) => KIND[i.k[0]]).filter(Boolean))]);
 const ALERT_OK = (p) => p === 'BTCUSD' || p === 'XAUUSD' || /^(AUD|CAD|CHF|EUR|GBP|JPY|NZD|USD){2}$/.test(p); // forex + BTCUSD + XAUUSD seulement
-const TF = { 60: '1h', 240: '4h', '1D': 'D' };
+const TF = { 5: '5m', 15: '15m', 30: '30m', 60: '1h', 240: '4h', '1D': 'D' };
 const hhmm = (t) => new Date((t - 36000) * 1000).toISOString().slice(11, 16); // heure UTC-10, comme le site
-const SEC = { 60: 3600, 240: 14400, '1D': 86400 };
+const SEC = { 5: 300, 15: 900, 30: 1800, 60: 3600, 240: 14400, '1D': 86400 };
 const dm = (t) => new Date((t - 36000) * 1000).toISOString().slice(8, 10) + '/' + new Date((t - 36000) * 1000).toISOString().slice(5, 7);
 // bougie concernée (ouverture -> clôture, heure UTC-10) : indispensable car les alertes peuvent arriver en retard
-const candle = (tf, t0) => { const t = Math.floor(t0 / 3600) * 3600, e = t + SEC[tf], same = dm(t) === dm(e); return `Bougie ${TF[tf]} : ${same ? '' : dm(t) + ' '}${hhmm(t)} → ${same ? '' : dm(e) + ' '}${hhmm(e)} (UTC-10)`; };
+const candle = (tf, t0) => { const t = Math.floor(t0 / SEC[tf]) * SEC[tf], e = t + SEC[tf], same = dm(t) === dm(e); return `Bougie ${TF[tf]} : ${same ? '' : dm(t) + ' '}${hhmm(t)} → ${same ? '' : dm(e) + ' '}${hhmm(e)} (UTC-10)`; };
 const liq = (x) => `${x.hi ? 'Haut' : 'Bas'} ${x.kind}`; // liquidité balayée : haut ou bas du sweep D / 4H / W / M
 const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas = ▲
 

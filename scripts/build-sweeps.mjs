@@ -5,10 +5,12 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import WebSocket from 'ws';
 
 const PAIRS = 'EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ');
-const TFS = { 60: 3600, 240: 14400, '1D': 86400 };
-const NBARS = { 60: 40, 240: 16, '1D': 8 }; // assez de barres pour couvrir la journée UTC-10 en cours (+ la barre d'avant)
+const ALLP = PAIRS;
+const TFS = { 5: 300, 15: 900, 30: 1800, 60: 3600, 240: 14400, '1D': 86400 };
+const FINE = ['XAUUSD']; // jeux 5m / 15m / 30m : XAUUSD seulement (décidé 2026-12-15)
+const NBARS = { 5: 300, 15: 100, 30: 55, 60: 40, 240: 16, '1D': 8 }; // assez de barres pour couvrir la journée UTC-10 en cours (+ la barre d'avant)
 
-function fetchAll(tf, nb) { // une seule connexion pour les 31 paires
+function fetchAll(tf, nb, PAIRS = ALLP) { // une seule connexion pour les 31 paires
   return new Promise((resolve) => {
     const ws = new WebSocket('wss://data.tradingview.com/socket.io/websocket', { headers: { Origin: 'https://www.tradingview.com' } });
     const send = (m, p) => { const j = JSON.stringify({ m, p }); ws.send(`~m~${j.length}~m~${j}`); };
@@ -51,10 +53,11 @@ function sweepLevel(prev, b, prev2) { // la bougie d'avant peut être de sens co
 const now = Math.floor(Date.now() / 1000), signals = [], day = [], read = {};
 const dayStart = Math.floor((now - 36000) / 86400) * 86400 + 36000; // minuit UTC-10 : début de la journée en cours
 for (const [tf, sec] of Object.entries(TFS)) {
-  let all = await fetchAll(tf, NBARS[tf]);
-  if (Object.keys(all).length < PAIRS.length) all = { ...(await fetchAll(tf, NBARS[tf])), ...all }; // 1 nouvel essai
+  const L = sec < 3600 ? FINE : ALLP;
+  let all = await fetchAll(tf, NBARS[tf], L);
+  if (Object.keys(all).length < L.length) all = { ...(await fetchAll(tf, NBARS[tf], L)), ...all }; // 1 nouvel essai
   read[tf] = Object.keys(all).length;
-  for (const pair of PAIRS) {
+  for (const pair of L) {
     const closed = (all[pair] || []).filter((b) => b.every((v) => v != null) && b[0] + sec <= now);
     if (closed.length < 2) continue;
     const prev = closed[closed.length - 2], b = closed[closed.length - 1], level = sweepLevel(prev, b, closed[closed.length - 3]);
