@@ -1530,7 +1530,8 @@ function candleTfBars(id, tf, sec, dly, rpCut, keep, noLive) { // noLive : fichi
 //  M (v314) : même tendance que T, mèche qui passe de l'autre côté du milieu de bande (SMA 20 du même tf) et clôture revenue du côté de la tendance.
 //  S (Samurai, v312) : l'extrême balayé est DANS une zone DTFX Samurai encore valide (n'importe quel sens) : affichée sans aucune autre condition.
 const CANDLE_SWF_IDS = new Set(['XAUUSD']), CANDLE_SWF_SLOPE = 5, candleSwfCache = {}, candleSwfListCache = new WeakMap();
-const candleSwfOn = (id) => CANDLE_SWF_IDS.has(id);
+const candleSwfOn = (id) => CANDLE_SWF_IDS.has(id) || id === 'BTCUSD' || /^(AUD|CAD|CHF|EUR|GBP|JPY|NZD|USD){2}$/.test(id); // tri des boules / étoiles (lettres T/R/S/M, session, ⚠) : XAUUSD, BTCUSD et les 28 paires forex (2026-12-15) ; jaunes / rouges / flèche : XAUUSD seulement (candleXauOn)
+const candleXauOn = (id) => CANDLE_SWF_IDS.has(id);
 function candleEma(bars, len) { // ta.ema : amorcée sur la moyenne simple des « len » premières clôtures
   const n = bars.length, e = new Float64Array(n).fill(NaN), k = 2 / (len + 1);
   if (n < len) return e;
@@ -1554,7 +1555,7 @@ function candleSwfSeries(id, tf, bars) { // série de calcul : fichier complet d
 // v320 (XAUUSD, test) : bougies jaunes gardées seulement en 4h et D, et seulement dans le sens de la tendance (EMA 8/21 du même tf sur la bougie d'avant) ; mesure : 4h +0,16R, D +0,12R, le reste nul ou perdant
 const candleYelEmaCache = new WeakMap();
 function candleYelKeep(id, tf, series, i, lvl) {
-  if (lvl === null || lvl === undefined || !candleSwfOn(id)) return lvl;
+  if (lvl === null || lvl === undefined || !candleXauOn(id)) return lvl;
   if (tf !== '240' && tf !== '1D') return null; // graphiques 30m / 1h : pas de jaunes (les jeux de bougies, eux, gardent toutes leurs jaunes)
   if (!series || i < 22 || i >= series.length) return null;
   let em = candleYelEmaCache.get(series);
@@ -1589,7 +1590,7 @@ function candleCrtIs(id, tf, series, i, sec) { // sec = durée de la bougie (144
 }
 function candleRevSet(id, tf, series) {
   const out = new Map(); // v325 : heure de la bougie rouge -> { ty: heure de la jaune, S: son SL (bout de mèche) }
-  if (tf !== '240' || !candleSwfOn(id) || !series || series.length < 30) return out;
+  if (tf !== '240' || !candleXauOn(id) || !series || series.length < 30) return out;
   const sig = series.length + ':' + series[series.length - 1][4] + ':' + candleSwfHtfSig(id, tf), c0 = candleRevCache.get(series);
   if (c0 && c0.sig === sig) return c0.set;
   const now = Date.now() / 1000;
