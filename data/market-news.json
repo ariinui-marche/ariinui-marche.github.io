@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-15T11:55:44.742Z",
+  "timestamp": "2026-12-15T12:01:27.800Z",
   "items": [
+    {
+      "title": "Bowman, Introductory Remarks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+      "pubDate": "2026-12-15T12:00:00.000Z",
+      "description": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+      "source": "Federal Reserve"
+    },
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T11:46:59.000Z",
+      "pubDate": "2026-12-15T11:56:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -629,13 +636,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "pubDate": "2026-12-09T19:00:00.000Z",
       "description": "Federal Reserve issues FOMC statement",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "pubDate": "2026-12-09T19:00:00.000Z",
-      "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "source": "Federal Reserve"
     },
     {
