@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T07:01:28.997Z",
+  "timestamp": "2026-12-15T07:05:39.306Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17157,7 +17157,7 @@
       "impact": "Low",
       "forecast": "-10K",
       "previous": "-34K",
-      "actual": ""
+      "actual": "1K"
     },
     {
       "title": "PPI m/m",
