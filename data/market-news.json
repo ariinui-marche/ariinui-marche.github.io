@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-15T17:01:32.394Z",
+  "timestamp": "2026-12-15T17:05:43.625Z",
   "items": [
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T16:54:00.000Z",
+      "pubDate": "2026-12-15T17:04:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -77,6 +77,13 @@
       "pubDate": "2026-12-15T16:37:26.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a Stock Sale Gone Wrong",
+      "link": "https://beincrypto.com/microstrategy-shareholders-pay-strc-buyback/",
+      "pubDate": "2026-12-15T16:35:15.000Z",
+      "description": "MicroStrategy admits it oversold STRC. Common shareholders now fund a $3.7B buyback as Bitcoin buying shrinks.\nThe post MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a Stock Sale Gone Wrong appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Goldman Sachs Stock Nears a Historic Buying Zone, Or Another 2018-Style Drop",
@@ -202,13 +209,6 @@
       "link": "https://beincrypto.com/researchers-recover-400000-crypto-private-keys/",
       "pubDate": "2026-12-15T11:44:32.000Z",
       "description": "A team of German researchers has recovered more than 410,000 crypto private keys using only publicly available data. The exposed keys controlled assets worth about $6.6 million. The flaw didn&#8217;t require a quantum computer, but it could",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "A Vienna Cooperative Bank Now Outranks JPMorgan in Crypto Banking",
-      "link": "https://beincrypto.com/vienna-bank-outranks-jpmorgan-crypto-banking/",
-      "pubDate": "2026-12-15T11:23:15.000Z",
-      "description": "Raiffeisenlandesbank NÖ-Wien was the only one of 53 banks to gain on the BeInCrypto Live Index this week, and now sits 11 places above JPMorgan.\nThe post A Vienna Cooperative Bank Now Outranks JPMorgan in Crypto Banking appeared first on Be",
       "source": "BeInCrypto"
     },
     {
