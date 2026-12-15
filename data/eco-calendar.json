@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T01:25:39.912Z",
+  "timestamp": "2026-12-15T01:31:12.578Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17067,7 +17067,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "-0.15%",
-      "actual": ""
+      "actual": "-0.16%"
     },
     {
       "title": "Fixed Asset Investment ytd/y",
