@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-15T09:45:52.281Z",
+  "timestamp": "2026-12-15T09:50:51.356Z",
   "items": [
+    {
+      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-15T09:45:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Deutsche Bank initiates this Italian insurance stock, sees 11% earnings growth",
       "link": "https://www.investing.com/news/analyst-ratings/deutsche-bank-initiates-this-italian-insurance-stock-sees-11-earnings-growth-5086822",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-15T09:36:20.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T09:36:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
