@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-15T17:50:56.263Z",
+  "timestamp": "2026-12-15T17:55:38.970Z",
   "items": [
+    {
+      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-15T17:52:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Europe’s STOXX 600 drop over 1% on bank sector losses, weak data",
       "link": "https://www.investing.com/news/stock-market-news/european-shares-open-lower-as-tech-banks-weigh-5086689",
@@ -28,13 +35,6 @@
       "pubDate": "2026-12-15T17:43:06.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-15 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-15T17:42:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "US monthly producer prices ease; underlying trend firmer",
