@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-15T22:21:44.070Z",
+  "timestamp": "2026-12-15T22:25:39.370Z",
   "items": [
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-15T22:22:16.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
     {
       "title": "2026-12-15 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
@@ -105,13 +112,6 @@
       "pubDate": "2026-12-15T19:25:00.000Z",
       "description": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-15T19:20:21.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
