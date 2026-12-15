@@ -23,27 +23,6 @@
   </header>
 
   <main>
-    <section class="panel">
-      <h2>Next High</h2>
-      <div id="ecoCountdown" class="eco-countdown"></div>
-      <div id="livePlayer" class="live-player"></div>
-    </section>
-
-    <section class="panel">
-      <h2>Economic Calendar</h2>
-      <div id="focusBar" class="focus-bar"></div>
-      <div id="ecoCalendar" class="mini-calendar"></div>
-      <div id="ecoNewsBody" class="eco-news-body">
-        <div class="filters" id="impactFilters">
-          <button class="filter-btn active" data-impact="all">All</button>
-          <button class="filter-btn" data-impact="High">High</button>
-          <button class="filter-btn" data-impact="Medium">Medium</button>
-          <button class="filter-btn" data-impact="Low">Low</button>
-        </div>
-        <div id="ecoList" class="eco-list"></div>
-      </div>
-    </section>
-
     <section class="panel focus-hide">
       <h2 class="panel-toggle" id="candleToggle" aria-expanded="false" aria-controls="candleBody">
         CHARTS
@@ -79,28 +58,27 @@
       </div>
     </section>
 
-    <section class="panel focus-hide">
-      <h2 class="panel-toggle" id="derivToggle" aria-expanded="false" aria-controls="derivBody">
-        Direct Deriv
-        <span class="chevron">▾</span>
-      </h2>
-      <div id="derivBody" class="charts-body collapsed">
-        <div class="dv-bar">
-          <button type="button" class="filter-btn active" data-sym="frxXAUUSD">XAUUSD</button>
-          <button type="button" class="filter-btn" data-sym="frxEURUSD">EURUSD</button>
-          <span id="derivStatus" class="dv-status idle">Connecting…</span>
+    <section class="panel">
+      <h2>Next High</h2>
+      <div id="ecoCountdown" class="eco-countdown"></div>
+      <div id="livePlayer" class="live-player"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Economic Calendar</h2>
+      <div id="focusBar" class="focus-bar"></div>
+      <div id="ecoCalendar" class="mini-calendar"></div>
+      <div id="ecoNewsBody" class="eco-news-body">
+        <div class="filters" id="impactFilters">
+          <button class="filter-btn active" data-impact="all">All</button>
+          <button class="filter-btn" data-impact="High">High</button>
+          <button class="filter-btn" data-impact="Medium">Medium</button>
+          <button class="filter-btn" data-impact="Low">Low</button>
         </div>
-        <div class="dv-bar">
-          <button type="button" class="filter-btn active" data-tf="1">1m</button>
-          <button type="button" class="filter-btn" data-tf="5">5m</button>
-          <button type="button" class="filter-btn active dv-right" id="derivCdx">CDX SW</button>
-          <button type="button" class="filter-btn active" id="derivBb">BB 2.0</button>
-        </div>
-        <div class="dv-wrap"><canvas id="derivCanvas" class="dv-canvas"></canvas><div id="derivTip" class="dv-tip" hidden></div></div>
-        <div id="derivCdxInfo" class="dv-note"></div>
-        <div class="dv-note">Test &middot; live Deriv prices, not IC &middot; UTC-10</div>
+        <div id="ecoList" class="eco-list"></div>
       </div>
     </section>
+
 
   </main>
 
@@ -114,6 +92,5 @@
   <script src="./g2s.js"></script>
   <script src="./script.js"></script>
   <script src="./charts-deriv.js"></script>
-  <script src="./deriv.js"></script>
 </body>
 </html>
