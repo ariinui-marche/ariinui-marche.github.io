@@ -1,5 +1,5 @@
-// Alertes Telegram : node scripts/notify-telegram.mjs   (étape du workflow horaire, après build-sweeps et build-bb)
-// Envoie UN message par paire pour chaque NOUVELLE marque des filtres « BB » (bb.json / band), « BB+RSI » (bb.json / signals) et « Yellow » (sweeps.json / day).
+// Alertes Telegram : node scripts/notify-telegram.mjs   (étape du workflow horaire, après build-sweeps)
+// Envoie UN message par paire pour chaque NOUVELLE bougie « Yellow » (sweeps.json / day), seulement sur le forex (28 paires), BTCUSD et XAUUSD (filtres BB et BB+RSI retirés le 2026-12-15 : mesurés non rentables).
 // Dédoublonnage : out/alerts-state.json (clé -> première détection), publié avec les autres fichiers de la branche candle-data.
 // Premier passage (aucun état) : mémorise tout SANS rien envoyer (sinon une trentaine de messages d'un coup).
 // Sans effet de bord sur le site : n'écrit que alerts-state.json et now.json (module NOW), ne bloque jamais la publication (étape non bloquante), aucun appel Vercel.
@@ -11,10 +11,11 @@ const renderSetsPng = await import('./render-sets.mjs').then((m) => m.renderSets
 const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
 const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
-const bb = rd('bb.json'), sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
+const sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
 // Module « NOW » du site (2026-12-02) : out/now.json = paire -> heure de sa dernière alerte envoyée + types (BB / BB+RSI / Yellow). Le site l'affiche jusqu'à ce que l'utilisateur l'enlève (effacement gardé sur l'appareil).
-const nowFile = `${OUT}/now.json`, KIND = { Y: 'Yellow', B: 'BB', R: 'BB+RSI' }, alerted = new Map();
+const nowFile = `${OUT}/now.json`, KIND = { Y: 'Yellow' }, alerted = new Map();
 const noteNow = (pair, items) => alerted.set(pair, [...new Set(items.map((i) => KIND[i.k[0]]).filter(Boolean))]);
+const ALERT_OK = (p) => p === 'BTCUSD' || p === 'XAUUSD' || /^(AUD|CAD|CHF|EUR|GBP|JPY|NZD|USD){2}$/.test(p); // forex + BTCUSD + XAUUSD seulement
 const TF = { 60: '1h', 240: '4h', '1D': 'D' };
 const hhmm = (t) => new Date((t - 36000) * 1000).toISOString().slice(11, 16); // heure UTC-10, comme le site
 const SEC = { 60: 3600, 240: 14400, '1D': 86400 };
@@ -27,15 +28,8 @@ const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas =
 // toutes les marques actuelles : clé de dédoublonnage -> { pair, text, ts }
 const cur = new Map();
 const add = (key, pair, text, ts) => { if (!cur.has(key)) cur.set(key, { pair, text, ts }); };
-if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf]) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow : ${x.bull ? 'sweep du bas précédent, clôture haussière' : 'sweep du haut précédent, clôture baissière'}
+if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf] && ALERT_OK(x.pair)) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow : ${x.bull ? 'sweep du bas précédent, clôture haussière' : 'sweep du haut précédent, clôture baissière'}
 ${candle(x.tf, x.t)}`, x.close);
-// boules W et M incluses dans les alertes (demande de l'utilisateur, 2026-12-02)
-if (bb && Array.isArray(bb.band)) for (const x of bb.band) if (TF[x.tf]) add(`B|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB : ${liq(x)} balayé hors bande de Bollinger
-${candle(x.tf, x.t)}
-Niveau atteint à ${hhmm(x.at || x.t)}`, x.at || x.t);
-if (bb && Array.isArray(bb.signals)) for (const x of bb.signals) if (TF[x.tf]) add(`R|${x.pair}|${x.tf}|${x.kind}|${x.hi ? 1 : 0}|${x.t}`, x.pair, `BB+RSI : ${liq(x)} balayé hors bande de Bollinger, RSI ${x.hi ? '> 70' : '< 30'}
-${candle(x.tf, x.t)}
-Niveau atteint à ${hhmm(x.at || x.t)}`, x.at || x.t);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
   if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
@@ -48,7 +42,7 @@ if (process.argv.includes('--test')) { // essai : UN message de test, sans touch
   try { png = renderSetsPng ? renderSetsPng(tp, rich ? `Exemple : ${rich.yellow} bougie(s) jaune(s), ${rich.marks} boule(s) / étoile(s)` : "Exemple d'image jointe aux alertes") : null; } catch { png = null; }
   console.log(png ? `image de test ${tp} : ${png.length} octets` : 'image de test impossible : message texte seul');
   const sendOk = async (p) => { // même envoi que les vraies alertes
-    const text = '✅ Test : les alertes BB / BB+RSI / Yellow sont actives (ceci est un message de test).' + (p ? `
+    const text = '✅ Test : les alertes Yellow (forex, BTCUSD, XAUUSD) sont actives (ceci est un message de test).' + (p ? `
 Image : jeux de bougies actuels de ${tp} (30m, 1h, 4h, D), paire choisie pour montrer bougies jaunes, boules et étoiles.` : '');
     try {
       if (p) { const fd = new FormData(); fd.append('chat_id', CHAT); fd.append('caption', text); fd.append('photo', new Blob([p], { type: 'image/png' }), 'jeux.png'); return await fetch(`https://api.telegram.org/bot${TOKEN}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30000) }); }
@@ -60,7 +54,7 @@ Image : jeux de bougies actuels de ${tp} (30m, 1h, 4h, D), paire choisie pour mo
   console.log(r && r.ok ? 'TEST ENVOYE : Telegram a accepté le message' : 'TEST ECHEC : statut ' + (r ? r.status : 'injoignable'));
   process.exit(r && r.ok ? 0 : 1);
 }
-if (!bb && !sw) { console.log('aucun fichier de signaux : rien à faire'); process.exit(0); }
+if (!sw) { console.log('aucun fichier de signaux : rien à faire'); process.exit(0); }
 const prev = existsSync(stateFile) ? (() => { try { return JSON.parse(readFileSync(stateFile, 'utf8')); } catch { return null; } })() : null;
 const sent = prev && prev.sent ? { ...prev.sent } : {};
 
