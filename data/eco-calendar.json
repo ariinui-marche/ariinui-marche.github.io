@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T06:55:43.274Z",
+  "timestamp": "2026-12-16T07:01:27.642Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17400,7 +17400,7 @@
       "impact": "High",
       "forecast": "3.7%",
       "previous": "3.6%",
-      "actual": ""
+      "actual": "3.6%"
     },
     {
       "title": "Core CPI y/y",
@@ -17409,7 +17409,7 @@
       "impact": "Low",
       "forecast": "2.9%",
       "previous": "2.8%",
-      "actual": ""
+      "actual": "2.8%"
     },
     {
       "title": "PPI Input m/m",
@@ -17418,7 +17418,7 @@
       "impact": "Low",
       "forecast": "-0.5%",
       "previous": "2.2%",
-      "actual": ""
+      "actual": "-0.5%"
     },
     {
       "title": "PPI Output m/m",
@@ -17427,7 +17427,7 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "0.4%",
-      "actual": ""
+      "actual": "0.1%"
     },
     {
       "title": "RPI y/y",
@@ -17436,7 +17436,7 @@
       "impact": "Low",
       "forecast": "4.5%",
       "previous": "4.2%",
-      "actual": ""
+      "actual": "4.5%"
     },
     {
       "title": "French Flash Manufacturing PMI",
