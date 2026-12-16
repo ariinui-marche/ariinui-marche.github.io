@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-16T15:35:40.847Z",
+  "timestamp": "2026-12-16T15:41:01.063Z",
   "items": [
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T15:29:59.000Z",
+      "pubDate": "2026-12-16T15:39:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-16T15:37:18.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "First Solar stock hits 52-week low at $136.44",
@@ -86,13 +93,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T15:13:07.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Self-custodial money app COCA triples card volume year on year and lets users spend Bitcoin, Ether and Solana with its Visa card",
       "link": "https://beincrypto.com/coca-triples-card-volume-year-on-year/",
       "pubDate": "2026-12-16T14:53:10.000Z",
@@ -133,6 +133,13 @@
       "pubDate": "2026-12-16T14:07:12.000Z",
       "description": "Bank of America has put a Chinese recession back on investors&#8217; radar for the first time in nearly 11 years. The bank urged closer attention to the risk. Few fund managers see it as the top threat yet, but warning signs in China keep g",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Crypto Weekly: EU's digital euro vision, Coinbase perps up",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvZGJXRktENWhjT1lFLU5EeExZbTI4ZEhrWjViV08za0dYbW0yVzhad0hrdUphN1dzT0ZwRHFkMzA5RlhZTEY2dzNBOEd4a0hiRW11ZWVBT2FZaGFxOEc5UnZGdWZTTWM?oc=5",
+      "pubDate": "2026-12-16T14:01:53.000Z",
+      "description": "Crypto Weekly: EU's digital euro vision, Coinbase perps up&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
@@ -572,13 +579,6 @@
       "title": "2026-12-14 - Data portal - Important monetary policy data, 14 December 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261214_gwd",
       "pubDate": "2026-12-14T09:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-14 - Press release\t - SNB adjusts remuneration of sight deposits",
-      "link": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261214",
-      "pubDate": "2026-12-14T08:30:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
