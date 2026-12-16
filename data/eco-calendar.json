@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T00:40:49.178Z",
+  "timestamp": "2026-12-16T00:45:49.517Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17349,15 +17349,6 @@
       "actual": "42.4"
     },
     {
-      "title": "MI Leading Index m/m",
-      "country": "AUD",
-      "date": "2026-12-15T18:45:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.0%",
-      "actual": ""
-    },
-    {
       "title": "Core Machinery Orders m/m",
       "country": "JPY",
       "date": "2026-12-15T18:50:00-05:00",
@@ -17374,6 +17365,15 @@
       "forecast": "-0.78T",
       "previous": "-0.77T",
       "actual": "-0.75T"
+    },
+    {
+      "title": "MI Leading Index m/m",
+      "country": "AUD",
+      "date": "2026-12-15T19:02:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.0%",
+      "actual": "-0.1%"
     },
     {
       "title": "Flash Manufacturing PMI",
