@@ -25,6 +25,8 @@
 // j) order block M15 obligatoire : dernière bougie opposée avant un déplacement, dont la zone couvre le balayage.
 // k) panoplie complémentaire notée (MIN_SCORE) : OTE 62-79 % de la jambe, cassure de structure M15,
 //    liquidité égale balayée, déplacement >= 1 ATR M15, entrée au CE du FVG, Fibo de la veille, FVG H1.
+// l) breaker block M15, fenêtres Silver Bullet (22 h, 05 h, 09 h locales) et divergence SMT or / argent :
+//    compute(bars, bougiesJournalièresXAGUSD).
 (function () {
 'use strict';
 const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
@@ -32,7 +34,7 @@ const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' 
 const HTF = [900, 3600], LTF = [60], HTF_KEEP = 300, SWEEP_MAX = 120, LIFE = 28800, MIN_RISK = 0.3;
 const STRICT = { cisd: true, pd: true, kz: true, key: true, bias: true, biasNeutral: true, rr: true, ob: true, obDisp: false, score: true, dedupe: true };
 const MIN_RR = 2; // objectif minimal vers la liquidité opposée
-const MIN_SCORE = 3; // confluences complémentaires exigées (OTE, BOS M15, EQL/EQH, déplacement, CE du FVG, Fibo, FVG H1)
+const MIN_SCORE = 4; // confluences exigées (OTE, BOS M15, EQL/EQH, déplacement, CE du FVG, Fibo, FVG H1, breaker, Silver Bullet, SMT XAG)
 
 // agrégation au fil des barres : push() renvoie la bougie du tf quand elle vient de se terminer
 function agg(sec) {
@@ -57,8 +59,10 @@ function gap(a) {
   return null;
 }
 
-function compute(bars) {
+function compute(bars, alt) {
   const CDX = root.CDX, K = CDX.brokerKeys;
+  const altMap = new Map(); // bougies journalières XAGUSD : divergence SMT
+  if (alt && alt.length) for (const b of alt) altMap.set(CDX.tdkey ? CDX.tdkey(b[0]) : Math.floor(b[0] / 86400), b);
   const keys = [['15m', (t) => Math.floor(t / 900)], ['1H', (t) => Math.floor(t / 3600)], ['4H', K.h4], ['D', K.d1]].map(([nm, f]) => ({ nm, f, k: null, h: 0, l: 0, ph: null, pl: null }));
   const htf = HTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
   const ltf = LTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
@@ -166,14 +170,14 @@ function compute(bars) {
         for (const k of keys) { if (k.ph !== null) ups.push(k.ph); if (k.pl !== null) dns.push(k.pl); }
         const rrOk = risk > 0 && (lg ? ups.some((v) => v >= c + MIN_RR * risk) : dns.some((v) => v <= c - MIN_RR * risk));
         // order block M15 : dernière bougie opposée avant un déplacement, dont la zone couvre le balayage/le stop
+        const zTol = 0.5 * atr, zLo = Math.min(s.iv.bot, stp) - zTol, zHi = Math.max(s.iv.top, c) + zTol; // zone d'entrée : IFVG + stop
         const obz = (() => {
-          const tol = 0.5 * atr, lo = Math.min(s.iv.bot, stp) - tol, hi = Math.max(s.iv.top, c) + tol; // zone d'entrée : IFVG + stop
           for (let k = m15h.length - 3; k >= Math.max(0, m15h.length - 40); k--) {
             const b = m15h[k], nx = m15h[k + 1];
             if (!nx) continue;
             if (!(lg ? b[4] < b[1] : b[4] > b[1])) continue; // bougie opposée au sens du plan
             const top = Math.max(b[1], b[4]), bot = Math.min(b[1], b[4]);
-            if (top < lo || bot > hi) continue;
+            if (top < zLo || bot > zHi) continue;
             if (STRICT.obDisp && (lg ? nx[4] - nx[1] : nx[1] - nx[4]) < 0.5 * (m15atr || 1)) continue; // déplacement optionnel // déplacement qui suit
             return { bot, top };
           }
@@ -193,7 +197,27 @@ function compute(bars) {
             if (lg ? m15h[k][2] === piv : m15h[k][3] === piv) return lg ? c > piv : c < piv;
           } return false; })();
         const ceOk = (() => { const z = s.iv, md = (z.bot + z.top) / 2, hw = (z.top - z.bot) / 6; return Math.abs(c - md) <= hw; })();
-        const score = [dispOk, oteOk, bosOk, eqOk, ceOk, fib.length > 0, h1z].filter(Boolean).length;
+        // breaker block : bougie du sens du plan couvrant la zone, cassée puis reprise
+        const brkOk = (() => {
+          for (let k = m15h.length - 3; k >= Math.max(1, m15h.length - 40); k--) {
+            const b = m15h[k];
+            if (!(lg ? b[4] > b[1] : b[4] < b[1])) continue;
+            const top = Math.max(b[1], b[4]), bot = Math.min(b[1], b[4]);
+            if (!(top >= zLo && bot <= zHi)) continue;
+            let broke = false;
+            for (let j = k + 1; j < m15h.length; j++) {
+              const cj = m15h[j][4];
+              if (lg ? cj < bot : cj > top) broke = true;
+              else if (broke && (lg ? cj > top : cj < bot)) return true;
+            }
+          }
+          return false;
+        })();
+        const hLoc = CDX.hourLoc(t);
+        const sbOk = hLoc === 22 || hLoc === 5 || hLoc === 9; // Silver Bullet : Londres 08-09 UTC, NY AM 15-16, NY PM 19-20
+        const sIdx = CDX.tdkey ? CDX.tdkey(t) : Math.floor(t / 86400), sCur = altMap.get(sIdx), sPrev = altMap.get(sIdx - 1);
+        const smtOk = !!sCur && !!sPrev && !!prevDay && (lg ? (day[2] < prevDay[2] && sCur[3] >= sPrev[3]) : (day[1] > prevDay[1] && sCur[2] <= sPrev[2]));
+        const score = [dispOk, oteOk, bosOk, eqOk, ceOk, fib.length > 0, h1z, brkOk, sbOk, smtOk].filter(Boolean).length;
         const kzKey = Math.floor(t / 86400) + ':' + sid + ':' + (lg ? 'b' : 's');
         const ok = risk >= MIN_RISK
           && (!STRICT.cisd || done)
@@ -208,7 +232,7 @@ function compute(bars) {
         if (!ok) { s.iv = null; continue; }
         kzTaken.add(kzKey);
         const p = { cisd, fib, t0: t, ts: t, te: null, lg, e: c, s: stp, x: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid, pips: risk / 0.01, dec: 2, tf: '1',
-          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : [], ['SMC/ICT', 'OB M15', 'Score ' + score + '/' + MIN_SCORE, 'Biais D1 ' + (bias === 1 ? 'haussier' : bias === -1 ? 'baissier' : 'neutre'), 'RR >= ' + MIN_RR]), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
+          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : [], ['SMC/ICT', 'OB M15', 'Score ' + score + '/' + MIN_SCORE, ...(smtOk ? ['SMT XAG'] : []), ...(brkOk ? ['Breaker'] : []), ...(sbOk ? ['Silver Bullet'] : []), 'Biais D1 ' + (bias === 1 ? 'haussier' : bias === -1 ? 'baissier' : 'neutre'), 'RR >= ' + MIN_RR]), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
         if (!done) pending.push({ p, until: s.t + SWEEP_MAX * 60 });
         list.splice(n, 1);
