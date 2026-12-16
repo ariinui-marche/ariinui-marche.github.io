@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-16T21:10:49.858Z",
+  "timestamp": "2026-12-16T21:15:51.478Z",
   "items": [
+    {
+      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-16T21:13:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:51.000Z",
+      "pubDate": "2026-12-16T21:05:52.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -28,13 +35,6 @@
       "pubDate": "2026-12-16T21:04:26.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T21:03:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Dlh Holdings CEO buys $60,390 in common stock",
@@ -100,6 +100,13 @@
       "source": "BeInCrypto"
     },
     {
+      "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+      "pubDate": "2026-12-16T19:54:35.000Z",
+      "description": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
       "pubDate": "2026-12-16T19:14:00.000Z",
@@ -126,13 +133,6 @@
       "pubDate": "2026-12-16T17:53:39.000Z",
       "description": "Japanese Bitcoin treasury firm Metaplanet moved 8,410 BTC to Coinbase Prime in about 18 hours. The coins were worth roughly $380 million, according to on-chain data. That pushes its deposits to about half its holdings, even as rival treasur",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-      "pubDate": "2026-12-16T16:56:42.000Z",
-      "description": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
@@ -311,7 +311,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -458,7 +458,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -570,7 +570,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -591,14 +591,14 @@
     },
     {
       "title": "Bank of Japan Accounts (December 10)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "pubDate": "2026-12-14T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Tankan (Dec.): Summary and Outline",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "pubDate": "2026-12-13T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
