@@ -21,8 +21,7 @@ const res = ctx.CDXP.compute(bars, null, '1', { digits: 2, bbMult: 2 }); // opti
 const last = bars[bars.length - 1][0];
 const plans = res.plans.filter((p) => p.vis);
 if (plans.length < 100) throw new Error('trop peu de plans : ' + plans.length);
-let alt = null; try { alt = JSON.parse(readFileSync(`${DATA}/1D/XAGUSD.json`, 'utf8')).bars; } catch (e) { /* argent absent : SMT neutre */ }
-const g2s = ctx.G2S.compute(bars, alt);
+const g2s = ctx.G2S.compute(bars);
 console.log(`G2S : ${g2s.length} plans`);
 mkdirSync(`${OUT}/plans`, { recursive: true });
 writeFileSync(`${OUT}/plans/XAUUSD_1.json`, JSON.stringify({ pair: 'XAUUSD', tf: 1, until: last, plans, g2s }));
