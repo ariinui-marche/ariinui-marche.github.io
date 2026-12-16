@@ -1,12 +1,68 @@
 {
-  "timestamp": "2026-12-16T04:01:22.550Z",
+  "timestamp": "2026-12-16T04:05:38.318Z",
   "items": [
+    {
+      "title": "Adam Portnoy buys $504,785 in Seven Hills Realty Trust shares",
+      "link": "https://www.investing.com/news/insider-trading-news/adam-portnoy-buys-504785-in-seven-hills-realty-trust-shares-93CH-5088847",
+      "pubDate": "2026-12-16T04:01:14.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Arista Networks COO sells $187,330 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/arista-networks-coo-sells-187330-in-company-stock-93CH-5088846",
+      "pubDate": "2026-12-16T04:00:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T03:52:02.000Z",
+      "pubDate": "2026-12-16T04:00:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
+      "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "pubDate": "2026-12-16T03:59:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Advanced Drainage Systems CEO sells $171,649 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/advanced-drainage-systems-ceo-sells-171649-in-stock-93CH-5088833",
+      "pubDate": "2026-12-16T03:46:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Faeth Therapeutics director Saira Ramasastry sells $12,315 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/faeth-therapeutics-director-saira-ramasastry-sells-12315-in-stock-93CH-5088832",
+      "pubDate": "2026-12-16T03:46:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Expion Energy director sells $9,063 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/expion-energy-director-sells-9063-in-company-stock-93CH-5088831",
+      "pubDate": "2026-12-16T03:46:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Synergy Network Launches Stage 2 SNRG Presale at $0.0098 to Accelerate Network Development",
+      "link": "https://www.investing.com/news/cryptocurrency-news/synergy-network-launches-stage-2-snrg-presale-at-00098-to-accelerate-network-development-5088823",
+      "pubDate": "2026-12-16T03:44:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oruka Therapeutics prices $800M stock offering at $100 per share",
+      "link": "https://www.investing.com/news/company-news/oruka-therapeutics-prices-800m-stock-offering-at-100-per-share-93CH-5088822",
+      "pubDate": "2026-12-16T03:44:32.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Vail’s proxy fight with hedge fund Oasis drags on, legal challenge likely",
@@ -23,34 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-      "link": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says-5088807",
-      "pubDate": "2026-12-16T03:36:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin pinned below $45k amid little relief from rate hike jitters",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
-      "pubDate": "2026-12-16T03:34:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
-      "pubDate": "2026-12-16T03:33:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Guidewire director Karl Alexander Vollert sells $23,899 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/guidewire-director-karl-alexander-vollert-sells-23899-in-stock-93CH-5088817",
-      "pubDate": "2026-12-16T03:30:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "S&#038;P 500 Is 48 Points From a Red Year 2 Months After Record High",
       "link": "https://beincrypto.com/sp-500-first-red-year-2022/",
       "pubDate": "2026-12-16T03:30:00.000Z",
@@ -63,34 +91,6 @@
       "pubDate": "2026-12-16T03:29:43.000Z",
       "description": "First-time buyers rose 19.7% on the week before, and purchases stayed above normal on all 11 days from November 30 to December 10 Retail crypto buying on Paybis rose 13.5% above its historical baseline during the week Bitcoin lost 22.6% of ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
-      "pubDate": "2026-12-16T03:18:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic CEO Dario Amodei named Time’s ’Person of the Year’",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5088804",
-      "pubDate": "2026-12-16T03:18:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Unity Software CFO sells $2.5M in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/unity-software-cfo-sells-25m-in-company-stock-93CH-5088802",
-      "pubDate": "2026-12-16T03:15:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Exclusive-Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
-      "link": "https://www.investing.com/news/stock-market-news/exclusiveinspurlinked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show-5088792",
-      "pubDate": "2026-12-16T03:12:22.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "A Whale&#039;s $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
@@ -583,6 +583,13 @@
       "source": "Federal Reserve"
     },
     {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "pubDate": "2026-12-11T16:00:00.000Z",
+      "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
       "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
       "pubDate": "2026-12-11T10:00:00.000Z",
@@ -604,6 +611,13 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "pubDate": "2026-12-10T16:45:00.000Z",
+      "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve"
+    },
+    {
       "title": "Frank Elderson: Interview with Milano Finanza",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "pubDate": "2026-12-10T07:00:00.000Z",
@@ -616,6 +630,13 @@
       "pubDate": "2026-12-10T05:45:00.000Z",
       "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
       "source": "Reserve Bank of Australia"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "pubDate": "2026-12-09T19:00:00.000Z",
+      "description": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve"
     },
     {
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
@@ -658,27 +679,6 @@
       "pubDate": "2026-12-01T10:00:54.000Z",
       "description": "The Bank of Canada has announced the five finalist teams in the 2026-27 edition of The Governor’s Challenge, a competition where university students simulate the role of advisor to the Bank’s Governing Council.",
       "source": "Bank of Canada"
-    },
-    {
-      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-      "pubDate": "2026-11-25T12:25:00.000Z",
-      "description": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Cook, The U.S. Economy in Global Context",
-      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-      "pubDate": "2026-11-20T17:15:00.000Z",
-      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Waller, Opening Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-      "pubDate": "2026-11-20T13:25:00.000Z",
-      "description": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
-      "source": "Federal Reserve"
     },
     {
       "title": "Bank of Canada Governor Tiff Macklem to step down in June 2027",
