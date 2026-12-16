@@ -44,7 +44,7 @@ function compute(bars) {
   const ltf = LTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
   const plans = [], open = [], pending = []; // pending : plans dont le CISD n'est pas encore franchi
   const setups = { 1: [], '-1': [] };
-  let atr = 0, atr60 = 0, pc0 = null; // atr60 : amplitude moyenne vraie sur 60 minutes, pour la sélection A+
+  let atr = 0;
   let dk = null, day = null, prevDay = null; // journée en cours et veille (découpage du courtier), pour les Fibo 38 / 50 / 61 %
   // niveaux de la veille (même calcul que le site, candleFibLevels) que le prix a touchés entre le balayage et l'entrée
   const fibTouched = (from, to) => {
@@ -58,9 +58,6 @@ function compute(bars) {
   for (let i = 0; i < bars.length; i++) {
     const b = bars[i], t = b[0], o = b[1], h = b[2], l = b[3], c = b[4];
     atr = i ? atr + (h - l - atr) / Math.min(i + 1, 14) : h - l;
-    const tr60 = pc0 === null ? h - l : Math.max(h - l, Math.abs(h - pc0), Math.abs(l - pc0));
-    atr60 = i < 60 ? (atr60 * i + tr60) / (i + 1) : atr60 + (tr60 - atr60) / 60;
-    pc0 = c;
     const dn = K.d1(t);
     if (dn !== dk) { prevDay = day; dk = dn; day = [o, h, l, c]; } else { day[1] = Math.max(day[1], h); day[2] = Math.min(day[2], l); day[3] = c; }
 
@@ -135,7 +132,7 @@ function compute(bars) {
         let done = false; // CISD déjà franchi avant ou sur la bougie d'entrée ?
         const cisd = { t1: s.lvlT, t2: null, v: s.lvl };
         for (let k = s.x + 1; k <= i && !done; k++) if (lg ? bars[k][4] > s.lvl : bars[k][4] < s.lvl) { cisd.t2 = bars[k][0]; done = true; }
-        const p = { cisd, fib, atr: atr60, t0: t, ts: t, te: null, lg, e: c, s: stop, x: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - stop) / 0.01, dec: 2, tf: '1',
+        const p = { cisd, fib, t0: t, ts: t, te: null, lg, e: c, s: stop, x: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - stop) / 0.01, dec: 2, tf: '1',
           ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : []), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
         if (!done) pending.push({ p, until: s.t + SWEEP_MAX * 60 });
@@ -153,14 +150,6 @@ function compute(bars) {
       }
       while (q.g.length && t - q.g[0].mid > HTF_KEEP * q.s) q.g.shift();
     }
-  }
-  // règle affichée, mesurée sur 531 207 minutes (18 mois) : CISD confirmé,
-  // déplacement depuis l'extrême balayé >= 2R, balayage 1H/4H/D, fenêtre 18h-03h UTC.
-  for (const p of plans) {
-    const risk = Math.abs(p.e - p.s);
-    p.rr = risk > 0 && p.x != null ? Math.abs(p.x - p.e) / risk : null;
-    // A+ mesuré : stop serré face au bruit (<= 1 ATR 60 min), CISD confirmé, stop >= 0,80 $.
-    p.vis = !!(p.cisd && p.cisd.t2 && p.atr > 0 && risk <= p.atr && risk >= 0.8);
   }
   return plans;
 }
