@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T00:31:04.881Z",
+  "timestamp": "2026-12-16T00:35:41.913Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17382,7 +17382,7 @@
       "impact": "Low",
       "forecast": "53.5",
       "previous": "53.7",
-      "actual": ""
+      "actual": "54.8"
     },
     {
       "title": "Tertiary Industry Activity m/m",
