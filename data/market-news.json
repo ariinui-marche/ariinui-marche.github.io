@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-16T09:50:51.902Z",
+  "timestamp": "2026-12-16T09:55:40.533Z",
   "items": [
+    {
+      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-16T09:55:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "WEX stock initiated at Neutral by Rothschild Redburn on fleet margin concerns",
       "link": "https://www.investing.com/news/analyst-ratings/wex-stock-initiated-at-neutral-by-rothschild-redburn-on-fleet-margin-concerns-93CH-5089333",
@@ -35,13 +42,6 @@
       "pubDate": "2026-12-16T09:44:53.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T09:43:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
@@ -79,11 +79,39 @@
       "source": "Investing.com"
     },
     {
+      "title": "Gemini Trails 29 Crypto Exchanges Despite Its Nasdaq Listing",
+      "link": "https://beincrypto.com/gemini-trails-29-crypto-exchanges/",
+      "pubDate": "2026-12-16T09:37:27.000Z",
+      "description": "Gemini ranks 30th of 55 crypto exchanges on the BeInCrypto Live Index, behind Tapbit, Swissquote and CoinW, despite its Nasdaq listing.\nThe post Gemini Trails 29 Crypto Exchanges Despite Its Nasdaq Listing appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Banks Moved Money On-Chain in 2026, but Most Kept the Doors Closed",
+      "link": "https://beincrypto.com/banks-tokenization-private-public-blockchains/",
+      "pubDate": "2026-12-16T09:31:27.000Z",
+      "description": "Lloyds, Britain&#8217;s biggest retail bank, has been taking deposits since 1765. This month, it let corporate clients move some of theirs onto a public blockchain. The bank&#8217;s new wallet lets corporate and institutional clients transf",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Robert Kiyosaki&#039;s New Doomsday Call Backfires as Critics Ask Where the Crash Is",
+      "link": "https://beincrypto.com/kiyosaki-historic-stock-crash-critics/",
+      "pubDate": "2026-12-16T09:24:54.000Z",
+      "description": "Rich Dad Poor Dad author Robert Kiyosaki said that a historic stock market crash is finally unfolding. He first predicted it more than two decades ago. However, critics quickly pushed back, noting he has issued similar warnings for years. R",
+      "source": "BeInCrypto"
+    },
+    {
       "title": "15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record",
       "link": "https://beincrypto.com/bitcoin-oldest-coins-record-month/",
       "pubDate": "2026-12-16T09:00:00.000Z",
       "description": "Bitcoin (BTC), left untouched since the network&#8217;s earliest years, just had its busiest month on record. The wave arrived as the price lost nearly a third of its value. Galaxy Research&#8217;s count covers coins that changed wallets, w",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+      "pubDate": "2026-12-16T08:57:04.000Z",
+      "description": "Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Gold Down More Than 1% on Strong Dollar, Fed Rate-Hike Bets",
@@ -100,18 +128,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "AI Bailout Is Unlikely if the Boom Breaks, Mohamed El-Erian Warns",
-      "link": "https://beincrypto.com/ai-bailout-unlikely-el-erian-warns/",
-      "pubDate": "2026-12-16T08:00:00.000Z",
-      "description": "Mohamed El-Erian warns an AI bailout is unlikely, with little fiscal room or appetite to rescue tech if financing breaks.\nThe post AI Bailout Is Unlikely if the Boom Breaks, Mohamed El-Erian Warns appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "AI Bailout Is Unlikely if the Boom Breaks, Mohamed El-Erian Warns",
+      "link": "https://beincrypto.com/ai-bailout-unlikely-el-erian-warns/",
+      "pubDate": "2026-12-16T08:00:00.000Z",
+      "description": "Mohamed El-Erian warns an AI bailout is unlikely, with little fiscal room or appetite to rescue tech if financing breaks.\nThe post AI Bailout Is Unlikely if the Boom Breaks, Mohamed El-Erian Warns appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Triple-A Joins Dubai&#039;s 2026 Rush for VARA Broker-Dealer Licenses",
@@ -140,13 +168,6 @@
       "pubDate": "2026-12-16T07:00:00.000Z",
       "description": "Nvidia stock must double to regain its high. Only 25% of surveyed retail investors expect that within a year.\nThe post Nvidia Stock Must Double, and Retail Investors Expect a Long Wait appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold slips on Fed rate-hike bets",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-      "pubDate": "2026-12-16T06:55:18.000Z",
-      "description": "Gold slips on Fed rate-hike bets&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Rupee treads water as importer dollar bids offset modest inflows",
@@ -188,27 +209,6 @@
       "link": "https://beincrypto.com/morgan-stanley-wilson-buy-the-dip/",
       "pubDate": "2026-12-16T04:00:00.000Z",
       "description": "Morgan Stanley's Mike Wilson says buy the dip, arguing Fed hawkishness has peaked despite two more projected rate hikes.\nThe post Morgan Stanley&#039;s Mike Wilson Says Buy the Dip as Fed Hawkishness Peaks appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "S&#038;P 500 Is 48 Points From a Red Year 2 Months After Record High",
-      "link": "https://beincrypto.com/sp-500-first-red-year-2022/",
-      "pubDate": "2026-12-16T03:30:00.000Z",
-      "description": "The S&#038;P 500 is 0.7% from erasing its 2026 gain, putting its first red year since 2022 in play.\nThe post S&#038;P 500 Is 48 Points From a Red Year 2 Months After Record High appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Retail Crypto Purchases Hit a Three-Month High as Bitcoin Fell 22.6%, New Paybis Data Shows",
-      "link": "https://beincrypto.com/retail-crypto-purchase-hit-high-bitcoin-fell-paybis/",
-      "pubDate": "2026-12-16T03:29:43.000Z",
-      "description": "First-time buyers rose 19.7% on the week before, and purchases stayed above normal on all 11 days from November 30 to December 10 Retail crypto buying on Paybis rose 13.5% above its historical baseline during the week Bitcoin lost 22.6% of ",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "A Whale&#039;s $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
-      "link": "https://beincrypto.com/bitcoin-whale-40x-long-liquidation-risk/",
-      "pubDate": "2026-12-16T02:45:00.000Z",
-      "description": "A trader sitting on about $34 million in losses is betting big on Bitcoin again. The trader, known as AguilaTrades, holds a $68 million long at 40x leverage. Bitcoin traded near $44,570 early Wednesday, about 1.2% above the position&#8217;s",
       "source": "BeInCrypto"
     },
     {
