@@ -334,12 +334,22 @@
   // plans 1 min XAUUSD anciens (avant les 4 jours du direct) : fichier statique `plans/XAUUSD_1.json` de la branche candle-data (scripts/build-plans.mjs), relu au plus toutes les 30 min
   let oldPlans = [], oldG2s = [], oldAt = 0;
   let g2sKey = '', g2sLive = []; // plans « G2S » (g2s.js) sur les barres récentes, recalculés à chaque nouvelle bougie close
+  let g2sAlt = null, g2sAltAt = 0; // bougies journalières XAGUSD, pour la divergence SMT or / argent
+  function g2sAltLoad() {
+    if (g2sAlt && Date.now() - g2sAltAt < 3600000) return g2sAlt;
+    g2sAltAt = Date.now();
+    fetch('./data/candles/1D/XAGUSD.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => { if (j && j.bars) { g2sAlt = j.bars; dirty = true; } })
+      .catch(() => { g2sAltAt = 0; });
+    return g2sAlt;
+  }
   function g2sNow(hist) {
     let end = hist.length;
     if (end && hist[end - 1][0] + 60 > now()) end -= 1;
     if (end < 300 || !window.G2S) return [];
     const key = hist[end - 1][0] + '|' + end;
-    if (key !== g2sKey) { g2sKey = key; try { g2sLive = window.G2S.compute(hist.slice(Math.max(0, end - 30000), end)); } catch (e) { g2sLive = []; } }
+    if (key !== g2sKey) { g2sKey = key; try { g2sLive = window.G2S.compute(hist.slice(Math.max(0, end - 30000), end), g2sAltLoad()); } catch (e) { g2sLive = []; } }
     return g2sLive;
   }
   function oldPlansLoad() {
