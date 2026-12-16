@@ -1,12 +1,82 @@
 {
-  "timestamp": "2026-12-16T14:45:58.406Z",
+  "timestamp": "2026-12-16T14:50:58.520Z",
   "items": [
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T14:40:00.000Z",
+      "pubDate": "2026-12-16T14:48:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Manufacturing PMI falls short of expectations, hints at economic slowdown",
+      "link": "https://www.investing.com/news/economic-indicators/manufacturing-pmi-falls-short-of-expectations-hints-at-economic-slowdown-93CH-5090390",
+      "pubDate": "2026-12-16T14:46:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Earnings call transcript: Nordson tops Q4 2026 forecasts and lifts growth outlook",
+      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-nordson-tops-q4-2026-forecasts-and-lifts-growth-outlook-93CH-5090384",
+      "pubDate": "2026-12-16T14:45:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gold prices drop amid firmer dollar, Fed rate hike expectations",
+      "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "pubDate": "2026-12-16T14:45:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Athos Metals names new CFO, grants 3.2M stock options",
+      "link": "https://www.investing.com/news/company-news/athos-metals-names-new-cfo-grants-32m-stock-options-93CH-5090381",
+      "pubDate": "2026-12-16T14:44:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is SanDisk stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-surging-today-93CH-5090380",
+      "pubDate": "2026-12-16T14:44:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Worthington Q2 FY27 slides: earnings beat drives 11% stock surge",
+      "link": "https://www.investing.com/news/company-news/worthington-q2-fy27-slides-earnings-beat-drives-11-stock-surge-93CH-5090379",
+      "pubDate": "2026-12-16T14:44:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Micron, Apple sign $8.5 billion deal for US-made memory chips",
+      "link": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289",
+      "pubDate": "2026-12-16T14:42:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Erste Group upgrades Walt Disney stock rating on earnings growth outlook",
+      "link": "https://www.investing.com/news/analyst-ratings/erste-group-upgrades-walt-disney-stock-rating-on-earnings-growth-outlook-93CH-5090378",
+      "pubDate": "2026-12-16T14:42:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Stifel reiterates Hinge Health stock Buy rating on strong fundamentals",
+      "link": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-hinge-health-stock-buy-rating-on-strong-fundamentals-93CH-5090374",
+      "pubDate": "2026-12-16T14:42:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Erste Group initiates Anthropic stock coverage with Buy rating",
+      "link": "https://www.investing.com/news/analyst-ratings/erste-group-initiates-anthropic-stock-coverage-with-buy-rating-93CH-5090375",
+      "pubDate": "2026-12-16T14:42:53.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Index-linked Treasury Stock",
@@ -14,76 +84,6 @@
       "pubDate": "2026-12-16T14:30:00.000Z",
       "description": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
       "source": "Bank of England"
-    },
-    {
-      "title": "US lawmakers set to vote on landmark aviation safety legislation",
-      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-set-to-vote-wednesday-on-aviation-safety-legislation-5090069",
-      "pubDate": "2026-12-16T14:19:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BlackRock private credit fund sees fewer withdrawal requests",
-      "link": "https://www.investing.com/news/stock-market-news/blackrock-private-credit-fund-sees-fewer-withdrawal-requests-5090274",
-      "pubDate": "2026-12-16T14:19:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Explainer-The challenges awaiting Gadi Eisenkot, Israel’s new leader",
-      "link": "https://www.investing.com/news/economy-news/explainerthe-challenges-awaiting-gadi-eisenkot-israels-new-leader-5090273",
-      "pubDate": "2026-12-16T14:18:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ares shares rise as firm nears $450 million private credit deal with Marcura",
-      "link": "https://www.investing.com/news/stock-market-news/ares-shares-rise-as-firm-nears-450-million-private-credit-deal-with-marcura-5090268",
-      "pubDate": "2026-12-16T14:16:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Cerebras Systems stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-surging-today-93CH-5090267",
-      "pubDate": "2026-12-16T14:16:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Industrial Production Declines, Misses Expectations",
-      "link": "https://www.investing.com/news/economic-indicators/industrial-production-declines-misses-expectations-93CH-5090263",
-      "pubDate": "2026-12-16T14:16:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Saudi PIF folds Electronic Arts into newly formed Savvy Entertainment giant",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-pif-folds-electronic-arts-into-newly-formed-savvy-entertainment-giant-5090259",
-      "pubDate": "2026-12-16T14:14:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Turkey’s Erdogan says in talks with Indonesia, Russia over S-400 missile systems",
-      "link": "https://www.investing.com/news/stock-market-news/turkeyserdogan-says-in-talks-with-indonesia-russia-over-s400-missile-systems-5090257",
-      "pubDate": "2026-12-16T14:12:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Applied Energetics reports results of annual shareholder meeting",
-      "link": "https://www.investing.com/news/sec-filings/applied-energetics-reports-results-of-annual-shareholder-meeting-93CH-5090256",
-      "pubDate": "2026-12-16T14:12:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-Round-the-clock US stock trading starts slow, but American market rumbles across Asia",
-      "link": "https://www.investing.com/news/economy-news/analysisroundtheclock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia-5089434",
-      "pubDate": "2026-12-16T14:12:41.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Is a China Recession Coming? Why Bank of America Just Put It Back on Its Risk List",
@@ -164,7 +164,7 @@
     },
     {
       "title": "'Dollar decline' is on the cards for 2027 | Market Talk",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcklHT1ZfQVAzNGtTWlRrbVcyR1ktRFUyMUllNWY3bVhBdlJiM2t5V290SWRIbWJOYXpqMGRMZ3NNckJhZTR1SWdPdHdUeTlCNXU0YXIwaFh3bWxPN2F5UmxobzFsWExCYTNOOGlyZ25ZNTd1TzdoamZaRktuTFFoZVJVNi0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KQzRCdUgtN0wxMXJGb0NROGIzczdZVXBFMmRSSUdxUWJ1RUdWMmE1aDA2Unlha3YyX3JfZ3RuRUNnTGs3aGNGLWEyczVWd2lMN2pYTFJiSS15ZkNPS0xRNVQzRzBSRzdrMXJCWUF1blZzSUl3ZENsendaLWl6dw?oc=5",
       "pubDate": "2026-12-16T12:31:06.000Z",
       "description": "'Dollar decline' is on the cards for 2027 | Market Talk&nbsp;&nbsp;Reuters",
       "source": "Reuters"
