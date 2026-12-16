@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-16T14:35:45.553Z",
+  "timestamp": "2026-12-16T14:40:58.427Z",
   "items": [
+    {
+      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-16T14:40:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Index-linked Treasury Stock",
       "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
       "pubDate": "2026-12-16T14:30:00.000Z",
       "description": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
       "source": "Bank of England"
-    },
-    {
-      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T14:30:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "US lawmakers set to vote on landmark aviation safety legislation",
