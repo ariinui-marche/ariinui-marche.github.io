@@ -1,12 +1,47 @@
 {
-  "timestamp": "2026-12-16T03:25:37.530Z",
+  "timestamp": "2026-12-16T03:31:03.992Z",
   "items": [
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T03:22:00.000Z",
+      "pubDate": "2026-12-16T03:28:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400",
+      "pubDate": "2026-12-16T03:18:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei named Time’s ’Person of the Year’",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5088804",
+      "pubDate": "2026-12-16T03:18:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Unity Software CFO sells $2.5M in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/unity-software-cfo-sells-25m-in-company-stock-93CH-5088802",
+      "pubDate": "2026-12-16T03:15:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Exclusive-Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
+      "link": "https://www.investing.com/news/stock-market-news/exclusiveinspurlinked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show-5088792",
+      "pubDate": "2026-12-16T03:12:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
+      "link": "https://www.investing.com/news/stock-market-news/us-fires-air-traffic-controllers-for-time-card-fraud-5088110",
+      "pubDate": "2026-12-16T03:06:54.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "TSMC picks Texas site for $22.6 bln chip plant in Brazos County",
@@ -37,37 +72,9 @@
       "source": "Investing.com"
     },
     {
-      "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
-      "link": "https://www.investing.com/news/stock-market-news/us-fires-air-traffic-controllers-for-time-card-fraud-5088110",
-      "pubDate": "2026-12-16T02:54:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Vail’s proxy fight with hedge fund Oasis drags on, legal challenge likely",
       "link": "https://www.investing.com/news/stock-market-news/oasis-says-vail-shareholders-unequivocally-voted-to-elect-chapek-to-board-5088046",
       "pubDate": "2026-12-16T02:48:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Commercial Vehicle Group director buys $49,000 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/commercial-vehicle-group-director-buys-49000-in-stock-93CH-5088776",
-      "pubDate": "2026-12-16T02:45:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Canton Strategic Holdings CEO buys $88,403 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/canton-strategic-holdings-ceo-buys-88403-in-company-stock-93CH-5088775",
-      "pubDate": "2026-12-16T02:45:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Canton Strategic Holdings COO buys $23,966 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/canton-strategic-holdings-coo-buys-23966-in-common-stock-93CH-5088773",
-      "pubDate": "2026-12-16T02:45:41.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -77,13 +84,6 @@
       "pubDate": "2026-12-16T02:45:00.000Z",
       "description": "A trader sitting on about $34 million in losses is betting big on Bitcoin again. The trader, known as AguilaTrades, holds a $68 million long at 40x leverage. Bitcoin traded near $44,570 early Wednesday, about 1.2% above the position&#8217;s",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Australia’s Westpac warns of rising stress among home and business borrowers",
-      "link": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557",
-      "pubDate": "2026-12-16T02:36:20.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won&#039;t Arrive in Time",
@@ -520,13 +520,6 @@
       "source": "Google News"
     },
     {
-      "title": "Shields sets sights on winning third Olympic gold at LA Games",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVVLNzJQVGlIRnlTaFVGaE9mOFBiZTJVUEd5OTl3V2JjSnlvSkFIb3otQTFZdmh5VHNxZWV3VTJIOTVFWkRwdUxqS1FZR0psUk5NWEJJY3AxYjluVVR2U2dOQTEyRDFrZFNIcHVhSklSTUduaUo0eTdJbFd1Nm1pcHdIRy0xU095VTlubVpKVHRCb05JUkRVZmJhbGtXdkE?oc=5",
-      "pubDate": "2026-12-14T03:27:44.000Z",
-      "description": "Shields sets sights on winning third Olympic gold at LA Games&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXlnNEp5YUZoTVlFZVdqem51RWc0aDRLanNfQ2RPTU1YVmVPNE5tc19wOXNRNGtNTFgya0h4RXVER1ZDbjJZX1RtSDVmeEVLWm5XMWc4b3FnWjFKV08zLS1ZOGFWN3ZMQWRxcm03c0dYZHE4VVdGdVF2b0FUZ2pwZWg5MWZ4MU40WlFJVDROZHRMamV1NllRS01XQ21VOVBpRHZrSHZDLXBiZUNsa25jV0U3a0ljdw?oc=5",
       "pubDate": "2026-12-14T01:23:00.000Z",
@@ -573,6 +566,13 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYURfdnlUcWpXYTRzTlZ6RFpqOEVaU3FmTHJkcUprcUZnbGFVWUJkQWktUEF0MDVXR244bVFCQWVkZmpZbHFSSmNrWFlsQWtZMDByNGRpc242SS1NbXlFZlVmZG8zSy1IaklIS2sxZGZzbzVHX1ZnQ2pUV1dLc2lWYk5GNko4aEIyTTJndXN1eWlFd3JOeFJWSFlXUFljMVNYR1pQNEZTTzBvenZBaVRETg?oc=5",
       "pubDate": "2026-12-11T21:44:25.000Z",
       "description": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejdpMHJnOE5pNW5jTVhZdWIxeHVGbjMxNEdhLVhKXzI0ZDZleVV6LTBzLXpzYlBjY21FZ1lQdHEzV3o3X2xMaENqbGU5WGpSNkwtQnZIY2tQY3FKZnJsS0ZvbndINzRmRkNQTzlZZ0VwSUFTb3ZMSnVTQUpmV1VHdGlmQXMxeTNwUFNBMHBvbEpibjlPaGR0V2dPUEdsWkF5WnkxVHM1VGRQWjlObkJnQUhBTWY?oc=5",
+      "pubDate": "2026-12-11T21:10:07.000Z",
+      "description": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
