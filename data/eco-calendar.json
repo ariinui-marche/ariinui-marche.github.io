@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T08:15:52.933Z",
+  "timestamp": "2026-12-16T08:20:48.999Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17445,7 +17445,7 @@
       "impact": "Medium",
       "forecast": "47.9",
       "previous": "47.9",
-      "actual": ""
+      "actual": "48.7"
     },
     {
       "title": "French Flash Services PMI",
@@ -17454,7 +17454,7 @@
       "impact": "Medium",
       "forecast": "48.1",
       "previous": "46.6",
-      "actual": ""
+      "actual": "45.9"
     },
     {
       "title": "German Flash Manufacturing PMI",
