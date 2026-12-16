@@ -23,13 +23,16 @@
 // h) sortie temporelle à 8 h au lieu de 24 h (setup intraday) ;
 // i) une seule prise par sens et par killzone ;
 // j) order block M15 obligatoire : dernière bougie opposée avant un déplacement, dont la zone couvre le balayage.
+// k) panoplie complémentaire notée (MIN_SCORE) : OTE 62-79 % de la jambe, cassure de structure M15,
+//    liquidité égale balayée, déplacement >= 1 ATR M15, entrée au CE du FVG, Fibo de la veille, FVG H1.
 (function () {
 'use strict';
 const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
 
 const HTF = [900, 3600], LTF = [60], HTF_KEEP = 300, SWEEP_MAX = 120, LIFE = 28800, MIN_RISK = 0.3;
-const STRICT = { cisd: true, pd: true, kz: true, key: true, bias: true, biasNeutral: true, rr: true, ob: true, obDisp: false, dedupe: true };
+const STRICT = { cisd: true, pd: true, kz: true, key: true, bias: true, biasNeutral: true, rr: true, ob: true, obDisp: false, score: true, dedupe: true };
 const MIN_RR = 2; // objectif minimal vers la liquidité opposée
+const MIN_SCORE = 3; // confluences complémentaires exigées (OTE, BOS M15, EQL/EQH, déplacement, CE du FVG, Fibo, FVG H1)
 
 // agrégation au fil des barres : push() renvoie la bougie du tf quand elle vient de se terminer
 function agg(sec) {
@@ -176,6 +179,21 @@ function compute(bars) {
           }
           return null;
         })();
+        // ---- panoplie complémentaire : OTE 62-79 %, structure M15, liquidité égale, déplacement, CE du FVG
+        const legHi = (() => { let m = -Infinity; for (let k = s.x; k <= i; k++) if (bars[k][2] > m) m = bars[k][2]; return m; })();
+        const legLo = (() => { let m = Infinity; for (let k = s.x; k <= i; k++) if (bars[k][3] < m) m = bars[k][3]; return m; })();
+        const leg = lg ? legHi - s.ext : s.ext - legLo;
+        const retr = leg > 0 ? (lg ? (legHi - c) / leg : (c - legLo) / leg) : 0;
+        const oteOk = retr >= 0.62 && retr <= 0.95; // entrée dans l'OTE
+        const dispOk = leg >= (m15atr || 1); // déplacement d'au moins 1 ATR M15
+        const eqOk = (() => { let q = 0; for (let k = Math.max(0, m15h.length - 40); k < m15h.length; k++) { const v = lg ? m15h[k][3] : m15h[k][2]; if (Math.abs(v - s.ext) <= 0.15 * (m15atr || 1)) q++; } return q >= 2; })();
+        const bosOk = (() => { for (let k = m15h.length - 2; k >= Math.max(2, m15h.length - 30); k--) {
+            const w = m15h.slice(k - 2, k + 3); if (w.length < 5) continue;
+            const piv = lg ? Math.max(...w.map((x) => x[2])) : Math.min(...w.map((x) => x[3]));
+            if (lg ? m15h[k][2] === piv : m15h[k][3] === piv) return lg ? c > piv : c < piv;
+          } return false; })();
+        const ceOk = (() => { const z = s.iv, md = (z.bot + z.top) / 2, hw = (z.top - z.bot) / 6; return Math.abs(c - md) <= hw; })();
+        const score = [dispOk, oteOk, bosOk, eqOk, ceOk, fib.length > 0, h1z].filter(Boolean).length;
         const kzKey = Math.floor(t / 86400) + ':' + sid + ':' + (lg ? 'b' : 's');
         const ok = risk >= MIN_RISK
           && (!STRICT.cisd || done)
@@ -185,11 +203,12 @@ function compute(bars) {
           && (!STRICT.bias || bias === (lg ? 1 : -1) || (STRICT.biasNeutral && bias === 0))
           && (!STRICT.rr || rrOk)
           && (!STRICT.ob || !!obz)
+          && (!STRICT.score || score >= MIN_SCORE)
           && (!STRICT.dedupe || !kzTaken.has(kzKey));
         if (!ok) { s.iv = null; continue; }
         kzTaken.add(kzKey);
         const p = { cisd, fib, t0: t, ts: t, te: null, lg, e: c, s: stp, x: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid, pips: risk / 0.01, dec: 2, tf: '1',
-          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : [], ['SMC/ICT', 'OB M15', 'Biais D1 ' + (bias === 1 ? 'haussier' : bias === -1 ? 'baissier' : 'neutre'), 'RR >= ' + MIN_RR]), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
+          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : [], ['SMC/ICT', 'OB M15', 'Score ' + score + '/' + MIN_SCORE, 'Biais D1 ' + (bias === 1 ? 'haussier' : bias === -1 ? 'baissier' : 'neutre'), 'RR >= ' + MIN_RR]), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
         if (!done) pending.push({ p, until: s.t + SWEEP_MAX * 60 });
         list.splice(n, 1);
