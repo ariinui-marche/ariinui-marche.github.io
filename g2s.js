@@ -21,13 +21,14 @@
 // f) objectif d'au moins 2R vers la liquidité opposée (veille, 15m, 1H, 4H) sinon plan ignoré ;
 // g) stop derrière la mèche du balayage + 0,1 ATR (et non au bord du FVG) ;
 // h) sortie temporelle à 8 h au lieu de 24 h (setup intraday) ;
-// i) une seule prise par sens et par killzone.
+// i) une seule prise par sens et par killzone ;
+// j) order block M15 obligatoire : dernière bougie opposée avant un déplacement, dont la zone couvre le balayage.
 (function () {
 'use strict';
 const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
 
 const HTF = [900, 3600], LTF = [60], HTF_KEEP = 300, SWEEP_MAX = 120, LIFE = 28800, MIN_RISK = 0.3;
-const STRICT = { cisd: true, pd: true, kz: true, key: true, bias: true, biasNeutral: true, rr: true, dedupe: true };
+const STRICT = { cisd: true, pd: true, kz: true, key: true, bias: true, biasNeutral: true, rr: true, ob: true, obDisp: false, dedupe: true };
 const MIN_RR = 2; // objectif minimal vers la liquidité opposée
 
 // agrégation au fil des barres : push() renvoie la bougie du tf quand elle vient de se terminer
@@ -58,7 +59,9 @@ function compute(bars) {
   const keys = [['15m', (t) => Math.floor(t / 900)], ['1H', (t) => Math.floor(t / 3600)], ['4H', K.h4], ['D', K.d1]].map(([nm, f]) => ({ nm, f, k: null, h: 0, l: 0, ph: null, pl: null }));
   const htf = HTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
   const ltf = LTF.map((s) => ({ s, push: agg(s), c: [], g: [] }));
-  const plans = [], open = [], pending = [], kzTaken = new Set(); // une prise par sens et par killzone // pending : plans dont le CISD n'est pas encore franchi
+  const plans = [], open = [], pending = [], kzTaken = new Set(); // une prise par sens et par killzone
+  const m15h = []; // bougies M15 closes, pour les order blocks
+  let m15atr = 0; // pending : plans dont le CISD n'est pas encore franchi
   const setups = { 1: [], '-1': [] };
   let atr = 0;
   let dk = null, day = null, prevDay = null; const dhist = []; // journées closes, pour le biais D1 // journée en cours et veille (découpage du courtier), pour les Fibo 38 / 50 / 61 %
@@ -159,6 +162,20 @@ function compute(bars) {
         if (prevDay) { ups.push(prevDay[1]); dns.push(prevDay[2]); }
         for (const k of keys) { if (k.ph !== null) ups.push(k.ph); if (k.pl !== null) dns.push(k.pl); }
         const rrOk = risk > 0 && (lg ? ups.some((v) => v >= c + MIN_RR * risk) : dns.some((v) => v <= c - MIN_RR * risk));
+        // order block M15 : dernière bougie opposée avant un déplacement, dont la zone couvre le balayage/le stop
+        const obz = (() => {
+          const tol = 0.5 * atr, lo = Math.min(s.iv.bot, stp) - tol, hi = Math.max(s.iv.top, c) + tol; // zone d'entrée : IFVG + stop
+          for (let k = m15h.length - 3; k >= Math.max(0, m15h.length - 40); k--) {
+            const b = m15h[k], nx = m15h[k + 1];
+            if (!nx) continue;
+            if (!(lg ? b[4] < b[1] : b[4] > b[1])) continue; // bougie opposée au sens du plan
+            const top = Math.max(b[1], b[4]), bot = Math.min(b[1], b[4]);
+            if (top < lo || bot > hi) continue;
+            if (STRICT.obDisp && (lg ? nx[4] - nx[1] : nx[1] - nx[4]) < 0.5 * (m15atr || 1)) continue; // déplacement optionnel // déplacement qui suit
+            return { bot, top };
+          }
+          return null;
+        })();
         const kzKey = Math.floor(t / 86400) + ':' + sid + ':' + (lg ? 'b' : 's');
         const ok = risk >= MIN_RISK
           && (!STRICT.cisd || done)
@@ -167,11 +184,12 @@ function compute(bars) {
           && (!STRICT.key || fib.length > 0 || h1z)
           && (!STRICT.bias || bias === (lg ? 1 : -1) || (STRICT.biasNeutral && bias === 0))
           && (!STRICT.rr || rrOk)
+          && (!STRICT.ob || !!obz)
           && (!STRICT.dedupe || !kzTaken.has(kzKey));
         if (!ok) { s.iv = null; continue; }
         kzTaken.add(kzKey);
         const p = { cisd, fib, t0: t, ts: t, te: null, lg, e: c, s: stp, x: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid, pips: risk / 0.01, dec: 2, tf: '1',
-          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : [], ['SMC/ICT', 'Biais D1 ' + (bias === 1 ? 'haussier' : bias === -1 ? 'baissier' : 'neutre'), 'RR >= ' + MIN_RR]), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
+          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : [], ['SMC/ICT', 'OB M15', 'Biais D1 ' + (bias === 1 ? 'haussier' : bias === -1 ? 'baissier' : 'neutre'), 'RR >= ' + MIN_RR]), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
         if (!done) pending.push({ p, until: s.t + SWEEP_MAX * 60 });
         list.splice(n, 1);
@@ -185,6 +203,7 @@ function compute(bars) {
         q.c.push(bar); if (q.c.length > 3) q.c.shift();
         const g = gap(q.c);
         if (g) q.g.push(g);
+        if (q.s === 900) { m15h.push(bar); if (m15h.length > 80) m15h.shift(); m15atr = m15atr ? m15atr + ((bar[2] - bar[3]) - m15atr) / Math.min(m15h.length, 14) : bar[2] - bar[3]; }
       }
       while (q.g.length && t - q.g[0].mid > HTF_KEEP * q.s) q.g.shift();
     }
