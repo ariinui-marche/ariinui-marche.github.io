@@ -1,38 +1,80 @@
 {
-  "timestamp": "2026-12-16T07:25:37.150Z",
+  "timestamp": "2026-12-16T07:31:06.044Z",
   "items": [
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T07:22:59.000Z",
+      "pubDate": "2026-12-16T07:30:20.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "UK inflation unexpectedly holds at 3.6% in November",
+      "link": "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
+      "pubDate": "2026-12-16T07:24:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
+      "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "pubDate": "2026-12-16T07:23:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SThree lifts profit outlook as new business momentum builds",
+      "link": "https://www.investing.com/news/earnings/sthree-lifts-profit-outlook-as-new-business-momentum-builds-5089088",
+      "pubDate": "2026-12-16T07:23:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
+      "pubDate": "2026-12-16T07:20:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
-      "pubDate": "2026-12-16T07:16:48.000Z",
-      "description": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Guggenheim initiates Agomab stock with Buy, sets $35 target",
-      "link": "https://www.investing.com/news/analyst-ratings/guggenheim-initiates-agomab-stock-with-buy-sets-35-target-93CH-5089066",
-      "pubDate": "2026-12-16T07:03:01.000Z",
+      "link": "https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086",
+      "pubDate": "2026-12-16T07:18:23.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Park Hotels & Resorts stock initiated at Outperform by Baird with $18 target",
-      "link": "https://www.investing.com/news/analyst-ratings/park-hotels--resorts-stock-initiated-at-outperform-by-baird-with-18-target-93CH-5089065",
-      "pubDate": "2026-12-16T07:02:51.000Z",
+      "title": "Beta Bionics CEO sells $114,440 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/beta-bionics-ceo-sells-114440-in-company-stock-93CH-5089085",
+      "pubDate": "2026-12-16T07:16:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Gerresheimer shares rise 5% on private equity takeover interest",
-      "link": "https://www.investing.com/news/stock-market-news/gerresheimer-shares-rise-5-on-private-equity-takeover-interest-93CH-5089063",
-      "pubDate": "2026-12-16T07:01:27.000Z",
+      "title": "Meta launches AI agent Muse in India",
+      "link": "https://www.investing.com/news/stock-market-news/meta-launches-ai-agent-muse-in-india-5089076",
+      "pubDate": "2026-12-16T07:12:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK inflation holds at 3.6% ahead of Bank of England decision",
+      "link": "https://www.investing.com/news/economic-indicators/uk-inflation-holds-at-36-ahead-of-bank-of-england-decision-5089074",
+      "pubDate": "2026-12-16T07:10:10.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil holds near 4-mth lows amid supply glut concerns; U.S. inventory in focus",
+      "link": "https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736",
+      "pubDate": "2026-12-16T07:09:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "China Resources Beer stock rating upgraded by Bernstein SocGen on premium growth",
+      "link": "https://www.investing.com/news/analyst-ratings/china-resources-beer-stock-rating-upgraded-by-bernstein-socgen-on-premium-growth-93CH-5089071",
+      "pubDate": "2026-12-16T07:08:54.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -42,48 +84,6 @@
       "pubDate": "2026-12-16T07:00:00.000Z",
       "description": "Nvidia stock must double to regain its high. Only 25% of surveyed retail investors expect that within a year.\nThe post Nvidia Stock Must Double, and Retail Investors Expect a Long Wait appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Why is HSBC  Hong Kong stock falling today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-hsbc--hong-kong-stock-falling-today-93CH-5089053",
-      "pubDate": "2026-12-16T06:58:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Thyssenkrupp nucera FY sales drop as hydrogen business slows",
-      "link": "https://www.investing.com/news/stock-market-news/thyssenkrupp-nucera-fy-sales-drop-as-hydrogen-business-slows-93CH-5089052",
-      "pubDate": "2026-12-16T06:57:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Rhythm Pharmaceuticals stock rating cut by William Blair on AstraZeneca deal",
-      "link": "https://www.investing.com/news/analyst-ratings/rhythm-pharmaceuticals-stock-rating-cut-by-william-blair-on-astrazeneca-deal-93CH-5089051",
-      "pubDate": "2026-12-16T06:56:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Jefferies sets Dec-27 Nifty target at 29,500 on earnings growth",
-      "link": "https://www.investing.com/news/stock-market-news/jefferies-sets-dec27-nifty-target-at-29500-on-earnings-growth-93CH-5089049",
-      "pubDate": "2026-12-16T06:54:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "STMicroelectronics launches ST Lumiere, acquires laser tech from Almae",
-      "link": "https://www.investing.com/news/stock-market-news/stmicroelectronics-launches-st-lumiere-acquires-laser-tech-from-almae-93CH-5089042",
-      "pubDate": "2026-12-16T06:51:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "CareDx stock gets Buy rating, $110 target from TD Cowen on transplant growth",
-      "link": "https://www.investing.com/news/analyst-ratings/caredx-stock-gets-buy-rating-110-target-from-td-cowen-on-transplant-growth-93CH-5089025",
-      "pubDate": "2026-12-16T06:50:56.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Rupee treads water as importer dollar bids offset modest inflows",
