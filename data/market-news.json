@@ -1,80 +1,87 @@
 {
-  "timestamp": "2026-12-16T18:40:51.048Z",
+  "timestamp": "2026-12-16T18:50:50.003Z",
   "items": [
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-16T18:44:33.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T18:33:01.000Z",
+      "pubDate": "2026-12-16T18:43:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "DraftKings stock hits 52-week low at 15.42 USD",
-      "link": "https://www.investing.com/news/company-news/draftkings-stock-hits-52week-low-at-1542-usd-93CH-5090697",
-      "pubDate": "2026-12-16T18:25:08.000Z",
+      "title": "Radware stock hits all-time high at 44.64 USD",
+      "link": "https://www.investing.com/news/company-news/radware-stock-hits-alltime-high-at-4464-usd-93CH-5090723",
+      "pubDate": "2026-12-16T18:43:19.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Analysis-Round-the-clock US stock trading starts slow, but American market rumbles across Asia",
-      "link": "https://www.investing.com/news/economy-news/analysisroundtheclock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia-5089434",
-      "pubDate": "2026-12-16T18:25:00.000Z",
+      "title": "USDA’s $8 billion diesel aid for farmers to come in February, farm chief says",
+      "link": "https://www.investing.com/news/commodities-news/usdas-8-billion-diesel-aid-for-farmers-to-come-in-february-farm-chief-says-5090716",
+      "pubDate": "2026-12-16T18:42:52.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "’Get some sleep over Christmas,’ Anthropic co-founder warns as AI accelerates",
-      "link": "https://www.investing.com/news/stock-market-news/get-some-sleep-over-christmas-anthropic-cofounder-warns-as-ai-accelerates-5090696",
-      "pubDate": "2026-12-16T18:24:58.000Z",
+      "title": "QCR Holdings ends blackout period for 401(k) plan participants",
+      "link": "https://www.investing.com/news/sec-filings/qcr-holdings-ends-blackout-period-for-401k-plan-participants-93CH-5090722",
+      "pubDate": "2026-12-16T18:42:50.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Wall Street holding gains as stocks find some footing after volatile trading",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5088692",
-      "pubDate": "2026-12-16T18:24:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Royal Gold at virtual non-deal roadshow: growth pipeline deepens",
-      "link": "https://www.investing.com/news/transcripts/royal-gold-at-virtual-nondeal-roadshow-growth-pipeline-deepens-93CH-5090694",
-      "pubDate": "2026-12-16T18:21:11.000Z",
+      "title": "French government survives no-confidence votes",
+      "link": "https://www.investing.com/news/economy-news/french-government-survives-noconfidence-votes-5090718",
+      "pubDate": "2026-12-16T18:37:50.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections",
       "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-bid-to-364-billion-after-two-rejections-5090590",
-      "pubDate": "2026-12-16T18:19:15.000Z",
+      "pubDate": "2026-12-16T18:37:31.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Nvidia shifts some of Healthcare VP Powell’s duties to Rory Kelleher, source says",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-shifts-some-vp-duties-while-kimberly-powell-is-on-leave-bloomberg-news-reports-5090575",
-      "pubDate": "2026-12-16T18:18:59.000Z",
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
+      "pubDate": "2026-12-16T18:37:12.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say",
-      "link": "https://www.investing.com/news/economy-news/exclusiveopenai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say-5090475",
-      "pubDate": "2026-12-16T18:18:28.000Z",
+      "title": "Ciena shares jump 9% as Susquehanna initiates coverage at Positive",
+      "link": "https://www.investing.com/news/stock-market-news/ciena-shares-jump-9-as-susquehanna-initiates-coverage-at-positive-5090713",
+      "pubDate": "2026-12-16T18:31:39.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "CareDx shares jump following bullish TD Cowen coverage initiation",
-      "link": "https://www.investing.com/news/stock-market-news/caredx-shares-jump-following-bullish-td-cowen-coverage-initiation-5090693",
-      "pubDate": "2026-12-16T18:15:34.000Z",
+      "title": "Bank of America, others to pay $408 million to US cities in municipal bonds case",
+      "link": "https://www.investing.com/news/economy-news/bank-of-america-others-to-pay-408-million-to-us-cities-in-municipal-bonds-case-5090711",
+      "pubDate": "2026-12-16T18:31:05.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Databricks’ valuation soars to $236 billion as investors chase AI growth",
-      "link": "https://www.investing.com/news/stock-market-news/databricks-valued-at-236-billion-in-latest-funding-round-5090133",
-      "pubDate": "2026-12-16T18:12:44.000Z",
+      "title": "McKesson executive sells $1.24 million in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/mckesson-executive-sells-124-million-in-company-stock-93CH-5090710",
+      "pubDate": "2026-12-16T18:31:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "NODES Expands Its Reputation Advisory Practice With Crisis Management Services",
+      "link": "https://www.investing.com/news/press-releases/nodes-expands-its-reputation-advisory-practice-with-crisis-management-services-5090709",
+      "pubDate": "2026-12-16T18:30:55.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -84,13 +91,6 @@
       "pubDate": "2026-12-16T17:53:39.000Z",
       "description": "Japanese Bitcoin treasury firm Metaplanet moved 8,410 BTC to Coinbase Prime in about 18 hours. The coins were worth roughly $380 million, according to on-chain data. That pushes its deposits to about half its holdings, even as rival treasur",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T17:30:32.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
@@ -290,7 +290,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -444,7 +444,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -521,8 +521,8 @@
     },
     {
       "title": "Gold-colored Trump statue greets visitors at G20 venue in Florida",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkttOUoyRk80VnFaTlo3RS1qOHlvYk9tX2RkRFZETS1DSzZtd2c3amViZnRpVXF0SHA2NndQbk5hNURxQWJQbTZGMGRNcXJqTHM4VXRObWRhNlNPOXhlZ0N6SHlFUGw2M1JDOHBiQXhaZUx0X0xBVk5VWmd2dWd1d2hJQnNmdkZwb1NNU1NiSHhnWEJsSmc?oc=5",
-      "pubDate": "2026-12-14T18:49:49.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JTVhweThwS2MwRlJUaTJKYV9TcmpEWGQ3MGN0VTVKb1M3eDRBeWhHcGo4czZrRWFCUnVjQWRqbng3WlUxWG14a242Nm1BM2xWU2R0enZTQ0tPcXQzRDZBdWZQazhXc0E?oc=5",
+      "pubDate": "2026-12-14T18:51:28.000Z",
       "description": "Gold-colored Trump statue greets visitors at G20 venue in Florida&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
@@ -584,21 +584,21 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan Accounts (December 10)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "pubDate": "2026-12-14T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Tankan (Dec.): Summary and Outline",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "pubDate": "2026-12-13T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
