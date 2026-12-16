@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-16T18:50:50.003Z",
+  "timestamp": "2026-12-16T18:55:38.012Z",
   "items": [
+    {
+      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-16T18:52:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
       "pubDate": "2026-12-16T18:44:33.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
-    },
-    {
-      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T18:43:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Radware stock hits all-time high at 44.64 USD",
@@ -520,13 +520,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Gold-colored Trump statue greets visitors at G20 venue in Florida",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JTVhweThwS2MwRlJUaTJKYV9TcmpEWGQ3MGN0VTVKb1M3eDRBeWhHcGo4czZrRWFCUnVjQWRqbng3WlUxWG14a242Nm1BM2xWU2R0enZTQ0tPcXQzRDZBdWZQazhXc0E?oc=5",
-      "pubDate": "2026-12-14T18:51:28.000Z",
-      "description": "Gold-colored Trump statue greets visitors at G20 venue in Florida&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "ECB selects design for new euro banknotes",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
       "pubDate": "2026-12-14T16:40:00.000Z",
@@ -579,6 +572,13 @@
       "title": "2026-12-14 - Data portal - Important monetary policy data, 14 December 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261214_gwd",
       "pubDate": "2026-12-14T09:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "2026-12-14 - Press release\t - SNB adjusts remuneration of sight deposits",
+      "link": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261214",
+      "pubDate": "2026-12-14T08:30:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
