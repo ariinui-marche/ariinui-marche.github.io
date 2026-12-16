@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-16T03:10:51.354Z",
+  "timestamp": "2026-12-16T03:15:50.317Z",
   "items": [
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T03:09:59.000Z",
+      "pubDate": "2026-12-16T03:12:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -70,6 +70,13 @@
       "pubDate": "2026-12-16T02:45:41.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "A Whale&#039;s $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
+      "link": "https://beincrypto.com/bitcoin-whale-40x-long-liquidation-risk/",
+      "pubDate": "2026-12-16T02:45:00.000Z",
+      "description": "A trader sitting on about $34 million in losses is betting big on Bitcoin again. The trader, known as AguilaTrades, holds a $68 million long at 40x leverage. Bitcoin traded near $44,570 early Wednesday, about 1.2% above the position&#8217;s",
+      "source": "BeInCrypto"
     },
     {
       "title": "Australia’s Westpac warns of rising stress among home and business borrowers",
@@ -231,13 +238,6 @@
       "pubDate": "2026-12-15T14:55:07.000Z",
       "description": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
-    },
-    {
-      "title": "Gate Officially Integrates Zero, Deepening Its Multi-Chain Web3 Infrastructure Strategy",
-      "link": "https://beincrypto.com/gate-officially-integrates-zero/",
-      "pubDate": "2026-12-15T14:43:38.000Z",
-      "description": "Gate has announced the official integration of Zero, enabling users to manage, send, receive, and bridge on-chain assets on LayerZero&#8217;s blockchain, which launched on mainnet on December 2. This integration further expands Gate Web3&#8",
-      "source": "BeInCrypto"
     },
     {
       "title": "China’s Record Dollar Receipts Signal Source of Yuan Support - Bloomberg",
