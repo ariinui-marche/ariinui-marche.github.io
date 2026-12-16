@@ -8,11 +8,19 @@
 // Entrée = clôture de la bougie qui SUIT la bougie inverse (le FVG inverse n'existe qu'à ce moment-là : aucun regard vers la suite). Le CISD est seulement
 // repéré (p.cisd : niveau = ouverture de la série de bougies qui a conduit au balayage, franchi en clôture dans les 2 h).
 // Stop = début de la 1re bougie du FVG inverse (son bas à l'achat, son haut à la vente) ; plan fermé au stop ou après 24 h. Fonction pure (navigateur et Node).
+
+// Filtre SMC / ICT (2026-12-16) : un plan n'est émis que si la confluence est nette —
+// a) CISD confirmé (le changement de structure a bien eu lieu) ;
+// b) achat en discount / vente en premium du range de la veille (équilibre = 50 %) ;
+// c) entrée dans une killzone (Asie, Londres, NY AM, NY Lunch) ;
+// d) niveau clé : un Fibo 38/50/61 % de la veille touché entre le balayage et l'entrée, ou le balayage pris dans un FVG H1.
+// Chaque condition est réglable dans STRICT (false = condition ignorée).
 (function () {
 'use strict';
 const root = typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : globalThis;
 
 const HTF = [900, 3600], LTF = [60], HTF_KEEP = 300, SWEEP_MAX = 120, LIFE = 86400, MIN_RISK = 0.3;
+const STRICT = { cisd: true, pd: true, kz: true, key: true };
 
 // agrégation au fil des barres : push() renvoie la bougie du tf quand elle vient de se terminer
 function agg(sec) {
@@ -101,7 +109,7 @@ function compute(bars) {
         let a = i; while (a > 0 && i - a < 60 && !against(bars[a])) a--;
         while (a > 0 && i - a < 120 && against(bars[a - 1])) a--;
         const zones = [];
-        for (const q of htf) for (const g of q.g) if (ext <= g.top && ext >= g.bot && g.top - g.bot >= atr) zones.push(g);
+        for (const q of htf) for (const g of q.g) if (ext <= g.top && ext >= g.bot && g.top - g.bot >= atr) zones.push({ bull: g.bull, bot: g.bot, top: g.top, mid: g.mid, sec: q.s });
         const top = taken[taken.length - 1];
         const ns = { x: i, t, ext, nm: top.nm, lvl: bars[a][1], lvlT: bars[a][0], zones, iv: null, atr };
         if (ns.zones.length) list.push(ns);
@@ -132,8 +140,13 @@ function compute(bars) {
         let done = false; // CISD déjà franchi avant ou sur la bougie d'entrée ?
         const cisd = { t1: s.lvlT, t2: null, v: s.lvl };
         for (let k = s.x + 1; k <= i && !done; k++) if (lg ? bars[k][4] > s.lvl : bars[k][4] < s.lvl) { cisd.t2 = bars[k][0]; done = true; }
+        // ---- filtre SMC / ICT (conditions réglables dans STRICT, en tête de fichier)
+        const sid = CDX.sidOf(CDX.hourLoc(t)), mid = prevDay ? (prevDay[1] + prevDay[2]) / 2 : null;
+        const h1z = s.zones.some((z) => z.sec === 3600); // balayage dans un déséquilibre H1
+        const ok = (!STRICT.cisd || done) && (!STRICT.pd || mid === null || (lg ? c <= mid : c >= mid)) && (!STRICT.kz || sid !== 0) && (!STRICT.key || fib.length > 0 || h1z);
+        if (!ok) { s.iv = null; continue; }
         const p = { cisd, fib, t0: t, ts: t, te: null, lg, e: c, s: stop, x: s.ext, pic: 0, vis: true, g2s: true, kind: 'g2s', dx: false, end: null, sid: CDX.sidOf(CDX.hourLoc(t)), pips: Math.abs(c - stop) / 0.01, dec: 2, tf: '1',
-          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : []), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
+          ifvg: { t1: s.iv.t1, t2: s.iv.t2, bot: s.iv.bot, top: s.iv.top }, info: { sw: s.nm, swAge: i - s.x, conf: ['FVG M15/H1', 'IFVG ' + s.iv.tf + 'm'].concat(done ? ['CISD'] : [], ['SMC/ICT']), levels: [fib.length ? 'Fibo ' + fib.join(' / ') + '%' : 'no Fibo'] } };
         plans.push(p); open.push(p);
         if (!done) pending.push({ p, until: s.t + SWEEP_MAX * 60 });
         list.splice(n, 1);
