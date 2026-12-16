@@ -1,19 +1,40 @@
 {
-  "timestamp": "2026-12-16T13:55:47.894Z",
+  "timestamp": "2026-12-16T14:01:33.491Z",
   "items": [
+    {
+      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-16T14:00:23.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "pubDate": "2026-12-16T14:00:00.000Z",
+      "description": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "2026-12-16 - Publications - Quarterly Bulletin 4/2026",
+      "link": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett",
+      "pubDate": "2026-12-16T14:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "2026-12-16 - Data portal - Selected data from the Quarterly Bulletin 4/2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261216_qh",
+      "pubDate": "2026-12-16T14:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "If Everyone Is Trading Stock Perps, Why Bother With Tokenized Shares?",
       "link": "https://beincrypto.com/stock-perps-vs-tokenized-shares-ceos-react/",
       "pubDate": "2026-12-16T13:49:58.000Z",
       "description": "Stock perps trading tops $200 billion a week. Two CEOs explain why tokenized shares still matter for ownership, dividends and collateral.\nThe post If Everyone Is Trading Stock Perps, Why Bother With Tokenized Shares? appeared first on BeInC",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T13:47:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Dollar holds gains after flat U.S. retail sales; sterling slips on soft UK CPI",
@@ -562,20 +583,6 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "2026-12-14 - Data portal - IMF SDDS Plus, 14 December 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261214_sddsplus",
-      "pubDate": "2026-12-14T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUtqNGg5bGF3QkMxSEFrdHlkYlFUYl9qSHlFbXZTUEhGRnoxd29ubl9YeGx2V1FnYjUzZHJXWkx5NDZWRTE2SU5NTnVRbUxNUjhubGJXMXpLVlFEb2pEQU9jSVRXRVdWYkI2MEFTME5mWXpBX0docXRDYnlaNHBCUGRMWk9LaUFMNEotd3JsSWg1TzEwak1iY1BIZVhRN1ZmM3JqTFJzYkEtcDUySUo3eUVDOEw?oc=5",
-      "pubDate": "2026-12-14T05:44:00.000Z",
-      "description": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
       "title": "Bank of Japan Accounts (December 10)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "pubDate": "2026-12-14T01:00:00.000Z",
@@ -637,13 +644,6 @@
       "pubDate": "2026-12-10T05:45:00.000Z",
       "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
       "source": "Reserve Bank of Australia"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "pubDate": "2026-12-09T19:00:00.000Z",
-      "description": "Federal Reserve issues FOMC statement",
-      "source": "Federal Reserve"
     },
     {
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
