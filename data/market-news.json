@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T02:40:51.235Z",
+  "timestamp": "2026-12-16T02:45:48.652Z",
   "items": [
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,34 @@
       "pubDate": "2026-12-16T02:40:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Australia’s Westpac warns of rising stress among home and business borrowers",
+      "link": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557",
+      "pubDate": "2026-12-16T02:36:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Verisk Analytics CFO sells $84,852 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/verisk-analytics-cfo-sells-84852-in-common-stock-93CH-5088766",
+      "pubDate": "2026-12-16T02:30:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won&#039;t Arrive in Time",
+      "link": "https://beincrypto.com/ethereum-staking-exit-queue-eip-8061/",
+      "pubDate": "2026-12-16T02:26:49.000Z",
+      "description": "Ethereum&#8217;s faster staking exits will likely come too late for the 1.44 million ETH now queued. Developers began testing the upgrade on Tuesday, but they tentatively target mainnet for January 26. The backlog is worth about $2 billion,",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "OpenAI urged U.S. lawmakers to review AI data sales to China - Business Insider",
+      "link": "https://www.investing.com/news/stock-market-news/openai-urged-us-lawmakers-to-review-ai-data-sales-to-china--business-insider-5088756",
+      "pubDate": "2026-12-16T02:24:37.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Dollar holds ground as traders brace for more rate rises",
@@ -72,27 +100,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Oil prices edge higher on US inventory draw",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
-      "pubDate": "2026-12-16T02:06:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil holds near 4-mth lows amid supply glut concerns; U.S. inventory in focus",
-      "link": "https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736",
-      "pubDate": "2026-12-16T02:06:29.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "RBC completes Yarra Capital Management acquisition in Australia",
-      "link": "https://www.investing.com/news/company-news/rbc-completes-yarra-capital-management-acquisition-in-australia-93CH-5088734",
-      "pubDate": "2026-12-16T02:04:28.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Treasuries Outperforming Stocks as S&#038;P 500 Ratio Hits Lowest Since June",
       "link": "https://beincrypto.com/treasuries-outperforming-stocks-sp-500-ratio/",
       "pubDate": "2026-12-16T02:00:00.000Z",
@@ -107,18 +114,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-15T22:30:46.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
       "link": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/",
       "pubDate": "2026-12-15T22:30:00.000Z",
       "description": "JPMorgan added Microsoft stock to its focus list after a 24% drop, saying OpenAI fears hitting Azure are overdone.\nThe post 24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone appeared first on BeInCrypto.",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-15T22:22:16.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes - Bloomberg",
@@ -223,13 +230,6 @@
       "link": "https://beincrypto.com/gate-officially-integrates-zero/",
       "pubDate": "2026-12-15T14:43:38.000Z",
       "description": "Gate has announced the official integration of Zero, enabling users to manage, send, receive, and bridge on-chain assets on LayerZero&#8217;s blockchain, which launched on mainnet on December 2. This integration further expands Gate Web3&#8",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Gate Platform Token GT Expands Across Four External Blockchain Networks, Advancing an Open Financial Network",
-      "link": "https://beincrypto.com/gate-platform-gt-token-expands-four-external-blockchain/",
-      "pubDate": "2026-12-15T14:34:37.000Z",
-      "description": "Gate has announced the successful deployment of its platform token, GateToken (GT), across four external blockchain networks: Ethereum, BNB Chain (BSC), Solana, and Robinhood Chain. Alongside these deployments, Gate is advancing on-chain li",
       "source": "BeInCrypto"
     },
     {
@@ -569,10 +569,10 @@
       "source": "Google News"
     },
     {
-      "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejdpMHJnOE5pNW5jTVhZdWIxeHVGbjMxNEdhLVhKXzI0ZDZleVV6LTBzLXpzYlBjY21FZ1lQdHEzV3o3X2xMaENqbGU5WGpSNkwtQnZIY2tQY3FKZnJsS0ZvbndINzRmRkNQTzlZZ0VwSUFTb3ZMSnVTQUpmV1VHdGlmQXMxeTNwUFNBMHBvbEpibjlPaGR0V2dPUEdsWkF5WnkxVHM1VGRQWjlObkJnQUhBTWY?oc=5",
-      "pubDate": "2026-12-11T21:10:07.000Z",
-      "description": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win&nbsp;&nbsp;Bloomberg",
+      "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYURfdnlUcWpXYTRzTlZ6RFpqOEVaU3FmTHJkcUprcUZnbGFVWUJkQWktUEF0MDVXR244bVFCQWVkZmpZbHFSSmNrWFlsQWtZMDByNGRpc242SS1NbXlFZlVmZG8zSy1IaklIS2sxZGZzbzVHX1ZnQ2pUV1dLc2lWYk5GNko4aEIyTTJndXN1eWlFd3JOeFJWSFlXUFljMVNYR1pQNEZTTzBvenZBaVRETg?oc=5",
+      "pubDate": "2026-12-11T21:44:25.000Z",
+      "description": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
