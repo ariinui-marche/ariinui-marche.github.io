@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T15:25:43.633Z",
+  "timestamp": "2026-12-16T15:31:14.764Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17634,7 +17634,7 @@
       "impact": "Low",
       "forecast": "2.1M",
       "previous": "2.4M",
-      "actual": ""
+      "actual": "-2.1M"
     },
     {
       "title": "GDP q/q",
