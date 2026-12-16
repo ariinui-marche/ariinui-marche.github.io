@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-16T02:15:51.840Z",
+  "timestamp": "2026-12-16T02:20:50.024Z",
   "items": [
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T02:10:00.000Z",
+      "pubDate": "2026-12-16T02:20:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Dollar holds ground as traders brace for more rate rises",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
+      "pubDate": "2026-12-16T02:15:17.000Z",
+      "description": "Dollar holds ground as traders brace for more rate rises&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Gold slips on Fed rate-hike bets",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+      "pubDate": "2026-12-16T02:10:54.000Z",
+      "description": "Gold slips on Fed rate-hike bets&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Natera director Rowan Chapman sells $99,739 in common stock",
@@ -93,18 +107,18 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-15T22:30:46.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
       "link": "https://beincrypto.com/jpmorgan-microsoft-stock-focus-list-2027/",
       "pubDate": "2026-12-15T22:30:00.000Z",
       "description": "JPMorgan added Microsoft stock to its focus list after a 24% drop, saying OpenAI fears hitting Azure are overdone.\nThe post 24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone appeared first on BeInCrypto.",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-15T22:22:16.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes - Bloomberg",
@@ -567,20 +581,6 @@
       "pubDate": "2026-12-11T19:15:00.000Z",
       "description": "Speech At the New York Association for Business Economics, New York, New York",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Yen Hovers Near Levels Strategists Flag for Intervention Risks",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTJrQmlDVURxSUM5QWNJVzBDc05iY005V2FkeEF6RDZOcnM3VjgwaWQtQ19vQ2R1YVNIeUhLUk5RZE02MEdlODcwcEpGc01COTZqT2N6dFQxeEd5MnczczFTVUdYYTNLMEIxWWo3cUo4aTVURlRSSzRxZWRaenpER2YyNDZLaVRBblBvbjB3QUxuMWxqRm1IemtlbXNPeTNNSmZveWNrTC1jZTlIc0VncllJTQ?oc=5",
-      "pubDate": "2026-12-11T18:33:02.000Z",
-      "description": "Yen Hovers Near Levels Strategists Flag for Intervention Risks&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "What Netflix’s Multi-Billion Dollar World Cup Deal Means For U.S. Soccer Fans",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0l3RjNNR3l3MnRnNW4zWXhfR0xaMktBZXBwcktsVFdacnFxMXRRbUk2d2hNdW0wdXlybG03OE1pa2ZyNjBCNlMtcDY1NUpvNlMzU3VhWUNoTGNCVzhjZnBuYTZJaHF0empmcXdoVzQ4c3NqUE1heENQSjRXZGNBQlg5ZVFMUlJhTGZIN1pEZE82VTFWZFJBN1dPSjZySkJiQ0FwLWZrRl9wdWJubWlOemRNS1NnYURsdU80?oc=5",
-      "pubDate": "2026-12-11T18:02:21.000Z",
-      "description": "What Netflix’s Multi-Billion Dollar World Cup Deal Means For U.S. Soccer Fans&nbsp;&nbsp;Forbes",
-      "source": "Google News"
     },
     {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
