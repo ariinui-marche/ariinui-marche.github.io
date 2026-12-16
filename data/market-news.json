@@ -1,80 +1,73 @@
 {
-  "timestamp": "2026-12-16T09:05:44.714Z",
+  "timestamp": "2026-12-16T09:10:54.424Z",
   "items": [
     {
       "title": "2026-12-16 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T08:56:59.000Z",
+      "pubDate": "2026-12-16T09:06:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Piper Sandler initiates Anthropic stock with Overweight, $170 target",
+      "link": "https://www.investing.com/news/analyst-ratings/piper-sandler-initiates-anthropic-stock-with-overweight-170-target-93CH-5089276",
+      "pubDate": "2026-12-16T09:00:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Forvia lowers margin guidance on elevated German unit costs, shares tumble",
+      "link": "https://www.investing.com/news/stock-market-news/forvia-lowers-margin-guidance-on-elevated-german-unit-costs-shares-tumble-5089268",
+      "pubDate": "2026-12-16T09:00:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Werner Enterprises stock rating upgraded to Outperform by Baird on valuation",
+      "link": "https://www.investing.com/news/analyst-ratings/werner-enterprises-stock-rating-upgraded-to-outperform-by-baird-on-valuation-93CH-5089266",
+      "pubDate": "2026-12-16T08:54:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+      "link": "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
+      "pubDate": "2026-12-16T08:48:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK inflation holds steady, keeping BoE rate hike odds in focus",
+      "link": "https://www.investing.com/news/economic-indicators/uk-inflation-holds-at-36-ahead-of-bank-of-england-decision-5089074",
+      "pubDate": "2026-12-16T08:48:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Gerresheimer stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-gerresheimer-stock-rallying-today-93CH-5089235",
+      "pubDate": "2026-12-16T08:47:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "+66%, +59%, +53% upside: These AI-picked bargains are profitable cash cows",
+      "link": "https://www.investing.com/news/stock-market-news/66-59-53-upside-these-aipicked-bargains-are-profitable-cash-cows-5089234",
+      "pubDate": "2026-12-16T08:46:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Can the world cut its reliance on Hormuz? Goldman sees major pipeline expansion",
+      "link": "https://www.investing.com/news/stock-market-news/can-the-world-cut-its-reliance-on-hormuz-goldman-sees-major-pipeline-expansion-5089233",
+      "pubDate": "2026-12-16T08:46:07.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Smith & Wesson officer Kyle Tengwall sells $166,096 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/smith--wesson-officer-kyle-tengwall-sells-166096-in-company-stock-93CH-5089232",
       "pubDate": "2026-12-16T08:45:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "GE Vernova director Stephen Angel buys $1.04M in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ge-vernova-director-stephen-angel-buys-104m-in-common-stock-93CH-5089231",
-      "pubDate": "2026-12-16T08:45:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "QuickLogic CFO buys $11,025 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/quicklogic-cfo-buys-11025-in-company-stock-93CH-5089230",
-      "pubDate": "2026-12-16T08:45:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Georgia’s central bank raises key rate to 8.5%",
-      "link": "https://www.investing.com/news/economic-indicators/georgias-central-bank-raises-key-rate-to-85-93CH-5089220",
-      "pubDate": "2026-12-16T08:44:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil rebounds slightly but remains near four-month lows",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
-      "pubDate": "2026-12-16T08:42:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "German business activity growth slows in December, PMI shows",
-      "link": "https://www.investing.com/news/economic-indicators/german-business-activity-growth-slows-in-december-pmi-shows-5089201",
-      "pubDate": "2026-12-16T08:42:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "EU court sides with Nvidia in Run:ai antitrust challenge",
-      "link": "https://www.investing.com/news/stock-market-news/eu-court-sides-with-nvidia-in-runai-antitrust-challenge-93CH-5089206",
-      "pubDate": "2026-12-16T08:41:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Germany’s private sector growth slows in December PMI survey",
-      "link": "https://www.investing.com/news/economic-indicators/germanys-private-sector-growth-slows-in-december-pmi-survey-93CH-5089205",
-      "pubDate": "2026-12-16T08:40:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Swedish central bank holds rate at 2%, eyes 2027 hike",
-      "link": "https://www.investing.com/news/economic-indicators/swedish-central-bank-holds-rate-at-2-eyes-2027-hike-93CH-5089204",
-      "pubDate": "2026-12-16T08:38:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Renishaw sees FY27 sales up over 30% on semiconductor, defense demand; shares soar",
-      "link": "https://www.investing.com/news/earnings/renishaw-sees-fiscal-2027-sales-up-more-than-30-on-semiconductor-defense-demand-5089096",
-      "pubDate": "2026-12-16T08:38:26.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -566,6 +559,13 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUtqNGg5bGF3QkMxSEFrdHlkYlFUYl9qSHlFbXZTUEhGRnoxd29ubl9YeGx2V1FnYjUzZHJXWkx5NDZWRTE2SU5NTnVRbUxNUjhubGJXMXpLVlFEb2pEQU9jSVRXRVdWYkI2MEFTME5mWXpBX0docXRDYnlaNHBCUGRMWk9LaUFMNEotd3JsSWg1TzEwak1iY1BIZVhRN1ZmM3JqTFJzYkEtcDUySUo3eUVDOEw?oc=5",
       "pubDate": "2026-12-14T05:44:00.000Z",
       "description": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar edges higher as traders await slew of key central bank decisions",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUpiZTFudEVLNkVHUldJR3NiSEFJQTYxcVBsYkl3S1V6cFpFLXlFTWRXbVNQbkx3dW5qVlNvWGprS0k2VngxWnZJb3JOUUtCdEZNY1dNT2lhNmJWclJmeGpGbVBUMUJIdERnVkxwcXpDNkRjd3paWEpBS3pYSzZxV2Vn0gGHAUFVX3lxTFBpZVRfLURVcktxR2dsMEJBMlJfYTZaSURxX0N0eVhWdWNWYk1kdXgyQnpweTZQV1AyeHlqcGJLTUZOaUtsLXF6SkdPRHhJVlBNZXhFOE5MZ2RJaVJyTVZuUDFyVjRVX3JqNGxsZ1RyeVdKMjhHaE5PT3dfcFprdHVUUEwzZmhHYw?oc=5",
+      "pubDate": "2026-12-14T05:07:22.000Z",
+      "description": "Dollar edges higher as traders await slew of key central bank decisions&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
