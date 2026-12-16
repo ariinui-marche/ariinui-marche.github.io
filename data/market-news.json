@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-16T05:10:55.844Z",
+  "timestamp": "2026-12-16T05:15:50.516Z",
   "items": [
+    {
+      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-16T05:08:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Trump says U.S. willing to export more chips to China, Xinhua reports",
       "link": "https://www.investing.com/news/stock-market-news/trump-says-us-willing-to-export-more-chips-to-china-xinhua-reports-5088905",
@@ -9,11 +16,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T05:03:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
+      "title": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
+      "link": "https://beincrypto.com/bitcoin-believers-selling-quantum-ai-fears/",
+      "pubDate": "2026-12-16T05:03:23.000Z",
+      "description": "Bloomberg says some Bitcoin believers are selling over a failed hedge and AI fears. Coin data complicates that story.\nThe post Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "AJB Investment Fund II buys $9,714 in Jewett Cameron stock",
@@ -35,6 +42,13 @@
       "pubDate": "2026-12-16T05:00:26.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "What a 79-Year Low in Workers&#039; Share Means for the AI Productivity Story",
+      "link": "https://beincrypto.com/ai-productivity-labor-share-record-low/",
+      "pubDate": "2026-12-16T05:00:00.000Z",
+      "description": "Artificial intelligence (AI) is helping some US companies get more output from each hour of work. Yet workers are taking home a record-low share of US output as corporate profits climb. That split has supported shareholders, because higher ",
+      "source": "BeInCrypto"
     },
     {
       "title": "Japan Tobacco shares fall on report of Imperial Brands rejecting takeover bid",
@@ -191,20 +205,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Dollar hovers around one-year high ahead of central bank meetings",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
-      "pubDate": "2026-12-15T20:40:22.000Z",
-      "description": "Dollar hovers around one-year high ahead of central bank meetings&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Fund Managers Ignore AI Bubble Fears and Pile Into Stocks, BofA Survey Finds",
-      "link": "https://beincrypto.com/bofa-fund-manager-survey-ai-bubble-fears/",
-      "pubDate": "2026-12-15T19:48:54.000Z",
-      "description": "Global fund managers stayed bullish in December, raising stock bets and soft-landing hopes. Still, fears of an AI bubble topped their list of risks, according to a Bank of America (BofA) survey. The survey shows a sharp divide between marke",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
       "pubDate": "2026-12-15T19:25:00.000Z",
@@ -231,13 +231,6 @@
       "pubDate": "2026-12-15T18:12:10.000Z",
       "description": "Egypt awards 26 mineral exploration blocks, including 17 for gold&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Bitcoin ETF Trade Finally Unwinds and Now $250 Million Is Waiting at $40,000",
-      "link": "https://beincrypto.com/bitcoin-leverage-resets-pre-etf-levels/",
-      "pubDate": "2026-12-15T18:10:04.000Z",
-      "description": "Bitcoin futures leverage is back at pre-ETF levels as holders book record losses and $250M in bids wait near $40,000.\nThe post Bitcoin ETF Trade Finally Unwinds and Now $250 Million Is Waiting at $40,000 appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
     },
     {
       "title": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades - Bloomberg",
@@ -308,6 +301,13 @@
       "pubDate": "2026-12-15T02:22:50.000Z",
       "description": "US-India trade deal to lift rupee; ballooning trade deficit, dollar pose risks&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Dollar hovers around one-year high ahead of central bank meetings",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQUFYTVZMclg3aHc3SGlsckttbmpTNGRTc0VRQVVIeXJ5M1FZRlgwY3JPcjhCX092Y0V1NmNJelp2VUp2NzlVTGgxVmJrT2F4QzR2VVR1Mnl5NlNUWDFzNHUxOG9kenVnX2dvV3ZXbV9tQjNKZndNaVZrMmFMSFBoUVREalJsdVFuT0HSAY8BQVVfeXFMTWVsYlZ5Q25XbWpRdGFrOWZBc1oyRDlWa08yUDdxV01vQllkOWVZay1Cb3NtWlZHd19wNUNqVFNHY3E4WnFaVDVnVVI0cHNwQ04tS08yR1FmUVV2OGdLLXhmU3UyNU5RQWFUSkt2SDhjNHp2eTdzNFktbDlEbUdJZThaV2lTSVZhQWZYbm55b2M?oc=5",
+      "pubDate": "2026-12-15T01:41:00.000Z",
+      "description": "Dollar hovers around one-year high ahead of central bank meetings&nbsp;&nbsp;CNBC",
+      "source": "Google News"
     },
     {
       "title": "Singapore Dollar Hits One-Year Low as MAS Seen Holding Policy - Bloomberg",
@@ -422,6 +422,13 @@
       "source": "European Central Bank"
     },
     {
+      "title": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDl4QVhMcVBuMXZHQkdaN01VLWVJQlVLY0hob1Z6TVZ0ZFdNT1ZJU2tKZmtvMDJJTWdmMDJzVjNHV1RwMGx3S1RiLWs1WWJad2xYbkpYT3NEWDVVVFdGT1V6alVpdFRMRU9MOU92Ui1wUVpLWHM4RjV6WHpGTEVmUnNpeGRISHpjV0lWUW5aTFBVS3k3MGNnVGcxOGlyVTNZU2RYcENlU3FzRDFxcWJ5U3NzMkY?oc=5",
+      "pubDate": "2026-12-14T16:31:07.000Z",
+      "description": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
       "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWNqWkdFZjlxbmZtZlNlbkFhLWRhclpVU0ZiQ1c5SHRfQ0psam1Wbk1fRG94QWZVRTdYam15dXdkYkloR2dCMFBfQ0hrY215NDRoTTd6QUJWVDZpbTBBYkJmSVdrRFNMWWx4LU5yOU4wY0dRR2FDbExFMGR3TmRVZ0tpcllCXzJRSjFpVGlTd2JjaDg1dk5vazFXQUlCWmxRS0ktZHloc2xqU3g3M28wYkZHcw?oc=5",
       "pubDate": "2026-12-14T15:47:54.000Z",
@@ -475,6 +482,13 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0x1R3VzWS1VWFlxTDdwR3B0cXZGLUtGbEFGMkNjck02d1poR3V3SDBQUlpIbVoyR0JEMFdyaHdxQUlCX1VSNWtKZF9IMG5UMmZXdHQ3MERUc1JqY1lkUzlIWF81SWMyRWN4VnNiamFnWWFiLVNCQXZ6Ulo1bG1SYzlLN1psS0F5N1N6NEJxaHlOVk12ZjJpWjB5UUlGbmMzcjdMQWttMUhrSTZ1VmZUdE1B?oc=5",
       "pubDate": "2026-12-14T10:45:48.000Z",
       "description": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "The Dollar Is Confounding Bears as Higher Rates Fuel Demand - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmRaVF9hUHhaZk8zZ0VMc3BSNkhkeEtOdHluQ1VScTkyeWhIMHFkd0dOOU5XZnlhTVJzcmxreFN3bHNmejRuQ0JsdEZJQUI1R0p2MjJxaUItWC04Ulg0Njg0Wm9oM0g3Z2VFMi03Z0RfS1JQcDB2Znc3YkVneE9LaWluWExkS2RZMFJMeHJacGtndHJlM3lJS1RxNFo1dEVhMUVNRUlKNFVxRjIwLXFYQ0Znaw?oc=5",
+      "pubDate": "2026-12-14T10:45:34.000Z",
+      "description": "The Dollar Is Confounding Bears as Higher Rates Fuel Demand&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
@@ -559,20 +573,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkhPVmNnNkY0NUIxOWpEMkp2RTJrYUtUUjZ1eWFBSVh3NEtoT0M2X3hJWVUxVUY4N25XWFZfckpYdW9oYmtrMjJJbXFkUmxsYUZlNGxDb2puV2RiSUticHh0NVFUeXN1VlU4MFJEWllVZmRONjdES3cyeHMyN0llV0VscWhvQTNOa3BEaUVmWHFuNTdjaEVCZ0tyMGpxV1FIbUU4dEk2Z2pQdmJNTTZYSWk5WDI?oc=5",
       "pubDate": "2026-12-13T16:34:01.000Z",
       "description": "Lee Majors, ‘Six Million Dollar Man’ And ‘Fall Guy’ Star, Dies At 87&nbsp;&nbsp;Forbes",
-      "source": "Google News"
-    },
-    {
-      "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYURfdnlUcWpXYTRzTlZ6RFpqOEVaU3FmTHJkcUprcUZnbGFVWUJkQWktUEF0MDVXR244bVFCQWVkZmpZbHFSSmNrWFlsQWtZMDByNGRpc242SS1NbXlFZlVmZG8zSy1IaklIS2sxZGZzbzVHX1ZnQ2pUV1dLc2lWYk5GNko4aEIyTTJndXN1eWlFd3JOeFJWSFlXUFljMVNYR1pQNEZTTzBvenZBaVRETg?oc=5",
-      "pubDate": "2026-12-11T21:44:25.000Z",
-      "description": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejdpMHJnOE5pNW5jTVhZdWIxeHVGbjMxNEdhLVhKXzI0ZDZleVV6LTBzLXpzYlBjY21FZ1lQdHEzV3o3X2xMaENqbGU5WGpSNkwtQnZIY2tQY3FKZnJsS0ZvbndINzRmRkNQTzlZZ0VwSUFTb3ZMSnVTQUpmV1VHdGlmQXMxeTNwUFNBMHBvbEpibjlPaGR0V2dPUEdsWkF5WnkxVHM1VGRQWjlObkJnQUhBTWY?oc=5",
-      "pubDate": "2026-12-11T21:10:07.000Z",
-      "description": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
