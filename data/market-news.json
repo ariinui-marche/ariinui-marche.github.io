@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-16T22:20:50.840Z",
+  "timestamp": "2026-12-16T22:25:38.443Z",
   "items": [
+    {
+      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-16T22:20:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Bitcoin \"aspires to be gold\" but trust and AI fears loom large, says CIO",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YbV9jSkdXUW5NU0RDY2UzUE1JLVBvX25NMDRYLXdmZWQ1dXRGWVFpcXVoZFk2RU5HUEx6cDFoUzBpU0JJY0RmRzQyc2ttQWNRZ05aU09LX2pOa1gxajF6MldMQ3ozVk41eHh5dnpiSHNkZnNoQ2dYZnln?oc=5",
       "pubDate": "2026-12-16T22:11:51.000Z",
       "description": "Bitcoin \"aspires to be gold\" but trust and AI fears loom large, says CIO&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T22:11:01.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges",
@@ -109,7 +109,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:51.000Z",
+      "pubDate": "2026-12-16T21:05:52.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -506,13 +506,6 @@
       "source": "Google News"
     },
     {
-      "title": "Amber Energy asks US court to deny Gold Reserve's request to reopen Citgo auction",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRE5rZU1VSENPd09mWlFkOVZWWkYyWUhZYjBqN0JyVWk1ZVlaZHc2MF9CV2hsMlFXSDU3YU9Fem8wMWRiVFJtbHdkMFlPdVQtNTJfcTFYTEc0RWM2emlmZkczVjVEYkNFZWJfNDVnNlVDWkFPRl85UzFRaFRreXlGYzJib1VQSlBPMVVaV05mMEMtLU0ybVg0aTd4Q2l6YTRlRVJqRV9PcEpsb1lZanRFZ09DVGZWNnMxLVEtckszRU41U1E1dGc?oc=5",
-      "pubDate": "2026-12-14T22:20:54.000Z",
-      "description": "Amber Energy asks US court to deny Gold Reserve's request to reopen Citgo auction&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3dnRlBOeUhfNVFNSTdVMWFfQ2w0WDVHdHdmY1FKUFYxNEpQM0ZfTjRJTWFHYWs3dTlWYmlFUkw5SnhGSE9MV3g?oc=5",
       "pubDate": "2026-12-14T21:50:41.000Z",
@@ -573,6 +566,13 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0x1R3VzWS1VWFlxTDdwR3B0cXZGLUtGbEFGMkNjck02d1poR3V3SDBQUlpIbVoyR0JEMFdyaHdxQUlCX1VSNWtKZF9IMG5UMmZXdHQ3MERUc1JqY1lkUzlIWF81SWMyRWN4VnNiamFnWWFiLVNCQXZ6Ulo1bG1SYzlLN1psS0F5N1N6NEJxaHlOVk12ZjJpWjB5UUlGbmMzcjdMQWttMUhrSTZ1VmZUdE1B?oc=5",
       "pubDate": "2026-12-14T10:45:48.000Z",
       "description": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "The Dollar Is Confounding Bears as Higher Rates Fuel Demand - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmRaVF9hUHhaZk8zZ0VMc3BSNkhkeEtOdHluQ1VScTkyeWhIMHFkd0dOOU5XZnlhTVJzcmxreFN3bHNmejRuQ0JsdEZJQUI1R0p2MjJxaUItWC04Ulg0Njg0Wm9oM0g3Z2VFMi03Z0RfS1JQcDB2Znc3YkVneE9LaWluWExkS2RZMFJMeHJacGtndHJlM3lJS1RxNFo1dEVhMUVNRUlKNFVxRjIwLXFYQ0Znaw?oc=5",
+      "pubDate": "2026-12-14T10:45:34.000Z",
+      "description": "The Dollar Is Confounding Bears as Higher Rates Fuel Demand&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
