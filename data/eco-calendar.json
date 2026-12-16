@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T14:40:58.427Z",
+  "timestamp": "2026-12-16T14:45:58.406Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17598,7 +17598,7 @@
       "impact": "Low",
       "forecast": "54.0",
       "previous": "54.5",
-      "actual": ""
+      "actual": "52.2"
     },
     {
       "title": "Flash Services PMI",
@@ -17659,7 +17659,7 @@
       "country": "AUD",
       "date": "2026-12-16T19:30:00-05:00",
       "impact": "High",
-      "forecast": "23.0K",
+      "forecast": "21.5K",
       "previous": "-43.5K",
       "actual": ""
     },
@@ -17686,7 +17686,7 @@
       "country": "EUR",
       "date": "2026-12-17T04:00:00-05:00",
       "impact": "Low",
-      "forecast": "90.7",
+      "forecast": "90.9",
       "previous": "90.6",
       "actual": ""
     },
