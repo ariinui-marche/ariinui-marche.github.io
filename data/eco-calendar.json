@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T14:16:01.628Z",
+  "timestamp": "2026-12-16T14:21:49.342Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17580,7 +17580,7 @@
       "impact": "Low",
       "forecast": "76.7%",
       "previous": "76.4%",
-      "actual": ""
+      "actual": "76.7%"
     },
     {
       "title": "Industrial Production m/m",
@@ -17589,7 +17589,7 @@
       "impact": "Low",
       "forecast": "0.1%",
       "previous": "-0.4%",
-      "actual": ""
+      "actual": "-0.1%"
     },
     {
       "title": "Flash Manufacturing PMI",
