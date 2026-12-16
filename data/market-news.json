@@ -1,89 +1,89 @@
 {
-  "timestamp": "2026-12-16T13:25:48.507Z",
+  "timestamp": "2026-12-16T13:31:13.312Z",
   "items": [
+    {
+      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-16T13:29:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "Glow Holdings buys mining software for $100K cash and 10M shares",
+      "link": "https://www.investing.com/news/company-news/glow-holdings-buys-mining-software-for-100k-cash-and-10m-shares-93CH-5090056",
+      "pubDate": "2026-12-16T13:24:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Modern Mining starts permitting for North Carolina e-waste plant",
+      "link": "https://www.investing.com/news/company-news/modern-mining-starts-permitting-for-north-carolina-ewaste-plant-93CH-5090055",
+      "pubDate": "2026-12-16T13:24:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sphere Entertainment plans Orlando venue near Epic Universe",
+      "link": "https://www.investing.com/news/company-news/sphere-entertainment-plans-orlando-venue-near-epic-universe-93CH-5090054",
+      "pubDate": "2026-12-16T13:24:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Falco Resources names new CEO, directors after annual meeting",
+      "link": "https://www.investing.com/news/company-news/falco-resources-names-new-ceo-directors-after-annual-meeting-93CH-5090053",
+      "pubDate": "2026-12-16T13:24:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Enphase launches AI tool for installers, reports service growth",
+      "link": "https://www.investing.com/news/company-news/enphase-launches-ai-tool-for-installers-reports-service-growth-93CH-5090051",
+      "pubDate": "2026-12-16T13:24:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "vVARDIS reports Curodont use in 30,000 U.S. dental offices",
+      "link": "https://www.investing.com/news/company-news/vvardis-reports-curodont-use-in-30000-us-dental-offices-93CH-5090052",
+      "pubDate": "2026-12-16T13:24:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Freeport-McMoRan declares $0.15 dividend per share",
+      "link": "https://www.investing.com/news/company-news/freeportmcmoran-declares-015-dividend-per-share-93CH-5090049",
+      "pubDate": "2026-12-16T13:24:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bettendorf, Iowa expands Oracle NetSuite use to utility billing",
+      "link": "https://www.investing.com/news/company-news/bettendorf-iowa-expands-oracle-netsuite-use-to-utility-billing-93CH-5090050",
+      "pubDate": "2026-12-16T13:24:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Progressive reports lower November net income amid higher combined ratio",
+      "link": "https://www.investing.com/news/company-news/progressive-reports-lower-november-net-income-amid-higher-combined-ratio-93CH-5090047",
+      "pubDate": "2026-12-16T13:24:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "electroCore secures $5M loan amendment, extends interest-only period",
+      "link": "https://www.investing.com/news/company-news/electrocore-secures-5m-loan-amendment-extends-interestonly-period-93CH-5090048",
+      "pubDate": "2026-12-16T13:24:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Nvidia Stock Caught Between Trump&#039;s China Chip Offer and Its Own Shipment Halt",
       "link": "https://beincrypto.com/nvidia-stock-trump-china-chip-halt/",
       "pubDate": "2026-12-16T13:18:59.000Z",
       "description": "Trump offered Xi more US chips the day Nvidia paused China sales. Here's what the clash means for Nvidia stock.\nThe post Nvidia Stock Caught Between Trump&#039;s China Chip Offer and Its Own Shipment Halt appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "2026-12-16 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-16T13:17:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Matador Resources CEO buys $190,475 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/matador-resources-ceo-buys-190475-in-common-stock-93CH-5089917",
-      "pubDate": "2026-12-16T13:01:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Matador Resources director Monika Ehrman buys $18,245 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/matador-resources-director-monika-ehrman-buys-18245-in-stock-93CH-5089916",
-      "pubDate": "2026-12-16T13:01:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
-      "link": "https://www.investing.com/news/stock-market-news/exclusive-softbankbacked-provable-adds-private-trading-of-tokenized-us-stocks-5089911",
-      "pubDate": "2026-12-16T13:01:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Organigram posts record fiscal 2026 revenue, eyes Aurora deal",
-      "link": "https://www.investing.com/news/company-news/organigram-posts-record-fiscal-2026-revenue-eyes-aurora-deal-93CH-5089908",
-      "pubDate": "2026-12-16T13:00:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Volkswagen clears way for Audi division’s first US plant",
-      "link": "https://www.investing.com/news/stock-market-news/volkswagen-board-clears-way-for-audi-units-first-plant-in-us-5089579",
-      "pubDate": "2026-12-16T12:54:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "DexCom vs. Medtronic and peers: which medical device stock stands out",
-      "link": "https://www.investing.com/news/stock-market-news/dexcom-vs-medtronic-and-peers-which-medical-device-stock-stands-out-93CH-5089899",
-      "pubDate": "2026-12-16T12:54:47.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Alkermes stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-alkermes-stock-surging-today-93CH-5089898",
-      "pubDate": "2026-12-16T12:54:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Five US states sue American, Chinese AI giants, demand independent safety oversight",
-      "link": "https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889",
-      "pubDate": "2026-12-16T12:54:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US-style activism bears fruit at UK companies as investors push for change",
-      "link": "https://www.investing.com/news/stock-market-news/analysisusstyle-activism-bears-fruit-at-uk-companies-as-investors-push-for-change-5088906",
-      "pubDate": "2026-12-16T12:54:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Sterling Infrastructure vs. Quanta Services for AI infrastructure exposure",
-      "link": "https://www.investing.com/news/stock-market-news/sterling-infrastructure-vs-quanta-services-for-ai-infrastructure-exposure-93CH-5089897",
-      "pubDate": "2026-12-16T12:53:15.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Dollar scales new highs before economic data, Swedish crown slides",
