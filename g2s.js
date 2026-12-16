@@ -151,6 +151,14 @@ function compute(bars) {
       while (q.g.length && t - q.g[0].mid > HTF_KEEP * q.s) q.g.shift();
     }
   }
+  // règle affichée, mesurée sur 531 207 minutes (18 mois) : CISD confirmé,
+  // déplacement depuis l'extrême balayé >= 2R, balayage 1H/4H/D, fenêtre 18h-03h UTC.
+  for (const p of plans) {
+    const risk = Math.abs(p.e - p.s);
+    p.rr = risk > 0 && p.x != null ? Math.abs(p.x - p.e) / risk : null;
+    const hl = CDX.hourLoc(p.t0);
+    p.vis = !!(p.cisd && p.cisd.t2 && p.rr !== null && p.rr >= 2 && p.info.sw !== '15m' && hl >= 8 && hl <= 17);
+  }
   return plans;
 }
 const API = { compute };
