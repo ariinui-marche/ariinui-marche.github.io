@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-17T14:50:57.018Z",
+  "timestamp": "2026-12-17T14:55:37.618Z",
   "items": [
+    {
+      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-17T14:53:02.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Why is Cipher Digital stock surging today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-cipher-digital-stock-surging-today-93CH-5092974",
@@ -44,13 +51,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T14:43:01.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
       "title": "Ingles Markets stock hits 52-week low at 67.78 USD",
       "link": "https://www.investing.com/news/company-news/ingles-markets-stock-hits-52week-low-at-6778-usd-93CH-5092971",
       "pubDate": "2026-12-17T14:42:54.000Z",
@@ -79,6 +79,20 @@
       "source": "Investing.com"
     },
     {
+      "title": "Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed",
+      "link": "https://beincrypto.com/pound-bitcoin-gold-bank-england-hold/",
+      "pubDate": "2026-12-17T14:40:30.000Z",
+      "description": "The pound slid and Bitcoin, gold and silver whipsawed after the Bank of England held rates at 4% while the ECB hiked.\nThe post Pound Slides, Bitcoin and Gold Whipsaw After Bank of England Breaks From the Fed appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Bitrue Launches Christmas Trading Wonderland With a 120,000 USDT Trading Arena and 5,000 USDT Daily Airdrops",
+      "link": "https://beincrypto.com/bitrue-launches-christmas-trading-wonderland/",
+      "pubDate": "2026-12-17T14:39:33.000Z",
+      "description": "Bitrue has launched Christmas Trading Wonderland, a month-long holiday campaign with a 120,000 USDT Trading Arena, 5,000 USDT in airdrops every day and a lucky draw where every draw wins a prize, with BTC at the top of the list. The campaig",
+      "source": "BeInCrypto"
+    },
+    {
       "title": "FXStreet brings broker discovery, comparison and independent reviews together in one place",
       "link": "https://beincrypto.com/fxstreet-brings-broker-discovery/",
       "pubDate": "2026-12-17T14:15:23.000Z",
@@ -105,6 +119,13 @@
       "pubDate": "2026-12-17T13:53:27.000Z",
       "description": "Dollar retreats, pound seesaws after BoE meeting&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
+      "pubDate": "2026-12-17T13:45:07.000Z",
+      "description": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
     },
     {
       "title": "Monetary policy decisions",
@@ -230,20 +251,6 @@
       "link": "https://beincrypto.com/upbit-listing-drives-altcoin-rally-notcoin-surge/",
       "pubDate": "2026-12-17T09:43:02.000Z",
       "description": "South Korea&#8217;s largest crypto exchange, Upbit, confirmed new trading support for three altcoins, driving sharp gains and sending Notcoin up more than 140% in 24 hours. The confirmed listings sent prices higher across the board and drew",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "ECB Set to Lift Rates to 2.75% in Third Hike as Euro Weakens",
-      "link": "https://beincrypto.com/ecb-interest-rate-hike-eur-usd/",
-      "pubDate": "2026-12-17T09:25:01.000Z",
-      "description": "The European Central Bank (ECB) will announce its monetary policy decision on Thursday, following a two-day meeting. The ECB is widely expected to raise its interest rates for the third time this year, lifting its Deposit Facility Rate to 2",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy?",
-      "link": "https://beincrypto.com/xrp-whale-withdrawals-binance-lowest-2020/",
-      "pubDate": "2026-12-17T09:00:00.000Z",
-      "description": "XRP (XRP) whales are pulling far fewer coins off Binance, with 30-day withdrawals sliding to their lowest level since 2020. The token now trades near $0.74, about 22% lower than a month ago. Lower withdrawals do not reveal whether whales ar",
       "source": "BeInCrypto"
     },
     {
@@ -588,13 +595,6 @@
       "pubDate": "2026-12-15T12:00:00.000Z",
       "description": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHRLMENqYUM0VmE0bnI5c3ZZZ2RRaW1LOEtPODBNdHlPT2JrOENUZnk0SHVCZ2VGMHhzMElHeVNfNTlrMFhGUVdXZnVXQnFKeXZFd0Vrd1hsMU85VWdvWm5ST3AxMGZURjZuN2duSm5LamxlcGtFa3NURjBIMHVpODR4VFc1bi1mZHZiNHNnbTIzVDA0M3ZEUmx0NmdOZ001YUJhX3lzTkxRUlBxNW9rM3FfNA?oc=5",
-      "pubDate": "2026-12-15T07:38:00.000Z",
-      "description": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
     },
     {
       "title": "2026-12-15 - Press release\t - Management takeover of Landqart AG",
