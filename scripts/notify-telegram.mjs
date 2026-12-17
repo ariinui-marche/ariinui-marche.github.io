@@ -95,6 +95,15 @@ async function send(text, png) { // true si Telegram a accepté le message ; jam
   return false;
 }
 
+if (process.argv.includes('--test-alert')) { // essai « copie conforme » (2026-12-17) : renvoie la dernière vraie alerte XAUUSD 15m / 30m, même légende, même image, sans toucher à l'état « envoyé »
+  const cand = [...cur.values()].filter((v) => v.pair === 'XAUUSD' && (String(v.tf) === '15' || String(v.tf) === '30')).sort((a, b) => b.ts - a.ts)[0];
+  if (!cand || !canSend) { console.log(!cand ? 'aucune bougie jaune XAUUSD 15m / 30m récente' : 'secrets Telegram absents'); process.exit(1); }
+  const tfs = TF[cand.tf].toUpperCase(), text = `XAUUSD ${tfs}\n\n${cand.text}`;
+  let png = null; try { png = renderSetsPng ? renderSetsPng('XAUUSD', cand.text.split('\n')[0].slice(0, 110), { tfs: [String(cand.tf)] }) : null; } catch { png = null; }
+  let done = await send(text, png); if (!done && png) done = await send(text);
+  console.log(done ? 'TEST COPIE CONFORME ENVOYE (' + tfs + ', image ' + (png ? 'oui' : 'non') + ')' : 'TEST ECHEC');
+  process.exit(done ? 0 : 1);
+}
 let n = 0, ok = 0;
 const overflow = [];
 for (const [pair, items] of byPair) {

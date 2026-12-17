@@ -4,6 +4,11 @@ name: Test Telegram
 # Lancement MANUEL uniquement (onglet Actions > Test Telegram > Run workflow) : aucun déclencheur planifié, aucun effet sur les bougies ni sur l'état des alertes.
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "alert = copie conforme de la dernière alerte XAUUSD 15m/30m ; vide = message de test habituel"
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -22,7 +27,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-save --no-package-lock @resvg/resvg-js   # dessin de l'image des jeux de bougies
-      - run: OUT=out node scripts/notify-telegram.mjs --test
+      - run: OUT=out node scripts/notify-telegram.mjs ${{ inputs.mode == 'alert' && '--test-alert' || '--test' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
