@@ -1,52 +1,80 @@
 {
-  "timestamp": "2026-12-17T08:20:52.133Z",
+  "timestamp": "2026-12-17T08:25:39.385Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T08:15:55.000Z",
+      "pubDate": "2026-12-17T08:25:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "Why is Bunzl stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-bunzl-stock-sliding-today-93CH-5091840",
+      "pubDate": "2026-12-17T08:23:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Currys stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-currys-stock-sliding-today-93CH-5091839",
+      "pubDate": "2026-12-17T08:23:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "PGE sells 50% stake in Baltica 9+ wind project to Ocean Winds",
+      "link": "https://www.investing.com/news/stock-market-news/pge-sells-50-stake-in-baltica-9-wind-project-to-ocean-winds-93CH-5091838",
+      "pubDate": "2026-12-17T08:19:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "RBC Bearings director Barry C. Boyan sells $116,130 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/rbc-bearings-director-barry-c-boyan-sells-116130-in-stock-93CH-5091835",
+      "pubDate": "2026-12-17T08:16:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Columbia Financial director Paul Stahlin buys $80,720 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/columbia-financial-director-paul-stahlin-buys-80720-in-stock-93CH-5091834",
+      "pubDate": "2026-12-17T08:15:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Finland’s debt seen nearing 100% of GDP by 2031",
-      "link": "https://www.investing.com/news/economic-indicators/finlands-debt-seen-nearing-100-of-gdp-by-2031-93CH-5091821",
-      "pubDate": "2026-12-17T08:03:54.000Z",
+      "link": "https://www.investing.com/news/economic-indicators/finlands-debt-seen-nearing-100-of-gdp-by-2031-93CH-5091833",
+      "pubDate": "2026-12-17T08:15:38.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Switzerland raises 2027 growth forecast on AI and Europe recovery",
-      "link": "https://www.investing.com/news/economic-indicators/switzerland-raises-2027-growth-forecast-on-ai-and-europe-recovery-93CH-5091820",
-      "pubDate": "2026-12-17T08:02:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Pegasystems COO Kenneth Stillwell sells $361,155 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/pegasystems-coo-kenneth-stillwell-sells-361155-in-common-stock-93CH-5091818",
-      "pubDate": "2026-12-17T08:01:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Lifemd director John R. Strawn Jr. buys $2,700 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/lifemd-director-john-r-strawn-jr-buys-2700-in-stock-93CH-5091817",
-      "pubDate": "2026-12-17T08:01:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
-      "link": "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-3674billion-takeover-bid-from-altria-japan-tobacco-5091796",
-      "pubDate": "2026-12-17T08:00:41.000Z",
+      "title": "European shares jump to snap 5-day slide as countdown begins to ECB, BoE hikes",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795",
+      "pubDate": "2026-12-17T08:13:02.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "US Senate passes Chinese car ban through at least 2042",
       "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-chinese-car-ban-through-at-least-2042-5091325",
-      "pubDate": "2026-12-17T08:00:27.000Z",
+      "pubDate": "2026-12-17T08:12:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "S&P 500’s bottom is not in yet: BTIG’s Krinsky sees further slide to 6,600",
+      "link": "https://www.investing.com/news/stock-market-news/sp-500s-bottom-is-not-in-yet-btigs-krinsky-sees-further-slide-to-6600-5091826",
+      "pubDate": "2026-12-17T08:11:05.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK’s Currys sales growth moderates on shortage of gaming consoles",
+      "link": "https://www.investing.com/news/stock-market-news/uks-currys-sales-growth-moderates-on-shortage-of-gaming-consoles-5091824",
+      "pubDate": "2026-12-17T08:06:28.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -56,34 +84,6 @@
       "pubDate": "2026-12-17T08:00:00.000Z",
       "description": "Bitcoin capitulation faces 3.7% inflation and a hawkish Fed, clouding hopes among holders for a repeat of the 2019 pivot.\nThe post This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Danish FSA warns of cyber risks and slow quantum security progress",
-      "link": "https://www.investing.com/news/stock-market-news/danish-fsa-warns-of-cyber-risks-and-slow-quantum-security-progress-93CH-5091809",
-      "pubDate": "2026-12-17T07:58:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "ECB to hike interest rates again as investors look ahead to 2027",
-      "link": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
-      "pubDate": "2026-12-17T07:54:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bunzl forecasts moderate 2027 growth amid economic uncertainty",
-      "link": "https://www.investing.com/news/earnings/bunzl-forecasts-moderate-2027-growth-amid-economic-uncertainty-5091808",
-      "pubDate": "2026-12-17T07:52:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
-      "pubDate": "2026-12-17T07:48:55.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Pendle&#039;s Q4 Update: Institutional RWA Listings, Record High Boros Open Interest and 7x Pendle Buybacks",
@@ -114,13 +114,6 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "Dollar and yen remain top safe havens heading into 2027: ITC Markets",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1BVUENPQUNfNGwwVnBFOEUxX2JpUTRFZG0wekNadkdTMi1NT0VZVDJrclZuR3lIYXlhUlNFYS1ZVVV3UmdJbWJPb284NmpXckxtREdERGtfUzVWcjQtM09FcGxuSThzOU5UMGhKaHAweEVLOVF2UjhEUmc2UDdqaGZCUHdZY2l4MzVjcHo3R3pBRWttMk9ia1hqMVJYOXFrZTJyZkVfWUlQY290anlz?oc=5",
-      "pubDate": "2026-12-17T06:43:07.000Z",
-      "description": "Dollar and yen remain top safe havens heading into 2027: ITC Markets&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
       "title": "Explainer: Japan's yen intervention dilemma: When to act, and will it work?",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc19tOGVVZTlkOEtpOW1CSjBramliNUdqV3k5UTRpTTkwbVUtQnBJNFc2XzJGa3VvMnJmOHRPVzlFSDhGSzNMbUdrQzg1MXVibmZiUXUwbHMtb2RuSEZwdEthcFExeHB1R0s5SFllOFN1NDlOUUwyOHh2YzR2SWszLTU0SGVjZEtqNkZzWmtmbGVic1lQeF9UOVBTdFJrS1E?oc=5",
       "pubDate": "2026-12-17T06:42:17.000Z",
@@ -139,6 +132,13 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkliakJJWFZXWFlBeFhRUkt5U0ZsSjlVVmRmeEw1QzZVdlBhWW43OHMyamdWNFdQNkxhcnJwMXNnVjFmYkZWMC14Q0VpV2pzb18yTTEycW13aXYtb1ZIQVFDWW1yWk9zMmI4RzFDZE5oMXc2eG9Zc085S1d3dHFnVXNLOTZYVDlXNEQ2Z2pIYU5rMFB5S2VlcUI2TkhubGJjdjhWSUI0YWRPUlMwVXBmRlB1Yw?oc=5",
       "pubDate": "2026-12-17T06:40:00.000Z",
       "description": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar and yen remain top safe havens heading into 2027: ITC Markets",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1BVUENPQUNfNGwwVnBFOEUxX2JpUTRFZG0wekNadkdTMi1NT0VZVDJrclZuR3lIYXlhUlNFYS1ZVVV3UmdJbWJPb284NmpXckxtREdERGtfUzVWcjQtM09FcGxuSThzOU5UMGhKaHAweEVLOVF2UjhEUmc2UDdqaGZCUHdZY2l4MzVjcHo3R3pBRWttMk9ia1hqMVJYOXFrZTJyZkVfWUlQY290anlz?oc=5",
+      "pubDate": "2026-12-17T06:13:57.000Z",
+      "description": "Dollar and yen remain top safe havens heading into 2027: ITC Markets&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
@@ -277,7 +277,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:51.000Z",
+      "pubDate": "2026-12-16T21:05:52.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -394,18 +394,18 @@
       "source": "Google News"
     },
     {
-      "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
-      "pubDate": "2026-12-16T08:25:14.000Z",
-      "description": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
+      "pubDate": "2026-12-16T07:12:00.000Z",
+      "description": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Japan's November oil import price in yen hits record as Iran war drags on",
