@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T16:31:12.252Z",
+  "timestamp": "2026-12-17T16:35:43.056Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
@@ -290,7 +290,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -339,7 +339,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -492,10 +492,10 @@
       "source": "Reuters"
     },
     {
-      "title": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+      "title": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5",
       "pubDate": "2026-12-16T12:02:50.000Z",
-      "description": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI&nbsp;&nbsp;Bloomberg.com",
+      "description": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
@@ -528,7 +528,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -604,6 +604,13 @@
       "source": "Reuters"
     },
     {
+      "title": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGRmYkd5eFZSdUhqWXVJYUNHcVRHUU1BT3J3NWg2Q2xxVHpWeUkwWmJSQ1AwbFJuODAzalVIR00xNmxkTHo3YUJBV3lxQUl6RmNBWm5HYlRkM0JNZmNETkZPT0ZWaUg2T2hHYTdxbmIwbkZsZE9XcWg3N2RFMDBaWjl3aGRSTmJkUEJUQ2NnU3NxYWdmRWlYakloekRqNzluWTdtOUhlS3htaEZHMDg1LXR3WDM?oc=5",
+      "pubDate": "2026-12-15T14:55:07.000Z",
+      "description": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
       "title": "Bowman, Introductory Remarks",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
       "pubDate": "2026-12-15T12:00:00.000Z",
@@ -619,7 +626,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -647,7 +654,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -665,13 +672,6 @@
       "pubDate": "2026-12-10T07:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Appointments to the Payments System Board",
-      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "pubDate": "2026-12-10T05:45:00.000Z",
-      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
