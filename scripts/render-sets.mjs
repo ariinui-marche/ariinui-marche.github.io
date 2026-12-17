@@ -207,6 +207,26 @@ const star = (cx, cy, r) => Array.from({ length: 10 }, (_, k) => { const a = -Ma
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const hh = (t) => String(new Date((t - 36000) * 1000).getUTCHours()).padStart(2, '0');
 
+const POH_SLOTS = { '12': [0, 2], '14': [2, 3], '15': [3, 5], '17': [5, 10], '22': [10, 11], '23': [11, 14], '02': [14, 15], '03': [15, 19], '07': [19, 24] }; // tranches POH (heures UTC+2), comme fetch-poh-candles.mjs
+function sweepOf(d1, h1) { // = candleSweep (script.js) : D0 dépasse le haut de D-1 et clôture dessous (rouge) / casse son bas et clôture dessus (bleu) ; heure = tranche POH (2026-12-16)
+  if (!d1 || d1.length < 2 || !h1 || !h1.length) return null;
+  const P = d1[d1.length - 2], ymd = (t) => new Date((t + 7200) * 1000).toISOString().slice(0, 10), day = ymd(h1[h1.length - 1][0]), c = {};
+  for (const b of h1) {
+    if (ymd(b[0]) !== day) continue;
+    const hr = new Date((b[0] + 7200) * 1000).getUTCHours();
+    for (const [k, [a, z]] of Object.entries(POH_SLOTS)) {
+      if (hr < a || hr >= z) continue;
+      if (!c[k]) c[k] = [b[1], b[2], b[3], b[4]]; else { c[k][1] = Math.max(c[k][1], b[2]); c[k][2] = Math.min(c[k][2], b[3]); c[k][3] = b[4]; }
+    }
+  }
+  let hi = false, lo = false, hiT = '', loT = '';
+  for (const k of Object.keys(POH_SLOTS)) {
+    const x = c[k]; if (!x) continue;
+    if (x[1] > P[2] && x[3] < P[2]) { hi = true; hiT = k + 'h'; } else if (x[3] > P[2]) hi = false;
+    if (x[2] < P[3] && x[3] > P[3]) { lo = true; loT = k + 'h'; } else if (x[3] < P[3]) lo = false;
+  }
+  return { lo: lo ? loT : '', hi: hi ? hiT : '' };
+}
 export function renderSetsPng(pair, title = '', opts = {}) {
   let S;
   try { S = seriesOf(pair); } catch { return null; }
@@ -315,6 +335,14 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       const ax = x + 31, ay = Y - 5;
       svg += v > 0 ? `<polygon points="${ax - 6},${ay + 5} ${ax + 6},${ay + 5} ${ax},${ay - 6}" fill="${c}"/>` : v < 0 ? `<polygon points="${ax - 6},${ay - 5} ${ax + 6},${ay - 5} ${ax},${ay + 6}" fill="${c}"/>` : `<rect x="${ax - 6}" y="${ay - 1}" width="12" height="2.5" fill="${c}"/>`;
       x += 54;
+    }
+  }
+  { // mention « Sweep » en haut à droite, comme sur le site : bleu = bas de D-1 balayé, rouge = haut ; heure (tranche POH) dessous ; bas tout à droite
+    const sw = sweepOf(S['1D'], S.h1); let x = W - 10;
+    for (const [t, col] of [[sw && sw.lo, '#4aa3ff'], [sw && sw.hi, '#ef5350']]) {
+      if (!t) continue;
+      svg += `<text x="${x}" y="56" text-anchor="end" style="fill:${col};font:700 17px DejaVu Sans,Arial,sans-serif">Sweep</text><text x="${x}" y="73" text-anchor="end" style="fill:${col};font:600 13px DejaVu Sans,Arial,sans-serif;opacity:.85">${t}</text>`;
+      x -= 84;
     }
   }
   svg += `<text x="${W - 8}" y="30" text-anchor="end" style="fill:#4a4d56;font:10px DejaVu Sans,Arial,sans-serif">Ariinui Marché · données IC · heures UTC-10</text></svg>`;
