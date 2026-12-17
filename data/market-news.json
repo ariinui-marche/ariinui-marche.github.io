@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-17T13:05:41.196Z",
+  "timestamp": "2026-12-17T13:10:56.142Z",
   "items": [
+    {
+      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-17T13:05:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "U.S. futures gain, bonds retreat amid revived AI optimism",
       "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347",
@@ -56,13 +63,6 @@
       "pubDate": "2026-12-17T12:57:41.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T12:56:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Allstate posts net catastrophe benefit of $123M in November",
@@ -340,7 +340,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:51.000Z",
+      "pubDate": "2026-12-16T21:05:52.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
