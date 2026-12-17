@@ -1,12 +1,54 @@
 {
-  "timestamp": "2026-12-17T01:05:37.572Z",
+  "timestamp": "2026-12-17T01:10:50.010Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T01:05:00.000Z",
+      "pubDate": "2026-12-17T01:10:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Trump says Microsoft, Amazon to join White House AI accord",
+      "link": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393",
+      "pubDate": "2026-12-17T01:01:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Arista Networks COO sells $243,750 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/arista-networks-coo-sells-243750-in-company-stock-93CH-5091392",
+      "pubDate": "2026-12-17T01:01:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "MannKind executive sells $156,104 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/mannkind-executive-sells-156104-in-company-stock-93CH-5091391",
+      "pubDate": "2026-12-17T01:01:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Analysis-NYC safety bill could disrupt Amazon’s low-cost delivery model",
+      "link": "https://www.investing.com/news/stock-market-news/analysisnyc-safety-bill-could-disrupt-amazons-lowcost-delivery-model-5090574",
+      "pubDate": "2026-12-17T00:54:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Australia jobs rise below forecasts in Nov; unemployment rate falls to 4.8%",
+      "link": "https://www.investing.com/news/economic-indicators/australia-jobs-rise-below-forecasts-in-nov-unemployment-rate-falls-to-48-5091383",
+      "pubDate": "2026-12-17T00:51:05.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+      "link": "https://www.investing.com/news/stock-market-news/japan-australia-drive-asia-pe-revival-with-surge-in-takeprivate-deals-5091254",
+      "pubDate": "2026-12-17T00:48:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Snowflake CEO sells $139,601 in common stock",
@@ -33,48 +75,6 @@
       "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
       "link": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
       "pubDate": "2026-12-17T00:42:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US Senate passes Chinese car ban through at least 2042",
-      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-chinese-car-ban-through-at-least-2042-5091325",
-      "pubDate": "2026-12-17T00:36:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Resource Group International sells $6M in IBEX shares",
-      "link": "https://www.investing.com/news/insider-trading-news/resource-group-international-sells-6m-in-ibex-shares-93CH-5091365",
-      "pubDate": "2026-12-17T00:35:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Solid Power officer sells $6,277 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/solid-power-officer-sells-6277-in-company-stock-93CH-5091360",
-      "pubDate": "2026-12-17T00:31:37.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Procore Technologies legal chief sells $249,805 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/procore-technologies-legal-chief-sells-249805-in-common-stock-93CH-5091359",
-      "pubDate": "2026-12-17T00:31:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "NexPoint Real Estate Finance officer buys $202,375 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/nexpoint-real-estate-finance-officer-buys-202375-in-stock-93CH-5091358",
-      "pubDate": "2026-12-17T00:30:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cryoport director sells $185,000 in company shares",
-      "link": "https://www.investing.com/news/insider-trading-news/cryoport-director-sells-185000-in-company-shares-93CH-5091357",
-      "pubDate": "2026-12-17T00:30:52.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -137,7 +137,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:51.000Z",
+      "pubDate": "2026-12-16T21:05:52.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
