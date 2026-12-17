@@ -24,11 +24,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install --no-save --no-package-lock ws
+      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js
       - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs ALL 1
       - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs ALL 5
       - run: DATA=out OUT=out node scripts/build-plans.mjs   # plans 1 min XAUUSD sur tout l'historique
         continue-on-error: true   # ne bloque jamais la publication des bougies
+      - name: Alertes Yellow XAUUSD 15m et 30m juste apres une cloture
+        # 2026-12-17 : dans les 10 min qui suivent une cloture 15m ; workflow declenche toutes les 5 min par cron-job.org (fiable)
+        run: |
+          M=$((10#$(date -u +%M) % 15))
+          if [ "$M" -lt 10 ]; then
+            if [ $((10#$(date -u +%M) % 30)) -lt 10 ]; then export FASTTF=15,30; else export FASTTF=15; fi
+            FAST=1 OUT=out node scripts/build-sweeps.mjs || true
+            OUT=out node scripts/notify-telegram.mjs || true
+          fi
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Publier sur candle-data (commit unique écrasé, le dépôt ne grossit pas)
         working-directory: out
         run: |
