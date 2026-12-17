@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T08:55:38.166Z",
+  "timestamp": "2026-12-17T09:01:25.661Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17688,7 +17688,7 @@
       "impact": "Low",
       "forecast": "90.9",
       "previous": "90.6",
-      "actual": ""
+      "actual": "90.7"
     },
     {
       "title": "Final Core CPI y/y",
