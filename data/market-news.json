@@ -1,19 +1,75 @@
 {
-  "timestamp": "2026-12-17T15:31:17.028Z",
+  "timestamp": "2026-12-17T15:35:37.675Z",
   "items": [
+    {
+      "title": "Natural gas storage sees unexpected decline, impacting market dynamics",
+      "link": "https://www.investing.com/news/economic-indicators/natural-gas-storage-sees-unexpected-decline-impacting-market-dynamics-93CH-5093065",
+      "pubDate": "2026-12-17T15:32:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Vanguard S&P 500 ETF rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-vanguard-sp-500-etf-rallying-today-93CH-5093064",
+      "pubDate": "2026-12-17T15:31:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-17T15:30:33.000Z",
+      "pubDate": "2026-12-17T15:30:34.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
     {
+      "title": "Turkey stocks higher at close of trade; BIST 100 up 1.72%",
+      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-172-5093056",
+      "pubDate": "2026-12-17T15:30:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T15:29:01.000Z",
+      "pubDate": "2026-12-17T15:29:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "How big of a rebound could Nike stock see after earnings tonight?",
+      "link": "https://www.investing.com/news/stock-market-news/how-big-of-a-rebound-could-nike-stock-see-after-earnings-tonight-93CH-5093055",
+      "pubDate": "2026-12-17T15:29:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Direxion Daily Semiconductor Bull 3X Shares surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-direxion-daily-semiconductor-bull-3x-shares-surging-today-93CH-5093054",
+      "pubDate": "2026-12-17T15:28:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is SPDR S&P 500 ETF Trust rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-spdr-sp-500-etf-trust-rallying-today-93CH-5093053",
+      "pubDate": "2026-12-17T15:27:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TSX trades higher amid upbeat AI sentiment, rising commodity prices",
+      "link": "https://www.investing.com/news/economy-news/tsx-futures-point-higher-amid-upbeat-ai-sentiment-rising-commodity-prices-5092890",
+      "pubDate": "2026-12-17T15:26:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Invesco QQQ rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-invesco-qqq-rallying-today-93CH-5093052",
+      "pubDate": "2026-12-17T15:25:55.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Velocity Financial completes Toorak Capital platform acquisition",
@@ -30,67 +86,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "FactSet Q1 FY2027 slides: EPS beats as AI gains and margins expand",
-      "link": "https://www.investing.com/news/company-news/factset-q1-fy2027-slides-eps-beats-as-ai-gains-and-margins-expand-93CH-5093047",
-      "pubDate": "2026-12-17T15:22:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is JPMorgan Chase stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-climbing-today-93CH-5093041",
-      "pubDate": "2026-12-17T15:18:30.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Bloom Energy stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-surging-today-93CH-5093040",
-      "pubDate": "2026-12-17T15:18:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Cisco Systems stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-rallying-today-93CH-5093039",
-      "pubDate": "2026-12-17T15:17:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear",
       "link": "https://beincrypto.com/nvidia-lutnick-hearing-china-chip-megaspeed/",
       "pubDate": "2026-12-17T15:16:19.000Z",
       "description": "Nvidia stock jumped nearly 10% as Lutnick told senators its chips likely reached Megaspeed via resellers like Dell.\nThe post Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Why is Arm stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-arm-stock-surging-today-93CH-5093030",
-      "pubDate": "2026-12-17T15:14:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Nebius stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-surging-today-93CH-5093028",
-      "pubDate": "2026-12-17T15:14:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Dell Technologies stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-surging-today-93CH-5093027",
-      "pubDate": "2026-12-17T15:12:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: FactSet tops Q1 2027 estimates as shares rise 3.2%",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-factset-tops-q1-2027-estimates-as-shares-rise-32-93CH-5093026",
-      "pubDate": "2026-12-17T15:12:05.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "A $10 Billion Clock Is Running Against MicroStrategy&#039;s Bitcoin Plan",
@@ -149,10 +149,10 @@
       "source": "Reuters"
     },
     {
-      "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+      "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
       "pubDate": "2026-12-17T13:45:07.000Z",
-      "description": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk&nbsp;&nbsp;Bloomberg.com",
+      "description": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
