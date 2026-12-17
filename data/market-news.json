@@ -1,6 +1,62 @@
 {
-  "timestamp": "2026-12-17T12:05:39.788Z",
+  "timestamp": "2026-12-17T12:10:56.776Z",
   "items": [
+    {
+      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-17T12:08:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "UK’s Currys shares tumble as gaming console shortage slows sales growth",
+      "link": "https://www.investing.com/news/stock-market-news/uks-currys-sales-growth-moderates-on-shortage-of-gaming-consoles-5091824",
+      "pubDate": "2026-12-17T12:01:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Usa Rare Earth director buys $2.8 million in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/usa-rare-earth-director-buys-28-million-in-common-stock-93CH-5092277",
+      "pubDate": "2026-12-17T12:01:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "xti aerospace director buys $62,000 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/xti-aerospace-director-buys-62000-in-common-stock-93CH-5092276",
+      "pubDate": "2026-12-17T12:01:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TikTok fined €1.91 billion by EU over harmful addictive designs",
+      "link": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157",
+      "pubDate": "2026-12-17T12:00:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Accenture beats quarterly revenue estimates on consulting demand",
+      "link": "https://www.investing.com/news/stock-market-news/accenture-beats-quarterly-revenue-estimates-on-consulting-demand-5092275",
+      "pubDate": "2026-12-17T12:00:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "link": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
+      "pubDate": "2026-12-17T12:00:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Ryder System adds ex-ADP CEO to board of directors",
+      "link": "https://www.investing.com/news/company-news/ryder-system-adds-exadp-ceo-to-board-of-directors-93CH-5092273",
+      "pubDate": "2026-12-17T12:00:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
       "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
@@ -23,79 +79,23 @@
       "source": "Bank of England"
     },
     {
-      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T11:58:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Accenture tops Q1 estimates, shares rise on strong results",
-      "link": "https://www.investing.com/news/earnings/accenture-tops-q1-estimates-shares-rise-on-strong-results-5092229",
-      "pubDate": "2026-12-17T11:44:15.000Z",
+      "title": "Pacifica Silver signs exploration deal for Lizeth target in Mexico",
+      "link": "https://www.investing.com/news/company-news/pacifica-silver-signs-exploration-deal-for-lizeth-target-in-mexico-93CH-5092263",
+      "pubDate": "2026-12-17T11:56:33.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Accenture earnings beat by $0.11, revenue topped estimates",
-      "link": "https://www.investing.com/news/earnings/accenture-earnings-beat-by-011-revenue-topped-estimates-5092228",
-      "pubDate": "2026-12-17T11:43:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Tech bounce lifts stocks ahead of ECB, BoE rate decisions",
-      "link": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
-      "pubDate": "2026-12-17T11:43:52.000Z",
+      "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+      "link": "https://www.investing.com/news/stock-market-news/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-in-taiwan-5092261",
+      "pubDate": "2026-12-17T11:54:34.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "Exclusive-US Senate panel to seek testimony from Nvidia board chair, directors, aide says",
       "link": "https://www.investing.com/news/stock-market-news/exclusiveus-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says-5092209",
-      "pubDate": "2026-12-17T11:43:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
-      "link": "https://www.investing.com/news/stock-market-news/airlines-turn-to-ai-to-boost-ticket-revenue-raising-fears-over-fares-and-privacy-5092127",
-      "pubDate": "2026-12-17T11:42:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Net Power extends deadline for EPC agreement milestone with Saulsbury",
-      "link": "https://www.investing.com/news/sec-filings/net-power-extends-deadline-for-epc-agreement-milestone-with-saulsbury-93CH-5092227",
-      "pubDate": "2026-12-17T11:42:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Morning Bid: Europe tightens",
-      "link": "https://www.investing.com/news/commodities-news/morning-bid-europe-tightens-5092226",
-      "pubDate": "2026-12-17T11:42:29.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Array Digital Infrastructure stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-array-digital-infrastructure-stock-rallying-today-93CH-5092225",
-      "pubDate": "2026-12-17T11:41:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Guggenheim raises Xenon Pharmaceuticals stock price target to $90 from $72 on trial data",
-      "link": "https://www.investing.com/news/analyst-ratings/guggenheim-raises-xenon-pharmaceuticals-stock-price-target-to-90-from-72-on-trial-data-93CH-5092223",
-      "pubDate": "2026-12-17T11:40:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "UnitedHealth stock rating reaffirmed by Mizuho at $500 target after 2027 guidance",
-      "link": "https://www.investing.com/news/analyst-ratings/unitedhealth-stock-rating-reaffirmed-by-mizuho-at-500-target-after-2027-guidance-93CH-5092222",
-      "pubDate": "2026-12-17T11:40:48.000Z",
+      "pubDate": "2026-12-17T11:54:19.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -252,13 +252,6 @@
       "pubDate": "2026-12-17T06:09:00.000Z",
       "description": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Indian rupee slips as corporate dollar bids rise alongside oil, dollar",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng0VWJFZDdkcGtrS0NReHd3bm5OQ1FjQmZfd0FQak1zUnowZ1Fsa1VBYVp3MmNrdTYwRTVaaTdxMWlpVUVJZkRZQnJuZGFDZ290YVhHdURnMnVYZEdlRmNCQk1tUkhhRDJ0dUh0YzBUQ1JzZEhaRmlvcGV6WUp0OTBaaEZ3VFR6N2FxY3A0MUE?oc=5",
-      "pubDate": "2026-12-17T06:06:57.000Z",
-      "description": "Indian rupee slips as corporate dollar bids rise alongside oil, dollar&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
@@ -587,6 +580,13 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHlJYmZmeUhJMFRhS1AwQ01yNUpBelhZazg4dG9LZDh3N19uVzdic0hjdmxUOGNqTlBPV2V3MkJpZ21Xa2JvMG5QbE1TRzc2VnVMZG4wRDF1Qi1aQnZ0ekgzMUZGZTZnMUlvMWw1ODNfa0k5cV9LZ2tVN2N6aWdoSWxSNHNyaHFUV08xdnhvRHBJUkpucTUwbUI2V2paeEJjb0d0V24xOGZZdGQzX3g3MHhMeEY?oc=5",
       "pubDate": "2026-12-15T02:34:00.000Z",
       "description": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Singapore Dollar Hits One-Year Low as MAS Seen Holding Policy",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1M5a3l6M2I5V1NldWJ1ZVRaODl6Q3MzT0pLUzdkemRyZU9ZTW5IbExOWl83ci00Q3hseDlIQ1UyYzdOUzM4TEV4LUNnVFR0bzVoUFNZRm94R2JDejd2b3A0SGgzWGhETFhlS2VYSVdUQ1g4eHJXM2NUblphdlp6NkU1dklGQzFCbDZtVUpMczRnNFRnNXRxRVcxRmxMZjVPRXExNFNXd05aSHJSWWc?oc=5",
+      "pubDate": "2026-12-15T00:23:00.000Z",
+      "description": "Singapore Dollar Hits One-Year Low as MAS Seen Holding Policy&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
