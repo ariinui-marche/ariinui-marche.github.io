@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T00:01:36.951Z",
+  "timestamp": "2026-12-17T00:05:40.412Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17652,7 +17652,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "5.3%",
-      "actual": ""
+      "actual": "4.8%"
     },
     {
       "title": "Employment Change",
