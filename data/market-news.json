@@ -1,17 +1,80 @@
 {
-  "timestamp": "2026-12-17T21:31:24.258Z",
+  "timestamp": "2026-12-17T21:35:37.080Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T21:30:00.000Z",
+      "pubDate": "2026-12-17T21:33:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "S&P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347",
-      "pubDate": "2026-12-17T21:13:37.000Z",
+      "title": "IM Cannabis completes 51% acquisition of Polish defense firm SDI",
+      "link": "https://www.investing.com/news/company-news/im-cannabis-completes-51-acquisition-of-polish-defense-firm-sdi-93CH-5093661",
+      "pubDate": "2026-12-17T21:32:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bausch & Lomb appoints interim CEO under management agreement with Bausch Health",
+      "link": "https://www.investing.com/news/sec-filings/bausch--lomb-appoints-interim-ceo-under-management-agreement-with-bausch-health-93CH-5093660",
+      "pubDate": "2026-12-17T21:32:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Regeneron evp Marion McCourt sells $577,904 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/regeneron-evp-marion-mccourt-sells-577904-in-company-stock-93CH-5093646",
+      "pubDate": "2026-12-17T21:31:05.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 2.21%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-221-5093645",
+      "pubDate": "2026-12-17T21:30:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.99%",
+      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-099-5093634",
+      "pubDate": "2026-12-17T21:30:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lutnick says chip-tracking requirement in the works",
+      "link": "https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
+      "pubDate": "2026-12-17T21:30:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.84%",
+      "link": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-084-5093622",
+      "pubDate": "2026-12-17T21:30:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Guidewire Software shareholders approve board proposals at annual meeting",
+      "link": "https://www.investing.com/news/sec-filings/guidewire-software-shareholders-approve-board-proposals-at-annual-meeting-93CH-5093619",
+      "pubDate": "2026-12-17T21:27:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Vail Resorts backs Chapek’s election to board, handing Oasis victory in proxy fight",
+      "link": "https://www.investing.com/news/stock-market-news/vail-resorts-backs-chapeks-election-to-board-marking-shift-in-oasis-proxy-fight-5093409",
+      "pubDate": "2026-12-17T21:25:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "New York City approves safety bill regulating Amazon package deliveries",
+      "link": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
+      "pubDate": "2026-12-17T21:25:14.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -21,69 +84,6 @@
       "pubDate": "2026-12-17T21:13:33.000Z",
       "description": "Micron stock slipped after hours despite record $63.6 billion revenue and a $36 billion buyback boost. See the numbers.\nThe post Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "P3 Health Partners announces chief medical officer transition",
-      "link": "https://www.investing.com/news/sec-filings/p3-health-partners-announces-chief-medical-officer-transition-93CH-5093541",
-      "pubDate": "2026-12-17T21:12:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Vail Resorts backs Chapek’s election to board, handing Oasis victory in proxy fight",
-      "link": "https://www.investing.com/news/stock-market-news/vail-resorts-backs-chapeks-election-to-board-marking-shift-in-oasis-proxy-fight-5093409",
-      "pubDate": "2026-12-17T21:12:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "First Tracks Bio adds two directors, one board member to retire",
-      "link": "https://www.investing.com/news/company-news/first-tracks-bio-adds-two-directors-one-board-member-to-retire-93CH-5093540",
-      "pubDate": "2026-12-17T21:12:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Advantage Solutions names Ken Hannah as CFO starting January 2027",
-      "link": "https://www.investing.com/news/company-news/advantage-solutions-names-ken-hannah-as-cfo-starting-january-2027-93CH-5093535",
-      "pubDate": "2026-12-17T21:12:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Mobilewalla forms telecom advisory board ahead of SPAC merger",
-      "link": "https://www.investing.com/news/company-news/mobilewalla-forms-telecom-advisory-board-ahead-of-spac-merger-93CH-5093536",
-      "pubDate": "2026-12-17T21:12:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "KNOP board rejects ISS recommendation, backs own director nominees",
-      "link": "https://www.investing.com/news/company-news/knop-board-rejects-iss-recommendation-backs-own-director-nominees-93CH-5093537",
-      "pubDate": "2026-12-17T21:12:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Progress Software misses Q4 revenue guidance, cites sales delays",
-      "link": "https://www.investing.com/news/company-news/progress-software-misses-q4-revenue-guidance-cites-sales-delays-93CH-5093538",
-      "pubDate": "2026-12-17T21:12:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Beyond Air sells NeuroNOS stake to UNIVO for equity and milestones",
-      "link": "https://www.investing.com/news/company-news/beyond-air-sells-neuronos-stake-to-univo-for-equity-and-milestones-93CH-5093539",
-      "pubDate": "2026-12-17T21:12:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
-      "link": "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
-      "pubDate": "2026-12-17T21:12:37.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "3 Reasons Behind Today&#039;s Crypto Rally As Bitcoin Jumps 8%",
