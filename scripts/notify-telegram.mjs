@@ -98,7 +98,8 @@ async function send(text, png) { // true si Telegram a accepté le message ; jam
 let n = 0, ok = 0;
 const overflow = [];
 for (const [pair, items] of byPair) {
-  const text = `${pair}\n\n` + items.sort((a, b) => a.ts - b.ts).map((i) => i.text).join('\n\n');
+  const tfs = [...new Set(items.map((i) => String(i.tf)).filter((t) => TF[t]))].sort((u, v) => SEC[u] - SEC[v]).map((t) => TF[t].toUpperCase()).join(' · '); // timeframe(s) à droite du symbole, comme le titre de l'image (2026-12-17)
+  const text = `${pair}${tfs ? ' ' + tfs : ''}\n\n` + items.sort((a, b) => a.ts - b.ts).map((i) => i.text).join('\n\n');
   if (n >= MAX_MSG) { overflow.push(pair); if (canSend) { for (const i of items) sent[i.k] = now; noteNow(pair, items); } continue; } // au-delà du plafond : un seul message de synthèse
   n++;
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
