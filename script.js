@@ -1814,6 +1814,7 @@ function candleSmtOf(tf, sec, dly, rpCut, other) {
 function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [o,h,l,c], yl: niveau balayé ou null }] }]
   const now = Date.now() / 1000;
   // v321 : jeux de bougies = toutes les jaunes (règle d'origine) ; le filtre XAUUSD (tendance + sweep minimal) ne vaut que pour les graphiques 4h / D
+  const pivAll = candleSetsOn().some(([tf]) => tf === '5' || tf === '15' || tf === '30') ? candleSetPivots(id, dly, rpCut) : null;
   return candleSetsOn().map(([tf, name, sec]) => {
     const n = candleSetN[tf], bars = id ? candleTfBars(id, tf, sec, dly, rpCut) : [], items = [], swBy = id && candleZones ? candleSetSweeps(id, tf, sec, bars, dly, rpCut) : null;
     const smt = candleSmtOf(tf, sec, dly, rpCut, CANDLE_SMT_PAIR[id]);
@@ -1823,7 +1824,7 @@ function candleSetsOf(id, dly, rpCut) { // [{ tf, name, items: [null | { t, c: [
       const yl = b && (rpCut || b[0] + sec <= now) ? candleYellowLevel(bars[i - 1], b, bars[i - 2]) : null;
       items.push(b ? { t: b[0], c: [b[1], b[2], b[3], b[4]], yl, smt: !!(smt && yl !== null && smt(b, b[4] < b[1])), sw: swBy && swBy[b[0]] || null, rv: !!(rvSet && rvSet.has(b[0])), crt: i >= 1 && (rpCut || b[0] + sec <= now) && candleCrtIs(id, tf, bars, i, sec) } : null);
     }
-    return { tf, name, items, fvg: candleZones ? candleSetFvg(items, sec, rpCut, id && sec >= 14400 ? candleTfBars(id, '60', 3600, dly, rpCut, 4000) : null) : [] };
+    return { tf, name, items, sec, piv: pivAll && (tf === '5' || tf === '15' || tf === '30') ? pivAll : null, fvg: candleZones ? candleSetFvg(items, sec, rpCut, id && sec >= 14400 ? candleTfBars(id, '60', 3600, dly, rpCut, 4000) : null) : [] };
   });
 }
 function candleSetsCandles(sets) { // positions (en unités) : un espace entre les bougies, un plus grand entre les jeux
@@ -1841,7 +1842,7 @@ function candleSetsCandles(sets) { // positions (en unités) : un espace entre l
         dn = step ? hh + 'h' + String(Math.floor(d.getUTCMinutes() / step) * step).padStart(2, '0') : hh + 'h';
         if (x.sw && x.sw.length) dnUp = x.sw.some((m) => m.hi) ? (x.sw.some((m) => m.hi && (m.kind === 'W' || m.kind === 'M')) ? 24 : 11) : 0; // au-dessus de la boule / étoile posée sur le haut
       }
-      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, rv: !!(x && x.rv), crt: !!(x && x.crt), smt: !!(x && x.smt), tf: st.tf });
+      out.push({ set: g, first: j === 0, dn, dnUp, pos: cur + 0.5, wd: 1, c: x && x.c, yl: x ? x.yl : null, sw: x ? x.sw : null, rv: !!(x && x.rv), crt: !!(x && x.crt), smt: !!(x && x.smt), t: x ? x.t : null, tf: st.tf });
       cur += 1;
     });
     cur += CANDLE_SET_GAP;
@@ -1869,10 +1870,10 @@ function candleFrameReady(id) {
 // Pivots de session (repris de « ICT Killzone Pivots » d'Arii SNIPER) : haut et bas de chaque session (heures UTC-10), prolongés jusqu'à la première bougie qui les dépasse ;
 // nombre de jours de trading réglable (jour = depuis 12 h UTC-10, seuls comptent les jours qui ont une session). Calcul sur les bougies affichées, aucun appel serveur.
 const CANDLE_PIV = [[1, 14, 17, '#2962ff'], [2, 22, 2, '#f23645'], [3, 2, 3, '#089981'], [4, 3, 7, '#ffeb3b']]; // Asia, London, NY AM, NY Lunch
-function candlePivots(hist) {
+function candlePivots(hist, nd = candlePivDays) { // nd = nombre de jours de trading (jeux de bougies : 2 = veille + jour en cours)
   const n = hist.length;
   if (!n) return [];
-  const cut = hist[n - 1][0] - (candlePivDays * 2 + 4) * 86400; // fenêtre large : week-ends et jours fériés compris
+  const cut = hist[n - 1][0] - (nd * 2 + 4) * 86400; // fenêtre large : week-ends et jours fériés compris
   let a = 0, b = n;
   while (a < b) { const m = (a + b) >> 1; if (hist[m][0] < cut) a = m + 1; else b = m; }
   const out = [];
@@ -1897,8 +1898,14 @@ function candlePivots(hist) {
     }
     prevSid = sid; prevT = t;
   }
-  const first = [...new Set(out.map((p) => p.d))].slice(-candlePivDays)[0];
-  return out.filter((p) => p.d >= first);
+  const first = [...new Set(out.map((p) => p.d))].slice(-nd)[0];
+  return out.filter((p) => p.d >= first).map((p) => Object.assign(p, { t: hist[p.i][0], te: p.end === null ? null : hist[p.end][0] })); // t / te = heures (formation / dépassement) pour les jeux de bougies
+}
+// Lignes de session des jeux 5m / 15m / 30m (2026-12-17) : mêmes hauts / bas de session que le graphique (candlePivots), limités à la veille + au jour en cours, calculés sur la série 5 min stable.
+function candleSetPivots(id, dly, rpCut) {
+  if (!candlePivOn || rpCut || !id) return null;
+  const b5 = candleSetBase5(id) || candleTfBars(id, '5', 300, dly, rpCut);
+  return b5 && b5.length > 50 ? candlePivots(b5, 2) : null;
 }
 let candleMaskN = 0;
 function candleSvg(day, dly, view, id) {
@@ -1947,7 +1954,18 @@ function candleSvg(day, dly, view, id) {
       fvgBox.push(`<rect x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="#000"/>`);
       return `<rect class="pc-setfvg" x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="${col}" fill-opacity="0.3"/>` +
         (z.mit ? `<line class="pc-setfvg50" x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-opacity="1" stroke-width="1" stroke-dasharray="3 3"/>` : '');
-    }).join('');
+    }).join('') + (st.piv ? st.piv.map((q) => { // lignes de session : de la bougie du jeu qui contient la formation (ou 1re bougie) jusqu'à celle qui contient le dépassement (ou dernière)
+      const t0 = own.findIndex((x) => x.t !== undefined && x.t !== null && q.t < x.t + st.sec), valid = own.filter((x) => x.c);
+      if (!valid.length) return '';
+      const f = Math.max(0, t0 < 0 ? own.length : t0);
+      if (f >= own.length) return '';
+      const e = q.te === null ? own.length - 1 : own.findIndex((x) => x.t !== undefined && x.t !== null && q.te < x.t + st.sec);
+      if (q.te !== null && (e < 0 || e < f)) return '';
+      const yy = y(q.p);
+      if (yy < TOP || yy > H) return '';
+      const xa = LEFT + xOff + step * (own[f].pos - 0.37), xb = LEFT + xOff + step * (own[e < 0 ? own.length - 1 : e].pos + 0.37);
+      return `<line class="pc-setpiv" x1="${xa.toFixed(1)}" x2="${xb.toFixed(1)}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${q.col}" stroke-width="1"/>`;
+    }).join('') : '');
   }).join('');
   const body = fvgSvg + cs.map((x, i) => {
     const cx = LEFT + xOff + step * x.pos, bw = Math.min(step * x.wd * 0.74, 120);
