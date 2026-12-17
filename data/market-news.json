@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-17T22:56:24.638Z",
+  "timestamp": "2026-12-17T23:01:31.320Z",
   "items": [
+    {
+      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-17T22:58:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
       "link": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
@@ -35,13 +42,6 @@
       "pubDate": "2026-12-17T22:48:26.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T22:47:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Forward Industries Q4 FY26 slides: SOL gains fuel $390M profit",
