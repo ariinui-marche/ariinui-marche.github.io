@@ -6,7 +6,8 @@
 // Variables : OUT (défaut 'out'), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (secrets du dépôt), DRY=1 (affiche sans envoyer ni écrire l'état « envoyé »).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 // image des jeux de bougies (30m / 1h / 4h / D) jointe à chaque alerte (2026-12-02) ; si le module ou l'image manque : texte seul, comme avant
-const renderSetsPng = await import('./render-sets.mjs').then((m) => m.renderSetsPng).catch((e) => { console.log('images désactivées :', e.message); return null; });
+let detailsOf = null;
+const renderSetsPng = await import('./render-sets.mjs').then((m) => { detailsOf = m.detailsOf; return m.renderSetsPng; }).catch((e) => { console.log('images désactivées :', e.message); return null; });
 
 const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
@@ -28,9 +29,13 @@ const arrow = (hi) => (hi ? '▼' : '▲'); // sweep d'un haut = ▼, d'un bas =
 
 // toutes les marques actuelles : clé de dédoublonnage -> { pair, text, ts }
 const cur = new Map();
-const add = (key, pair, text, ts, tf) => { if (!cur.has(key)) cur.set(key, { pair, text, ts, tf }); };
+const add = (key, pair, text, ts, tf, t) => { if (!cur.has(key)) cur.set(key, { pair, text, ts, tf, t }); };
+const withDetails = (pair, i) => { // texte de l'alerte + détails de la bougie (position, FVG, previous, Fibo, sessions) ; jamais bloquant
+  let d = []; try { d = detailsOf ? detailsOf(pair, String(i.tf), i.t) : []; } catch (e) { console.log(pair, ': détails impossibles', e.message); }
+  return d.length ? i.text + '\n' + d.join('\n') : i.text;
+};
 if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf] && ALERT_OK(x.pair) && (FINE_ON || +x.tf >= 60 || x.tf === '1D')) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, `Yellow : ${x.bull ? 'sweep du bas précédent, clôture haussière' : 'sweep du haut précédent, clôture baissière'}
-${candle(x.tf, x.t)}`, x.close, x.tf);
+${candle(x.tf, x.t)}`, x.close, x.tf, x.t);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
   if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
@@ -98,9 +103,9 @@ async function send(text, png) { // true si Telegram a accepté le message ; jam
 if (process.argv.includes('--test-alert')) { // essai « copie conforme » (2026-12-17) : renvoie la dernière vraie alerte XAUUSD 15m / 30m, même légende, même image, sans toucher à l'état « envoyé »
   const cand = [...cur.values()].filter((v) => v.pair === 'XAUUSD' && (String(v.tf) === '15' || String(v.tf) === '30')).sort((a, b) => b.ts - a.ts)[0];
   if (!cand || !canSend) { console.log(!cand ? 'aucune bougie jaune XAUUSD 15m / 30m récente' : 'secrets Telegram absents'); process.exit(1); }
-  const tfs = TF[cand.tf].toUpperCase(), text = `XAUUSD ${tfs}\n\n${cand.text}`;
+  const tfs = TF[cand.tf].toUpperCase(), text = `XAUUSD ${tfs}\n\n${withDetails('XAUUSD', cand)}`;
   let png = null; try { png = renderSetsPng ? renderSetsPng('XAUUSD', cand.text.split('\n')[0].slice(0, 110), { tfs: [String(cand.tf)] }) : null; } catch { png = null; }
-  let done = await send(text, png); if (!done && png) done = await send(text);
+  const long = png && text.length > 1024; let done = await send(long ? text.split('\n')[0] : text, png); if (done && long) done = await send(text); if (!done && png) done = await send(text);
   console.log(done ? 'TEST COPIE CONFORME ENVOYE (' + tfs + ', image ' + (png ? 'oui' : 'non') + ')' : 'TEST ECHEC');
   process.exit(done ? 0 : 1);
 }
@@ -108,7 +113,7 @@ let n = 0, ok = 0;
 const overflow = [];
 for (const [pair, items] of byPair) {
   const tfs = [...new Set(items.map((i) => String(i.tf)).filter((t) => TF[t]))].sort((u, v) => SEC[u] - SEC[v]).map((t) => TF[t].toUpperCase()).join(' · '); // timeframe(s) à droite du symbole, comme le titre de l'image (2026-12-17)
-  const text = `${pair}${tfs ? ' ' + tfs : ''}\n\n` + items.sort((a, b) => a.ts - b.ts).map((i) => i.text).join('\n\n');
+  const text = `${pair}${tfs ? ' ' + tfs : ''}\n\n` + items.sort((a, b) => a.ts - b.ts).map((i) => withDetails(pair, i)).join('\n\n');
   if (n >= MAX_MSG) { overflow.push(pair); if (canSend) { for (const i of items) sent[i.k] = now; noteNow(pair, items); } continue; } // au-delà du plafond : un seul message de synthèse
   n++;
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
@@ -116,7 +121,9 @@ for (const [pair, items] of byPair) {
   let png = null;
   try { png = renderSetsPng ? renderSetsPng(pair, items.map((i) => i.text.split('\n')[0]).join(' · ').slice(0, 110), { tfs: [...new Set(items.map((i) => String(i.tf)).filter((t) => t && t !== 'undefined'))] }) /* seuls les jeux concernés par l'alerte */ : null; } catch { png = null; }
   if (!png && renderSetsPng) console.log(pair, ': image impossible, texte seul');
-  let done = await send(text, png);
+  const long = png && text.length > 1024; // légende Telegram limitée à 1024 caractères : image avec titre court, puis le détail complet en texte
+  let done = await send(long ? text.split('\n')[0] : text, png);
+  if (done && long) done = await send(text);
   if (!done && png) done = await send(text); // image refusée : l'alerte part quand même en texte
   if (done) { ok++; for (const i of items) sent[i.k] = now; noteNow(pair, items); }
   await sleep(1100); // limite de Telegram : environ 1 message par seconde et par conversation

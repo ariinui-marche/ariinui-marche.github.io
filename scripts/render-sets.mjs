@@ -256,6 +256,57 @@ function pivotsOf(hist, nd = 2) { // = candlePivots (script.js) : hauts / bas de
   const first = [...new Set(out.map((p) => p.d))].slice(-nd)[0];
   return out.filter((p) => p.d >= first).map((p) => ({ p: p.p, col: p.col, t: hist[p.i][0], te: p.end === null ? null : hist[p.end][0] }));
 }
+// Détails d'une bougie jaune pour le message Telegram (2026-12-17) : position, FVG touchés (15m, 30m, 1h, 4h, D), previous / Fibo / lignes de session balayés (mèche, clôture revenue) ou cassés (clôture au-delà).
+// Tous les niveaux sont ceux connus AVANT la bougie (aucun regard vers la suite). Niveaux « veille » = journée du courtier précédant celle de la bougie.
+const SES_NAME = { '#2962ff': 'Asia', '#f23645': 'London', '#089981': 'NY AM', '#ffeb3b': 'NY Lunch' };
+export function detailsOf(pair, tf, t) {
+  let S; try { S = seriesOf(pair); } catch { return []; }
+  const SECS = { '15': 900, '30': 1800, '60': 3600, '240': 14400, '1D': 86400 }, NAMES = { '15': '15m', '30': '30m', '60': '1h', '240': '4h', '1D': 'D' };
+  const c = (S[tf] || []).find((b) => b[0] === t); if (!c) return [];
+  const [, o, h, l, cl] = c, dec = h >= 1000 ? 2 : h >= 10 ? 3 : 5, f = (v) => v.toFixed(dec);
+  const hr = Math.floor((((t - 36000) % 86400) + 86400) % 86400 / 3600), ses = PIVC.find(([, x, z]) => (x < z ? hr >= x && hr < z : hr >= x || hr < z));
+  const d1 = S['1D'].filter((b) => K.d1(b[0]) <= K.d1(t)), pd = d1.length > 1 ? d1[d1.length - 2] : null, out = [], lines = [];
+  // franchissement : sweep = mèche au-delà puis clôture revenue ; cassé = clôture au-delà (ouverture de l'autre côté)
+  const cross = (v, high) => (high ? (o <= v && h > v ? (cl > v ? 'cassé' : 'sweep') : null) : (o >= v && l < v ? (cl < v ? 'cassé' : 'sweep') : null));
+  const where = [];
+  if (tf !== '1D') where.push((ses ? 'session ' + SES_NAME[ses[3]] : 'hors session'));
+  if (pd) where.push(cl > pd[2] ? 'au-dessus du haut de la veille' : cl < pd[3] ? 'sous le bas de la veille' : 'dans le range de la veille (' + Math.round((cl - pd[3]) / ((pd[2] - pd[3]) || 1) * 100) + ' %)');
+  out.push('Position : ' + where.join(', '));
+  const fvgs = [];
+  for (const ftf of ['15', '30', '60', '240', '1D']) {
+    const sec = SECS[ftf], bars = (S[ftf] || []).filter((b) => b[0] + sec <= t).slice(-100); // bougies closes avant la bougie jaune
+    let best = null;
+    for (let k = 2; k < bars.length; k++) {
+      const a = bars[k - 2], b = bars[k], up = b[3] > a[2];
+      if (!up && !(b[2] < a[3])) continue;
+      const lo = up ? a[2] : b[2], hi = up ? b[3] : a[3];
+      if (bars.slice(k + 1).some((x) => (up ? x[4] < lo : x[4] > hi))) continue; // effacé
+      if (h >= lo && l <= hi) best = { up, lo, hi }; // le plus récent touché
+    }
+    if (best) fvgs.push(NAMES[ftf] + (best.up ? ' haussier ' : ' baissier ') + f(best.lo) + '–' + f(best.hi));
+  }
+  out.push('FVG touché : ' + (fvgs.join(' · ') || 'aucun'));
+  const prev = [];
+  if (pd) {
+    for (const [v, n, high] of [[pd[2], 'PDH', true], [pd[3], 'PDL', false]].concat(periodLevels(d1, d1[d1.length - 1][0]).map(([v, n]) => [v, n, n.endsWith('H')]))) {
+      const r = cross(v, high); if (r) prev.push(r + ' ' + n + ' ' + f(v));
+    }
+  }
+  out.push('Previous : ' + (prev.join(' · ') || 'aucun'));
+  const fib = [];
+  for (const x of fibLevels(d1) || []) { const r = cross(x.v, o <= x.v); if (r) fib.push(r + ' ' + x.t + ' % (' + f(x.v) + ')'); }
+  out.push('Fibo : ' + (fib.join(' · ') || 'aucun'));
+  if (tf !== '1D' && S.base5) {
+    const seen = new Set();
+    for (const q of pivotsOf(S.base5.filter((b) => b[0] < t), 2)) {
+      if (q.te !== null || (ses && q.col === ses[3] && t - q.t < 18000)) continue; // déjà franchie avant, ou session encore en cours
+      const high = q.p >= o, r = cross(q.p, high);
+      if (r && !seen.has(q.col + high)) { seen.add(q.col + high); lines.push(r + ' ' + SES_NAME[q.col] + (high ? ' haut ' : ' bas ') + f(q.p)); }
+    }
+    out.push('Sessions : ' + (lines.join(' · ') || 'aucune'));
+  }
+  return out;
+}
 export function renderSetsPng(pair, title = '', opts = {}) {
   let S;
   try { S = seriesOf(pair); } catch { return null; }
