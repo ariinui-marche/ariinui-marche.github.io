@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-17T14:21:10.063Z",
+  "timestamp": "2026-12-17T14:25:48.820Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T14:14:00.000Z",
+      "pubDate": "2026-12-17T14:25:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "FXStreet brings broker discovery, comparison and independent reviews together in one place",
+      "link": "https://beincrypto.com/fxstreet-brings-broker-discovery/",
+      "pubDate": "2026-12-17T14:15:23.000Z",
+      "description": "The update lets traders compare up to four brokers side by side across 12 criteria and improves the browsing experience based on research involving more than 350 traders. FXStreet, one of the leading international portals specializing in fi",
+      "source": "BeInCrypto"
     },
     {
       "title": "Pathfinder Bancorp eliminates chief operating officer role as part of reorganization",
@@ -84,6 +91,13 @@
       "pubDate": "2026-12-17T13:54:37.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "CZ Sold $2 Billion of Trump’s Stablecoin Before Holders Pulled $3 Billion",
+      "link": "https://beincrypto.com/cz-sold-trump-stablecoin-before-exodus/",
+      "pubDate": "2026-12-17T13:53:31.000Z",
+      "description": "CZ sold $2 billion of Trump’s USD1 stablecoin for Bitcoin before holders pulled $3 billion from the token.\nThe post CZ Sold $2 Billion of Trump’s Stablecoin Before Holders Pulled $3 Billion appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Monetary policy decisions",
@@ -233,20 +247,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used",
-      "link": "https://beincrypto.com/circle-stablecoin-payroll-ranking-usdc/",
-      "pubDate": "2026-12-17T08:33:09.000Z",
-      "description": "Circle tops BeInCrypto's stablecoin issuer ranking but places 14th of 15 in the Live Index's new ranking of stablecoin payroll providers.\nThe post Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used appeared first o",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "BTCC Exchange Wins &#8220;Best Futures Trading Platform&#8221; at The Cryptonomist Awards 2026",
-      "link": "https://beincrypto.com/btcc-exchange-wins-best-futures-trading-platform-award/",
-      "pubDate": "2026-12-17T08:18:54.000Z",
-      "description": "BTCC, the world&#8217;s longest-serving cryptocurrency exchange, has been named &#8220;Best Futures Trading Platform&#8221; at The Cryptonomist Awards 2026. The recognition celebrates BTCC&#8217;s 0-Barrier Trading vision of crypto, stocks ",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Developments in Real Exports and Real Imports",
       "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
@@ -340,7 +340,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:51.000Z",
+      "pubDate": "2026-12-16T21:05:52.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
