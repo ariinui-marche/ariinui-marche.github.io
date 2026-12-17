@@ -227,6 +227,35 @@ function sweepOf(d1, h1) { // = candleSweep (script.js) : D0 dépasse le haut de
   }
   return { lo: lo ? loT : '', hi: hi ? hiT : '' };
 }
+const PIVC = [[1, 14, 17, '#2962ff'], [2, 22, 2, '#f23645'], [3, 2, 3, '#089981'], [4, 3, 7, '#ffeb3b']]; // Asia, London, NY AM, NY Lunch (heures UTC-10) = CANDLE_PIV du site
+function pivotsOf(hist, nd = 2) { // = candlePivots (script.js) : hauts / bas de chaque session, prolongés jusqu'à la 1re bougie qui les dépasse ; nd jours de trading (2 = veille + jour en cours) (2026-12-17)
+  const n = hist.length; if (!n) return [];
+  const cut = hist[n - 1][0] - (nd * 2 + 4) * 86400;
+  let a = 0, b = n; while (a < b) { const m = (a + b) >> 1; if (hist[m][0] < cut) a = m + 1; else b = m; }
+  const out = []; let open = [], cur = null, prevSid = 0, prevT = 0;
+  for (let i = a; i < n; i++) {
+    const [t, , h, l] = hist[i], hr = Math.floor((((t - 36000) % 86400) + 86400) % 86400 / 3600);
+    const ses = PIVC.find(([, x, z]) => (x < z ? hr >= x && hr < z : hr >= x || hr < z)), sid = ses ? ses[0] : 0;
+    for (const p of open) if (p.end === null && (p.hi ? h > p.p : l < p.p)) p.end = i;
+    open = open.filter((p) => p.end === null);
+    if (sid && (sid !== prevSid || t - prevT > 14400)) {
+      if (cur) open.push(...cur);
+      const d = Math.floor((t - 36000 - 43200) / 86400);
+      cur = [{ hi: true, p: h, i, d, col: ses[3], end: null }, { hi: false, p: l, i, d, col: ses[3], end: null }];
+      out.push(...cur);
+    } else if (sid) {
+      if (h > cur[0].p) { cur[0].p = h; cur[0].i = i; }
+      if (l < cur[1].p) { cur[1].p = l; cur[1].i = i; }
+    } else if (cur) {
+      for (const p of cur) if (p.hi ? h > p.p : l < p.p) p.end = i;
+      open.push(...cur.filter((p) => p.end === null));
+      cur = null;
+    }
+    prevSid = sid; prevT = t;
+  }
+  const first = [...new Set(out.map((p) => p.d))].slice(-nd)[0];
+  return out.filter((p) => p.d >= first).map((p) => ({ p: p.p, col: p.col, t: hist[p.i][0], te: p.end === null ? null : hist[p.end][0] }));
+}
 export function renderSetsPng(pair, title = '', opts = {}) {
   let S;
   try { S = seriesOf(pair); } catch { return null; }
@@ -234,7 +263,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   const tfs = Array.isArray(opts.tfs) && opts.tfs.length ? opts.tfs.map(String) : DEFAULT_TFS, SETS = ALL_SETS.filter(([tf]) => tfs.includes(tf));
   if (!SETS.length) return null;
   const N = opts.n || (SETS.length === 1 ? 12 : SETS.length === 2 ? 8 : 5); // un seul jeu concerné : plus de bougies, bien lisibles (FVG visibles)
-  const now = Date.now() / 1000, cs = [], fvgs = [];
+  const now = Date.now() / 1000, cs = [], fvgs = [], pivs = [], piv = SETS.some(([tf]) => ['5', '15', '30'].includes(tf)) && S.base5 && S.base5.length > 50 ? pivotsOf(S.base5, 2) : null;
   let pos = 1;
   SETS.forEach(([tf, name, sec], g) => {
     const bars = S[tf] || [], sw = setSweeps(tf, sec, bars, S.h1, S.base5), items = [];
@@ -246,10 +275,11 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       if (b && tf === '1D') dn = DAYFR[new Date((b[0] + 7200) * 1000).getUTCDay()];
       if (b && tf === '60' && [12, 14, 17, 22, 2, 7].includes(+hh(b[0]))) dn = hh(b[0]) + 'h';
       if (b && tf !== '1D' && (marks || yl !== null)) dn = ['5', '15', '30'].includes(tf) ? hh(b[0]) + 'h' + String(Math.floor(new Date((b[0] - 36000) * 1000).getUTCMinutes() / (sec / 60)) * (sec / 60)).padStart(2, '0') : hh(b[0]) + 'h';
-      cs.push({ g, name, tf, pos: pos + 0.5, first: j === 0, c: b ? b.slice(1, 5) : null, yl, sw: marks, dn });
+      cs.push({ g, name, tf, t: b ? b[0] : null, pos: pos + 0.5, first: j === 0, c: b ? b.slice(1, 5) : null, yl, sw: marks, dn });
       pos += 1;
     }
     fvgs.push(fvgOf(items, sec, S.h1));
+    pivs.push(piv && ['5', '15', '30'].includes(tf) ? { sec, list: piv } : null);
     pos += GAP;
   });
   const vals = cs.filter((x) => x.c);
@@ -290,6 +320,16 @@ export function renderSetsPng(pair, title = '', opts = {}) {
     svg += `<line x1="${LEFT}" x2="${W - AX}" y1="${yy}" y2="${yy}" stroke="${c}" stroke-opacity="0.85" stroke-width="1.2" stroke-dasharray="1.5 4"/>`;
     tags.push({ y: +yy, t, c });
   }
+  pivs.forEach((pv, g) => { // lignes de session (hauts / bas Asia, London, NY AM, NY Lunch) des jeux 5m / 15m / 30m : veille + jour en cours, comme le site
+    if (!pv) return;
+    const own = cs.filter((x) => x.g === g);
+    for (const q of pv.list) {
+      const f = own.findIndex((x) => x.t !== null && q.t < x.t + pv.sec), e = q.te === null ? own.length - 1 : own.findIndex((x) => x.t !== null && q.te < x.t + pv.sec);
+      if (f < 0 || (q.te !== null && (e < 0 || e < f)) || q.p < lo || q.p > hi) continue;
+      const yy = y(q.p).toFixed(1), x1 = LEFT + step * (own[f].pos - 0.37), x2 = LEFT + step * (own[e].pos + 0.37);
+      svg += `<line x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="${q.col}" stroke-width="1.5"/>`;
+    }
+  });
   fvgs.forEach((list, g) => { // FVG : rectangle de la couleur de session (30 %), du début du FVG jusqu'à la fin du jeu ; mitigé = ligne médiane pointillée blanche
     const own = cs.filter((x) => x.g === g);
     for (const z of list) {
