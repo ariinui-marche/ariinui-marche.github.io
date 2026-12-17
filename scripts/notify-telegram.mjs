@@ -11,13 +11,13 @@ const renderSetsPng = await import('./render-sets.mjs').then((m) => m.renderSets
 const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
 const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
-const cfg = rd('alerts-config.json'), FINE_ON = !!(cfg && cfg.fine === true); // bouton « Telegram alerts 5m / 15m / 30m » du site (éteint par défaut)
+const cfg = rd('alerts-config.json'), FINE_ON = !!(cfg && cfg.fine === true); // bouton « Telegram alerts 15m / 30m » du site (éteint par défaut)
 const sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
 // Module « NOW » du site (2026-12-02) : out/now.json = paire -> heure de sa dernière alerte envoyée + types (BB / BB+RSI / Yellow). Le site l'affiche jusqu'à ce que l'utilisateur l'enlève (effacement gardé sur l'appareil).
 const nowFile = `${OUT}/now.json`, KIND = { Y: 'Yellow' }, alerted = new Map();
 const noteNow = (pair, items) => alerted.set(pair, [...new Set(items.map((i) => KIND[i.k[0]]).filter(Boolean))]);
 const ALERT_OK = (p) => p === 'BTCUSD' || p === 'XAUUSD' || /^(AUD|CAD|CHF|EUR|GBP|JPY|NZD|USD){2}$/.test(p); // forex + BTCUSD + XAUUSD seulement
-const TF = { 5: '5m', 15: '15m', 30: '30m', 60: '1h', 240: '4h', '1D': 'D' };
+const TF = { 15: '15m', 30: '30m', 60: '1h', 240: '4h', '1D': 'D' };
 const hhmm = (t) => new Date((t - 36000) * 1000).toISOString().slice(11, 16); // heure UTC-10, comme le site
 const SEC = { 5: 300, 15: 900, 30: 1800, 60: 3600, 240: 14400, '1D': 86400 };
 const dm = (t) => new Date((t - 36000) * 1000).toISOString().slice(8, 10) + '/' + new Date((t - 36000) * 1000).toISOString().slice(5, 7);

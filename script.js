@@ -723,7 +723,7 @@ function candleSlotClosed(dayStr, k) { // tranche POH terminée (jamais pendant 
 let candleDaily = null; // { PAIR: [[t,o,h,l,c], ...4 derniers jours D3..D0] }
 // Historique 1 min / 5 min à gauche des POH (flèches ‹ › dans l'en-tête) : '0' = POH seuls (vue habituelle), '1' / '5' = bougies 1 min / 5 min
 let candleHistTf = '0';
-// Alertes Telegram 5m / 15m / 30m (XAUUSD) : réglage « alerts-config.json » de la branche candle-data, lu par scripts/notify-telegram.mjs (GitHub Actions). 0 Vercel.
+// Alertes Telegram 15m / 30m (XAUUSD ; 5m retiré 2026-12-17) : réglage « alerts-config.json » de la branche candle-data, lu par scripts/notify-telegram.mjs (GitHub Actions). 0 Vercel.
 // Le bouton écrit ce fichier avec l'API GitHub ; il faut un jeton GitHub (fine-grained, dépôt ariinui-marche.github.io, Contents : lecture et écriture) collé une seule fois, gardé sur cet appareil.
 const TG_REPO = 'ariinui-marche/ariinui-marche.github.io', TG_CFG = 'alerts-config.json', TG_BR = 'candle-data';
 let candleTgFine = false;
@@ -735,7 +735,7 @@ async function candleTgFineSet(on) { // écrit { fine: on } sur GitHub ; renvoie
   try {
     let sha; const g = await fetch(url + '?ref=' + TG_BR, { headers: H, cache: 'no-store', signal: AbortSignal.timeout(15000) });
     if (g.ok) sha = (await g.json()).sha; else if (g.status !== 404) { if (g.status === 401 || g.status === 403) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'GitHub a refusé le jeton (' + g.status + ')'; }
-    const r = await fetch(url, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'Alertes 5/15/30m : ' + (on ? 'activées' : 'désactivées'), branch: TG_BR, sha, content: btoa(JSON.stringify({ fine: on })) }), signal: AbortSignal.timeout(15000) });
+    const r = await fetch(url, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'Alertes 15/30m : ' + (on ? 'activées' : 'désactivées'), branch: TG_BR, sha, content: btoa(JSON.stringify({ fine: on })) }), signal: AbortSignal.timeout(15000) });
     if (!r.ok) { if (r.status === 401 || r.status === 403 || r.status === 404) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'écriture refusée (' + r.status + ') : jeton sans droit Contents en écriture sur le dépôt ?'; }
     try { localStorage.setItem('candleGhTok', tok); } catch (e) { /* ignoré */ }
     return '';
@@ -2843,7 +2843,7 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
     a.disabled = true;
     candleTgFineSet(want).then((err) => {
       a.disabled = false;
-      if (err) { if (err !== 'annulé') window.alert('Alertes 5/15/30m non modifiées : ' + err); return; }
+      if (err) { if (err !== 'annulé') window.alert('Alertes 15/30m non modifiées : ' + err); return; }
       candleTgFine = want;
       try { localStorage.setItem('candleTgFine', want ? '1' : '0'); } catch (e) { /* ignoré */ }
       candleSetMenuUpdate();
