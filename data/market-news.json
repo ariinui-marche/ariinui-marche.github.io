@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-17T04:45:51.340Z",
+  "timestamp": "2026-12-17T04:50:53.186Z",
   "items": [
+    {
+      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-17T04:45:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "SpaceX eases Musk lock-up restrictions so he can fund child Trump Accounts",
       "link": "https://www.investing.com/news/stock-market-news/spacex-eases-musk-lockup-restrictions-so-he-can-fund-child-trump-accounts-5091600",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-17T04:42:24.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T04:36:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
@@ -242,7 +242,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:52.000Z",
+      "pubDate": "2026-12-16T21:05:51.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
