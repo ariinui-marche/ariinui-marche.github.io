@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T20:50:49.883Z",
+  "timestamp": "2026-12-17T20:55:43.052Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,13 @@
       "pubDate": "2026-12-17T20:46:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
+      "pubDate": "2026-12-17T20:31:44.000Z",
+      "description": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
     },
     {
       "title": "Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy",
@@ -240,13 +247,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
-      "pubDate": "2026-12-17T13:45:07.000Z",
-      "description": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Monetary policy decisions",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "pubDate": "2026-12-17T13:15:00.000Z",
@@ -282,6 +282,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "source": "Bank of England"
+    },
+    {
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
@@ -293,13 +300,6 @@
       "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
       "source": "Bank of England"
     },
     {
@@ -318,7 +318,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -367,7 +367,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -563,7 +563,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -626,7 +626,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -654,7 +654,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
