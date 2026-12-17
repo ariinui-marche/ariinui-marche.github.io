@@ -1,61 +1,89 @@
 {
-  "timestamp": "2026-12-17T15:45:50.659Z",
+  "timestamp": "2026-12-17T15:50:48.201Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T15:39:59.000Z",
+      "pubDate": "2026-12-17T15:48:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "Investar Holding stock rises on new 685,000-share buyback plan",
+      "link": "https://www.investing.com/news/stock-market-news/investar-holding-stock-rises-on-new-685000share-buyback-plan-5093076",
+      "pubDate": "2026-12-17T15:43:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bank of England wrong-foots investors by holding rates but could move in February",
+      "link": "https://www.investing.com/news/economy-news/bank-of-england-wrongfoots-investors-by-holding-rates-but-could-move-in-february-5092380",
+      "pubDate": "2026-12-17T15:42:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Aramark acquires Spanish procurement firm Coperama",
+      "link": "https://www.investing.com/news/company-news/aramark-acquires-spanish-procurement-firm-coperama-93CH-5093073",
+      "pubDate": "2026-12-17T15:40:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise",
+      "link": "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688",
+      "pubDate": "2026-12-17T15:36:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin rallies to $45.4k with c.bank meetings in focus",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+      "pubDate": "2026-12-17T15:36:30.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fed’s Goolsbee warns AI-driven demand is fueling persistent inflation risks",
+      "link": "https://www.investing.com/news/economy-news/feds-goolsbee-warns-aidriven-demand-is-fueling-persistent-inflation-risks-5093069",
+      "pubDate": "2026-12-17T15:35:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia and AMD among market cap stock movers on Thursday",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-and-amd-among-market-cap-stock-movers-on-thursday-93CH-5093068",
+      "pubDate": "2026-12-17T15:35:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Schwab traders scramble as thinkorswim outage stretches into a second day",
+      "link": "https://www.investing.com/news/stock-market-news/schwab-traders-scramble-as-thinkorswim-outage-stretches-into-a-second-day-5093067",
+      "pubDate": "2026-12-17T15:35:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Natural gas storage sees unexpected decline, impacting market dynamics",
+      "link": "https://www.investing.com/news/economic-indicators/natural-gas-storage-sees-unexpected-decline-impacting-market-dynamics-93CH-5093065",
+      "pubDate": "2026-12-17T15:32:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Vanguard S&P 500 ETF rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-vanguard-sp-500-etf-rallying-today-93CH-5093064",
+      "pubDate": "2026-12-17T15:31:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-17T15:30:33.000Z",
+      "pubDate": "2026-12-17T15:30:34.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
-    },
-    {
-      "title": "Velocity Financial completes Toorak Capital platform acquisition",
-      "link": "https://www.investing.com/news/company-news/velocity-financial-completes-toorak-capital-platform-acquisition-93CH-5093051",
-      "pubDate": "2026-12-17T15:24:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Jefferies Names Top US Fashion Stock Picks for 2027",
-      "link": "https://www.investing.com/news/stock-market-news/jefferies-names-top-us-fashion-stock-picks-for-2027-5093050",
-      "pubDate": "2026-12-17T15:24:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FactSet Q1 FY2027 slides: EPS beats as AI gains and margins expand",
-      "link": "https://www.investing.com/news/company-news/factset-q1-fy2027-slides-eps-beats-as-ai-gains-and-margins-expand-93CH-5093047",
-      "pubDate": "2026-12-17T15:22:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is JPMorgan Chase stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-climbing-today-93CH-5093041",
-      "pubDate": "2026-12-17T15:18:30.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Bloom Energy stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-surging-today-93CH-5093040",
-      "pubDate": "2026-12-17T15:18:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Cisco Systems stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-rallying-today-93CH-5093039",
-      "pubDate": "2026-12-17T15:17:35.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear",
@@ -63,34 +91,6 @@
       "pubDate": "2026-12-17T15:16:19.000Z",
       "description": "Nvidia stock jumped nearly 10% as Lutnick told senators its chips likely reached Megaspeed via resellers like Dell.\nThe post Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Why is Arm stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-arm-stock-surging-today-93CH-5093030",
-      "pubDate": "2026-12-17T15:14:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Nebius stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-surging-today-93CH-5093028",
-      "pubDate": "2026-12-17T15:14:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Dell Technologies stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-surging-today-93CH-5093027",
-      "pubDate": "2026-12-17T15:12:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: FactSet tops Q1 2027 estimates as shares rise 3.2%",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-factset-tops-q1-2027-estimates-as-shares-rise-32-93CH-5093026",
-      "pubDate": "2026-12-17T15:12:05.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "A $10 Billion Clock Is Running Against MicroStrategy&#039;s Bitcoin Plan",
@@ -212,13 +212,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
-    },
-    {
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
@@ -230,6 +223,13 @@
       "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
       "source": "Bank of England"
     },
     {
@@ -276,7 +276,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -296,6 +296,13 @@
       "source": "Google News"
     },
     {
+      "title": "Gold gains as dollar softens; Fed rate concerns linger",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeFJzN21lZzdiMzk5NExSWVRnMm11OS1vVUM2c2hXZUtjcDV3VER3c3pjWlYtZzE1d2FLWkhGRERlX2s2ejJieDZFcEtQTklsUDlVZGhYcmJORnlDc3lxVU16OHJqRHF0V0ZheVUtVXhYekh2RGozSWJLZ0lJcjFGY3Nn0gGHAUFVX3lxTFBYWUFXbUdJaXlyV3p6WWtvM0xvRkthR3c3a1JEMnVsZXVXN3plbnRqQjlLcmZkbDdIUi0tVzBkeDlqbFJVNTRJTWRFYkhfeE1NZVVYeFA3TVBDV0lCQnhSTVhhTDM5MnN5cGRJb0M5LUdIcDJjRUFZdDdscDIwTFpJUEMtcDVRRQ?oc=5",
+      "pubDate": "2026-12-17T05:21:31.000Z",
+      "description": "Gold gains as dollar softens; Fed rate concerns linger&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
       "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWhLNHJQMFpiTnJkS1ZScWFZSW9yeU1YNmYtZ3dZQk1Sb01SN1UtLWdma1ZCbTBKR3oyTC11RlZqbjlUQm9Ic1BGTFR6N1ZyUmtDNm85NWQtVEc3dk1XdjJPMEdqUmx5YWVNY1lXcXY2c1hJdEpiQUNVMkx6SDk2T2J30gGHAUFVX3lxTE80OWgzX3pJd2FTOG93bXNobDh1VFlEZU4yZjl2Q1M5UkxEc2djeGJnZDQxdmMyamRWYzBMbHhXNHpoeWN5SnZqVWZVdVptbnFTdDYxMkV5NTMxdE1xak5ZTDk3WnJYb3lqX0xXaThtNUwyeVhyVkYxQWdOUG5tb013M0JkMXhZVQ?oc=5",
       "pubDate": "2026-12-17T02:37:00.000Z",
@@ -310,15 +317,15 @@
       "source": "Reuters"
     },
     {
-      "title": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say",
+      "title": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWF0ck55TXZfMnd3bEY1MnhWYVZya3NnejB2OHVYY3hGaEZGX05YWWczbXIwbUcxRFQ1N094cERicWhhbjFxa1ItSVUxSWdURXowR0FiaE5XSV9ucTA0d0U3TVVpVk5iMlVBSkdyLVFVTlpPSTVHcnpBM3pHVE90dFlCV0R4XzhoQ3hWWEMxb3ZLWUlKWTB6WV9ZVVdVdmVHR3plNEsxSVRzLUszd2pUdg?oc=5",
       "pubDate": "2026-12-17T01:59:00.000Z",
-      "description": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say&nbsp;&nbsp;Bloomberg.com",
+      "description": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -507,7 +514,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -583,13 +590,6 @@
       "source": "Reuters"
     },
     {
-      "title": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGRmYkd5eFZSdUhqWXVJYUNHcVRHUU1BT3J3NWg2Q2xxVHpWeUkwWmJSQ1AwbFJuODAzalVIR00xNmxkTHo3YUJBV3lxQUl6RmNBWm5HYlRkM0JNZmNETkZPT0ZWaUg2T2hHYTdxbmIwbkZsZE9XcWg3N2RFMDBaWjl3aGRSTmJkUEJUQ2NnU3NxYWdmRWlYakloekRqNzluWTdtOUhlS3htaEZHMDg1LXR3WDM?oc=5",
-      "pubDate": "2026-12-15T14:55:07.000Z",
-      "description": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
       "title": "Bowman, Introductory Remarks",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
       "pubDate": "2026-12-15T12:00:00.000Z",
@@ -605,7 +605,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -633,7 +633,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
