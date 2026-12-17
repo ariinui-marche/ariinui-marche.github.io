@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-17T08:40:49.377Z",
+  "timestamp": "2026-12-17T08:45:54.281Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T08:34:59.000Z",
+      "pubDate": "2026-12-17T08:43:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used",
+      "link": "https://beincrypto.com/circle-stablecoin-payroll-ranking-usdc/",
+      "pubDate": "2026-12-17T08:33:09.000Z",
+      "description": "Circle tops BeInCrypto's stablecoin issuer ranking but places 14th of 15 in the Live Index's new ranking of stablecoin payroll providers.\nThe post Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used appeared first o",
+      "source": "BeInCrypto"
     },
     {
       "title": "Why is Bunzl stock sliding today?",
@@ -28,6 +35,13 @@
       "pubDate": "2026-12-17T08:19:43.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "BTCC Exchange Wins &#8220;Best Futures Trading Platform&#8221; at The Cryptonomist Awards 2026",
+      "link": "https://beincrypto.com/btcc-exchange-wins-best-futures-trading-platform-award/",
+      "pubDate": "2026-12-17T08:18:54.000Z",
+      "description": "BTCC, the world&#8217;s longest-serving cryptocurrency exchange, has been named &#8220;Best Futures Trading Platform&#8221; at The Cryptonomist Awards 2026. The recognition celebrates BTCC&#8217;s 0-Barrier Trading vision of crypto, stocks ",
+      "source": "BeInCrypto"
     },
     {
       "title": "RBC Bearings director Barry C. Boyan sells $116,130 in stock",
@@ -108,7 +122,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -219,25 +233,11 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank Stocks End Record 12-Day Slide, but the Bear Market Remains",
-      "link": "https://beincrypto.com/bank-stocks-bear-market-yield-curve/",
-      "pubDate": "2026-12-17T00:30:00.000Z",
-      "description": "Bank stocks ended a record 12-day slide, but a flat yield curve and cyber risk still keep lenders in a bear market.\nThe post Bank Stocks End Record 12-Day Slide, but the Bear Market Remains appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On?",
-      "link": "https://beincrypto.com/anthropic-claude-account-bans/",
-      "pubDate": "2026-12-16T23:48:35.000Z",
-      "description": "Anthropic faces growing criticism after paying Claude users reported sudden account suspensions, raising concerns about enforcement transparency and access to its AI services in recent days. The company says it is tightening safeguards agai",
-      "source": "BeInCrypto"
     },
     {
       "title": "US stocks jump with tech; US yields, dollar also rise",
@@ -402,7 +402,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -542,7 +542,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -598,7 +598,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -608,13 +608,6 @@
       "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
       "pubDate": "2026-12-11T19:15:00.000Z",
       "description": "Speech At the New York Association for Business Economics, New York, New York",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "pubDate": "2026-12-11T16:00:00.000Z",
-      "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "source": "Federal Reserve"
     },
     {
@@ -630,13 +623,6 @@
       "pubDate": "2026-12-11T10:00:00.000Z",
       "description": "Given at CLS FX Market Leaders Shaping FX event, London",
       "source": "Bank of England"
-    },
-    {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "pubDate": "2026-12-10T16:45:00.000Z",
-      "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "source": "Federal Reserve"
     },
     {
       "title": "Frank Elderson: Interview with Milano Finanza",
@@ -679,6 +665,20 @@
       "pubDate": "2026-12-01T10:00:54.000Z",
       "description": "The Bank of Canada has announced the five finalist teams in the 2026-27 edition of The Governor’s Challenge, a competition where university students simulate the role of advisor to the Bank’s Governing Council.",
       "source": "Bank of Canada"
+    },
+    {
+      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+      "pubDate": "2026-11-25T12:25:00.000Z",
+      "description": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
+      "source": "Federal Reserve"
+    },
+    {
+      "title": "Cook, The U.S. Economy in Global Context",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+      "pubDate": "2026-11-20T17:15:00.000Z",
+      "description": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+      "source": "Federal Reserve"
     },
     {
       "title": "Bank of Canada Governor Tiff Macklem to step down in June 2027",
