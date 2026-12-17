@@ -733,12 +733,18 @@ async function candleTgFineSet(on) { // écrit { fine: on } sur GitHub ; renvoie
   if (!tok) { tok = (window.prompt('Jeton GitHub (fine-grained, dépôt ' + TG_REPO + ', Contents : Read and write), collé une seule fois :') || '').trim(); if (!tok) return 'annulé'; }
   const url = `https://api.github.com/repos/${TG_REPO}/contents/${TG_CFG}`, H = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' };
   try {
-    let sha; const g = await fetch(url + '?ref=' + TG_BR, { headers: H, cache: 'no-store', signal: AbortSignal.timeout(15000) });
-    if (g.ok) sha = (await g.json()).sha; else if (g.status !== 404) { if (g.status === 401 || g.status === 403) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'GitHub a refusé le jeton (' + g.status + ')'; }
-    const r = await fetch(url, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'Alertes 15/30m : ' + (on ? 'activées' : 'désactivées'), branch: TG_BR, sha, content: btoa(JSON.stringify({ fine: on })) }), signal: AbortSignal.timeout(15000) });
-    if (!r.ok) { if (r.status === 401 || r.status === 403 || r.status === 404) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'écriture refusée (' + r.status + ') : jeton sans droit Contents en écriture sur le dépôt ?'; }
-    try { localStorage.setItem('candleGhTok', tok); } catch (e) { /* ignoré */ }
-    return '';
+    // 409 = la branche candle-data a bougé pendant l'envoi (les workflows la réécrivent toutes les 5 min) : on relit le fichier et on réessaie (jusqu'à 4 fois)
+    for (let n = 0; n < 4; n++) {
+      let sha; const g = await fetch(url + '?ref=' + TG_BR + '&t=' + Date.now(), { headers: H, cache: 'no-store', signal: AbortSignal.timeout(15000) });
+      if (g.ok) sha = (await g.json()).sha; else if (g.status !== 404) { if (g.status === 401 || g.status === 403) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'GitHub a refusé le jeton (' + g.status + ')'; }
+      try { localStorage.setItem('candleGhTok', tok); } catch (e) { /* ignoré */ } // le jeton est accepté en lecture : on le garde
+      const r = await fetch(url, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'Alertes 15/30m : ' + (on ? 'activées' : 'désactivées'), branch: TG_BR, sha, content: btoa(JSON.stringify({ fine: on })) }), signal: AbortSignal.timeout(15000) });
+      if (r.ok) return '';
+      if ((r.status === 409 || r.status === 422) && n < 3) { await new Promise((ok) => setTimeout(ok, 1500)); continue; }
+      if (r.status === 401 || r.status === 403 || r.status === 404) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ }
+      return r.status === 409 || r.status === 422 ? 'GitHub occupé (' + r.status + '), réessaie dans quelques secondes' : 'écriture refusée (' + r.status + ') : jeton sans droit Contents en écriture sur le dépôt ?';
+    }
+    return 'GitHub occupé, réessaie dans quelques secondes';
   } catch (e) { return 'GitHub injoignable'; }
 }
 fetch(`https://raw.githubusercontent.com/${TG_REPO}/${TG_BR}/${TG_CFG}`, { cache: 'no-store', signal: AbortSignal.timeout(10000) }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && typeof j.fine === 'boolean') { candleTgFine = j.fine; try { localStorage.setItem('candleTgFine', j.fine ? '1' : '0'); } catch (e) { /* ignoré */ } if (typeof candleSetMenuUpdate === 'function') candleSetMenuUpdate(); } }).catch(() => {}); // état réel, lu sur GitHub
