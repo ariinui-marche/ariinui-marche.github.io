@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T00:31:08.486Z",
+  "timestamp": "2026-12-17T00:35:42.699Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17661,7 +17661,7 @@
       "impact": "High",
       "forecast": "21.5K",
       "previous": "-43.5K",
-      "actual": ""
+      "actual": "17.9K"
     },
     {
       "title": "Unemployment Rate",
@@ -17670,7 +17670,7 @@
       "impact": "High",
       "forecast": "4.9%",
       "previous": "4.9%",
-      "actual": ""
+      "actual": "4.8%"
     },
     {
       "title": "SECO Economic Forecasts",
