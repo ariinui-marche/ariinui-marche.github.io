@@ -1,12 +1,75 @@
 {
-  "timestamp": "2026-12-17T22:50:49.113Z",
+  "timestamp": "2026-12-17T22:56:24.638Z",
   "items": [
+    {
+      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+      "link": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
+      "pubDate": "2026-12-17T22:54:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Micron FQ1 2027 slides: record $63.6B revenue, AI demand drives outlook",
+      "link": "https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856",
+      "pubDate": "2026-12-17T22:53:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Generation Income Properties receives Nasdaq notice on minimum market value",
+      "link": "https://www.investing.com/news/sec-filings/generation-income-properties-receives-nasdaq-notice-on-minimum-market-value-93CH-5093852",
+      "pubDate": "2026-12-17T22:48:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "FNX Inc. closes first tranche of private placement at $3.66M",
+      "link": "https://www.investing.com/news/company-news/fnx-inc-closes-first-tranche-of-private-placement-at-366m-93CH-5093851",
+      "pubDate": "2026-12-17T22:48:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Westbridge closes Red Willow Solar sale for C$10.5M",
+      "link": "https://www.investing.com/news/company-news/westbridge-closes-red-willow-solar-sale-for-c105m-93CH-5093850",
+      "pubDate": "2026-12-17T22:48:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T22:49:59.000Z",
+      "pubDate": "2026-12-17T22:47:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Forward Industries Q4 FY26 slides: SOL gains fuel $390M profit",
+      "link": "https://www.investing.com/news/company-news/forward-industries-q4-fy26-slides-sol-gains-fuel-390m-profit-93CH-5093849",
+      "pubDate": "2026-12-17T22:47:15.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Freshpet officer sells $550,689 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/freshpet-officer-sells-550689-in-company-stock-93CH-5093847",
+      "pubDate": "2026-12-17T22:45:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Alexandria real estate co-president sells $1.72M in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/alexandria-real-estate-copresident-sells-172m-in-stock-93CH-5093846",
+      "pubDate": "2026-12-17T22:45:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Telephone & Data Systems files 8-K on Array 2027 annual incentive plan",
+      "link": "https://www.investing.com/news/sec-filings/telephone--data-systems-files-8k-on-array-2027-annual-incentive-plan-93CH-5093844",
+      "pubDate": "2026-12-17T22:45:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar",
@@ -16,72 +79,9 @@
       "source": "Google News"
     },
     {
-      "title": "BlackBerry tops Q3 estimates on QNX surge, but soft Q4 guide weighs on shares",
-      "link": "https://www.investing.com/news/earnings/blackberry-tops-q3-estimates-on-qnx-surge-but-soft-q4-guide-weighs-on-shares-5093826",
-      "pubDate": "2026-12-17T22:34:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: Forward Industries posts Q4 profit as SOL strategy lifts 2026",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-forward-industries-posts-q4-profit-as-sol-strategy-lifts-2026-93CH-5093825",
-      "pubDate": "2026-12-17T22:33:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Pineapple Financial recovers funds after unauthorized transfers, updates on governance and credit facility",
-      "link": "https://www.investing.com/news/sec-filings/pineapple-financial-recovers-funds-after-unauthorized-transfers-updates-on-governance-and-credit-facility-93CH-5093821",
-      "pubDate": "2026-12-17T22:30:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
-      "link": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
-      "pubDate": "2026-12-17T22:30:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Globa Terra converts 5.8 million Class B shares to Class A shares on NASDAQ",
-      "link": "https://www.investing.com/news/sec-filings/globa-terra-converts-58-million-class-b-shares-to-class-a-shares-on-nasdaq-93CH-5093810",
-      "pubDate": "2026-12-17T22:26:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "New York City approves safety bill regulating Amazon package deliveries",
-      "link": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
-      "pubDate": "2026-12-17T22:24:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
-      "link": "https://www.investing.com/news/stock-market-news/ftc-doj-tighten-antitrust-oversight-on-reverse-acquihire-transactions-5093809",
-      "pubDate": "2026-12-17T22:23:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil gains nearly 4%, settles at highest level in a week amid surge in ship attacks",
-      "link": "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350",
-      "pubDate": "2026-12-17T22:22:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Earnings call transcript: Scholastic tops Q2 2027 forecasts as stock rises",
-      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-scholastic-tops-q2-2027-forecasts-as-stock-rises-93CH-5093808",
-      "pubDate": "2026-12-17T22:22:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "AGCO grants special $15 million equity award to CEO Eric Hansotia",
-      "link": "https://www.investing.com/news/sec-filings/agco-grants-special-15-million-equity-award-to-ceo-eric-hansotia-93CH-5093807",
-      "pubDate": "2026-12-17T22:22:23.000Z",
+      "title": "Bitcoin rises over 4%, set for best day in over a week as risk sentiment surges",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+      "pubDate": "2026-12-17T22:44:26.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -296,13 +296,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
-    },
-    {
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
@@ -314,6 +307,13 @@
       "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
       "source": "Bank of England"
     },
     {
