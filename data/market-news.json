@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-17T09:10:54.942Z",
+  "timestamp": "2026-12-17T09:15:50.065Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T09:03:59.000Z",
+      "pubDate": "2026-12-17T09:13:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy?",
+      "link": "https://beincrypto.com/xrp-whale-withdrawals-binance-lowest-2020/",
+      "pubDate": "2026-12-17T09:00:00.000Z",
+      "description": "XRP (XRP) whales are pulling far fewer coins off Binance, with 30-day withdrawals sliding to their lowest level since 2020. The token now trades near $0.74, about 22% lower than a month ago. Lower withdrawals do not reveal whether whales ar",
+      "source": "BeInCrypto"
     },
     {
       "title": "Taiwan central bank raises rates to 2.125% for first time since 2024",
@@ -122,7 +129,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -226,15 +233,8 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "BTIG&#039;s Krinsky Says No S&#038;P 500 Bottom Yet, Eyes 6,600",
-      "link": "https://beincrypto.com/sp-500-bottom-krinsky-6600-target/",
-      "pubDate": "2026-12-17T01:05:00.000Z",
-      "description": "BTIG's Jonathan Krinsky says an S&#038;P 500 bottom is not in yet, with an April price gap near 6,600 still to be filled.\nThe post BTIG&#039;s Krinsky Says No S&#038;P 500 Bottom Yet, Eyes 6,600 appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -301,6 +301,13 @@
       "pubDate": "2026-12-16T19:14:00.000Z",
       "description": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "European shares slide as soft euro zone PMI data adds to growth fears",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjdPYVFpSGEyZUFaNzRaM25laGpZdktpelh3alVlaUlaTjlUSjR1QXFiUWNHZTVTMDBMQUNzRWVRRElIbzBQY2tVelFMdDJrVWJzQUl0V0NVTExYUi10WGxKbDB0ZWVnUlBtWU9LSEQ3TlhjZ0Vjc1Y2MHhrMGgzRUZxTEIyMkJWQU5wRkdCWFZuanNuUHN4UUIxM29iMWJyd3Z0VGpEM2V2bG85VFdDOFZ4ZXR4RkNERVBTbTVhSjBpRWplRFZJQzNrTQ?oc=5",
+      "pubDate": "2026-12-16T18:01:21.000Z",
+      "description": "European shares slide as soft euro zone PMI data adds to growth fears&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "The Dollar Is On an AI-Fueled Bull Run",
@@ -402,7 +409,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -542,7 +549,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -598,7 +605,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -644,13 +651,6 @@
       "pubDate": "2026-12-10T07:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Appointments to the Payments System Board",
-      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "pubDate": "2026-12-10T05:45:00.000Z",
-      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
