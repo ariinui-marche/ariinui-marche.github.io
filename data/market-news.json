@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-17T07:20:54.924Z",
+  "timestamp": "2026-12-17T07:25:38.458Z",
   "items": [
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T07:13:24.000Z",
+      "pubDate": "2026-12-17T07:24:05.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -31,7 +31,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -135,13 +135,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY1ktUGNkdWRlVGx2TDhUTllILURmc3hIa1BHYTZjSVFhNERsSzIzcGlsTi1kMXBMY3lFNVRzcTRUX18tU0I1RWRTUDdaNWVUSU13MmU0VUx1R0g4dkwxd1kxdzBmb1UwR1dEbjZGQTJYQ0RJREFZY1RveGN5WXlGTDBHLV85NTgwRW5sc21KZ204RndpdDFjRjhnT3hET2tzSTFjcFR2djlsVU5nMDlFd0hwcUEyd2lDdV9hQlRvNmpYV1dpZEE?oc=5",
-      "pubDate": "2026-12-17T04:15:04.000Z",
-      "description": "Japan's FY 2027 new debt issuance seen around 40 trillion yen, Bloomberg reports&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Zcash NU8 Quantum Upgrade Just Went Live. What Will It Do?",
       "link": "https://beincrypto.com/zcash-nu8-quantum-upgrade-live/",
       "pubDate": "2026-12-17T03:55:00.000Z",
@@ -199,7 +192,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -402,7 +395,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -556,7 +549,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -573,6 +566,13 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3dnRlBOeUhfNVFNSTdVMWFfQ2w0WDVHdHdmY1FKUFYxNEpQM0ZfTjRJTWFHYWs3dTlWYmlFUkw5SnhGSE9MV3g?oc=5",
       "pubDate": "2026-12-14T21:50:41.000Z",
       "description": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdnB1M194YUNMRG5BeGJuQzRsbjBadHBWOTZsTWVZNl9QQmgxTzlIY3AtOG5uVVhpNjFFX3MxNTBMcnBMNmEyMEp0cjNFYTNCZkhsWFhiTmZaUVU2VDByWnJGRHNCTkVkY0FuVEVXdEFHWXdhaHJSWUpRM2dFWElQcDdRUHlYS1JnUUkxU2pHalBGODI5VEM4RkFZX2tub0Z2MERtdktVWHJQcWlsTnZ1WHZOWjRtNlh0MVlObnFZSQ?oc=5",
+      "pubDate": "2026-12-14T20:29:00.000Z",
+      "description": "Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
@@ -598,7 +598,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
