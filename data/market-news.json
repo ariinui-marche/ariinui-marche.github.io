@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-17T00:50:50.310Z",
+  "timestamp": "2026-12-17T00:55:38.148Z",
   "items": [
+    {
+      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-17T00:51:01.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Snowflake CEO sells $139,601 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/snowflake-ceo-sells-139601-in-common-stock-93CH-5091379",
@@ -28,13 +35,6 @@
       "pubDate": "2026-12-17T00:42:17.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T00:41:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "US Senate passes Chinese car ban through at least 2042",
