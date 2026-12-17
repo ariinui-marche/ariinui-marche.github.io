@@ -942,6 +942,7 @@ function candleXhTime(t) { // secondes UTC -> « Sat 07 Nov '26  16:39 » en UTC
   const d = new Date((t - 36000) * 1000), p = (n) => String(n).padStart(2, '0');
   return `${XH_DAYS[d.getUTCDay()]} ${p(d.getUTCDate())} ${XH_MON[d.getUTCMonth()]} '${p(d.getUTCFullYear() % 100)}  ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}`;
 }
+function candleBarOpen(t, tf) { const d = new Date((t - 36000) * 1000), m = d.getUTCMinutes(); return t - (tf === '60' || tf === '240' ? m : m % +tf) * 60 - d.getUTCSeconds(); } // heure d'ouverture de la bougie (les données sont décalées de quelques minutes)
 function candleRpCount(full) { // nombre de barres dont l'ouverture <= rp.t (borne haute par dichotomie)
   let a = 0, b = full.length;
   while (a < b) { const m = (a + b) >> 1; if (full[m][0] <= rp.t) a = m + 1; else b = m; }
@@ -1994,13 +1995,13 @@ function candleSvg(day, dly, view, id) {
     return `<text class="pc-setname" x="${cx.toFixed(1)}" y="${Math.max(28, Math.min(H - BOT - 40, top - 18)).toFixed(1)}" text-anchor="middle" style="fill:#d1d4dc;font-size:10px;font-weight:700;pointer-events:none">${st.name}</text>`;
   }).join('');
   const axT = []; // étiquettes des lignes : affichées DANS l'échelle de prix à droite (nom de la ligne à la place du prix), centrées sur la ligne
-  let hb = '', evb = '', sepSvg = '', xhT = '', zoneSvg = '', rsiSvg = '', xNow = Infinity; // xNow = centre de la bougie courante (dernière barre de l'historique)
+  let hb = '', evb = '', sepSvg = '', xhT = '', xhSnap = null, zoneSvg = '', rsiSvg = '', xNow = Infinity; // xNow = centre de la bougie courante (dernière barre de l'historique)
   if (hist) {
     const hs0 = stepB / 3 * vw.xz, edge = LEFT + xOff - stepB * 0.5 * vw.xz; // hs0 = largeur d'une barre
     const sg = Math.max(1, Math.floor(1.2 / hs0)); // très dézoomé : bougies regroupées (comme TradingView), le graphique reste fluide quel que soit le zoom
     const hs = hs0 * sg, hw = Math.max(1, hs * 0.7);
     xNow = edge - 0.5 * hs;
-    if (candleXh && candleXh.id === id) { const j = Math.floor((edge - candleXh.x) / hs), i = hist.length - 1 - j * sg; if (candleXh.x <= edge && j >= 0 && i >= 0) xhT = candleXhTime(hist[i][0]); } // les barres vont vers la gauche depuis `edge` (dernière barre) ; pas d'heure au-dessus des POH ni du futur
+    if (candleXh && candleXh.id === id) { const j = Math.floor((edge - candleXh.x) / hs), i = hist.length - 1 - j * sg; if (candleXh.x <= edge && j >= 0 && i >= 0) { xhT = candleXhTime(hist[i][0]); xhSnap = edge - (j + 0.5) * hs; } } // les barres vont vers la gauche depuis `edge` (dernière barre) ; pas d'heure au-dessus des POH ni du futur
     const jMin = Math.max(0, Math.floor((edge - (W - AX)) / hs) - 1), jMax = Math.min(Math.ceil(hist.length / sg) - 1, Math.ceil((edge + hs) / hs));
     const is1D = candleHistTf === '1D' || candleHistTf === '1W', tfMin = candleHistTf === '1W' ? 10080 : is1D ? 1440 : +candleHistTf, tfSec = tfMin * 60, kLbl = Math.max(1, Math.round(80 / hs));
     const tLast = hist[hist.length - 1][0], noClose = /^(BTC|ETH|SOL|XRP)/.test(id), xMax = W - AX, R = 12;
@@ -2340,20 +2341,26 @@ function candleSvg(day, dly, view, id) {
       for (const a of it) if (!a.p) a.y = Math.max(top, Math.min(bot, a.y));
     }
   }
-  // Axe du temps sous chaque jeu de bougies (2026-12-17) : heure (UTC-10) puis date sous les bougies ; 1 repère (dernière bougie) si le jeu est étroit, plusieurs s'il est large ; jeu D : date seule
+  // Axe du temps sous chaque jeu (2026-12-17), comme TradingView : repères choisis par importance (année > mois > jour > 12 h > 6 h > 3 h > 1 h > 30 > 15 min), sans chevauchement ;
+  // libellé = année, mois, numéro du jour (en gras au changement) ou heure « HH:MM » (UTC-10). Le zoom en ajoute ou en retire.
   const tax = sets.map((st, g) => {
     const own = cs.filter((x) => x.set === g && x.t !== null && x.t !== undefined);
     if (!own.length) return '';
-    const width = step * (own[own.length - 1].pos - own[0].pos + 1), n = Math.min(own.length, Math.max(1, Math.floor(width / 42))), pick = new Set();
-    for (let k = 0; k < n; k++) pick.add(n === 1 ? own.length - 1 : Math.round(k * (own.length - 1) / (n - 1)));
-    return [...pick].map((k) => {
-      const x = own[k], d = new Date((x.t - (st.tf === '1D' ? -7200 : 36000)) * 1000), two = (v) => String(v).padStart(2, '0');
-      const day = two(d.getUTCDate()) + '/' + two(d.getUTCMonth() + 1), hm = two(d.getUTCHours()) + 'h' + (st.tf === '60' || st.tf === '240' ? '' : two(Math.floor(d.getUTCMinutes() / +st.tf) * +st.tf)); // minutes arrondies au début de la bougie, comme les heures de sweep
-      const cx = Math.min(W - AX - 13, Math.max(13, LEFT + xOff + step * x.pos));
-      if (cx < 13 || LEFT + xOff + step * x.pos < -4 || LEFT + xOff + step * x.pos > W - AX + 4) return '';
-      return `<g class="pc-settime" text-anchor="middle" style="fill:#9598a1;font-size:8px;pointer-events:none">${st.tf === '1D' ? '' : `<text x="${cx.toFixed(1)}" y="${(H - 10).toFixed(1)}">${hm}</text>`}<text x="${cx.toFixed(1)}" y="${(H - 2).toFixed(1)}">${day}</text></g>`;
-    }).join('');
+    const loc = (t) => new Date((t - (st.tf === '1D' ? -7200 : 36000)) * 1000), two = (v) => String(v).padStart(2, '0');
+    const sec = st.sec || 86400, flo = (t) => (st.tf === '1D' ? t : candleBarOpen(t, st.tf)), cand = own.map((x, k) => {
+      const d = loc(flo(x.t)), q = loc(flo(k ? own[k - 1].t : x.t - sec)), m = d.getUTCHours() * 60 + d.getUTCMinutes();
+      const w = d.getUTCFullYear() !== q.getUTCFullYear() ? 70 : d.getUTCMonth() !== q.getUTCMonth() ? 60 : d.getUTCDate() !== q.getUTCDate() || st.tf === '1D' ? 50 : m % 720 === 0 ? 33 : m % 360 === 0 ? 32 : m % 180 === 0 ? 31 : m % 60 === 0 ? 30 : m % 30 === 0 ? 22 : m % 15 === 0 ? 21 : 10;
+      const lab = w >= 70 ? String(d.getUTCFullYear()) : w >= 60 ? XH_MON[d.getUTCMonth()] : w >= 50 ? String(d.getUTCDate()) : two(d.getUTCHours()) + ':' + two(d.getUTCMinutes());
+      return { k, w, lab, cx: LEFT + xOff + step * x.pos };
+    }).filter((c) => c.cx >= 0 && c.cx <= W - AX).sort((a, b) => b.w - a.w || b.k - a.k), kept = [];
+    for (const c of cand) if (kept.every((o) => Math.abs(o.cx - c.cx) >= 40)) kept.push(c);
+    return kept.map((c) => `<text class="pc-settime" x="${Math.min(W - AX - 13, Math.max(13, c.cx)).toFixed(1)}" y="${(H - 3).toFixed(1)}" text-anchor="middle" style="fill:#b2b5be;font-size:10px;font-weight:${c.w >= 50 ? 700 : 400};pointer-events:none">${c.lab}</text>`).join('');
   }).join('');
+  if (candleXh && candleXh.id === id && !xhT) { // croix sur un jeu : elle se cale sur la bougie et affiche sa date / heure, comme TradingView
+    let best = null, bd = Math.max(step * 0.7, 3);
+    for (const x of cs) { if (!x.c || x.t === null || x.t === undefined) continue; const cx = LEFT + xOff + step * x.pos, dd = Math.abs(cx - candleXh.x); if (dd <= bd) { bd = dd; best = { x, cx }; } }
+    if (best) { xhSnap = best.cx; const t = best.x.t; xhT = best.x.tf === '1D' ? candleXhTime(t + 43200).split('  ')[0] : candleXhTime(candleBarOpen(t, best.x.tf)); }
+  }
   const axl = axT.map((a) => `<rect x="${W - AX + 1}" y="${(a.y - 8).toFixed(1)}" width="${AX - 2}" height="16" rx="3" fill="${a.c}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + 3.5).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:10px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
   const fibL = fibShow.map((a) => `<rect class="pc-fib" x="${(W - AX + 1).toFixed(1)}" y="${(a.y - fibH / 2).toFixed(2)}" width="${(AX - 2).toFixed(1)}" height="${fibH.toFixed(2)}" rx="${Math.min(3, fibH / 4).toFixed(1)}" fill="${CANDLE_FIB_COL}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + fibFs * 0.35).toFixed(2)}" text-anchor="middle" style="fill:#0b0b0b;font-size:${fibFs.toFixed(1)}px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
   const cdTxt = !RP && id && window.CDV ? window.CDV.countdown(id) : ''; // vide hors direct 1 / 5 min
@@ -2363,7 +2370,7 @@ function candleSvg(day, dly, view, id) {
   const tag = `<line x1="0" x2="${W - AX}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="${lastCol}" stroke-width="0.7" stroke-dasharray="2 3"/>` +
     `<rect x="${W - AX + 1}" y="${(yl - 10).toFixed(1)}" width="${AX - 2}" height="20" fill="${lastCol}"/>` +
     `<text x="${W - AX + 3}" y="${(yl + 4).toFixed(1)}" class="pc-ax pc-pax" style="fill:#fff"${candleAxFit(fmt(lastC))}>${fmt(lastC)}</text>`;
-  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${tax}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : cdTag}${RP ? '' : fibL}${srcTag}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT, P) : ''}</svg>`;
+  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${tax}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : cdTag}${RP ? '' : fibL}${srcTag}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(xhSnap === null ? candleXh : Object.assign({}, candleXh, { x: xhSnap }), W, H, AX, TOP, BOT, lo, rng, fmt, xhT, P) : ''}</svg>`;
 }
 
 // Sweep de la bougie daily précédente (même règle qu'Arii SNIPER) : D0 dépasse le haut de D1 et clôture dessous, ou casse son bas et clôture dessus
@@ -3450,7 +3457,7 @@ function candleXhSvg(c, W, H, AX, TOP, BOT, lo, rng, fmt, tm, P) { // croix en p
   list.addEventListener('pointerdown', (e) => {
     cancel();
     const ch = e.target.closest('.cd-chart');
-    if (!ch || (rp.on && rp.id === ch.dataset.pair) || (e.pointerType === 'mouse' && e.button !== 0) || cg.pts.size > 1) return;
+    if (!ch || (rp.on && rp.id === ch.dataset.pair) || e.pointerType === 'mouse' || cg.pts.size > 1) return; // souris : la croix suit le survol (voir plus bas)
     const rc = ch.getBoundingClientRect(), id = ch.dataset.pair, x0 = e.clientX, y0 = e.clientY;
     lp = { x: x0, y: y0, timer: setTimeout(() => { // appui long immobile
       lp = null;
@@ -3465,7 +3472,7 @@ function candleXhSvg(c, W, H, AX, TOP, BOT, lo, rng, fmt, tm, P) { // croix en p
   });
   list.addEventListener('pointerdown', (e) => { // réticule déjà affiché : glisser = le déplacer ; simple tap = le masquer
     const ch = e.target.closest('.cd-chart');
-    if (!candleXh || !ch || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    if (!candleXh || !ch || e.pointerType === 'mouse') return; // souris : un clic glissé déplace le graphique, comme TradingView
     if (cg.pts.size > 1 || candleXh.id !== ch.dataset.pair) { candleXh = null; xhDown = null; candleRedraw(ch.dataset.pair, candleViewOf(ch.dataset.pair)); return; } // 2 doigts (zoom) ou autre paire : réticule retiré
     cancel();
     cg.mode = 'cross';
@@ -3485,6 +3492,20 @@ function candleXhSvg(c, W, H, AX, TOP, BOT, lo, rng, fmt, tm, P) { // croix en p
     }
     if (lp && Math.hypot(e.clientX - lp.x, e.clientY - lp.y) > 10) cancel();
   });
+  // PC (2026-12-17) : réticule de TradingView = il suit la souris au survol et disparaît quand elle quitte le graphique ; le clic-glissé continue de déplacer le graphique
+  let hovRaf = 0, hovId = null;
+  const hovDraw = (id) => { hovId = id; if (hovRaf) return; hovRaf = requestAnimationFrame(() => { hovRaf = 0; if (!cg.mode) candleRedraw(hovId, candleViewOf(hovId)); }); }; // pendant un glissé, c'est le geste qui redessine
+  const hovClear = () => { if (!candleXh || !candleXh.hover) return; const id = candleXh.id; candleXh = null; hovDraw(id); };
+  document.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const ch = e.target.closest && e.target.closest('#candleList .cd-chart');
+    if (!ch || (rp.on && rp.id === ch.dataset.pair)) { if (!cg.pts.size) hovClear(); return; }
+    const rc = ch.getBoundingClientRect(), id = ch.dataset.pair;
+    if (candleXh && candleXh.hover && candleXh.id !== id) hovClear();
+    candleXh = { id, x: e.clientX - rc.left, y: e.clientY - rc.top, hover: true };
+    hovDraw(id);
+  });
+  document.documentElement.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hovClear(); });
   const xhEnd = (e) => {
     cancel();
     const d = xhDown;
