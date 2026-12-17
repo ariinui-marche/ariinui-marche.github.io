@@ -1,6 +1,20 @@
 {
-  "timestamp": "2026-12-17T03:45:52.505Z",
+  "timestamp": "2026-12-17T03:50:56.054Z",
   "items": [
+    {
+      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-17T03:43:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "Boeing 737 MAX crash victims’ family members urge board to focus on safety",
+      "link": "https://www.investing.com/news/stock-market-news/boeing-737-max-crash-victims-family-members-urge-board-to-focus-on-safety-5091542",
+      "pubDate": "2026-12-17T03:42:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
@@ -9,11 +23,25 @@
       "source": "Reuters"
     },
     {
-      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T03:37:59.000Z",
+      "title": "Why is Samsung Electronics stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-rallying-today-93CH-5091541",
+      "pubDate": "2026-12-17T03:39:42.000Z",
       "description": "",
-      "source": "Swiss National Bank"
+      "source": "Investing.com"
+    },
+    {
+      "title": "A memory giant reports today. Is this AI-picked stock a quieter way to play it?",
+      "link": "https://www.investing.com/news/stock-market-news/a-memory-giant-reports-today-is-this-aipicked-stock-a-quieter-way-to-play-it-5091540",
+      "pubDate": "2026-12-17T03:35:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Mbx Biosciences CEO sells $1.24 million in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/mbx-biosciences-ceo-sells-124-million-in-company-stock-93CH-5091538",
+      "pubDate": "2026-12-17T03:31:05.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
@@ -58,39 +86,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932",
-      "pubDate": "2026-12-17T03:06:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Lumexa Imaging officer James Edward Walker Jr. sells $6,087 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/lumexa-imaging-officer-james-edward-walker-jr-sells-6087-in-stock-93CH-5091511",
-      "pubDate": "2026-12-17T03:05:29.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Benjamin Cowen&#039;s No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test",
       "link": "https://beincrypto.com/benjamin-cowen-bitcoin-quantum-test/",
       "pubDate": "2026-12-17T03:03:08.000Z",
       "description": "Benjamin Cowen likes that Bitcoin has no CEO. The quantum debate shows people still have to make the hard calls.\nThe post Benjamin Cowen&#039;s No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Lumexa Imaging CFO sells $33,286 in stock to cover taxes",
-      "link": "https://www.investing.com/news/insider-trading-news/lumexa-imaging-cfo-sells-33286-in-stock-to-cover-taxes-93CH-5091506",
-      "pubDate": "2026-12-17T03:01:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Lumexa Imaging officer sells $7,698 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/lumexa-imaging-officer-sells-7698-in-common-stock-93CH-5091505",
-      "pubDate": "2026-12-17T03:01:08.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Rupee set to retreat on Fed-driven dollar rally, higher oil",
@@ -207,7 +207,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:52.000Z",
+      "pubDate": "2026-12-16T21:05:51.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -485,6 +485,13 @@
       "source": "Reuters"
     },
     {
+      "title": "ECB considers 'cryptographic agility' to protect digital euro",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZGRxMzFNN2V5Q05ldFRyX3RVbDQ3dXZqYzRJdjgtLXNVcG12NXM4X2pzNG5LR1lLVEtONWQwemZZV0xLRm9FVUExTWpiS19STGk1dVZhZnM1THI1QklIUElaa3BNYWJsWWlfYXo0c2lTbE50cVR6MXg0RGFpNld0TFhQVUtwbFphcGo1WjkwSXlBMVMwblAzdVpTSG9HcV9Ba3ppclllc2tlNklpV0E?oc=5",
+      "pubDate": "2026-12-15T08:00:00.000Z",
+      "description": "ECB considers 'cryptographic agility' to protect digital euro&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHRLMENqYUM0VmE0bnI5c3ZZZ2RRaW1LOEtPODBNdHlPT2JrOENUZnk0SHVCZ2VGMHhzMElHeVNfNTlrMFhGUVdXZnVXQnFKeXZFd0Vrd1hsMU85VWdvWm5ST3AxMGZURjZuN2duSm5LamxlcGtFa3NURjBIMHVpODR4VFc1bi1mZHZiNHNnbTIzVDA0M3ZEUmx0NmdOZ001YUJhX3lzTkxRUlBxNW9rM3FfNA?oc=5",
       "pubDate": "2026-12-15T07:38:00.000Z",
@@ -574,13 +581,6 @@
       "pubDate": "2026-12-14T15:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zZm4xV3B6N3RpallhbGVQQmVtUGZpU1dDckp5LVBaSHgwTDRWUTVSZXhDX3Nvc2ZNQmE2WjlJVk16Qnd4NmxsREVrdjk0ek5lcGthZ3RobzI1YnVXQzVLakU5MFhTWjk1bVNWeUdZdUUtUGtEaVpybm5n0gF_QVVfeXFMTXdXZ19iLXhKMVN1VmU4c3ZjYWdYWDhURVdHeTdYaHZCR2Nycm9BTHRXRElyTXV4bDhaWjRKdS1PeUNpOWk0MEZ5VEdsWHFVeHp4T2tkYUpoMjhaekNPWHNGM194NlExOFdKaF94TC1DNFZOMFlUTGJRMFZWcmVBWQ?oc=5",
-      "pubDate": "2026-12-14T13:59:04.000Z",
-      "description": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals&nbsp;&nbsp;CNBC",
-      "source": "Google News"
     },
     {
       "title": "2026-12-14 - Data portal - Important monetary policy data, 14 December 2026",
