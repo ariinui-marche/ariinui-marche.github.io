@@ -1,80 +1,87 @@
 {
-  "timestamp": "2026-12-17T20:10:47.794Z",
+  "timestamp": "2026-12-17T20:15:51.529Z",
   "items": [
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-17T20:14:26.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
     {
       "title": "2026-12-17 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T20:02:59.000Z",
+      "pubDate": "2026-12-17T20:12:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Canadian dollar set for best day in over two weeks as greenback halts rally",
-      "link": "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359",
-      "pubDate": "2026-12-17T19:49:18.000Z",
+      "title": "T1 Energy stock rating reiterated by Needham amid equity raise and G2 debt financing hopes",
+      "link": "https://www.investing.com/news/analyst-ratings/t1-energy-stock-rating-reiterated-by-needham-amid-equity-raise-and-g2-debt-financing-hopes-93CH-5093398",
+      "pubDate": "2026-12-17T20:12:49.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Analysis-Ban on Chinese cars makes US auto market envy of the world",
-      "link": "https://www.investing.com/news/stock-market-news/analysisban-on-chinese-cars-makes-us-auto-market-envy-of-the-world-5093358",
-      "pubDate": "2026-12-17T19:48:39.000Z",
+      "title": "Ceribell stock price target raised to $37 by TD Cowen on patent case confidence",
+      "link": "https://www.investing.com/news/analyst-ratings/ceribell-stock-price-target-raised-to-37-by-td-cowen-on-patent-case-confidence-93CH-5093397",
+      "pubDate": "2026-12-17T20:12:46.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "US FCC votes to ease ownership limits on local TV, radio stations",
-      "link": "https://www.investing.com/news/stock-market-news/us-fcc-votes-to-ease-ownership-limits-on-local-tv-radio-stations-5093183",
-      "pubDate": "2026-12-17T19:48:24.000Z",
+      "title": "NVIDIA at NewStreet Big Idea Series: physical ai gains ground",
+      "link": "https://www.investing.com/news/transcripts/nvidia-at-newstreet-big-idea-series-physical-ai-gains-ground-93CH-5093396",
+      "pubDate": "2026-12-17T20:12:02.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Norwood Financial director Ralph Matergia buys $30,570 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/norwood-financial-director-ralph-matergia-buys-30570-in-stock-93CH-5093357",
-      "pubDate": "2026-12-17T19:46:05.000Z",
+      "title": "Accenture earnings analysis: questions answered and next catalysts",
+      "link": "https://www.investing.com/news/stock-market-news/accenture-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093386",
+      "pubDate": "2026-12-17T20:10:10.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
-      "link": "https://www.investing.com/news/stock-market-news/nvda-vs-amd-valuation-comparison-after-nvdas-37-pullback-93CH-5093356",
-      "pubDate": "2026-12-17T19:45:28.000Z",
+      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+      "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
+      "pubDate": "2026-12-17T20:07:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Geo Group stock hits 52-week high at 35.02 USD",
-      "link": "https://www.investing.com/news/company-news/geo-group-stock-hits-52week-high-at-3502-usd-93CH-5093352",
-      "pubDate": "2026-12-17T19:45:13.000Z",
+      "title": "Frequency Electronics stock price target raised to $102 by Freedom Broker on strong results",
+      "link": "https://www.investing.com/news/analyst-ratings/frequency-electronics-stock-price-target-raised-to-102-by-freedom-broker-on-strong-results-93CH-5093383",
+      "pubDate": "2026-12-17T20:06:49.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Why is Spotify stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-spotify-stock-sliding-today-93CH-5093349",
-      "pubDate": "2026-12-17T19:43:45.000Z",
+      "title": "Needham raises Fervo Energy stock price target to $22 on DOE financing commitment",
+      "link": "https://www.investing.com/news/analyst-ratings/needham-raises-fervo-energy-stock-price-target-to-22-on-doe-financing-commitment-93CH-5093382",
+      "pubDate": "2026-12-17T20:06:47.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs",
-      "link": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
-      "pubDate": "2026-12-17T19:42:24.000Z",
+      "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+      "link": "https://www.investing.com/news/stock-market-news/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027-the-information-reports-5093381",
+      "pubDate": "2026-12-17T20:06:45.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
-      "link": "https://www.investing.com/news/commodities-news/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea-5093344",
-      "pubDate": "2026-12-17T19:37:30.000Z",
+      "title": "US in early talks to send oil to China for refining, energy secretary says",
+      "link": "https://www.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-5093380",
+      "pubDate": "2026-12-17T20:06:28.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Mexico central bank holds rate at 6.25%, suggests rates will remain steady",
-      "link": "https://www.investing.com/news/economy-news/mexico-central-bank-holds-rate-at-625-suggests-rates-will-remain-steady-5093343",
-      "pubDate": "2026-12-17T19:37:16.000Z",
+      "title": "NECB declares special and quarterly dividends of $0.25 each",
+      "link": "https://www.investing.com/news/company-news/necb-declares-special-and-quarterly-dividends-of-025-each-93CH-5093378",
+      "pubDate": "2026-12-17T20:04:39.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -91,13 +98,6 @@
       "pubDate": "2026-12-17T18:46:35.000Z",
       "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-17T18:08:09.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Canadian dollar edges off 21-month low as oil and stocks rally",
@@ -191,7 +191,7 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "pubDate": "2026-12-17T14:00:00.000Z",
       "description": "",
@@ -261,13 +261,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
-    },
-    {
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
@@ -279,6 +272,13 @@
       "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
       "source": "Bank of England"
     },
     {
