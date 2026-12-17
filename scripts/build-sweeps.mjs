@@ -7,7 +7,8 @@ import WebSocket from 'ws';
 const PAIRS = 'EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF NZDUSD XAUUSD BTCUSD ETHUSD EURJPY GBPJPY EURGBP EURAUD EURCAD EURCHF EURNZD GBPAUD GBPCAD GBPCHF GBPNZD AUDJPY CADJPY CHFJPY NZDJPY AUDCAD AUDCHF AUDNZD CADCHF NZDCAD NZDCHF US30 USTEC US500 DE40 UK100 JP225 XAGUSD XTIUSD XBRUSD SOLUSD XRPUSD'.split(' ');
 const ALLP = PAIRS;
 const FAST = process.env.FAST === '1'; // passage rapide (toutes les 5 min, workflow 1m/5m) : seulement XAUUSD 15m / 30m, fusionné dans sweeps.json existant (2026-12-17)
-const TFS = FAST ? { 15: 900, 30: 1800 } : { 15: 900, 30: 1800, 60: 3600, 240: 14400, '1D': 86400 }; // 5m supprimé (demande 2026-12-17)
+const FASTTF = (process.env.FASTTF || '15,30').split(','); // passage rapide : '15' (aux :16 / :46) ou '15,30' (aux :01 / :31)
+const TFS = FAST ? Object.fromEntries(Object.entries({ 15: 900, 30: 1800 }).filter(([k]) => FASTTF.includes(k))) : { 15: 900, 30: 1800, 60: 3600, 240: 14400, '1D': 86400 }; // 5m supprimé (demande 2026-12-17)
 const FINE = ['XAUUSD']; // jeux 15m / 30m : XAUUSD seulement (décidé 2026-12-15, 5m retiré 2026-12-17)
 const NBARS = { 15: 100, 30: 55, 60: 40, 240: 16, '1D': 8 }; // assez de barres pour couvrir la journée UTC-10 en cours (+ la barre d'avant)
 
@@ -76,7 +77,7 @@ if (!Object.values(read).some((n) => n)) { process.exitCode = 1; } else {
   let res = { read, signals, day };
   if (FAST) { // fusion : on garde tout ce que le passage horaire a écrit, sauf les entrées 15m / 30m remplacées par les nouvelles
     let old = {}; try { old = JSON.parse(readFileSync(`${OUT}/sweeps.json`, 'utf8')); } catch {}
-    const fine = (x) => x.tf === '15' || x.tf === '30' || x.tf === 15 || x.tf === 30;
+    const fine = (x) => FASTTF.includes(String(x.tf));
     res = { read: { ...(old.read || {}), ...read }, signals: (old.signals || []).filter((x) => !fine(x)).concat(signals), day: (old.day || []).filter((x) => !fine(x)).concat(day) };
   }
   writeFileSync(`${OUT}/sweeps.json`, JSON.stringify({ updated: new Date().toISOString(), ...res }));

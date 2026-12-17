@@ -1,0 +1,52 @@
+name: Alertes Yellow XAUUSD 15m / 30m
+
+# 2026-12-17 : surveillance calée sur la clôture des bougies (et non toutes les 5 min) : 15m = :01 / :16 / :31 / :46, 30m = :01 / :31 seulement.
+# Le décalage d'1 min laisse au flux le temps de publier la bougie close. Dépôt public = minutes GitHub Actions gratuites.
+on:
+  schedule:
+    - cron: '1,16,31,46 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: candle-data   # même groupe que les autres workflows : jamais deux publications en même temps sur la branche
+  cancel-in-progress: false
+
+jobs:
+  fine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: candle-data
+          path: out
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js
+      - name: Choisir les timeframes à surveiller (30m seulement vers :01 et :31)
+        run: |
+          M=$(date -u +%M)
+          case "$M" in 00|01|02|03|30|31|32|33) echo "FASTTF=15,30" >> "$GITHUB_ENV" ;; *) echo "FASTTF=15" >> "$GITHUB_ENV" ;; esac
+      - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs XAUUSD 5   # 5 min fraîches : l'image de l'alerte montre la dernière bougie
+        continue-on-error: true
+      - run: FAST=1 OUT=out node scripts/build-sweeps.mjs   # bougies jaunes XAUUSD 15m / 30m, fusionnées dans out/sweeps.json
+        continue-on-error: true
+      - run: OUT=out node scripts/notify-telegram.mjs   # état out/alerts-state.json partagé : jamais de doublon
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Publier sur candle-data (commit unique, comme les autres workflows)
+        working-directory: out
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet && exit 0
+          git checkout --orphan tmp
+          git commit -qm "Alertes XAUUSD 15m/30m $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push --force origin tmp:candle-data
