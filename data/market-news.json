@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-17T09:01:25.661Z",
+  "timestamp": "2026-12-17T09:05:40.670Z",
   "items": [
+    {
+      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-17T09:04:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Taiwan central bank raises rates to 2.125% for first time since 2024",
       "link": "https://www.investing.com/news/economic-indicators/taiwan-central-bank-raises-rates-to-2125-for-first-time-since-2024-93CH-5091890",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-17T08:53:46.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-17 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-17T08:53:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "FCC stock surges on 51% Aqualia stake sale to IFM",
@@ -277,7 +277,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-16T21:05:51.000Z",
+      "pubDate": "2026-12-16T21:05:52.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
