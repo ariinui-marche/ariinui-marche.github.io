@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T13:31:08.996Z",
+  "timestamp": "2026-12-17T13:35:39.349Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17778,7 +17778,7 @@
       "impact": "Low",
       "forecast": "1.26M",
       "previous": "1.31M",
-      "actual": ""
+      "actual": "1.19M"
     },
     {
       "title": "Foreign Securities Purchases",
@@ -17787,7 +17787,7 @@
       "impact": "Low",
       "forecast": "15.48B",
       "previous": "19.46B",
-      "actual": ""
+      "actual": "28.80B"
     },
     {
       "title": "IPPI m/m",
@@ -17796,7 +17796,7 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "actual": ""
+      "actual": "-2.9%"
     },
     {
       "title": "NHPI m/m",
@@ -17805,7 +17805,7 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "-0.2%",
-      "actual": ""
+      "actual": "-2.9%"
     },
     {
       "title": "RMPI m/m",
@@ -17814,7 +17814,7 @@
       "impact": "Low",
       "forecast": "-2.3%",
       "previous": "-1.0%",
-      "actual": ""
+      "actual": "-7.2%"
     },
     {
       "title": "Philly Fed Manufacturing Index",
@@ -17823,7 +17823,7 @@
       "impact": "Medium",
       "forecast": "12.3",
       "previous": "6.3",
-      "actual": ""
+      "actual": "2.3"
     },
     {
       "title": "Building Permits",
@@ -17832,7 +17832,7 @@
       "impact": "Low",
       "forecast": "1.31M",
       "previous": "1.30M",
-      "actual": ""
+      "actual": "1.19M"
     },
     {
       "title": "Import Prices m/m",
@@ -17841,7 +17841,7 @@
       "impact": "Low",
       "forecast": "-0.4%",
       "previous": "1.1%",
-      "actual": ""
+      "actual": "0.8%"
     },
     {
       "title": "Unemployment Claims",
@@ -17850,7 +17850,7 @@
       "impact": "Low",
       "forecast": "195K",
       "previous": "193K",
-      "actual": ""
+      "actual": "181K"
     },
     {
       "title": "ECB Press Conference",
