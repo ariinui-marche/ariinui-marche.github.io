@@ -2340,6 +2340,20 @@ function candleSvg(day, dly, view, id) {
       for (const a of it) if (!a.p) a.y = Math.max(top, Math.min(bot, a.y));
     }
   }
+  // Axe du temps sous chaque jeu de bougies (2026-12-17) : heure (UTC-10) puis date sous les bougies ; 1 repère (dernière bougie) si le jeu est étroit, plusieurs s'il est large ; jeu D : date seule
+  const tax = sets.map((st, g) => {
+    const own = cs.filter((x) => x.set === g && x.t !== null && x.t !== undefined);
+    if (!own.length) return '';
+    const width = step * (own[own.length - 1].pos - own[0].pos + 1), n = Math.min(own.length, Math.max(1, Math.floor(width / 42))), pick = new Set();
+    for (let k = 0; k < n; k++) pick.add(n === 1 ? own.length - 1 : Math.round(k * (own.length - 1) / (n - 1)));
+    return [...pick].map((k) => {
+      const x = own[k], d = new Date((x.t - (st.tf === '1D' ? -7200 : 36000)) * 1000), two = (v) => String(v).padStart(2, '0');
+      const day = two(d.getUTCDate()) + '/' + two(d.getUTCMonth() + 1), hm = two(d.getUTCHours()) + 'h' + (st.tf === '60' || st.tf === '240' ? '' : two(Math.floor(d.getUTCMinutes() / +st.tf) * +st.tf)); // minutes arrondies au début de la bougie, comme les heures de sweep
+      const cx = Math.min(W - AX - 13, Math.max(13, LEFT + xOff + step * x.pos));
+      if (cx < 13 || LEFT + xOff + step * x.pos < -4 || LEFT + xOff + step * x.pos > W - AX + 4) return '';
+      return `<g class="pc-settime" text-anchor="middle" style="fill:#9598a1;font-size:8px;pointer-events:none">${st.tf === '1D' ? '' : `<text x="${cx.toFixed(1)}" y="${(H - 10).toFixed(1)}">${hm}</text>`}<text x="${cx.toFixed(1)}" y="${(H - 2).toFixed(1)}">${day}</text></g>`;
+    }).join('');
+  }).join('');
   const axl = axT.map((a) => `<rect x="${W - AX + 1}" y="${(a.y - 8).toFixed(1)}" width="${AX - 2}" height="16" rx="3" fill="${a.c}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + 3.5).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:10px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
   const fibL = fibShow.map((a) => `<rect class="pc-fib" x="${(W - AX + 1).toFixed(1)}" y="${(a.y - fibH / 2).toFixed(2)}" width="${(AX - 2).toFixed(1)}" height="${fibH.toFixed(2)}" rx="${Math.min(3, fibH / 4).toFixed(1)}" fill="${CANDLE_FIB_COL}" fill-opacity=".92"/><text x="${(W - AX / 2).toFixed(1)}" y="${(a.y + fibFs * 0.35).toFixed(2)}" text-anchor="middle" style="fill:#0b0b0b;font-size:${fibFs.toFixed(1)}px;font-weight:700;pointer-events:none">${a.t}</text>`).join('');
   const cdTxt = !RP && id && window.CDV ? window.CDV.countdown(id) : ''; // vide hors direct 1 / 5 min
@@ -2349,7 +2363,7 @@ function candleSvg(day, dly, view, id) {
   const tag = `<line x1="0" x2="${W - AX}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="${lastCol}" stroke-width="0.7" stroke-dasharray="2 3"/>` +
     `<rect x="${W - AX + 1}" y="${(yl - 10).toFixed(1)}" width="${AX - 2}" height="20" fill="${lastCol}"/>` +
     `<text x="${W - AX + 3}" y="${(yl + 4).toFixed(1)}" class="pc-ax pc-pax" style="fill:#fff"${candleAxFit(fmt(lastC))}>${fmt(lastC)}</text>`;
-  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : cdTag}${RP ? '' : fibL}${srcTag}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT, P) : ''}</svg>`;
+  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${tax}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : cdTag}${RP ? '' : fibL}${srcTag}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(candleXh, W, H, AX, TOP, BOT, lo, rng, fmt, xhT, P) : ''}</svg>`;
 }
 
 // Sweep de la bougie daily précédente (même règle qu'Arii SNIPER) : D0 dépasse le haut de D1 et clôture dessous, ou casse son bas et clôture dessus
