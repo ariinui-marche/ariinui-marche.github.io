@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T02:05:44.962Z",
+  "timestamp": "2026-12-18T02:10:52.920Z",
   "items": [
     {
       "title": "2026-12-18 - Web-TV - Web TV: SNB events",
@@ -42,6 +42,13 @@
       "pubDate": "2026-12-18T01:39:49.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "XRP Ledger Post-Quantum Testing Advances as 4 Schemes Run on AlphaNet",
+      "link": "https://beincrypto.com/xrp-ledger-post-quantum-testing-alphanet/",
+      "pubDate": "2026-12-18T01:35:44.000Z",
+      "description": "Validators and accounts on the XRP Ledger&#8217;s AlphaNet are now running all four post-quantum algorithms, a step the XRP Ledger Foundation says is meant to harden the network against future quantum computers. Chief Technology Officer Den",
+      "source": "BeInCrypto"
     },
     {
       "title": "NextNav officer sells $17,818 in common stock",
@@ -268,13 +275,6 @@
       "source": "Bank of England"
     },
     {
-      "title": "A $10 Billion Clock Is Running Against MicroStrategy&#039;s Bitcoin Plan",
-      "link": "https://beincrypto.com/microstrategy-10-billion-cash-clock-bitcoin/",
-      "pubDate": "2026-12-17T15:00:00.000Z",
-      "description": "MicroStrategy debt of $6.7 billion can be demanded in cash by 2029, with 2028 the peak. Here is how Strategy could pay.\nThe post A $10 Billion Clock Is Running Against MicroStrategy&#039;s Bitcoin Plan appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "pubDate": "2026-12-17T14:00:00.000Z",
@@ -346,7 +346,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -388,7 +388,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -422,10 +422,10 @@
       "source": "Reuters"
     },
     {
-      "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
+      "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
       "pubDate": "2026-12-16T21:52:01.000Z",
-      "description": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled&nbsp;&nbsp;Bloomberg.com",
+      "description": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
     },
     {
@@ -584,7 +584,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -626,7 +626,7 @@
     },
     {
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "pubDate": "2026-12-14T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -654,7 +654,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "pubDate": "2026-12-14T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
