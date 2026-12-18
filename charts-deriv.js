@@ -389,6 +389,13 @@
         if (xb < 0 || xa > xMax) continue;
         out.marks += `<line x1="${f(Math.max(-2, xa))}" x2="${f(Math.min(xb, xMax))}" y1="${f(y(q.v))}" y2="${f(y(q.v))}" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="4 3" class="pc-cisd"/>`;
       }
+      for (const p of g2s) { // liquidité du livre prise : Londres / PM / niveaux égaux (heures UTC-10)
+        const q = p.liq;
+        if (!q || q.t1 < first) continue;
+        const xa = xAt(idxOf(q.t1)), xb = xAt(Math.max(0, idxOf(p.t0) - p.info.swAge)), yy = y(q.v);
+        if (xb < 0 || xa > xMax || yy < TOP - 20 || yy > H) continue;
+        out.marks += `<line class="pc-liq" x1="${f(Math.max(-2, xa))}" x2="${f(Math.min(xb, xMax))}" y1="${f(yy)}" y2="${f(yy)}" stroke="#35c6ff" stroke-width="1" stroke-dasharray="2 3"/>` + text(Math.max(2, xa), yy + (p.lg ? 11 : -3), q.nm, '#35c6ff', 'start');
+      }
       for (const p of g2s) { // petite boule du balayage 15 min (les autres niveaux ont déjà leurs boules / étoiles) : sur l'extrême qui a déclenché le plan
         if (!p.info || p.info.sw !== '15m') continue;
         const i = Math.max(0, idxOf(p.t0) - p.info.swAge), x = xAt(i), yy = y(p.x) + (p.lg ? 3 : -3);
@@ -418,6 +425,11 @@
       out.marks += text(Math.min(x0 + w, xMax) - 2, yT - 3, '+' + p.pic.toFixed(2) + 'R', '#35c6ff', 'end');
       out.hits.push({ x0, x1: x0 + w, y0: Math.min(yE, yS, yT), y1: Math.max(yE, yS, yT), p });
       if (p !== own) continue;
+      for (const tp of p.tps || []) { // objectifs du plan en cours
+        const yy = y(tp.v);
+        if (yy < TOP - 20 || yy > H) continue;
+        out.marks += `<line class="pc-tp" x1="${f(x0)}" x2="${f(x0 + w)}" y1="${f(yy)}" y2="${f(yy)}" stroke="#ffd54f" stroke-width="1" stroke-dasharray="5 3"/>` + text(x0 + 2, yy - 3, 'TP' + tp.n, '#ffd54f', 'start');
+      }
       for (let n = 0; n <= 5; n++) { // repères SL / ENTRY / 1R à 4R du plan en cours
         const v = n === 0 ? p.s : n === 1 ? p.e : p.e + (p.lg ? 1 : -1) * (n - 1) * R, yy = y(v);
         const col = n === 0 ? RISK_COL : n === 1 ? '#ffffff' : '#00d68f';
