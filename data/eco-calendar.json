@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T14:55:44.638Z",
+  "timestamp": "2026-12-18T15:01:26.373Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -18048,7 +18048,7 @@
       "impact": "Medium",
       "forecast": "55.8",
       "previous": "55.7",
-      "actual": ""
+      "actual": "56.4"
     },
     {
       "title": "Revised UoM Inflation Expectations",
@@ -18057,7 +18057,7 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "3.5%",
-      "actual": ""
+      "actual": "3.5%"
     },
     {
       "title": "CB Leading Index m/m",
@@ -18066,7 +18066,7 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "-0.3%",
-      "actual": ""
+      "actual": "-0.5%"
     },
     {
       "title": "Personal Spending MoM",
