@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-18T04:55:44.495Z",
+  "timestamp": "2026-12-18T05:01:31.565Z",
   "items": [
+    {
+      "title": "2026-12-18 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-18T04:56:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5",
@@ -9,11 +16,32 @@
       "source": "Reuters"
     },
     {
-      "title": "2026-12-18 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-18T04:46:00.000Z",
+      "title": "SoundHound AI COO sells $198,636 in stock for tax obligations",
+      "link": "https://www.investing.com/news/insider-trading-news/soundhound-ai-coo-sells-198636-in-stock-for-tax-obligations-93CH-5094209",
+      "pubDate": "2026-12-18T04:45:47.000Z",
       "description": "",
-      "source": "Swiss National Bank"
+      "source": "Investing.com"
+    },
+    {
+      "title": "SoundHound AI CEO sells $392,145 in stock to cover taxes",
+      "link": "https://www.investing.com/news/insider-trading-news/soundhound-ai-ceo-sells-392145-in-stock-to-cover-taxes-93CH-5094208",
+      "pubDate": "2026-12-18T04:45:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+      "pubDate": "2026-12-18T04:43:14.000Z",
+      "description": "Asian stocks rise after US tech rally, yen steady as BOJ hikes&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+      "link": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
+      "pubDate": "2026-12-18T04:36:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "SoundHound AI officer sells $106,972 in class A shares",
@@ -58,34 +86,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Sembcorp-backed Senoko plans $1.9 bln investment in Singapore gas power",
-      "link": "https://www.investing.com/news/stock-market-news/sembcorpbacked-senoko-plans-19-bln-investment-in-singapore-gas-power-5094183",
-      "pubDate": "2026-12-18T04:15:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Huckleberry.ai earnings beat by $7.94, revenue fell short of estimates",
-      "link": "https://www.investing.com/news/earnings/huckleberryai-earnings-beat-by-794-revenue-fell-short-of-estimates-5094173",
-      "pubDate": "2026-12-18T04:13:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Leslies earnings missed by $11.42, revenue topped estimates",
-      "link": "https://www.investing.com/news/earnings/leslies-earnings-missed-by-1142-revenue-topped-estimates-5094172",
-      "pubDate": "2026-12-18T04:13:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
-      "pubDate": "2026-12-18T04:06:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
       "pubDate": "2026-12-18T03:45:08.000Z",
@@ -94,7 +94,7 @@
     },
     {
       "title": "Change in the Guideline for Money Market Operations",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "pubDate": "2026-12-18T03:40:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -107,13 +107,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Asian stocks gain after US tech rally, yen frail as BOJ hikes",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
-      "pubDate": "2026-12-18T03:17:48.000Z",
-      "description": "Asian stocks gain after US tech rally, yen frail as BOJ hikes&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Yen Holds Gains After BOJ Raises Rates With Two Dissents",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5",
       "pubDate": "2026-12-18T03:14:00.000Z",
@@ -122,7 +115,7 @@
     },
     {
       "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "pubDate": "2026-12-18T03:08:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -143,7 +136,7 @@
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -158,7 +151,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-18T02:32:31.000Z",
+      "pubDate": "2026-12-18T02:32:30.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -189,6 +182,13 @@
       "pubDate": "2026-12-18T01:00:00.000Z",
       "description": "Mercado Bitcoin, Brazil&#8217;s largest cryptocurrency exchange, has resumed crypto withdrawals to external wallets, 45 days after a $49 million hack froze transfers. The exchange restored outbound transfers on Thursday, ending a freeze tha",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
+      "pubDate": "2026-12-18T00:59:00.000Z",
+      "description": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
     },
     {
       "title": "US State Department Takes Systems Offline After Possible Breach, Weeks After Payment Platform Hack",
@@ -388,7 +388,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -437,7 +437,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
