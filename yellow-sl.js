@@ -1,8 +1,8 @@
 /* SL d'une bougie jaune (2026-12-18), partagé par le site et l'image Telegram.
-   Haussière : dernier creux 1 min formé DANS la bougie (2 bougies de chaque côté), puis premier FVG haussier 1 min plus bas que ce creux : SL = bas de ce FVG.
+   Haussière : dernier creux 1 min formé DANS la bougie (2 bougies de chaque côté), puis premier FVG haussier 1 min de la bougie plus bas que ce creux : SL = bas de ce FVG.
    Baissière : l'inverse (dernier sommet, FVG baissier au-dessus, SL = haut du FVG). Pas de creux / sommet ou pas de FVG : null (« wait »). */
 (function (root) {
-  const LOOKBACK = 240; // le FVG peut s'être formé avant la bougie jaune : 240 bougies 1 min
+  const LOOKBACK = 240; // historique 1 min demandé avant la bougie jaune
   const from = (m, t) => { let a = 0, b = m.length; while (a < b) { const k = (a + b) >> 1; if (m[k][0] < t) a = k + 1; else b = k; } return a; };
   const covers = (m, t0, sec) => !!(m && m.length && m[0][0] <= t0 && from(m, t0) < from(m, t0 + sec)); // le 1 min en mémoire va-t-il jusqu'à cette bougie ?
   function find(m, t0, sec, bull) { // m = barres 1 min [t,o,h,l,c]
@@ -14,7 +14,7 @@
     }
     if (p === null) return null;
     let open = []; // FVG encore valables à la clôture de la bougie jaune : [bord proche, bord lointain (= SL)]
-    for (let k = Math.max(2, a - LOOKBACK); k < z; k++) {
+    for (let k = Math.max(2, a + 2); k < z; k++) { // FVG formé DANS la bougie jaune seulement (ses 3 bougies 1 min), demandé 2026-12-18 : le SL ne dépasse plus la mèche (hors le pip de marge)
       const x = m[k], y = m[k - 2];
       open = open.filter((g) => !beyond(x[4], g[1]));
       if (bull && x[3] > y[2]) open.push([x[3], y[2]]);
