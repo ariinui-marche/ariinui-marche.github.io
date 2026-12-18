@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T13:25:46.130Z",
+  "timestamp": "2026-12-18T13:31:16.260Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -18012,7 +18012,7 @@
       "impact": "Low",
       "forecast": "-1.1%",
       "previous": "1.0%",
-      "actual": ""
+      "actual": "-0.4%"
     },
     {
       "title": "Retail Sales m/m",
@@ -18021,7 +18021,7 @@
       "impact": "Low",
       "forecast": "-1.4%",
       "previous": "0.8%",
-      "actual": ""
+      "actual": "-1.0%"
     },
     {
       "title": "Current Account",
@@ -18030,7 +18030,7 @@
       "impact": "Low",
       "forecast": "-328B",
       "previous": "-246B",
-      "actual": ""
+      "actual": "-361.4B"
     },
     {
       "title": "Belgian NBB Business Climate",
