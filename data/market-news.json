@@ -1,24 +1,80 @@
 {
-  "timestamp": "2026-12-18T12:55:48.923Z",
+  "timestamp": "2026-12-18T13:01:27.662Z",
   "items": [
     {
       "title": "2026-12-18 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-18T12:54:59.000Z",
+      "pubDate": "2026-12-18T12:57:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Wall Street brokerages shift BoE rate hike bets to February",
-      "link": "https://www.investing.com/news/economy-news/wall-street-brokerages-shift-boe-rate-hike-bets-to-february-5094938",
-      "pubDate": "2026-12-18T12:30:20.000Z",
+      "title": "Analysis-Europe’s industrial decline extends to sugar as factories shut and growers quit",
+      "link": "https://www.investing.com/news/stock-market-news/analysiseuropes-industrial-decline-extends-to-sugar-as-factories-shut-and-growers-quit-5094880",
+      "pubDate": "2026-12-18T12:54:17.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Oil set for weekly gain as tanker attacks heighten supply fears",
-      "link": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
-      "pubDate": "2026-12-18T12:28:18.000Z",
+      "title": "Why is NextDecade stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-nextdecade-stock-rallying-today-93CH-5094959",
+      "pubDate": "2026-12-18T12:53:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "European stocks steady amid U.S. approval of Novo obesity shot, ECB decision",
+      "link": "https://www.investing.com/news/stock-market-news/european-stocks-stable-amid-us-approval-of-novo-obesity-shot-ecb-decision-5094588",
+      "pubDate": "2026-12-18T12:52:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Progress Software stock tumbling today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-progress-software-stock-tumbling-today-93CH-5094958",
+      "pubDate": "2026-12-18T12:51:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil prices pull back after gains on Middle East tanker attacks",
+      "link": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
+      "pubDate": "2026-12-18T12:48:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Global central banks enter 2027 at different hike speeds",
+      "link": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
+      "pubDate": "2026-12-18T12:48:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Stellantis stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-sliding-today-93CH-5094957",
+      "pubDate": "2026-12-18T12:45:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Tech stocks dip as Micron outlook underwhelms, denting AI trade enthusiasm",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
+      "pubDate": "2026-12-18T12:45:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/citi-cuts-microsoft-target-on-nearterm-headwinds-says-shares-attractive-for-2027-5094955",
+      "pubDate": "2026-12-18T12:45:14.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "The dove, the hawk and the ECB: BCA explains Europe’s diverging rate outlook",
+      "link": "https://www.investing.com/news/economy-news/the-dove-the-hawk-and-the-ecb-bca-explains-europes-diverging-rate-outlook-5094950",
+      "pubDate": "2026-12-18T12:43:49.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -30,60 +86,11 @@
       "source": "Google News"
     },
     {
-      "title": "Seaport Global downgrades Hasbro stock rating, cuts price target to $110",
-      "link": "https://www.investing.com/news/analyst-ratings/seaport-global-downgrades-hasbro-stock-rating-cuts-price-target-to-110-93CH-5094919",
-      "pubDate": "2026-12-18T12:24:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "UBS lowers Nextpower stock price target to $120 from $140 on peer derating",
-      "link": "https://www.investing.com/news/analyst-ratings/ubs-lowers-nextpower-stock-price-target-to-120-from-140-on-peer-derating-93CH-5094918",
-      "pubDate": "2026-12-18T12:24:47.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
-      "link": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
-      "pubDate": "2026-12-18T12:24:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Mangione due for sentencing in health insurance CEO killing case",
-      "link": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
-      "pubDate": "2026-12-18T12:24:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Vylor Inc. grants performance-based equity awards to executives following Corteva separation",
-      "link": "https://www.investing.com/news/sec-filings/vylor-inc-grants-performancebased-equity-awards-to-executives-following-corteva-separation-93CH-5094916",
-      "pubDate": "2026-12-18T12:22:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "UBS cuts global equity target but sees more gains: what investors need to know",
-      "link": "https://www.investing.com/news/stock-market-news/ubs-cuts-global-equity-target-but-sees-more-gains-what-investors-need-to-know-5094915",
-      "pubDate": "2026-12-18T12:21:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Manpower stock price target raised to $50 by UBS on recovery outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/manpower-stock-price-target-raised-to-50-by-ubs-on-recovery-outlook-93CH-5094912",
-      "pubDate": "2026-12-18T12:20:47.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "E-Home unit signs RMB1.5B smart home services deal",
-      "link": "https://www.investing.com/news/company-news/ehome-unit-signs-rmb15b-smart-home-services-deal-93CH-5094911",
-      "pubDate": "2026-12-18T12:20:24.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+      "pubDate": "2026-12-18T12:19:06.000Z",
+      "description": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "South Korea Court Upholds 4-Year Term for Crypto Influencer in Meme Coin Rug Pull",
@@ -609,13 +616,6 @@
       "pubDate": "2026-12-16T14:30:00.000Z",
       "description": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
       "source": "Bank of England"
-    },
-    {
-      "title": "Crypto Weekly: EU's digital euro vision, Coinbase perps up",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwWmxhcGpBblJGcEFZSk9mRkU3c3RQR2pTRHVZMkR3anl4NFpYelpyQTJpUFU2eHp0T29FalNESlRvRzh5N2JFRGduVWJfYWprMjdxb1VwNmowdWtHRExaN3dSWTNDMkJjUFpGQnNUV2FuOTg0NWt0MHZxVWQ?oc=5",
-      "pubDate": "2026-12-16T14:01:53.000Z",
-      "description": "Crypto Weekly: EU's digital euro vision, Coinbase perps up&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
