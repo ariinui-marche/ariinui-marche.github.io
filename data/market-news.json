@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-18T00:20:54.509Z",
+  "timestamp": "2026-12-18T00:25:43.334Z",
   "items": [
+    {
+      "title": "2026-12-18 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-18T00:21:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "UK consumer sentiment stays soft in run-up to Christmas",
       "link": "https://www.investing.com/news/economy-news/uk-consumer-sentiment-stays-soft-in-runup-to-christmas-5093937",
@@ -21,13 +28,6 @@
       "pubDate": "2026-12-18T00:12:24.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-18 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-18T00:11:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike",
