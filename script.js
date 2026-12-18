@@ -1979,6 +1979,10 @@ function candleSvg(day, dly, view, id) {
       return `<line class="pc-setpiv" x1="${xa.toFixed(1)}" x2="${xb.toFixed(1)}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${q.col}" stroke-width="1"/>`;
     }).join('') : '');
   }).join('');
+  const slLast = new Map(); // SL des jeux : seulement la dernière bougie jaune de chaque jeu (2026-12-18)
+  cs.forEach((x, i) => { if (x.c && x.yl !== null && x.yl !== undefined) slLast.set(x.set, i); });
+  let slSets = '';
+  if (id && !RP && window.YSL) slLast.forEach((i) => { const x = cs[i]; slSets += candleYelSlSvg(id, [x.t, x.c[0], x.c[1], x.c[2], x.c[3]], sets[x.set].sec, LEFT + xOff + step * x.pos, Math.min(step * x.wd * 0.74, 120), y); });
   const body = fvgSvg + cs.map((x, i) => {
     const cx = LEFT + xOff + step * x.pos, bw = Math.min(step * x.wd * 0.74, 120);
     if (!x.c) return '';
@@ -1999,7 +2003,7 @@ function candleSvg(day, dly, view, id) {
       (yel && !x.first ? `<line class="pc-yline" x1="${(cx - step).toFixed(1)}" x2="${(cx + bw / 2).toFixed(1)}" y1="${y(x.yl).toFixed(1)}" y2="${y(x.yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>` : '') +
       candleSwfLines(x, cs, LEFT + xOff, step, bw, cx, y) + (x.sw && !RP ? x.sw.map((m, q) => { const yy = y(m.p) + (m.kind === 'W' || m.kind === 'M' ? (m.hi ? -1 : 1) * (12 + q * 4) : 0), cc = m.hi ? '#FF8A80' : '#00E676'; return candleSwfTag(m, cx, yy) + (m.kind === '4H' ? `<text class="pc-star" x="${cx.toFixed(1)}" y="${(yy + 5).toFixed(1)}" text-anchor="middle" style="fill:${cc};font-size:15px;pointer-events:none">&#9733;</text>` : m.kind === 'D' ? `<circle class="pc-ball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${cc}" fill-opacity="0.9"/>` : `<circle class="pc-pball" cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="7" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 3).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font-size:9px;font-weight:700;pointer-events:none">${m.kind}</text>`); }).join('') : '') +
       `<rect class="pc-set pc-s${x.tf}${yel ? ' pc-yel' : crtS ? ' pc-crt' : ''}" x="${(cx - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${ht.toFixed(1)}" fill="${c >= o && !yel && !crtS ? '#0b0b0b' : col}" stroke="${col}" stroke-width="0.9"/>`;
-  }).join('') + sets.map((st, g) => { // nom de chaque jeu au-dessus de sa bougie la plus haute
+  }).join('') + slSets + sets.map((st, g) => { // nom de chaque jeu au-dessus de sa bougie la plus haute
     const own = cs.filter((x) => x.set === g), v = own.filter((x) => x.c);
     if (!v.length || step * own.length < 14) return '';
     const cx = LEFT + xOff + step * (own[0].pos + own[own.length - 1].pos) / 2, top = y(Math.max(...v.map((x) => x.c[1])));
