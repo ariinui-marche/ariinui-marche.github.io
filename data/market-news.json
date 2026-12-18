@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-18T14:01:29.641Z",
+  "timestamp": "2026-12-18T14:05:49.161Z",
   "items": [
     {
       "title": "2026-12-18 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-18T13:54:00.000Z",
+      "pubDate": "2026-12-18T14:00:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "pubDate": "2026-12-18T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
     },
     {
       "title": "SharkNinja stock Buy rating reiterated by Stifel ahead of 2027 outlook",
@@ -656,13 +663,6 @@
       "title": "ECB selects design for new euro banknotes",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
       "pubDate": "2026-12-14T16:40:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-      "pubDate": "2026-12-14T15:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
     },
