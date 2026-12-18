@@ -16,7 +16,10 @@ async function shot(pair, title, opts) {
   const sl = {};
   try {
     for (const y of renderSetsPng(pair, '', { ...opts, listYellows: true }) || []) {
-      const m1 = await m1Deriv(pair, y.t - 14400, y.t + y.sec);
+      let m1 = await m1Deriv(pair, y.t - 14400, y.t + y.sec);
+      if (!globalThis.YSL.covers(m1, y.t, y.sec)) { // Deriv muet (fermé avant IC, panne) : 1 min IC de la branche candle-data
+        try { m1 = JSON.parse(readFileSync(`${OUT}/1/${pair}.json`, 'utf8')).bars; } catch { /* pas de fichier : pas de SL */ }
+      }
       if (globalThis.YSL.covers(m1, y.t, y.sec)) sl[y.tf + '|' + y.t] = globalThis.YSL.pad(globalThis.YSL.find(m1, y.t, y.sec, y.bull), pair, y.bull);
     }
   } catch (e) { console.log(pair, ': SL impossible', e.message); }
@@ -131,6 +134,7 @@ if (process.argv.includes('--test-alert')) { // essai « copie conforme » (2026
   const tfs = TF[cand.tf].toUpperCase();
   let png = null, sl = {}; try { if (renderSetsPng) ({ png, sl } = await shot('XAUUSD', cand.text.split('\n')[0].slice(0, 110), { tfs: [String(cand.tf)] })); } catch { png = null; }
   const text = `XAUUSD ${tfs}${slLine(sl, cand)}\n\n${withDetails('XAUUSD', cand)}`;
+  console.log('ligne SL du message :', slLine(sl, cand).trim() || 'AUCUNE');
   const long = png && text.length > 1024; let done = await send(long ? text.split('\n\n')[0] : text, png); if (done && long) done = await send(text); if (!done && png) done = await send(text);
   console.log(done ? 'TEST COPIE CONFORME ENVOYE (' + tfs + ', image ' + (png ? 'oui' : 'non') + ')' : 'TEST ECHEC');
   process.exit(done ? 0 : 1);
