@@ -2330,23 +2330,22 @@ function candleSvg(day, dly, view, id) {
     if (fib && maskBox.length) { const mid = 'pcFvgMk' + (candleMaskN = (candleMaskN + 1) % 1e9); fib = `<mask id="${mid}" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H + P}"><rect x="0" y="0" width="${W}" height="${H + P}" fill="#fff"/>${maskBox.join('')}</mask><g mask="url(#${mid})">${fib}</g>`; } // la couleur du FVG prime : bande Fibo non dessinée sous un FVG
     fib += fl.filter((f) => f.v >= lo && f.v <= hi).map((f) => { fibT.push({ y: y(f.v), t: f.t + '%' }); return `<line x1="${x0.toFixed(1)}" x2="${W - AX}" y1="${y(f.v).toFixed(1)}" y2="${y(f.v).toFixed(1)}" class="pc-fibline" stroke="${CANDLE_FIB_COL}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 4" stroke-linecap="round"/>`; }).join('');
   }
-  // PDH / PDL : plus haut / plus bas de D1, comme Arii SNIPER (jaune #F5B700 opacité 0,85, pointillé 1 px, étiquette à droite), depuis la bougie courante
+  // PDH / PDL : plus haut / plus bas de D1, comme Arii SNIPER (jaune #F5B700 opacité 0,85, pointillé 1 px, étiquette à droite), sur toute la largeur (2026-12-18)
   let pd = '';
   const dr = (dly || []).slice(-2), pdD1 = dr.length === 2 ? { c: dr[0].slice(1, 5), pos: d1x.pos } : null, pdD0 = daily.length > 1 ? x0d : null;
   if (pdD1 && !RP) {
-    const xs = Math.min(xNow, LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5));
     for (const [v, t] of [[pdD1.c[1], 'PDH'], [pdD1.c[2], 'PDL']]) {
       if (v < lo || v > hi) continue;
       axT.push({ y: y(v), t, c: '#F5B700' });
-      pd += `<line x1="${xs.toFixed(1)}" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#F5B700" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 3"/>`;
+      pd += `<line x1="0" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#F5B700" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 3"/>`;
     }
   }
-  if (pdD1 && !RP) { // PWH/PWL (vert) et PMH/PML (bleu) : même style et même départ que PDH/PDL, seulement s'ils sont dans l'échelle
-    const xs = Math.min(xNow, LEFT + xOff + step * (pdD0 ? pdD0.pos - 1 : pdD1.pos - 0.5)), h1d = dv ? { bars: window.CDV.daily(id) } : id ? candleHistData[id + '|1D'] : null, d0b = (dly || [])[(dly || []).length - 1];
+  if (pdD1 && !RP) { // PWH/PWL (vert) et PMH/PML (bleu) : même style que PDH/PDL, sur toute la largeur (2026-12-18), seulement s'ils sont dans l'échelle
+    const h1d = dv ? { bars: window.CDV.daily(id) } : id ? candleHistData[id + '|1D'] : null, d0b = (dly || [])[(dly || []).length - 1];
     for (const [v, t, c] of candlePeriodLevels(h1d && h1d.bars, d0b && d0b[0])) {
       if (v < lo || v > hi) continue;
       axT.push({ y: y(v), t, c });
-      pd += `<line x1="${xs.toFixed(1)}" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="${c}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 3"/>`;
+      pd += `<line x1="0" x2="${W - AX}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="${c}" stroke-opacity="0.85" stroke-width="0.7" stroke-dasharray="1 3"/>`;
     }
   }
   // taille des étiquettes Fibo : 16 px au maximum, réduite selon l'écart réel entre deux lignes. Jamais décalées sur le graphique : écart trop petit (< 8 px, fort dézoom) ou chevauchement avec le dernier prix -> étiquette masquée (la ligne reste).
