@@ -259,6 +259,21 @@ function pivotsOf(hist, nd = 2) { // = candlePivots (script.js) : hauts / bas de
 // Détails d'une bougie jaune pour le message Telegram (2026-12-17) : position, FVG touchés (15m, 30m, 1h, 4h, D), previous / Fibo / lignes de session balayés (mèche, clôture revenue) ou cassés (clôture au-delà).
 // Tous les niveaux sont ceux connus AVANT la bougie (aucun regard vers la suite). Niveaux « veille » = journée du courtier précédant celle de la bougie.
 const SES_NAME = { '#2962ff': 'Asia', '#f23645': 'London', '#089981': 'NY AM', '#ffeb3b': 'NY Lunch' };
+// FVG 15m / 30m / 1h / 4h / D formés la veille ou le jour même, AVANT la bougie jaune, non effacés (clôture au travers) et touchés par elle (demandé 2026-12-18) : mêmes FVG sur l'image et dans le message
+function touchedFvg(S, t, c) {
+  const d1 = S['1D'].filter((b) => K.d1(b[0]) <= K.d1(t)), from = d1.length > 1 ? K.d1(d1[d1.length - 2][0]) : K.d1(t), out = [];
+  for (const [ftf, sec, name] of [['15', 900, '15m'], ['30', 1800, '30m'], ['60', 3600, '1h'], ['240', 14400, '4h'], ['1D', 86400, 'D']]) {
+    const bars = (S[ftf] || []).filter((b) => b[0] + sec <= t).slice(-200);
+    for (let k = 2; k < bars.length; k++) {
+      const a = bars[k - 2], b = bars[k], up = b[3] > a[2];
+      if ((!up && !(b[2] < a[3])) || K.d1(bars[k - 1][0]) < from) continue;
+      const lo = up ? a[2] : b[2], hi = up ? b[3] : a[3];
+      if (bars.slice(k + 1).some((x) => (up ? x[4] < lo : x[4] > hi))) continue; // effacé
+      if (c[2] >= lo && c[3] <= hi) out.push({ name, up, lo, hi, t: a[0] });
+    }
+  }
+  return out;
+}
 export function detailsOf(pair, tf, t) {
   let S; try { S = seriesOf(pair); } catch { return []; }
   const SECS = { '15': 900, '30': 1800, '60': 3600, '240': 14400, '1D': 86400 }, NAMES = { '15': '15m', '30': '30m', '60': '1h', '240': '4h', '1D': 'D' };
@@ -272,19 +287,7 @@ export function detailsOf(pair, tf, t) {
   if (tf !== '1D') where.push((ses ? 'session ' + SES_NAME[ses[3]] : 'hors session'));
   if (pd) where.push(cl > pd[2] ? 'au-dessus du haut de la veille' : cl < pd[3] ? 'sous le bas de la veille' : 'dans le range de la veille (' + Math.round((cl - pd[3]) / ((pd[2] - pd[3]) || 1) * 100) + ' %)');
   out.push('Position : ' + where.join(', '));
-  const fvgs = [];
-  for (const ftf of ['15', '30', '60', '240', '1D']) {
-    const sec = SECS[ftf], bars = (S[ftf] || []).filter((b) => b[0] + sec <= t).slice(-100); // bougies closes avant la bougie jaune
-    let best = null;
-    for (let k = 2; k < bars.length; k++) {
-      const a = bars[k - 2], b = bars[k], up = b[3] > a[2];
-      if (!up && !(b[2] < a[3])) continue;
-      const lo = up ? a[2] : b[2], hi = up ? b[3] : a[3];
-      if (bars.slice(k + 1).some((x) => (up ? x[4] < lo : x[4] > hi))) continue; // effacé
-      if (h >= lo && l <= hi) best = { up, lo, hi }; // le plus récent touché
-    }
-    if (best) fvgs.push(NAMES[ftf] + (best.up ? ' haussier ' : ' baissier ') + f(best.lo) + '–' + f(best.hi));
-  }
+  const fvgs = touchedFvg(S, t, c).map((z) => z.name + (z.up ? ' haussier ' : ' baissier ') + f(z.lo) + '–' + f(z.hi));
   out.push('FVG touché : ' + (fvgs.join(' · ') || 'aucun'));
   const prev = [];
   if (pd) {
@@ -338,6 +341,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   const secOf = (tf) => SETS.find((s) => s[0] === tf)[2];
   if (opts.listYellows) return cs.filter((x, i) => x.yl !== null && !cs.slice(i + 1).some((z) => z.tf === x.tf && z.yl !== null)).map((x) => ({ tf: x.tf, t: x.t, sec: secOf(x.tf), bull: x.c[3] > x.c[0] }));
   for (const x of cs) x.sl = x.yl !== null && opts.sl ? opts.sl[x.tf + '|' + x.t] : undefined; // SL de la bougie jaune : prix, null = « wait », absent = 1 min indisponible
+  const lastYel = cs.filter((x, i) => x.yl !== null && !cs.slice(i + 1).some((z) => z.tf === x.tf && z.yl !== null)); // dernière jaune de chaque jeu : ses FVG touchés sont dessinés
   if (opts.scoreOnly) return { yellow: cs.filter((x) => x.yl !== null).length, marks: cs.reduce((a, x) => a + (x.sw ? x.sw.length : 0), 0), kinds: new Set(cs.flatMap((x) => (x.sw || []).map((m) => m.kind))).size }; // essai : ce que l'image montrerait
   const W = 540, H = 960, TOP = 90, BOT = 40, LEFT = 8, AX = 58, /* format 9:16 debout (demandé 2026-12-02), exporté x2 = 1080 x 1920 */ units = pos - GAP + 1;
   let hi = Math.max(...vals.map((x) => Math.max(x.c[1], x.sl || x.c[1]))), lo = Math.min(...vals.map((x) => Math.min(x.c[2], x.sl || x.c[2])));
@@ -392,6 +396,19 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       if (z.mit) svg += `<line x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="4 4"/>`;
     }
   });
+  const tfLbl = []; // étiquettes des FVG touchés (timeframe), écartées si elles se chevauchent
+  for (const x of lastYel) {
+    const own = cs.filter((z) => z.g === x.g), bar = S[x.tf].find((b) => b[0] === x.t);
+    for (const z of bar ? touchedFvg(S, x.t, bar) : []) {
+      const first = own.find((q) => q.t !== null && q.t + secOf(x.tf) > z.t) || x, x1 = LEFT + step * (first.pos - 0.45), x2 = LEFT + step * (x.pos + 0.6);
+      const y1 = Math.max(TOP, y(z.hi)), y2 = Math.min(H - BOT, y(z.lo)), col = z.up ? '#26a69a' : '#ef5350';
+      if (!(y2 > y1)) continue;
+      svg += `<rect x="${x1.toFixed(1)}" y="${y1.toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${(y2 - y1).toFixed(1)}" fill="${col}" fill-opacity="0.12" stroke="${col}" stroke-width="1" stroke-opacity="0.9"/>`;
+      let ly = y1 + 10; const lx = x1 + 3;
+      while (tfLbl.some((l) => Math.abs(l.y - ly) < 11 && Math.abs(l.x - lx) < 26)) ly += 11;
+      tfLbl.push({ x: lx, y: ly, t: z.name, c: col });
+    }
+  }
   let slSvg = ''; // SL dessinés après toutes les bougies
   for (const x of cs) {
     if (!x.c) continue;
@@ -415,6 +432,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       slSvg += `<line x1="${(cx - bw / 2).toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ff5252" stroke-width="1.8" stroke-dasharray="5 3"/><text x="${x2.toFixed(1)}" y="${(y(x.sl) + (c > o ? 13 : -4)).toFixed(1)}" text-anchor="end" style="fill:#ff5252;font:700 12px DejaVu Sans,Arial,sans-serif">SL ${x.sl.toFixed(dec)}</text>`;
     }
   }
+  for (const l of tfLbl) svg += `<text x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" style="fill:${l.c};font:700 11px DejaVu Sans,Arial,sans-serif">${l.t}</text>`;
   svg += slSvg;
   for (const v of grid) if (!tags.some((a) => Math.abs(a.y - y(v)) < 14)) svg += `<text x="${W - AX + 6}" y="${(y(v) + 4).toFixed(1)}" style="fill:#787b86;font:11px DejaVu Sans,Arial,sans-serif">${v.toFixed(dec)}</text>`;
   tags.sort((a, b) => a.y - b.y);
