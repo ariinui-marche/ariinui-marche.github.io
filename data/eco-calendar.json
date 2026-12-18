@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T06:55:41.048Z",
+  "timestamp": "2026-12-18T07:01:27.760Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17958,7 +17958,7 @@
       "impact": "Low",
       "forecast": "-29.7",
       "previous": "-30.2",
-      "actual": ""
+      "actual": "-31.2"
     },
     {
       "title": "German PPI m/m",
@@ -17967,7 +17967,7 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "1.4%",
-      "actual": ""
+      "actual": "0.4%"
     },
     {
       "title": "Retail Sales m/m",
@@ -17976,7 +17976,7 @@
       "impact": "Medium",
       "forecast": "-0.3%",
       "previous": "0.7%",
-      "actual": ""
+      "actual": "0.3%"
     },
     {
       "title": "Current Account",
