@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-18T15:05:45.172Z",
+  "timestamp": "2026-12-18T15:10:55.250Z",
   "items": [
     {
       "title": "2026-12-18 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-18T15:00:17.000Z",
+      "pubDate": "2026-12-18T15:09:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-18T15:07:24.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Donegal Group board approves new annual executive incentive plan",
@@ -308,13 +315,6 @@
       "pubDate": "2026-12-18T02:47:00.000Z",
       "description": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-18T02:32:30.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
