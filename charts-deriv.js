@@ -276,19 +276,24 @@
   // 1h / 4h / 1D / 1W : historique IC, dernières bougies refaites avec le 1 min en direct (découpage du courtier IC, comme les fichiers).
   // Direct arrêté (marché fermé, coupure) : bougies IC telles quelles (IC prend la relève).
   const TAIL_KEY = { 1: (t) => Math.floor(t / 60), 5: (t) => Math.floor(t / 300), 60: (t) => Math.floor(t / 3600), 240: (t) => CDX.brokerKeys.h4(t), '1D': (t) => CDX.brokerKeys.d1(t), '1W': (t) => CDX.brokerKeys.w1(t) };
+  const TAIL_SEC = { 1: 60, 5: 300, 60: 3600, 240: 14400, '1D': 86400, '1W': 604800 };
   const liveFor = (id) => !!(SYMS[id] && !rp.on && store[id] && store[id].m1.length && isLive(id));
   function tail(id, tf, ic) {
     const kf = String(tf) === '5' && ic && ic.length ? ((o) => (t) => Math.floor((t - o) / 300))(ic[ic.length - 1][0] % 300) : TAIL_KEY[tf]; // 5 min IC décalées d'une minute (hh:01, hh:06…) : même découpage
     if (!kf || !liveFor(id)) return ic;
-    const tag = 'tail' + tf + '|' + (ic && ic.length ? ic.length + ':' + ic[ic.length - 1][0] : 0);
+    // historique = IC Markets ; Deriv = seulement ce qu'IC n'a pas encore publié et la bougie actuelle (2026-12-18). La dernière bougie IC n'est gardée que si le fichier a été écrit après sa clôture.
+    const h = [candleHistData[id + '|' + tf], String(tf) === '5' ? candleDay5[id] : null].find((x) => x && x.bars === ic);
+    const done = !!(h && h.upd && ic && ic.length && h.upd / 1000 >= ic[ic.length - 1][0] + TAIL_SEC[tf]);
+    const tag = 'tail' + tf + '|' + (ic && ic.length ? ic.length + ':' + ic[ic.length - 1][0] + ':' + ic[ic.length - 1][4] : 0) + (done ? 'c' : '');
     return cached(id, tag, () => {
       const m1 = store[id].m1, lv = group(m1, kf); // heure = 1re minute de la bougie, comme les fichiers IC
       if (!ic || !ic.length) return lv.slice(1); // 1re bougie incomplète
       const cut = kf(ic[ic.length - 1][0]), full = kf(m1[0][0]) < cut; // le 1 min couvre toute la dernière bougie IC ?
-      return ic.filter((b) => (full ? kf(b[0]) < cut : true)).concat(lv.filter((b) => (full ? kf(b[0]) >= cut : kf(b[0]) > cut)));
+      const redo = full && !done; // dernière bougie IC écrite avant sa clôture : refaite avec le 1 min
+      return ic.filter((b) => (redo ? kf(b[0]) < cut : true)).concat(lv.filter((b) => (redo ? kf(b[0]) >= cut : kf(b[0]) > cut)));
     });
   }
-  const m5Live = (id) => (liveFor(id) ? cached(id, 'm5', () => grid(store[id].m1, 300)) : null);
+  const m5Live = (id) => (liveFor(id) ? tail(id, '5', candleDay5[id] && candleDay5[id].bars.length ? candleDay5[id].bars : null) : null); // 5 min : IC + fin Deriv
 
   function bars(id) {
     return tfNow() === 5 ? cached(id, 'm5', () => grid(store[id].m1, 300)) : store[id].m1;

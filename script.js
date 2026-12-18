@@ -1741,8 +1741,8 @@ function candleSetBase5(id) {
   const f = candleHistData[id + '|5'], fb = f && f.bars;
   if (!fb || fb.length < 2000 || !window.CDX) return null;
   const m = (window.CDV && window.CDV.m5 && window.CDV.m5(id)) || (candleDay5[id] && candleDay5[id].bars) || [], lastF = fb[fb.length - 1][0], d1 = window.CDX.brokerKeys.d1;
-  let q = m.length; while (q > 0 && m[q - 1][0] > lastF) q--; // 5 min récentes plus récentes que le fichier
-  const all = fb.slice(-3000).concat(m.slice(q)), dk = d1(all[all.length - 1][0]) - 6;
+  let q = m.length; while (q > 0 && m[q - 1][0] >= lastF) q--; // 5 min récentes à partir de la dernière du fichier (elle a pu être écrite avant sa clôture)
+  const all = fb.slice(-3000).filter((b) => q >= m.length || b[0] < m[q][0]).concat(m.slice(q)), dk = d1(all[all.length - 1][0]) - 6;
   let i0 = all.length - 1; while (i0 > 0 && d1(all[i0 - 1][0]) >= dk) i0--;
   return all.slice(i0);
 }
