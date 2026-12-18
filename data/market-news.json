@@ -1,31 +1,80 @@
 {
-  "timestamp": "2026-12-18T06:35:46.725Z",
+  "timestamp": "2026-12-18T06:40:58.159Z",
   "items": [
     {
       "title": "2026-12-18 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-18T06:30:59.000Z",
+      "pubDate": "2026-12-18T06:33:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Jushi Holdings CEO buys $10 million in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/jushi-holdings-ceo-buys-10-million-in-common-stock-93CH-5094323",
+      "pubDate": "2026-12-18T06:31:14.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Kratos Defense executive sells $215,352 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/kratos-defense-executive-sells-215352-in-common-stock-93CH-5094322",
+      "pubDate": "2026-12-18T06:31:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Beta Technologies CEO Kyle Clark sells $668,485 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/beta-technologies-ceo-kyle-clark-sells-668485-in-company-stock-93CH-5094321",
+      "pubDate": "2026-12-18T06:31:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
+      "link": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+      "pubDate": "2026-12-18T06:30:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Investors react to BOJ’s decision to raise rates",
+      "link": "https://www.investing.com/news/economy-news/investors-react-to-bojs-decision-to-raise-rates-5094114",
+      "pubDate": "2026-12-18T06:30:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141",
+      "pubDate": "2026-12-18T06:20:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "DocuSign president sells $1.17M in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/docusign-president-sells-117m-in-common-stock-93CH-5094311",
+      "pubDate": "2026-12-18T06:16:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Apple principal accounting officer sells $37,236 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/apple-principal-accounting-officer-sells-37236-in-stock-93CH-5094309",
+      "pubDate": "2026-12-18T06:15:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Airbnb chief accounting officer sells $346,932 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/airbnb-chief-accounting-officer-sells-346932-in-stock-93CH-5094308",
+      "pubDate": "2026-12-18T06:15:47.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Analysis-Iran’s economy is under siege, but resisting collapse",
       "link": "https://www.investing.com/news/economic-indicators/analysisirans-economy-is-under-siege-but-resisting-collapse-5094301",
       "pubDate": "2026-12-18T06:12:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
-      "link": "https://www.investing.com/news/economy-news/jpmorgan-bofa-to-help-finance-21-billion-japanbacked-us-chip-project-5094279",
-      "pubDate": "2026-12-18T06:12:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "CATL sues U.S. over Pentagon military designation, citing lost business",
-      "link": "https://www.investing.com/news/stock-market-news/catl-sues-us-over-pentagon-military-designation-citing-lost-business-5094300",
-      "pubDate": "2026-12-18T06:09:47.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -37,53 +86,11 @@
       "source": "Google News"
     },
     {
-      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.12%",
-      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-012-5094298",
-      "pubDate": "2026-12-18T06:05:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Malaysia CPI inflation holds at 1.9% in November",
-      "link": "https://www.investing.com/news/economic-indicators/malaysia-cpi-inflation-holds-at-19-in-november-5094295",
-      "pubDate": "2026-12-18T06:04:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
-      "link": "https://www.investing.com/news/stock-market-news/huawei-targets-doubling-ai-chip-shipments-in-2027-reuters-reports-5094293",
-      "pubDate": "2026-12-18T06:02:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ambiq Micro CTO Scott McLean Hanson sells $284,628 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ambiq-micro-cto-scott-mclean-hanson-sells-284628-in-stock-93CH-5094292",
-      "pubDate": "2026-12-18T06:01:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ambiq Micro CEO sells $203,298 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ambiq-micro-ceo-sells-203298-in-company-stock-93CH-5094291",
-      "pubDate": "2026-12-18T06:01:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Apple general counsel sells $797,143 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-797143-in-company-stock-93CH-5094290",
-      "pubDate": "2026-12-18T06:01:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Saba Capital buys $443,760 in BNY Mellon strategic municipals",
-      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-443760-in-bny-mellon-strategic-municipals-93CH-5094289",
-      "pubDate": "2026-12-18T06:01:00.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
+      "link": "https://beincrypto.com/bitcoin-etf-slump-mirrors-qqq-2002/",
+      "pubDate": "2026-12-18T06:00:00.000Z",
+      "description": "Bloomberg's Eric Balchunas sees a Bitcoin ETF slump like QQQ's in 2002 as Fed hikes hit stocks. Why the funds may endure.\nThe post Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers",
@@ -275,13 +282,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "3 Reasons Behind Today&#039;s Crypto Rally As Bitcoin Jumps 8%",
-      "link": "https://beincrypto.com/why-is-bitcoin-up-today-rally/",
-      "pubDate": "2026-12-17T21:03:55.000Z",
-      "description": "Why is crypto up today? Trump's China chip offer lifted stocks, and a $422 million short squeeze sent Bitcoin up 8%.\nThe post 3 Reasons Behind Today&#039;s Crypto Rally As Bitcoin Jumps 8% appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXN4eUdaSUdFcFJ6RmNYYUh5TENpb25JNTVqa3R5OEl1RlJiTFhqemEyNnlKdkh0cE1MOXhEU095OFBXMng1Y0dCU3YxZmdJNzRLT254VHJMSndGZlFYelA5V0RUX1pObWNkLTlVX0ZIT3FIazYtTkFJVjJxakVjZ0ZmTUdmY2ZYYmdoSW9iYXBDSnBOcXF3SkFVNTJ6dXUtdVRsNy1RSE9RaWFYNUtZNW9Cek9qNnJHeFNXdFduSQ?oc=5",
       "pubDate": "2026-12-17T20:37:04.000Z",
@@ -380,13 +380,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
-    },
-    {
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
@@ -398,6 +391,13 @@
       "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
       "source": "Bank of England"
     },
     {
