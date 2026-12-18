@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T03:40:54.135Z",
+  "timestamp": "2026-12-18T03:46:05.226Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17927,16 +17927,16 @@
     {
       "title": "BOJ Policy Rate",
       "country": "JPY",
-      "date": "2026-12-17T22:30:00-05:00",
+      "date": "2026-12-17T21:53:00-05:00",
       "impact": "High",
       "forecast": "<1.50%",
       "previous": "<1.25%",
-      "actual": ""
+      "actual": "<1.50%"
     },
     {
       "title": "Monetary Policy Statement",
       "country": "JPY",
-      "date": "2026-12-17T22:30:00-05:00",
+      "date": "2026-12-17T21:53:00-05:00",
       "impact": "High",
       "forecast": "",
       "previous": "",
