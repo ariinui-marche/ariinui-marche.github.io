@@ -80,8 +80,8 @@
     }
     return undefined;
   }
-  // marge de 2 pips au-delà du FVG (demandé 2026-12-18) ; taille du pip = celle du replay du site (or 0,1 ; JPY 0,01 ; BTC / ETH 1)
+  // marge de 1 pip au-delà du FVG (demandé 2026-12-18) ; taille du pip = celle du replay du site (or 0,1 ; JPY 0,01 ; BTC / ETH 1)
   const pipOf = (p) => (/JPY$/.test(p) ? 0.01 : /^XAU/.test(p) ? 0.1 : /^(BTC|ETH)/.test(p) ? 1 : /^(SOL|XAG)/.test(p) ? 0.01 : 0.0001);
-  const pad = (sl, pair, bull) => (sl === null || sl === undefined ? sl : sl + (bull ? -2 : 2) * pipOf(pair));
+  const pad = (sl, pair, bull) => (sl === null || sl === undefined ? sl : sl + (bull ? -1 : 1) * pipOf(pair));
   root.YSL = { find, covers, get, pad };
 })(typeof window !== 'undefined' ? window : globalThis);
