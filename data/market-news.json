@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-18T01:35:46.274Z",
+  "timestamp": "2026-12-18T01:40:59.052Z",
   "items": [
     {
       "title": "2026-12-18 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-18T01:32:59.000Z",
+      "pubDate": "2026-12-18T01:40:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "NextNav officer sells $17,818 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/nextnav-officer-sells-17818-in-common-stock-93CH-5094020",
+      "pubDate": "2026-12-18T01:31:13.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Snowflake director Frank Slootman sells $2.3M in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/snowflake-director-frank-slootman-sells-23m-in-common-stock-93CH-5094021",
+      "pubDate": "2026-12-18T01:31:13.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -14,6 +28,27 @@
       "pubDate": "2026-12-18T01:25:49.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
+    },
+    {
+      "title": "Japan Post sells $1.2M of Aflac shares",
+      "link": "https://www.investing.com/news/insider-trading-news/japan-post-sells-12m-of-aflac-shares-93CH-5094008",
+      "pubDate": "2026-12-18T01:16:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SoundHound AI CFO sells $105,247 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/soundhound-ai-cfo-sells-105247-in-common-stock-93CH-5094007",
+      "pubDate": "2026-12-18T01:16:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SoundHound AI chief accounting officer sells $1,533 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/soundhound-ai-chief-accounting-officer-sells-1533-in-stock-93CH-5094006",
+      "pubDate": "2026-12-18T01:15:50.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
@@ -61,41 +96,6 @@
       "title": "Why is Reddit stock falling after-hours today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
       "pubDate": "2026-12-18T00:48:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Pro Medicus stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-pro-medicus-stock-surging-today-93CH-5093981",
-      "pubDate": "2026-12-18T00:48:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Saba Capital buys $880,271 in BlackRock TCP Capital stock",
-      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-880271-in-blackrock-tcp-capital-stock-93CH-5093980",
-      "pubDate": "2026-12-18T00:46:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
-      "pubDate": "2026-12-18T00:42:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq as FFM",
-      "link": "https://www.investing.com/news/company-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-as-ffm-93CH-5093969",
-      "pubDate": "2026-12-18T00:40:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "U.S. Democrats question SpaceX treatment in $42.5 bln broadband fund - reports",
-      "link": "https://www.investing.com/news/stock-market-news/us-democrats-question-spacex-treatment-in-425-bln-broadband-fund--reports-5093968",
-      "pubDate": "2026-12-18T00:38:42.000Z",
       "description": "",
       "source": "Investing.com"
     },
