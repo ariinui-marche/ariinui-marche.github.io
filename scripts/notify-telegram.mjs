@@ -17,7 +17,7 @@ async function shot(pair, title, opts) {
   try {
     for (const y of renderSetsPng(pair, '', { ...opts, listYellows: true }) || []) {
       const m1 = await m1Deriv(pair, y.t - 14400, y.t + y.sec);
-      if (globalThis.YSL.covers(m1, y.t, y.sec)) sl[y.tf + '|' + y.t] = globalThis.YSL.find(m1, y.t, y.sec, y.bull);
+      if (globalThis.YSL.covers(m1, y.t, y.sec)) sl[y.tf + '|' + y.t] = globalThis.YSL.pad(globalThis.YSL.find(m1, y.t, y.sec, y.bull), pair, y.bull);
     }
   } catch (e) { console.log(pair, ': SL impossible', e.message); }
   return renderSetsPng(pair, title, { ...opts, sl });

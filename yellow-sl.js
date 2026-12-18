@@ -73,12 +73,15 @@
       chain = chain.then(async () => {
         try {
           const m = await m1(pair, t0 - LOOKBACK * 60, t0 + sec);
-          cache.set(key, covers(m, t0, sec) ? find(m, t0, sec, bull) : undefined);
+          cache.set(key, covers(m, t0, sec) ? pad(find(m, t0, sec, bull), pair, bull) : undefined);
           wait.delete(key); ready();
         } catch (e) { setTimeout(() => wait.delete(key), 30000); } // panne : nouvel essai plus tard
       });
     }
     return undefined;
   }
-  root.YSL = { find, covers, get };
+  // marge de 2 pips au-delà du FVG (demandé 2026-12-18) ; taille du pip = celle du replay du site (or 0,1 ; JPY 0,01 ; BTC / ETH 1)
+  const pipOf = (p) => (/JPY$/.test(p) ? 0.01 : /^XAU/.test(p) ? 0.1 : /^(BTC|ETH)/.test(p) ? 1 : /^(SOL|XAG)/.test(p) ? 0.01 : 0.0001);
+  const pad = (sl, pair, bull) => (sl === null || sl === undefined ? sl : sl + (bull ? -2 : 2) * pipOf(pair));
+  root.YSL = { find, covers, get, pad };
 })(typeof window !== 'undefined' ? window : globalThis);
