@@ -2010,7 +2010,7 @@ function candleSvg(day, dly, view, id) {
     return `<text class="pc-setname" x="${cx.toFixed(1)}" y="${Math.max(28, Math.min(H - BOT - 40, top - 18)).toFixed(1)}" text-anchor="middle" style="fill:#d1d4dc;font-size:10px;font-weight:700;pointer-events:none">${st.name}</text>`;
   }).join('');
   const axT = []; // étiquettes des lignes : affichées DANS l'échelle de prix à droite (nom de la ligne à la place du prix), centrées sur la ligne
-  let hb = '', evb = '', sepSvg = '', xhT = '', xhSnap = null, zoneSvg = '', rsiSvg = '', xNow = Infinity; // xNow = centre de la bougie courante (dernière barre de l'historique)
+  let xDay = Infinity, hb = '', evb = '', sepSvg = '', xhT = '', xhSnap = null, zoneSvg = '', rsiSvg = '', xNow = Infinity; // xNow = centre de la bougie courante (dernière barre de l'historique)
   if (hist) {
     const hs0 = stepB / 3 * vw.xz, edge = LEFT + xOff - stepB * 0.5 * vw.xz; // hs0 = largeur d'une barre
     const sg = Math.max(1, Math.floor(1.2 / hs0)); // très dézoomé : bougies regroupées (comme TradingView), le graphique reste fluide quel que soit le zoom
@@ -2065,6 +2065,10 @@ function candleSvg(day, dly, view, id) {
       });
     }
     let sepX = -1e9, ylSvg = '';
+    { // début du jour en cours (séance 12h UTC-10, comme le trait pointillé) : départ des lignes Fibo
+      const day = (t) => Math.floor((t - 79200) / 86400); let i = hist.length - 1; while (i > 0 && day(hist[i - 1][0]) === day(hist[hist.length - 1][0])) i--;
+      xDay = edge - (Math.floor((hist.length - 1 - i) / sg) + 1) * hs;
+    }
     const revSet = candleRevSet(id, candleHistTf, hist);
     let slAt = -1; // SL : seulement sur la DERNIÈRE bougie jaune clôturée (demandé 2026-12-18), même si elle est hors de l'écran
     if (!RP && window.YSL && CANDLE_YEL_TF[candleHistTf]) for (let i = hist.length - 1; i > 1; i--) {
@@ -2322,7 +2326,7 @@ function candleSvg(day, dly, view, id) {
   const daily = cs.filter((x) => x.tf === '1D'), x0d = daily[daily.length - 1], d1x = daily[daily.length - 2] || x0d || { pos: 1.5 }; // jeu journalier masqué : les lignes partent du début de la partie droite
   const fl = RP ? null : candleFibLevels(dly);
   if (fl && d1x) {
-    const x0 = Math.min(xNow, LEFT + xOff + step * d1x.pos); // comme PDH / PDL : jusqu'à la bougie courante, à travers tous les jeux
+    const x0 = Math.min(xDay, xNow, LEFT + xOff + step * d1x.pos); // du début du jour en cours jusqu'à droite, à travers tous les jeux (2026-12-18)
     const FB = { up: '#4da6ff', dn: '#ff5252', x: '#b0b7c3' }; // bleu / rouge / gris plus clairs, opacité 20 % (50 %, 30 %, 15 %, 8 % puis 20 % le 2026-12-15 : 8 % invisible sur fond noir)
     fib = candleFibBands(fl, dly, hist).map((z) => `<rect x="${x0.toFixed(1)}" y="${y(z.zh).toFixed(1)}" width="${Math.max(0, W - AX - x0).toFixed(1)}" height="${Math.max(0, y(z.zl) - y(z.zh)).toFixed(1)}" fill="${FB[z.col]}" fill-opacity="0.2" pointer-events="none"/>`).join('');
     const zoneBox = [...zoneSvg.matchAll(/<rect\b[^>]*?\bx="(-?[\d.]+)"[^>]*?\by="(-?[\d.]+)"[^>]*?\bwidth="([\d.]+)"[^>]*?\bheight="([\d.]+)"/g)].map((m) => `<rect x="${m[1]}" y="${m[2]}" width="${m[3]}" height="${m[4]}" fill="#000"/>`); // zones du graphique de gauche (FVG, IFVG, BPR, plans) : leur couleur prime aussi
