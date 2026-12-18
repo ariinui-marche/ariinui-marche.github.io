@@ -1580,6 +1580,17 @@ function candleSwfSeries(id, tf, bars) { // série de calcul : fichier complet d
 }
 // v320 (XAUUSD, test) : bougies jaunes gardées seulement en 4h et D, et seulement dans le sens de la tendance (EMA 8/21 du même tf sur la bougie d'avant) ; mesure : 4h +0,16R, D +0,12R, le reste nul ou perdant
 const candleYelEmaCache = new WeakMap();
+// SL d'une bougie jaune (règle dans yellow-sl.js, 1 min en direct) ; « wait » = pas de creux / sommet ou pas de FVG, ou pas de 1 min ; bougie plus ancienne que le 1 min en mémoire : rien
+function candleYelSlSvg(id, b, sec, x, hs, y) {
+  const m1 = window.CDV && window.CDV.m1 && window.CDV.m1(id), bull = b[4] > b[1];
+  if (m1 && !window.YSL.covers(m1, b[0], sec)) return '';
+  if (!m1 && window.CDV && window.CDV.covers(id)) return ''; // paire avec 1 min en direct pas encore reçu : rien, pas « wait »
+  const sl = m1 ? window.YSL.find(m1, b[0], sec, bull) : null;
+  if (sl === null) return `<text class="pc-ysl" x="${x.toFixed(1)}" y="${(bull ? y(b[3]) + 12 : y(b[2]) - 5).toFixed(1)}" text-anchor="middle" fill="#b0b7c3" style="font-size:9px">wait</text>`;
+  const yy = y(sl).toFixed(1), x2 = x + Math.max(3 * hs, 14);
+  return `<line class="pc-ysl" x1="${(x - hs / 2).toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ff5252" stroke-width="1.2" stroke-dasharray="3 2"/>` +
+    `<text x="${x2.toFixed(1)}" y="${(y(sl) + (bull ? 10 : -3)).toFixed(1)}" text-anchor="middle" fill="#ff5252" style="font-size:9px">SL ${sl.toFixed(sl >= 1000 ? 2 : sl >= 10 ? 3 : 5)}</text>`;
+}
 function candleYelKeep(id, tf, series, i, lvl) {
   if (lvl === null || lvl === undefined || !candleXauOn(id)) return lvl;
   if (tf !== '240' && tf !== '1D') return null; // graphiques 30m / 1h : pas de jaunes (les jeux de bougies, eux, gardent toutes leurs jaunes)
@@ -2063,6 +2074,7 @@ function candleSvg(day, dly, view, id) {
         ylSvg += `<line class="pc-revline" x1="${xa.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(r.S).toFixed(1)}" y2="${y(r.S).toFixed(1)}" stroke="${CANDLE_REV}" stroke-width="1.3" stroke-dasharray="4 3"/>`;
       }
       if (yl !== null) ylSvg += `<line class="pc-yline" x1="${(x - hs).toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(yl).toFixed(1)}" y2="${y(yl).toFixed(1)}" stroke="${CANDLE_YEL_LINE}" stroke-width="1.4"/>`;
+      if (yl !== null && !RP && window.YSL) ylSvg += candleYelSlSvg(id, b, CANDLE_YEL_TF[candleHistTf][1], x, hs, y);
       hb += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(b[2]).toFixed(1)}" y2="${y(b[3]).toFixed(1)}" stroke="${col}" stroke-width="0.7"/>` +
         `<rect${rv ? ' class="pc-rev"' : yl !== null ? ' class="pc-yel"' : crt ? ' class="pc-crt"' : ''} x="${(x - hw / 2).toFixed(1)}" y="${y(Math.max(b[1], b[4])).toFixed(1)}" width="${hw.toFixed(1)}" height="${Math.max(1, Math.abs(y(b[1]) - y(b[4]))).toFixed(1)}" fill="${col}"/>`;
       const older = hist[iLo - 1]; // barre précédente

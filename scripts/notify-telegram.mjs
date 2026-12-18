@@ -9,6 +9,20 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 let detailsOf = null;
 const renderSetsPng = await import('./render-sets.mjs').then((m) => { detailsOf = m.detailsOf; return m.renderSetsPng; }).catch((e) => { console.log('images désactivées :', e.message); return null; });
 
+// SL des bougies jaunes de l'image (règle yellow-sl.js, 1 min Deriv) ; en cas de panne : image sans SL
+await import('../yellow-sl.js');
+const { m1Deriv } = await import('./m1-deriv.mjs');
+async function shot(pair, title, opts) {
+  const sl = {};
+  try {
+    for (const y of renderSetsPng(pair, '', { ...opts, listYellows: true }) || []) {
+      const m1 = await m1Deriv(pair, y.t - 14400, y.t + y.sec);
+      if (globalThis.YSL.covers(m1, y.t, y.sec)) sl[y.tf + '|' + y.t] = globalThis.YSL.find(m1, y.t, y.sec, y.bull);
+    }
+  } catch (e) { console.log(pair, ': SL impossible', e.message); }
+  return renderSetsPng(pair, title, { ...opts, sl });
+}
+
 const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
 const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
@@ -46,7 +60,7 @@ if (process.argv.includes('--test')) { // essai : UN message de test, sans touch
   const tp = process.env.TEST_PAIR || (rich && rich.pair) || 'EURUSD';
   let png = null;
   const lastY = sw && Array.isArray(sw.day) ? sw.day.filter((x) => x.pair === tp && TF[x.tf]).sort((u, v) => v.close - u.close)[0] : null; // le test montre UN seul jeu : celui de la dernière bougie jaune de la paire (comme une vraie alerte)
-  try { png = renderSetsPng ? renderSetsPng(tp, rich ? `Exemple : ${rich.yellow} bougie(s) jaune(s), ${rich.marks} boule(s) / étoile(s)` : "Exemple d'image jointe aux alertes", { tfs: [lastY ? String(lastY.tf) : '60'] }) : null; } catch { png = null; }
+  try { png = renderSetsPng ? await shot(tp, rich ? `Exemple : ${rich.yellow} bougie(s) jaune(s), ${rich.marks} boule(s) / étoile(s)` : "Exemple d'image jointe aux alertes", { tfs: [lastY ? String(lastY.tf) : '60'] }) : null; } catch { png = null; }
   console.log(png ? `image de test ${tp} : ${png.length} octets` : 'image de test impossible : message texte seul');
   const sendOk = async (p) => { // même envoi que les vraies alertes
     const text = '✅ Test : les alertes Yellow (forex, BTCUSD, XAUUSD) sont actives (ceci est un message de test).' + (p ? `
@@ -104,7 +118,7 @@ if (process.argv.includes('--test-alert')) { // essai « copie conforme » (2026
   const cand = [...cur.values()].filter((v) => v.pair === 'XAUUSD' && (String(v.tf) === '15' || String(v.tf) === '30')).sort((a, b) => b.ts - a.ts)[0];
   if (!cand || !canSend) { console.log(!cand ? 'aucune bougie jaune XAUUSD 15m / 30m récente' : 'secrets Telegram absents'); process.exit(1); }
   const tfs = TF[cand.tf].toUpperCase(), text = `XAUUSD ${tfs}\n\n${withDetails('XAUUSD', cand)}`;
-  let png = null; try { png = renderSetsPng ? renderSetsPng('XAUUSD', cand.text.split('\n')[0].slice(0, 110), { tfs: [String(cand.tf)] }) : null; } catch { png = null; }
+  let png = null; try { png = renderSetsPng ? await shot('XAUUSD', cand.text.split('\n')[0].slice(0, 110), { tfs: [String(cand.tf)] }) : null; } catch { png = null; }
   const long = png && text.length > 1024; let done = await send(long ? text.split('\n')[0] : text, png); if (done && long) done = await send(text); if (!done && png) done = await send(text);
   console.log(done ? 'TEST COPIE CONFORME ENVOYE (' + tfs + ', image ' + (png ? 'oui' : 'non') + ')' : 'TEST ECHEC');
   process.exit(done ? 0 : 1);
@@ -119,7 +133,7 @@ for (const [pair, items] of byPair) {
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
   if (!canSend) continue;
   let png = null;
-  try { png = renderSetsPng ? renderSetsPng(pair, items.map((i) => i.text.split('\n')[0]).join(' · ').slice(0, 110), { tfs: [...new Set(items.map((i) => String(i.tf)).filter((t) => t && t !== 'undefined'))] }) /* seuls les jeux concernés par l'alerte */ : null; } catch { png = null; }
+  try { png = renderSetsPng ? await shot(pair, items.map((i) => i.text.split('\n')[0]).join(' · ').slice(0, 110), { tfs: [...new Set(items.map((i) => String(i.tf)).filter((t) => t && t !== 'undefined'))] }) /* seuls les jeux concernés par l'alerte */ : null; } catch { png = null; }
   if (!png && renderSetsPng) console.log(pair, ': image impossible, texte seul');
   const long = png && text.length > 1024; // légende Telegram limitée à 1024 caractères : image avec titre court, puis le détail complet en texte
   let done = await send(long ? text.split('\n')[0] : text, png);

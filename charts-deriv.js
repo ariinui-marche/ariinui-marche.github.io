@@ -513,5 +513,5 @@
   document.addEventListener('visibilitychange', () => { retryAt = 0; tick(); });
   window.addEventListener('online', () => { retryAt = 0; disconnect(); });
 
-  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge, keys: keysOf, tail, m5: m5Live, cdx: (id) => cdxStore[id] };
+  window.CDV = { covers: (id) => !!SYMS[id], holdIC, active, bars, tfBars, daily, overlay, countdown, badge, keys: keysOf, tail, m5: m5Live, m1: (id) => (liveFor(id) ? store[id].m1 : null), cdx: (id) => cdxStore[id] };
 })();

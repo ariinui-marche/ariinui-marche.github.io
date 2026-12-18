@@ -335,9 +335,12 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   });
   const vals = cs.filter((x) => x.c);
   if (!vals.length) return null;
+  const secOf = (tf) => SETS.find((s) => s[0] === tf)[2];
+  if (opts.listYellows) return cs.filter((x) => x.yl !== null).map((x) => ({ tf: x.tf, t: x.t, sec: secOf(x.tf), bull: x.c[3] > x.c[0] }));
+  for (const x of cs) x.sl = x.yl !== null && opts.sl ? opts.sl[x.tf + '|' + x.t] : undefined; // SL de la bougie jaune : prix, null = « wait », absent = 1 min indisponible
   if (opts.scoreOnly) return { yellow: cs.filter((x) => x.yl !== null).length, marks: cs.reduce((a, x) => a + (x.sw ? x.sw.length : 0), 0), kinds: new Set(cs.flatMap((x) => (x.sw || []).map((m) => m.kind))).size }; // essai : ce que l'image montrerait
   const W = 540, H = 960, TOP = 90, BOT = 40, LEFT = 8, AX = 58, /* format 9:16 debout (demandé 2026-12-02), exporté x2 = 1080 x 1920 */ units = pos - GAP + 1;
-  let hi = Math.max(...vals.map((x) => x.c[1])), lo = Math.min(...vals.map((x) => x.c[2]));
+  let hi = Math.max(...vals.map((x) => Math.max(x.c[1], x.sl || x.c[1]))), lo = Math.min(...vals.map((x) => Math.min(x.c[2], x.sl || x.c[2])));
   const pad = (hi - lo) * 0.08 || hi * 0.001; hi += pad; lo -= pad;
   const y = (v) => TOP + (1 - (v - lo) / (hi - lo)) * (H - TOP - BOT), step = (W - AX - LEFT) / units, bw = step * 0.74;
   const dec = hi >= 1000 ? 2 : hi >= 10 ? 3 : 5;
@@ -389,6 +392,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       if (z.mit) svg += `<line x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="4 4"/>`;
     }
   });
+  let slSvg = ''; // SL dessinés après toutes les bougies
   for (const x of cs) {
     if (!x.c) continue;
     const cx = LEFT + step * x.pos, [o, h, l, c] = x.c, yel = x.yl !== null;
@@ -405,7 +409,13 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       else svg += `<circle cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="9" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 4).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font:700 11px DejaVu Sans,sans-serif">${m.kind}</text>`;
     }
     if (x.dn) svg += `<text x="${cx.toFixed(1)}" y="${Math.max(TOP - 4, y(h) - 8 - up).toFixed(1)}" text-anchor="middle" style="fill:${col};font:11px DejaVu Sans,Arial,sans-serif">${x.dn}</text>`;
+    if (x.sl === null) svg += `<text x="${cx.toFixed(1)}" y="${(c > o ? y(l) + 18 : y(h) - 22 - up).toFixed(1)}" text-anchor="middle" style="fill:#d1d4dc;font:700 12px DejaVu Sans,Arial,sans-serif">wait</text>`;
+    else if (x.sl) {
+      const yy = y(x.sl).toFixed(1), x2 = Math.min(W - AX - 2, cx + Math.max(step * 2.5, 50));
+      slSvg += `<line x1="${(cx - bw / 2).toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ff5252" stroke-width="1.8" stroke-dasharray="5 3"/><text x="${x2.toFixed(1)}" y="${(y(x.sl) + (c > o ? 13 : -4)).toFixed(1)}" text-anchor="end" style="fill:#ff5252;font:700 12px DejaVu Sans,Arial,sans-serif">SL ${x.sl.toFixed(dec)}</text>`;
+    }
   }
+  svg += slSvg;
   for (const v of grid) if (!tags.some((a) => Math.abs(a.y - y(v)) < 14)) svg += `<text x="${W - AX + 6}" y="${(y(v) + 4).toFixed(1)}" style="fill:#787b86;font:11px DejaVu Sans,Arial,sans-serif">${v.toFixed(dec)}</text>`;
   tags.sort((a, b) => a.y - b.y);
   for (let i = 1; i < tags.length; i++) if (tags[i].y - tags[i - 1].y < 17) tags[i].y = tags[i - 1].y + 17; // pas de chevauchement

@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install --no-save --no-package-lock @resvg/resvg-js   # dessin de l'image des jeux de bougies
+      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js   # dessin de l'image des jeux de bougies
       - run: OUT=out node scripts/notify-telegram.mjs ${{ inputs.mode == 'alert' && '--test-alert' || '--test' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
