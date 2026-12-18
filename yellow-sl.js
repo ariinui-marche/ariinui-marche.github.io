@@ -24,5 +24,61 @@
     for (const g of open) if (!beyond(p, g[0]) && (!best || beyond(best[0], g[0]))) best = g; // entièrement au-delà du creux / sommet, le plus proche
     return best ? best[1] : null;
   }
-  root.YSL = { find, covers };
+
+  // Site : 1 min de chaque bougie jaune lu à la demande dans l'historique (Deriv, Binance pour SOL / XRP), sans abonnement : répond aussi marché fermé.
+  const CUR = /^(AUD|CAD|CHF|EUR|GBP|JPY|NZD|USD){2}$/, BN = { SOLUSD: 'SOLUSDT', XRPUSD: 'XRPUSDT' };
+  const CROSS = { CADJPY: ['USDJPY', 'USDCAD', 'div'], CHFJPY: ['USDJPY', 'USDCHF', 'div'], CADCHF: ['USDCHF', 'USDCAD', 'div'], NZDCAD: ['NZDUSD', 'USDCAD', 'mul'], NZDCHF: ['NZDUSD', 'USDCHF', 'mul'] }; // comme charts-deriv.js
+  const has = (p) => CUR.test(p) || !!BN[p] || /^(XAUUSD|XAGUSD|BTCUSD|ETHUSD)$/.test(p);
+  const cache = new Map(), wait = new Map(); // clé -> SL (null = « wait », undefined = pas de 1 min pour cette bougie)
+  let sock = null, seq = 0, chain = Promise.resolve();
+  const ask = (sym, from, to) => new Promise((resolve, reject) => {
+    const id = ++seq;
+    const send = () => sock.send(JSON.stringify({ ticks_history: sym, style: 'candles', granularity: 60, count: Math.ceil((to - from) / 60), end: String(to - 1), req_id: id }));
+    const done = (f, v) => { clearTimeout(timer); if (sock) sock.removeEventListener('message', on); f(v); };
+    const on = (e) => { const m = JSON.parse(e.data); if (m.req_id !== id) return; if (m.error) done(reject, new Error(m.error.code)); else done(resolve, (m.candles || []).map((c) => [+c.epoch, +c.open, +c.high, +c.low, +c.close])); };
+    const timer = setTimeout(() => { const s = sock; done(reject, new Error('délai')); sock = null; try { s.close(); } catch (e) { /* fermée */ } }, 12000);
+    if (!sock || sock.readyState > 1) sock = new WebSocket('wss://api.derivws.com/trading/v1/options/ws/public');
+    sock.addEventListener('message', on);
+    if (sock.readyState === 1) send(); else sock.addEventListener('open', send, { once: true });
+  });
+  async function binance(sym, from, to) {
+    let out = [], end = to - 1;
+    while (end > from) {
+      const r = await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${sym}&interval=1m&limit=1000&endTime=${end * 1000}`);
+      const k = await r.json();
+      if (!r.ok || !k.length) break;
+      out = k.map((x) => [x[0] / 1000, +x[1], +x[2], +x[3], +x[4]]).concat(out);
+      end = k[0][0] / 1000 - 1;
+    }
+    return out;
+  }
+  async function m1(pair, from, to) {
+    if (BN[pair]) return binance(BN[pair], from, to);
+    const name = (p) => (p === 'BTCUSD' || p === 'ETHUSD' ? 'cry' : 'frx') + p;
+    if (!CROSS[pair]) return ask(name(pair), from, to);
+    const [a, b, op] = CROSS[pair], A = await ask(name(a), from, to), other = new Map((await ask(name(b), from, to)).map((x) => [x[0], x])), f = (u, v) => (op === 'div' ? u / v : u * v), out = [];
+    for (const x of A) { // croisée : ouverture / clôture exactes, mèches approchées
+      const y = other.get(x[0]); if (!y) continue;
+      const xm = (x[1] + x[4]) / 2, ym = (y[1] + y[4]) / 2, o = f(x[1], y[1]), c = f(x[4], y[4]);
+      out.push([x[0], o, Math.max(o, c, f(x[2], ym), f(xm, op === 'div' ? y[3] : y[2])), Math.min(o, c, f(x[3], ym), f(xm, op === 'div' ? y[2] : y[3])), c]);
+    }
+    return out;
+  }
+  function get(pair, t0, sec, bull, ready) { // SL connu, sinon demandé (undefined pour l'instant) puis ready() ; paire sans 1 min : null (« wait »)
+    if (!has(pair)) return null;
+    const key = pair + '|' + t0 + '|' + sec + '|' + bull;
+    if (cache.has(key)) return cache.get(key);
+    if (!wait.has(key)) {
+      wait.set(key, true);
+      chain = chain.then(async () => {
+        try {
+          const m = await m1(pair, t0 - LOOKBACK * 60, t0 + sec);
+          cache.set(key, covers(m, t0, sec) ? find(m, t0, sec, bull) : undefined);
+          wait.delete(key); ready();
+        } catch (e) { setTimeout(() => wait.delete(key), 30000); } // panne : nouvel essai plus tard
+      });
+    }
+    return undefined;
+  }
+  root.YSL = { find, covers, get };
 })(typeof window !== 'undefined' ? window : globalThis);

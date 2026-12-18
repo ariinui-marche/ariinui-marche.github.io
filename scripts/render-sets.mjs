@@ -336,7 +336,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   const vals = cs.filter((x) => x.c);
   if (!vals.length) return null;
   const secOf = (tf) => SETS.find((s) => s[0] === tf)[2];
-  if (opts.listYellows) return cs.filter((x) => x.yl !== null).map((x) => ({ tf: x.tf, t: x.t, sec: secOf(x.tf), bull: x.c[3] > x.c[0] }));
+  if (opts.listYellows) return cs.filter((x, i) => x.yl !== null && !cs.slice(i + 1).some((z) => z.tf === x.tf && z.yl !== null)).map((x) => ({ tf: x.tf, t: x.t, sec: secOf(x.tf), bull: x.c[3] > x.c[0] }));
   for (const x of cs) x.sl = x.yl !== null && opts.sl ? opts.sl[x.tf + '|' + x.t] : undefined; // SL de la bougie jaune : prix, null = « wait », absent = 1 min indisponible
   if (opts.scoreOnly) return { yellow: cs.filter((x) => x.yl !== null).length, marks: cs.reduce((a, x) => a + (x.sw ? x.sw.length : 0), 0), kinds: new Set(cs.flatMap((x) => (x.sw || []).map((m) => m.kind))).size }; // essai : ce que l'image montrerait
   const W = 540, H = 960, TOP = 90, BOT = 40, LEFT = 8, AX = 58, /* format 9:16 debout (demandé 2026-12-02), exporté x2 = 1080 x 1920 */ units = pos - GAP + 1;
