@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T23:55:47.885Z",
+  "timestamp": "2026-12-18T00:01:25.130Z",
   "ffWeek": {
     "start": "2026-12-13T00:00:00-05:00",
     "end": "2026-12-20T05:00:00.000Z"
@@ -17913,7 +17913,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "57.0",
-      "actual": ""
+      "actual": "54.3"
     },
     {
       "title": "GfK Consumer Confidence",
