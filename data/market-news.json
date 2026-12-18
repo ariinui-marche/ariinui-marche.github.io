@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-18T20:20:53.824Z",
+  "timestamp": "2026-12-18T20:25:56.516Z",
   "items": [
+    {
+      "title": "2026-12-18 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-18T20:20:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Zeta Global stock hits all-time high at 38.82 USD",
       "link": "https://www.investing.com/news/company-news/zeta-global-stock-hits-alltime-high-at-3882-usd-93CH-5095538",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-18T20:12:20.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-18 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-18T20:11:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Bitcoin likely to remain sluggish next year after a painful 2026",
