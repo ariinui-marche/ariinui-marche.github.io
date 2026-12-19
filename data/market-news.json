@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-19T10:40:51.957Z",
+  "timestamp": "2026-12-19T10:45:52.117Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-19T10:39:00.000Z",
+      "pubDate": "2026-12-19T10:40:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "GeneDx Holdings CFO sells $186,214 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/genedx-holdings-cfo-sells-186214-in-common-stock-93CH-5096426",
+      "pubDate": "2026-12-19T10:31:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Prospect Capital director buys $26,750 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/prospect-capital-director-buys-26750-in-common-stock-93CH-5096427",
+      "pubDate": "2026-12-19T10:31:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cosnova targets $108 billion U.S. beauty market with Walmart expansion",
+      "link": "https://www.investing.com/news/company-news/cosnova-targets-108-billion-us-beauty-market-with-walmart-expansion-5096419",
+      "pubDate": "2026-12-19T10:26:11.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Korro Bio executive Oliver Dolan sells $17,585 in common stock",
@@ -54,27 +75,6 @@
       "title": "Cohen & Steers executive Francis C. Poli sells $188,580 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/cohen--steers-executive-francis-c-poli-sells-188580-in-stock-93CH-5096392",
       "pubDate": "2026-12-19T09:45:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US Treasury lifts sanctions on six companies and nine tankers",
-      "link": "https://www.investing.com/news/economy-news/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers-5096374",
-      "pubDate": "2026-12-19T09:18:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Grace Meng reports Alphabet buys, L3Harris stock sale",
-      "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-l3harris-stock-sale-93CH-5096366",
-      "pubDate": "2026-12-19T09:06:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Consilium Frontier buys $1M of Fusemachines stock",
-      "link": "https://www.investing.com/news/insider-trading-news/consilium-frontier-buys-1m-of-fusemachines-stock-93CH-5096364",
-      "pubDate": "2026-12-19T09:00:55.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -132,6 +132,13 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yU2hNQ1FORzBDZUE5RjhXRDkyeDRBRkJucXZEYzVsZTNKamJzTVl6VU1wWFVJc0VHNkpRa2NNRDEtUHVCajZNMlFHU3Mtc29zLUxvRlUzWnVZcXNMYjZHQ0Z1c1Q5dk0?oc=5",
       "pubDate": "2026-12-18T20:10:50.000Z",
       "description": "Bitcoin likely to remain sluggish next year after a painful 2026&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+      "pubDate": "2026-12-18T19:21:40.000Z",
+      "description": "Gold set for second weekly fall as hawkish Fed keeps investors wary&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -329,13 +336,6 @@
       "pubDate": "2026-12-18T02:11:00.000Z",
       "description": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023&nbsp;&nbsp;CNBC",
       "source": "Google News"
-    },
-    {
-      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-      "pubDate": "2026-12-18T01:03:00.000Z",
-      "description": "Gold set for second weekly fall as hawkish Fed keeps investors wary&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk - Bloomberg",
