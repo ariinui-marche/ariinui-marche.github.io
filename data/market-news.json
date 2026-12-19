@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-19T06:40:53.990Z",
+  "timestamp": "2026-12-19T06:45:59.850Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-19T06:33:59.000Z",
+      "pubDate": "2026-12-19T06:45:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Trimble CEO sells $479,970 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/trimble-ceo-sells-479970-in-company-stock-93CH-5096267",
+      "pubDate": "2026-12-19T06:30:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Tilly’s director sells $151,378 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/tillys-director-sells-151378-in-company-stock-93CH-5096266",
+      "pubDate": "2026-12-19T06:30:49.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Ascent Solar director buys shares for $3,197",
@@ -61,20 +75,6 @@
       "title": "eBay officer Cornelius Boone sells $553,583 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/ebay-officer-cornelius-boone-sells-553583-in-company-stock-93CH-5096238",
       "pubDate": "2026-12-19T05:30:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
-      "link": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
-      "pubDate": "2026-12-19T05:30:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic expands Claude safeguards on AI research",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-      "pubDate": "2026-12-19T05:24:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
