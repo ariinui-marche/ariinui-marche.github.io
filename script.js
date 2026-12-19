@@ -1580,60 +1580,98 @@ function candleSwfSeries(id, tf, bars) { // série de calcul : fichier complet d
 }
 // v320 (XAUUSD, test) : bougies jaunes gardées seulement en 4h et D, et seulement dans le sens de la tendance (EMA 8/21 du même tf sur la bougie d'avant) ; mesure : 4h +0,16R, D +0,12R, le reste nul ou perdant
 const candleYelEmaCache = new WeakMap();
-// Calcul du lot (XAUUSD) : somme risquée et objectif en R réglés dans la roue ⚙ ; entrée = clôture de la jaune, SL = celui de yellow-sl.js ; 1 lot = 100 onces ; lot arrondi à 0,01 vers le bas ; spread et commission non comptés
+// Calcul du lot (XAUUSD, BTCUSD, 28 paires forex) : somme risquée et objectif en R réglés dans la roue ⚙ ; entrée = clôture de la jaune, SL = celui de yellow-sl.js ; 1 lot = 100 onces d'or, 1 BTC ou 100 000 unités en forex ; lot arrondi à 0,01 vers le bas ; spread et commission non comptés
 let candleRiskUsd = 0, candleTpR = 2;
 try { candleRiskUsd = Math.max(0, +localStorage.getItem('candleRiskUsd') || 0); candleTpR = Math.min(10, Math.max(1, +localStorage.getItem('candleTpR') || 2)); } catch (e) { /* pas de stockage */ }
-function candleLotCalc(entry, sl) {
-  const dist = Math.abs(entry - sl), lot = Math.floor((candleRiskUsd / (dist * 100)) * 100 + 1e-7) / 100;
-  return { lot, loss: lot * 100 * dist, gain: lot * 100 * dist * candleTpR, tp: entry + (entry - sl) * candleTpR };
+const candleLotDec = (id) => (/JPY$/.test(id) ? 3 : /^(XAU|BTC)/.test(id) ? 2 : 5);
+const candleRates = {}; // cours de conversion vers le dollar (fichiers 1h de la branche candle-data, relus au plus une fois par heure)
+function candleRate(pair) {
+  const r = candleRates[pair] || (candleRates[pair] = { c: 0, at: 0 });
+  if (Date.now() - r.at > 3600000) {
+    r.at = Date.now();
+    fetch(`https://raw.githubusercontent.com/ariinui-marche/ariinui-marche.github.io/candle-data/60/${pair}.recent.json`, { signal: AbortSignal.timeout(15000) })
+      .then((x) => (x.ok ? x.json() : Promise.reject(new Error('HTTP ' + x.status))))
+      .then((j) => { r.c = j.bars[j.bars.length - 1][4]; candleValRedraw(); })
+      .catch(() => { r.at = Date.now() - 3570000; }); // nouvel essai dans 30 s
+  }
+  return r.c;
 }
-// XAUUSD : aucun SL / lot / TP automatique. On touche une bougie jaune close d'un jeu (15m à D), bouton « Valider », et son plan se pose sur le 1 min
+function candleLotValue(id, entry) { // dollars gagnés par lot pour 1 unité de prix ; 0 = taux pas encore chargé
+  if (id === 'XAUUSD') return 100;
+  if (id === 'BTCUSD') return 1;
+  const q = id.slice(3);
+  if (q === 'USD') return 100000;
+  if (id.slice(0, 3) === 'USD') return 100000 / entry;
+  if (/^(EUR|GBP|AUD|NZD)$/.test(q)) return 100000 * candleRate(q + 'USD');
+  const c = candleRate('USD' + q);
+  return c ? 100000 / c : 0;
+}
+function candleLotCalc(id, entry, sl) {
+  const per = candleLotValue(id, entry), dist = Math.abs(entry - sl);
+  if (!per) return null;
+  const lot = Math.floor((candleRiskUsd / (dist * per)) * 100 + 1e-7) / 100;
+  return { lot, per, loss: lot * per * dist };
+}
+// XAUUSD, BTCUSD et forex : aucun SL / lot / TP automatique. On touche une bougie jaune close d'un jeu (15m à D), bouton « Valider », et son plan se pose sur le 1 min
 // (entrée = sa clôture, SL automatique, TP déplaçable) ; « × » pour le retirer ; effacé tout seul à la nouvelle journée (12h UTC-10).
 const CANDLE_LIVE_TF = { 900: '15m', 1800: '30m', 3600: '1h', 14400: '4h', 86400: 'D' };
 const candleValDay = () => Math.floor((Date.now() / 1000 - 79200) / 86400);
-let candleTpHand = null, candleTpGeo = null, candleVal = null; // TP déplacé { key, price } ; géométrie du dernier dessin ; bougie validée { t, sec, o, c, day, sl }
-try { candleTpHand = JSON.parse(localStorage.getItem('candleTpHand') || 'null'); candleVal = JSON.parse(localStorage.getItem('candleVal') || 'null'); } catch (e) { /* pas de stockage */ }
-function candleValSave(v) {
-  candleVal = v;
-  try { if (v) localStorage.setItem('candleVal', JSON.stringify(v)); else localStorage.removeItem('candleVal'); } catch (e) { /* pas de stockage */ }
+let candleTpHands = {}, candleTpGeo = null, candleVals = {}; // TP déplacés (paire|durée|heure -> prix) ; géométrie du dernier dessin ; une bougie validée par paire { t, sec, o, c, day, sl }
+try {
+  candleTpHands = JSON.parse(localStorage.getItem('candleTpHands') || '{}'); candleVals = JSON.parse(localStorage.getItem('candleVals') || '{}');
+  const old = JSON.parse(localStorage.getItem('candleVal') || 'null'), tp = JSON.parse(localStorage.getItem('candleTpHand') || 'null'); // reprise du plan or d'avant v398
+  if (old) candleVals.XAUUSD = old;
+  if (tp) candleTpHands['XAUUSD|' + tp.key] = tp.price;
+  localStorage.removeItem('candleVal'); localStorage.removeItem('candleTpHand');
+  localStorage.setItem('candleVals', JSON.stringify(candleVals)); localStorage.setItem('candleTpHands', JSON.stringify(candleTpHands));
+} catch (e) { /* pas de stockage */ }
+function candleValSave(id, v) {
+  if (v) candleVals[id] = v; else delete candleVals[id];
+  try { localStorage.setItem('candleVals', JSON.stringify(candleVals)); } catch (e) { /* pas de stockage */ }
+}
+function candleValExpire() { // nouvelle journée : plans et TP effacés
+  let changed = false;
+  Object.keys(candleVals).forEach((id) => { if (candleVals[id].day !== candleValDay()) { candleValSave(id, null); changed = true; } });
+  if (changed) { candleTpHands = {}; try { localStorage.removeItem('candleTpHands'); } catch (e) { /* pas de stockage */ } }
+  return changed;
 }
 const candleValRedraw = () => { const id = candleCurId(); if (id && !cg.mode && !cg.pts.size) candleRedraw(id, candleViewOf(id)); };
 function candleValSl(id, t, sec, bull, ready) { // SL de yellow-sl.js ; Deriv muet : 1 min IC déjà chargé
   const sl = window.YSL.get(id, t, sec, bull, ready), h = (candleHistData[id + '|1'] || {}).bars;
   return sl === undefined && h && window.YSL.covers(h, t, sec) ? window.YSL.pad(window.YSL.find(h, t, sec, bull), id, bull) : sl;
 }
-function candleYelHitSvg(cs, sets, xOf, step, y) { // zones à toucher sur les jaunes closes des jeux (dessinées par-dessus tout)
+function candleYelHitSvg(id, cs, sets, xOf, step, y) { // zones à toucher sur les jaunes closes des jeux (dessinées par-dessus tout)
   return cs.map((x) => {
     if (!x.c || x.yl === null || x.yl === undefined) return '';
     const sec = sets[x.set].sec;
     if (!CANDLE_LIVE_TF[sec] || x.t + sec > Date.now() / 1000) return '';
     const w = Math.max(24, step * x.wd), h = Math.max(32, y(x.c[2]) - y(x.c[1]));
-    return `<rect class="pc-yhit" data-t="${x.t}" data-sec="${sec}" data-o="${x.c[0]}" data-c="${x.c[3]}" x="${(xOf(x) - w / 2).toFixed(1)}" y="${((y(x.c[1]) + y(x.c[2]) - h) / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="#000" fill-opacity="0" pointer-events="all"/>`;
+    return `<rect class="pc-yhit" data-id="${id}" data-t="${x.t}" data-sec="${sec}" data-o="${x.c[0]}" data-c="${x.c[3]}" x="${(xOf(x) - w / 2).toFixed(1)}" y="${((y(x.c[1]) + y(x.c[2]) - h) / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="#000" fill-opacity="0" pointer-events="all"/>`;
   }).join('');
 }
 function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
   candleTpGeo = null;
-  const v = candleVal;
+  const v = candleVals[id];
   if (!v || v.day !== candleValDay()) return '';
   const bull = v.c > v.o, name = CANDLE_LIVE_TF[v.sec], side = `<tspan font-weight="700" fill="${bull ? '#26a69a' : '#ef5350'}">${bull ? 'BUY' : 'SELL'}</tspan> · ${name}`;
   let sl = v.sl;
   if (sl === undefined) {
     sl = candleValSl(id, v.t, v.sec, bull, () => setTimeout(candleValRedraw, 300));
-    if (sl !== undefined) candleValSave(Object.assign(v, { sl })); // figé : le plan ne bouge plus
+    if (sl !== undefined) candleValSave(id, Object.assign(v, { sl })); // figé : le plan ne bouge plus
   }
   const end = v.t + v.sec;
   let a = 0, b = hist.length; while (a < b) { const k = (a + b) >> 1; if (hist[k][0] < end) a = k + 1; else b = k; }
   const x0 = Math.max(0, Math.min(xOfBar(a - 1), x1 - 60)), clampY = (q) => Math.max(yMin, Math.min(yMax, q));
   const line = (p, col, dash) => `<line class="pc-live" x1="${x0.toFixed(1)}" x2="${x1.toFixed(1)}" y1="${y(p).toFixed(1)}" y2="${y(p).toFixed(1)}" stroke="${col}" stroke-width="1.1"${dash ? ' stroke-dasharray="4 3"' : ''}/>`;
   const txt = (yy, col, t) => `<text class="pc-live" x="${(x1 - 20).toFixed(1)}" y="${clampY(yy).toFixed(1)}" text-anchor="end" fill="${col}" stroke="#000" stroke-width="3" paint-order="stroke" style="font-size:10px">${t}</text>`;
-  const entry = v.c, fmt = (q) => q.toFixed(2), cx = Math.max(12, x0), cyx = clampY(y(entry));
+  const entry = v.c, fmt = (q) => q.toFixed(candleLotDec(id)), cx = Math.max(12, x0), cyx = clampY(y(entry));
   const close = `<g class="pc-valx" style="cursor:pointer"><circle cx="${cx.toFixed(1)}" cy="${cyx.toFixed(1)}" r="16" fill="#000" fill-opacity="0" pointer-events="all"/><circle cx="${cx.toFixed(1)}" cy="${cyx.toFixed(1)}" r="8" fill="#14161a" stroke="#fff" stroke-width="1"/><text x="${cx.toFixed(1)}" y="${(cyx + 4).toFixed(1)}" text-anchor="middle" fill="#fff" style="font-size:12px">×</text></g>`;
   if (sl === undefined || sl === null || sl === entry) return line(entry, '#ffffff', true) + txt(y(entry) - 4, '#b0b7c3', `${side} · ${sl === undefined ? 'SL…' : 'SL wait'}`) + close;
-  const risk = entry - sl, key = v.sec + '|' + v.t;
-  const tp = candleTpHand && candleTpHand.key === key ? candleTpHand.price : entry + risk * candleTpR;
-  const r = (tp - entry) / risk, p = candleRiskUsd > 0 ? candleLotCalc(entry, sl) : null;
-  const lotTxt = !p ? 'set Risk $' : p.lot >= 0.01 ? `Lot ${p.lot.toFixed(2)} · -$${p.loss.toFixed(0)}` : 'lot &lt; 0.01';
-  const gain = p && p.lot >= 0.01 ? ` · +$${(p.lot * 100 * Math.abs(tp - entry)).toFixed(0)}` : '';
+  const risk = entry - sl, key = id + '|' + v.sec + '|' + v.t;
+  const tp = candleTpHands[key] !== undefined ? candleTpHands[key] : entry + risk * candleTpR;
+  const r = (tp - entry) / risk, p = candleRiskUsd > 0 ? candleLotCalc(id, entry, sl) : null;
+  const lotTxt = !(candleRiskUsd > 0) ? 'set Risk $' : !p ? 'lot…' : p.lot >= 0.01 ? `Lot ${p.lot.toFixed(2)} · -$${p.loss.toFixed(0)}` : 'lot &lt; 0.01';
+  const gain = p && p.lot >= 0.01 ? ` · +$${(p.lot * p.per * Math.abs(tp - entry)).toFixed(0)}` : '';
   const up = risk > 0, hy = clampY(y(tp));
   candleTpGeo = { id, key, entry, sl, ye: y(entry), ys: y(sl) };
   return line(entry, '#ffffff') + line(sl, '#ff5252', true) + line(tp, '#26a69a', true) +
@@ -1645,7 +1683,7 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
   const hide = () => document.getElementById('candleValPop')?.remove();
   function show(d, px, py) {
     hide();
-    const id = 'XAUUSD', bull = d.c > d.o, name = CANDLE_LIVE_TF[d.sec];
+    const id = d.id, bull = d.c > d.o, name = CANDLE_LIVE_TF[d.sec];
     const pop = document.createElement('button');
     pop.id = 'candleValPop';
     pop.type = 'button';
@@ -1660,7 +1698,7 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
     pop.addEventListener('click', (e) => {
       e.stopPropagation();
       const sl = candleValSl(id, d.t, d.sec, bull, () => {});
-      candleValSave({ t: d.t, sec: d.sec, o: d.o, c: d.c, day: candleValDay(), sl });
+      candleValSave(id, { t: d.t, sec: d.sec, o: d.o, c: d.c, day: candleValDay(), sl });
       hide();
       candleValRedraw();
     });
@@ -1670,9 +1708,9 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
     const t = e.target.closest ? e.target : null;
     if (!t || t.closest('#candleValPop')) return;
     hide();
-    if (t.closest('.pc-valx')) { e.preventDefault(); e.stopPropagation(); candleValSave(null); candleValRedraw(); return; }
+    if (t.closest('.pc-valx')) { e.preventDefault(); e.stopPropagation(); candleValSave(candleCurId(), null); candleValRedraw(); return; }
     const h = t.closest('.pc-yhit');
-    tap = h ? { pid: e.pointerId, x: e.clientX, y: e.clientY, at: Date.now(), d: { t: +h.dataset.t, sec: +h.dataset.sec, o: +h.dataset.o, c: +h.dataset.c } } : null;
+    tap = h ? { pid: e.pointerId, x: e.clientX, y: e.clientY, at: Date.now(), d: { id: h.dataset.id, t: +h.dataset.t, sec: +h.dataset.sec, o: +h.dataset.o, c: +h.dataset.c } } : null;
   }, true);
   document.addEventListener('pointerup', (e) => {
     const k = tap; tap = null;
@@ -1681,8 +1719,8 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
   }, true);
   document.addEventListener('pointercancel', () => { tap = null; }, true);
 }
-setInterval(() => { if (candleVal && candleVal.day !== candleValDay()) { candleValSave(null); candleValRedraw(); } }, 60000);
-if (candleVal && candleVal.day !== candleValDay()) candleValSave(null);
+setInterval(() => { if (candleValExpire()) candleValRedraw(); }, 60000);
+candleValExpire();
 { // glisser la poignée du TP : capté avant les gestes du graphique (déplacement, zoom, changement de paire)
   let drag = null;
   const stop = (e) => { e.preventDefault(); e.stopPropagation(); };
@@ -1698,13 +1736,13 @@ if (candleVal && candleVal.day !== candleValDay()) candleValSave(null);
     stop(e);
     const g = drag.g, py = (e.clientY - drag.top) * drag.k, raw = g.entry + ((py - g.ye) / (g.ys - g.ye)) * (g.sl - g.entry);
     const risk = g.entry - g.sl, price = risk > 0 ? Math.max(raw, g.entry + risk * 0.1) : Math.min(raw, g.entry + risk * 0.1); // le TP reste du côté du gain
-    candleTpHand = { key: g.key, price: Math.round(price * 100) / 100 };
+    candleTpHands[g.key] = +price.toFixed(candleLotDec(g.id));
     candleRedraw(g.id, candleViewOf(g.id));
   }, true);
   const end = (e) => {
     if (!drag || e.pointerId !== drag.pid) return;
     stop(e); drag = null;
-    try { localStorage.setItem('candleTpHand', JSON.stringify(candleTpHand)); } catch (err) { /* pas de stockage */ }
+    try { localStorage.setItem('candleTpHands', JSON.stringify(candleTpHands)); } catch (err) { /* pas de stockage */ }
   };
   document.addEventListener('pointerup', end, true);
   document.addEventListener('pointercancel', end, true);
@@ -2112,7 +2150,7 @@ function candleSvg(day, dly, view, id) {
   const slLast = new Map(); // SL des jeux : seulement la dernière bougie jaune de chaque jeu (2026-12-18)
   cs.forEach((x, i) => { if (x.c && x.yl !== null && x.yl !== undefined) slLast.set(x.set, i); });
   let slSets = '';
-  if (id && !RP && window.YSL && !candleXauOn(id)) slLast.forEach((i) => { const x = cs[i]; slSets += candleYelSlSvg(id, [x.t, x.c[0], x.c[1], x.c[2], x.c[3]], sets[x.set].sec, LEFT + xOff + step * x.pos, Math.min(step * x.wd * 0.74, 120), y); });
+  if (id && !RP && window.YSL && !candleSwfOn(id)) slLast.forEach((i) => { const x = cs[i]; slSets += candleYelSlSvg(id, [x.t, x.c[0], x.c[1], x.c[2], x.c[3]], sets[x.set].sec, LEFT + xOff + step * x.pos, Math.min(step * x.wd * 0.74, 120), y); });
   const body = fvgSvg + cs.map((x, i) => {
     const cx = LEFT + xOff + step * x.pos, bw = Math.min(step * x.wd * 0.74, 120);
     if (!x.c) return '';
@@ -2146,7 +2184,7 @@ function candleSvg(day, dly, view, id) {
     const sg = Math.max(1, Math.floor(1.2 / hs0)); // très dézoomé : bougies regroupées (comme TradingView), le graphique reste fluide quel que soit le zoom
     const hs = hs0 * sg, hw = Math.max(1, hs * 0.7);
     xNow = edge - 0.5 * hs;
-    if (candleHistTf === '1' && id && !RP && window.YSL && candleXauOn(id)) liveSvg = candleLiveLotSvg(id, hist, (i) => edge - (hist.length - 1 - i + 0.5) * hs, Math.min(W - AX - 2, edge + 30), y, TOP + 12, H - BOT - 8);
+    if (candleHistTf === '1' && id && !RP && window.YSL && candleSwfOn(id)) liveSvg = candleLiveLotSvg(id, hist, (i) => edge - (hist.length - 1 - i + 0.5) * hs, Math.min(W - AX - 2, edge + 30), y, TOP + 12, H - BOT - 8);
     if (candleXh && candleXh.id === id) { const j = Math.floor((edge - candleXh.x) / hs), i = hist.length - 1 - j * sg; if (candleXh.x <= edge && j >= 0 && i >= 0) { xhT = candleXhTime(hist[i][0]); xhSnap = edge - (j + 0.5) * hs; } } // les barres vont vers la gauche depuis `edge` (dernière barre) ; pas d'heure au-dessus des POH ni du futur
     const jMin = Math.max(0, Math.floor((edge - (W - AX)) / hs) - 1), jMax = Math.min(Math.ceil(hist.length / sg) - 1, Math.ceil((edge + hs) / hs));
     const is1D = candleHistTf === '1D' || candleHistTf === '1W', tfMin = candleHistTf === '1W' ? 10080 : is1D ? 1440 : +candleHistTf, tfSec = tfMin * 60, kLbl = Math.max(1, Math.round(80 / hs));
@@ -2202,7 +2240,7 @@ function candleSvg(day, dly, view, id) {
     }
     const revSet = candleRevSet(id, candleHistTf, hist);
     let slAt = -1; // SL : seulement sur la DERNIÈRE bougie jaune clôturée (demandé 2026-12-18), même si elle est hors de l'écran
-    if (!RP && window.YSL && !candleXauOn(id) && CANDLE_YEL_TF[candleHistTf]) for (let i = hist.length - 1; i > 1; i--) {
+    if (!RP && window.YSL && !candleSwfOn(id) && CANDLE_YEL_TF[candleHistTf]) for (let i = hist.length - 1; i > 1; i--) {
       if (i === hist.length - 1 && hist[i][0] + CANDLE_YEL_TF[candleHistTf][1] > Date.now() / 1000) continue; // bougie en formation
       const l = candleYelKeep(id, candleHistTf, hist, i, candleYellowLevel(hist[i - 1], hist[i], hist[i - 2]));
       if (l !== null && l !== undefined) { slAt = i; break; }
@@ -2526,7 +2564,7 @@ function candleSvg(day, dly, view, id) {
   const tag = `<line x1="0" x2="${W - AX}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="${lastCol}" stroke-width="0.7" stroke-dasharray="2 3"/>` +
     `<rect x="${W - AX + 1}" y="${(yl - 10).toFixed(1)}" width="${AX - 2}" height="20" fill="${lastCol}"/>` +
     `<text x="${W - AX + 3}" y="${(yl + 4).toFixed(1)}" class="pc-ax pc-pax" style="fill:#fff"${candleAxFit(fmt(lastC))}>${fmt(lastC)}</text>`;
-  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${liveSvg}${id && !RP && window.YSL && candleXauOn(id) ? candleYelHitSvg(cs, sets, (x) => LEFT + xOff + step * x.pos, step, y) : ''}${tax}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : cdTag}${RP ? '' : fibL}${srcTag}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(xhSnap === null ? candleXh : Object.assign({}, candleXh, { x: xhSnap }), W, H, AX, TOP, BOT, lo, rng, fmt, xhT, P) : ''}</svg>`;
+  return `<svg class="pc-svg" viewBox="0 0 ${W} ${H + P}" width="${W}" height="${H + P}" aria-hidden="true"><defs><clipPath id="pcClip"><rect x="0" y="0" width="${W - AX}" height="${H}"/></clipPath></defs>${RP ? '' : grid}<g clip-path="url(#pcClip)">${sepSvg}${zoneSvg}${hb}${fib}${pd}${body}${liveSvg}${id && !RP && window.YSL && candleSwfOn(id) ? candleYelHitSvg(id, cs, sets, (x) => LEFT + xOff + step * x.pos, step, y) : ''}${tax}${evb}${RP ? candleRpOverlay(y, W - AX, fmt, lo, hi, lastC) : ''}</g>${RP || !id ? '' : (() => { const bi = candleBias(id), c = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), g = (v) => (v > 0 ? '▲' : v < 0 ? '▼' : '—'); return `<text class="pc-ax pc-bias" x="12" y="46" style="font-size:10px"><tspan fill="#d1d4dc">BIAS</tspan><tspan fill="${c(bi.d)}" dx="6">D1 ${g(bi.d)}</tspan><tspan fill="${c(bi.h)}" dx="6">H4 ${g(bi.h)}</tspan><tspan fill="${c(bi.u)}" dx="6">H1 ${g(bi.u)}</tspan></text>`; })()}${RP ? '' : axl}${RP ? '' : tag}${RP ? '' : cdTag}${RP ? '' : fibL}${srcTag}${rsiSvg}${!RP && candleXh && candleXh.id === id ? candleXhSvg(xhSnap === null ? candleXh : Object.assign({}, candleXh, { x: xhSnap }), W, H, AX, TOP, BOT, lo, rng, fmt, xhT, P) : ''}</svg>`;
 }
 
 // Sweep de la bougie daily précédente (même règle qu'Arii SNIPER) : D0 dépasse le haut de D1 et clôture dessous, ou casse son bas et clôture dessus

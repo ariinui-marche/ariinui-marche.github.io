@@ -13,14 +13,14 @@ const renderSetsPng = await import('./render-sets.mjs').then((m) => { detailsOf 
 await import('../yellow-sl.js');
 const { m1Deriv } = await import('./m1-deriv.mjs');
 async function shot(pair, title, opts) {
-  const sl = {}, en = {}; // en : entrée (clôture de la jaune) et sens, XAUUSD seulement, pour le lot
+  const sl = {}, en = {}; // en : entrée (clôture de la jaune), sens et valeur d'un lot (or, BTC, forex), pour le lot
   try {
     for (const y of renderSetsPng(pair, '', { ...opts, listYellows: true }) || []) {
       let m1 = await m1Deriv(pair, y.t - 14400, y.t + y.sec);
       if (!globalThis.YSL.covers(m1, y.t, y.sec)) { // Deriv muet (fermé avant IC, panne) : 1 min IC de la branche candle-data
         try { m1 = JSON.parse(readFileSync(`${OUT}/1/${pair}.json`, 'utf8')).bars; } catch { /* pas de fichier : pas de SL */ }
       }
-      if (pair === 'XAUUSD') en[y.tf + '|' + y.t] = { c: y.close, bull: y.bull };
+      if (ALERT_OK(pair)) en[y.tf + '|' + y.t] = { c: y.close, bull: y.bull, per: lotValue(pair, y.close), dec: /JPY$/.test(pair) ? 3 : /^(XAU|BTC)/.test(pair) ? 2 : 5 };
       if (globalThis.YSL.covers(m1, y.t, y.sec)) sl[y.tf + '|' + y.t] = globalThis.YSL.pad(globalThis.YSL.find(m1, y.t, y.sec, y.bull), pair, y.bull);
     }
   } catch (e) { console.log(pair, ': SL impossible', e.message); }
@@ -35,11 +35,22 @@ const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
 const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
 const cfg = rd('alerts-config.json'), FINE_ON = !!(cfg && cfg.fine === true); // bouton « Telegram alerts 15m / 30m » du site (éteint par défaut)
 const RISK = Math.max(0, +(cfg && cfg.risk) || 0); // « Risk $ » de la roue ⚙, envoyé par le site
-// lot XAUUSD sous le SL (demandé 2026-12-18) : même calcul que le site (1 lot = 100 onces, arrondi à 0,01 vers le bas, spread non compté)
+// lot sous le SL (demandé 2026-12-18) : même calcul que le site (1 lot = 100 onces d'or, 1 BTC ou 100 000 unités ; arrondi à 0,01 vers le bas, spread non compté)
+const lastClose = (p) => { try { const b = JSON.parse(readFileSync(`${OUT}/60/${p}.json`, 'utf8')).bars; return b[b.length - 1][4]; } catch { return 0; } };
+function lotValue(pair, entry) { // dollars par lot pour 1 unité de prix ; 0 = taux de conversion introuvable
+  if (pair === 'XAUUSD') return 100;
+  if (pair === 'BTCUSD') return 1;
+  const q = pair.slice(3);
+  if (q === 'USD') return 100000;
+  if (pair.slice(0, 3) === 'USD') return 100000 / entry;
+  if (/^(EUR|GBP|AUD|NZD)$/.test(q)) return 100000 * lastClose(q + 'USD');
+  const c = lastClose('USD' + q);
+  return c ? 100000 / c : 0;
+}
 const lotLine = (sl, e) => {
-  if (!e || sl === null || !(RISK > 0) || sl === e.c) return '';
-  const lot = Math.floor((RISK / (Math.abs(e.c - sl) * 100)) * 100 + 1e-7) / 100;
-  return '\nLot : ' + (lot >= 0.01 ? lot.toFixed(2) : '< 0.01') + ' · ' + (e.bull ? 'BUY' : 'SELL') + ' · entrée ' + e.c.toFixed(2) + ' · risque ' + RISK + ' $';
+  if (!e || !e.per || sl === null || !(RISK > 0) || sl === e.c) return '';
+  const lot = Math.floor((RISK / (Math.abs(e.c - sl) * e.per)) * 100 + 1e-7) / 100;
+  return '\nLot : ' + (lot >= 0.01 ? lot.toFixed(2) : '< 0.01') + ' · ' + (e.bull ? 'BUY' : 'SELL') + ' · entrée ' + e.c.toFixed(e.dec) + ' · risque ' + RISK + ' $';
 };
 const sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
 // Module « NOW » du site (2026-12-02) : out/now.json = paire -> heure de sa dernière alerte envoyée + types (BB / BB+RSI / Yellow). Le site l'affiche jusqu'à ce que l'utilisateur l'enlève (effacement gardé sur l'appareil).
