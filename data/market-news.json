@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-19T04:15:59.573Z",
+  "timestamp": "2026-12-19T04:21:09.688Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-19T04:11:59.000Z",
+      "pubDate": "2026-12-19T04:20:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -77,6 +77,13 @@
       "pubDate": "2026-12-19T03:41:56.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHlpMlhkc0tqbzJKcTBqTHh2ZHpQQjNQWF9Lcm5neE53Z0NXVTJtTXRmZmtNdzhBNkstV2tmSURlMlBwQUpEZG02TDVGLXhqRjQtakhOb0g5cm5xOUhWcFFZbjZocFllTGplbTRNMWZIVW9MX0tyeVRWSXJ3NUhlZkNtM2NmdUUzX1J0RFdDM19zSDhkWjRj?oc=5",
+      "pubDate": "2026-12-18T22:36:00.000Z",
+      "description": "WSJ Dollar Index Rises 0.69% This Week to 100.65&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -247,13 +254,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Dollar Turns Higher as Markets Bet on Further U.S. Rate Rises",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHlpMlhkc0tqbzJKcTBqTHh2ZHpQQjNQWF9Lcm5neE53Z0NXVTJtTXRmZmtNdzhBNkstV2tmSURlMlBwQUpEZG02TDVGLXhqRjQtakhOb0g5cm5xOUhWcFFZbjZocFllTGplbTRNMWZIVW9MX0tyeVRWSXJ3NUhlZkNtM2NmdUUzX1J0RFdDM19zSDhkWjRj?oc=5",
-      "pubDate": "2026-12-18T13:07:30.000Z",
-      "description": "Dollar Turns Higher as Markets Bet on Further U.S. Rate Rises&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "3 Stocks Ride on SpaceX&#039;s Sunday Launch, and TD Cowen Still Sees 47% Upside",
       "link": "https://beincrypto.com/td-cowen-spacex-target-starship-catch/",
       "pubDate": "2026-12-18T12:48:31.000Z",
@@ -304,21 +304,21 @@
     },
     {
       "title": "Change in the Guideline for Money Market Operations",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "pubDate": "2026-12-18T03:40:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "pubDate": "2026-12-18T03:08:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -507,7 +507,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -542,7 +542,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -647,7 +647,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
