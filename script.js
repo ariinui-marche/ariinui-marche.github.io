@@ -1580,6 +1580,22 @@ function candleSwfSeries(id, tf, bars) { // série de calcul : fichier complet d
 }
 // v320 (XAUUSD, test) : bougies jaunes gardées seulement en 4h et D, et seulement dans le sens de la tendance (EMA 8/21 du même tf sur la bougie d'avant) ; mesure : 4h +0,16R, D +0,12R, le reste nul ou perdant
 const candleYelEmaCache = new WeakMap();
+// Calcul du lot (XAUUSD) : somme risquée et objectif en R réglés dans la roue ⚙ ; entrée = clôture de la jaune, SL = celui de yellow-sl.js ; 1 lot = 100 onces ; lot arrondi à 0,01 vers le bas ; spread et commission non comptés
+let candleRiskUsd = 0, candleTpR = 2;
+try { candleRiskUsd = Math.max(0, +localStorage.getItem('candleRiskUsd') || 0); candleTpR = Math.min(10, Math.max(1, +localStorage.getItem('candleTpR') || 2)); } catch (e) { /* pas de stockage */ }
+function candleLotCalc(entry, sl) {
+  const dist = Math.abs(entry - sl), lot = Math.floor((candleRiskUsd / (dist * 100)) * 100 + 1e-7) / 100;
+  return { lot, loss: lot * 100 * dist, gain: lot * 100 * dist * candleTpR, tp: entry + (entry - sl) * candleTpR };
+}
+function candleYelLotSvg(entry, sl, x, x2, y) {
+  if (!(candleRiskUsd > 0) || (entry - sl) === 0) return '';
+  const p = candleLotCalc(entry, sl), ye = y(entry), up = entry > sl, tx = x2.toFixed(1);
+  const line = (yy, col) => `<line class="pc-ylot" x1="${x.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${col}" stroke-width="1" stroke-dasharray="3 2"/>`;
+  const txt = (yy, col, t) => `<text class="pc-ylot" x="${tx}" y="${yy.toFixed(1)}" text-anchor="middle" fill="${col}" stroke="#000" stroke-width="2.5" paint-order="stroke" style="font-size:9px">${t}</text>`;
+  if (!(p.lot >= 0.01)) return line(ye, '#ffffff') + txt(ye - 3, '#ffffff', 'lot &lt; 0.01');
+  return line(ye, '#ffffff') + line(y(p.tp), '#26a69a') + txt(ye - 3, '#ffffff', `Lot ${p.lot.toFixed(2)}`) + txt(ye + 9, '#b0b7c3', `-$${p.loss.toFixed(0)}`) +
+    txt(y(p.tp) + (up ? -3 : 10), '#26a69a', `TP ${p.tp.toFixed(2)} +$${p.gain.toFixed(0)}`);
+}
 // SL d'une bougie jaune (règle et lecture du 1 min dans yellow-sl.js) ; « wait » = pas de creux / sommet ou pas de FVG, ou paire sans 1 min
 let candleYslTimer = 0;
 function candleYelSlSvg(id, b, sec, x, hs, y) {
@@ -1588,7 +1604,8 @@ function candleYelSlSvg(id, b, sec, x, hs, y) {
   if (sl === undefined) return '';
   if (sl === null) return `<text class="pc-ysl" x="${x.toFixed(1)}" y="${(bull ? y(b[3]) + 12 : y(b[2]) - 5).toFixed(1)}" text-anchor="middle" fill="#b0b7c3" style="font-size:9px">wait</text>`;
   const yy = y(sl).toFixed(1), x2 = x + Math.max(3 * hs, 14);
-  return `<line class="pc-ysl" x1="${(x - hs / 2).toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ff5252" stroke-width="1.2" stroke-dasharray="3 2"/>` +
+  const lot = candleXauOn(id) && b[0] + sec <= Date.now() / 1000 ? candleYelLotSvg(b[4], sl, x, x2, y) : ''; // bougie close seulement : l'entrée est sa clôture
+  return lot + `<line class="pc-ysl" x1="${(x - hs / 2).toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ff5252" stroke-width="1.2" stroke-dasharray="3 2"/>` +
     `<text x="${x2.toFixed(1)}" y="${(y(sl) + (bull ? 10 : -3)).toFixed(1)}" text-anchor="middle" fill="#ff5252" style="font-size:9px">SL ${sl.toFixed(sl >= 1000 ? 2 : sl >= 10 ? 3 : 5)}</text>`;
 }
 function candleYelKeep(id, tf, series, i, lvl) {
@@ -2890,6 +2907,29 @@ document.getElementById('candlePivRow')?.addEventListener('click', (e) => { // n
   const id = candleCurId();
   if (id) candleRedraw(id, candleViewOf(id));
 });
+{ // somme risquée et objectif (calcul du lot) ; le menu reste ouvert
+  const inp = document.getElementById('candleRiskUsd'), row = document.getElementById('candleLotRows'), out = document.getElementById('candleTpN');
+  const redraw = () => { const id = candleCurId(); if (id) candleRedraw(id, candleViewOf(id)); };
+  if (inp && row && out) {
+    inp.value = candleRiskUsd || '';
+    out.textContent = candleTpR + 'R';
+    row.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const b = e.target.closest('[data-tp]');
+      if (!b) return;
+      candleTpR = candleClamp(candleTpR + +b.dataset.tp, 1, 10);
+      try { localStorage.setItem('candleTpR', String(candleTpR)); } catch (err) { /* pas de stockage */ }
+      out.textContent = candleTpR + 'R';
+      redraw();
+    });
+    inp.addEventListener('keydown', (e) => { e.stopPropagation(); if (e.key === 'Enter') inp.blur(); });
+    inp.addEventListener('input', () => {
+      candleRiskUsd = Math.max(0, parseFloat(String(inp.value).replace(',', '.')) || 0);
+      try { localStorage.setItem('candleRiskUsd', String(candleRiskUsd)); } catch (err) { /* pas de stockage */ }
+      redraw();
+    });
+  }
+}
 document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
   const a = e.target.closest('[data-a]');
   if (!a || a.disabled) return;
