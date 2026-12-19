@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T22:22:02.058Z",
+  "timestamp": "2026-12-19T22:25:42.366Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
@@ -88,7 +88,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-19T19:06:22.000Z",
+      "pubDate": "2026-12-19T19:06:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -653,13 +653,6 @@
       "source": "Google News"
     },
     {
-      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
-      "pubDate": "2026-12-15T19:25:00.000Z",
-      "description": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "2026-12-15 - Press release\t - Management takeover of Landqart AG",
       "link": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261215",
       "pubDate": "2026-12-15T06:15:00.000Z",
@@ -672,6 +665,13 @@
       "pubDate": "2026-12-14T16:40:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Appointments to the Payments System Board",
+      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+      "pubDate": "2026-12-10T05:45:00.000Z",
+      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
+      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
