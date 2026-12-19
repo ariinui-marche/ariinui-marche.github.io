@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-19T15:40:55.107Z",
+  "timestamp": "2026-12-19T15:45:54.776Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-19T15:31:01.000Z",
+      "pubDate": "2026-12-19T15:36:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -111,13 +111,6 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
       "pubDate": "2026-12-18T20:45:34.000Z",
       "description": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc19pMUtUa3VZbjBpX2FMX0JOZ2NibDFYNUR0VFhJdkRmWnJqZ3lBTFFOUDdFNDQxNTlZRHZIWURTaEdNUW1YUlc3WEx4Z1lGbnFHcmNCXzVpT3lHVE90NzM0cGRJd1FKdEl5VXR5MHhIUDNCMDJkMzc4NU5VTlFQQ0JuM3N6YjJqSDdaTGo0Yw?oc=5",
-      "pubDate": "2026-12-18T20:38:31.000Z",
-      "description": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
@@ -311,21 +304,21 @@
     },
     {
       "title": "Change in the Guideline for Money Market Operations",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "pubDate": "2026-12-18T03:40:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "pubDate": "2026-12-18T03:08:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -405,6 +398,13 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGpZb1hEYnFtdk1JdjlLVkl1d0EtUzlDakdGR2lmVzI3OW1tVGRQM0ROQkxhN09Nb3FnZ0VJYjUwSUt4aVNHN2NId3FNc1NPZXl1QkVnRUJlNHY2ZjFFZzRiX0ZEUVlzVC04Ty1mNDVnc19Fei1QNjl1NmVpQ1RMbHlDbzNZM3BUUGF3dVBxU0FKcTJl?oc=5",
       "pubDate": "2026-12-17T19:50:13.000Z",
       "description": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHloUVJ3aVlUTFpmbm5yYm12VURXWEd1aXYwejdZVUdhSjRER1FES05tOHdhTFpjaFEySE1RaEJjS3dQY3FXZ1lDbnQ5SDlYVkF3Q2pMdzBSS3d5UkZxZTNsbTdnYWUyR2RLTHdpRkYza0tTMlR1Q3lGQk01OTVSTmRua0tXeG1pRkdzclBzWkRxa2ZPQUt1QlVmVQ?oc=5",
+      "pubDate": "2026-12-17T19:00:00.000Z",
+      "description": "Gold Futures Bounce Back As U.S. Dollar Relents&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
@@ -500,7 +500,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -534,8 +534,15 @@
       "source": "Google News"
     },
     {
+      "title": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc19pMUtUa3VZbjBpX2FMX0JOZ2NibDFYNUR0VFhJdkRmWnJqZ3lBTFFOUDdFNDQxNTlZRHZIWURTaEdNUW1YUlc3WEx4Z1lGbnFHcmNCXzVpT3lHVE90NzM0cGRJd1FKdEl5VXR5MHhIUDNCMDJkMzc4NU5VTlFQQ0JuM3N6YjJqSDdaTGo0Yw?oc=5",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "description": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -571,7 +578,7 @@
     {
       "title": "The Dollar Is On an AI-Fueled Bull Run",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOExscHRtd2ZFX0llbGpadUtNaTcybmxIVUUyUW5ITFp2QmV6NVBqLVdLZW1HOHlVOWh3ZVlTT2J6Vm5UVl96LTVUUDhRYjhpajVEYWxqeUhVQWNFdG0yR29uZEZmQ1pVRndUTDdPQWhhbGZvUWd6MEhHQWRoTVppbVhKOWVCSXB1NGNJT0N6aw?oc=5",
-      "pubDate": "2026-12-16T17:55:00.000Z",
+      "pubDate": "2026-12-16T17:55:22.000Z",
       "description": "The Dollar Is On an AI-Fueled Bull Run&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
@@ -640,17 +647,10 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2JRZ01NNWFxRXBwSEI2TU5Pc3E1UTJMQk9aSWs5UmJzOHp1U1lqMlN3Uk9walVBeHgybFg1MGdxYl9VczhxUWtaOFVqckc0YnpWbDhlZnZ6dUZTUzktZWNpMXZZRURFT0Y5Q0loMENRM1RMbnE1QkRmRjQ0U2d6SU9B0gGHAUFVX3lxTE9TTmt5dFFxaDd2SS0zWXBfVTJrRi1iMFU5azVkM1pRbnEwcjFuVzdwYVdOYmFVTjVtZmZoeXU5WThjNEJFb3VxY29WSHJsU25Kam1yRVB1YWo1WTlMZS13VFQ0N2hzNUdJNWVMWE1JaGZnMUJJcVBpWlJPQW9mcVpIT0RldGs4OA?oc=5",
-      "pubDate": "2026-12-16T03:48:00.000Z",
-      "description": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom&nbsp;&nbsp;CNBC",
-      "source": "Google News"
     },
     {
       "title": "2026-12-15 - Press release\t - Management takeover of Landqart AG",
