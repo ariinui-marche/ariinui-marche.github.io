@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-19T19:25:43.241Z",
+  "timestamp": "2026-12-19T19:31:09.415Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-19T19:24:00.000Z",
+      "pubDate": "2026-12-19T19:24:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -318,21 +318,21 @@
     },
     {
       "title": "Change in the Guideline for Money Market Operations",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "pubDate": "2026-12-18T03:40:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "pubDate": "2026-12-18T03:08:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -479,7 +479,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -521,7 +521,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -619,7 +619,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
