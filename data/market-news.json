@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T06:05:41.573Z",
+  "timestamp": "2026-12-19T06:11:06.355Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,41 @@
       "pubDate": "2026-12-19T06:05:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "TowerBrook sells $1.44M in J.Jill stock over two sessions",
+      "link": "https://www.investing.com/news/insider-trading-news/towerbrook-sells-144m-in-jjill-stock-over-two-sessions-93CH-5096255",
+      "pubDate": "2026-12-19T06:01:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "eBay officer Jordan Sweetnam sells $87,139 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/ebay-officer-jordan-sweetnam-sells-87139-in-company-stock-93CH-5096254",
+      "pubDate": "2026-12-19T06:01:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sempra executive Caroline Ann Winn sells $293,090 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/sempra-executive-caroline-ann-winn-sells-293090-in-stock-93CH-5096253",
+      "pubDate": "2026-12-19T06:01:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
+      "pubDate": "2026-12-19T05:56:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "eBay chief technology officer sells $242,900 in company shares",
+      "link": "https://www.investing.com/news/insider-trading-news/ebay-chief-technology-officer-sells-242900-in-company-shares-93CH-5096246",
+      "pubDate": "2026-12-19T05:45:59.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Topline Capital buys $1.16 million in Zevia PBC stock",
@@ -44,41 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Guidewire Software officer sells over $276,000 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/guidewire-software-officer-sells-over-276000-in-stock-93CH-5096227",
-      "pubDate": "2026-12-19T05:01:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Farmers & Merchants Bancorp director buys $30,830 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/farmers--merchants-bancorp-director-buys-30830-in-stock-93CH-5096226",
-      "pubDate": "2026-12-19T05:01:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Kroger to hire former Walmart executive as chief merchant officer - WSJ",
-      "link": "https://www.investing.com/news/company-news/kroger-to-hire-former-walmart-executive-as-chief-merchant-officer--wsj-5096216",
-      "pubDate": "2026-12-19T04:57:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "authID director Michael Koehneman buys $7,592 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/authid-director-michael-koehneman-buys-7592-in-stock-93CH-5096207",
-      "pubDate": "2026-12-19T04:31:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic tightens Claude safeguards to curb rapid AI development",
-      "link": "https://www.investing.com/news/company-news/anthropic-tightens-claude-safeguards-to-curb-rapid-ai-development-5096199",
-      "pubDate": "2026-12-19T04:20:08.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHlpMlhkc0tqbzJKcTBqTHh2ZHpQQjNQWF9Lcm5neE53Z0NXVTJtTXRmZmtNdzhBNkstV2tmSURlMlBwQUpEZG02TDVGLXhqRjQtakhOb0g5cm5xOUhWcFFZbjZocFllTGplbTRNMWZIVW9MX0tyeVRWSXJ3NUhlZkNtM2NmdUUzX1J0RFdDM19zSDhkWjRj?oc=5",
       "pubDate": "2026-12-18T22:36:00.000Z",
@@ -88,7 +88,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-18T21:30:17.000Z",
+      "pubDate": "2026-12-18T21:30:21.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
