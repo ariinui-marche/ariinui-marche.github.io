@@ -137,8 +137,8 @@ async function send(text, png) { // true si Telegram a accepté le message ; jam
 }
 
 if (process.argv.includes('--test-alert')) { // essai « copie conforme » (2026-12-17) : renvoie la dernière vraie alerte XAUUSD 15m / 30m, même légende, même image, sans toucher à l'état « envoyé »
-  const cand = [...cur.values()].filter((v) => v.pair === 'XAUUSD' && (String(v.tf) === '15' || String(v.tf) === '30')).sort((a, b) => b.ts - a.ts)[0];
-  if (!cand || !canSend) { console.log(!cand ? 'aucune bougie jaune XAUUSD 15m / 30m récente' : 'secrets Telegram absents'); process.exit(1); }
+  const cand = [...cur.values()].filter((v) => v.pair === 'XAUUSD' && (process.argv.includes('--4h') ? ['240'] : ['15', '30']).includes(String(v.tf))).sort((a, b) => b.ts - a.ts)[0];
+  if (!cand || !canSend) { console.log(!cand ? 'aucune bougie jaune XAUUSD récente pour ce timeframe' : 'secrets Telegram absents'); process.exit(1); }
   const tfs = TF[cand.tf].toUpperCase();
   let png = null, sl = {}, en = {}; try { if (renderSetsPng) ({ png, sl, en } = await shot('XAUUSD', cand.text.split('\n')[0].slice(0, 110), { tfs: [String(cand.tf)] })); } catch { png = null; }
   const text = `XAUUSD ${tfs}${slLine(sl, cand, en)}\n\n${withDetails('XAUUSD', cand)}`;

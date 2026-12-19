@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "alert = copie conforme de la dernière alerte XAUUSD 15m/30m ; vide = message de test habituel"
+        description: "alert = copie conforme de la dernière alerte XAUUSD 15m/30m ; alert4h = idem en 4h ; vide = message de test habituel"
         required: false
         default: ''
 
@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-save --no-package-lock ws @resvg/resvg-js   # dessin de l'image des jeux de bougies
-      - run: OUT=out node scripts/notify-telegram.mjs ${{ inputs.mode == 'alert' && '--test-alert' || '--test' }}
+      - run: OUT=out node scripts/notify-telegram.mjs ${{ inputs.mode == 'alert' && '--test-alert' || inputs.mode == 'alert4h' && '--test-alert --4h' || '--test' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
