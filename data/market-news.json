@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-19T19:05:43.780Z",
+  "timestamp": "2026-12-19T19:10:53.016Z",
   "items": [
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-19T19:06:17.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-19T18:56:00.000Z",
+      "pubDate": "2026-12-19T19:05:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -112,13 +119,6 @@
       "pubDate": "2026-12-18T21:35:00.000Z",
       "description": "Tesla Cybercab Crash Is a Trillion-Dollar Issue&nbsp;&nbsp;Barron's",
       "source": "Google News"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-18T21:30:17.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
