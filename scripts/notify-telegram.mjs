@@ -13,26 +13,34 @@ const renderSetsPng = await import('./render-sets.mjs').then((m) => { detailsOf 
 await import('../yellow-sl.js');
 const { m1Deriv } = await import('./m1-deriv.mjs');
 async function shot(pair, title, opts) {
-  const sl = {};
+  const sl = {}, en = {}; // en : entrée (clôture de la jaune) et sens, XAUUSD seulement, pour le lot
   try {
     for (const y of renderSetsPng(pair, '', { ...opts, listYellows: true }) || []) {
       let m1 = await m1Deriv(pair, y.t - 14400, y.t + y.sec);
       if (!globalThis.YSL.covers(m1, y.t, y.sec)) { // Deriv muet (fermé avant IC, panne) : 1 min IC de la branche candle-data
         try { m1 = JSON.parse(readFileSync(`${OUT}/1/${pair}.json`, 'utf8')).bars; } catch { /* pas de fichier : pas de SL */ }
       }
+      if (pair === 'XAUUSD') en[y.tf + '|' + y.t] = { c: y.close, bull: y.bull };
       if (globalThis.YSL.covers(m1, y.t, y.sec)) sl[y.tf + '|' + y.t] = globalThis.YSL.pad(globalThis.YSL.find(m1, y.t, y.sec, y.bull), pair, y.bull);
     }
   } catch (e) { console.log(pair, ': SL impossible', e.message); }
   const png = renderSetsPng(pair, title, { ...opts, sl });
-  return { png, sl };
+  return { png, sl, en };
 }
 // prix du SL écrit aussi dans le message (demandé 2026-12-18) : seulement pour la dernière bougie jaune du jeu ; « wait » = pas de creux / sommet ou pas de FVG
-const slLine = (sl, i) => { const v = sl[i.tf + '|' + i.t]; return v === undefined ? '' : '\nSL ' + TF[i.tf] + ' : ' + (v === null ? 'wait' : v.toFixed(v >= 1000 ? 2 : v >= 10 ? 3 : 5)); }; // placé tout en haut, sous le nom de la paire
+const slLine = (sl, i, en) => { const v = sl[i.tf + '|' + i.t]; return v === undefined ? '' : '\nSL ' + TF[i.tf] + ' : ' + (v === null ? 'wait' : v.toFixed(v >= 1000 ? 2 : v >= 10 ? 3 : 5)) + lotLine(v, en && en[i.tf + '|' + i.t]); }; // placé tout en haut, sous le nom de la paire
 
 const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
 const rd = (f) => { try { return JSON.parse(readFileSync(`${OUT}/${f}`, 'utf8')); } catch { return null; } };
 const cfg = rd('alerts-config.json'), FINE_ON = !!(cfg && cfg.fine === true); // bouton « Telegram alerts 15m / 30m » du site (éteint par défaut)
+const RISK = Math.max(0, +(cfg && cfg.risk) || 0); // « Risk $ » de la roue ⚙, envoyé par le site
+// lot XAUUSD sous le SL (demandé 2026-12-18) : même calcul que le site (1 lot = 100 onces, arrondi à 0,01 vers le bas, spread non compté)
+const lotLine = (sl, e) => {
+  if (!e || sl === null || !(RISK > 0) || sl === e.c) return '';
+  const lot = Math.floor((RISK / (Math.abs(e.c - sl) * 100)) * 100 + 1e-7) / 100;
+  return '\nLot : ' + (lot >= 0.01 ? lot.toFixed(2) : '< 0.01') + ' · ' + (e.bull ? 'BUY' : 'SELL') + ' · entrée ' + e.c.toFixed(2) + ' · risque ' + RISK + ' $';
+};
 const sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
 // Module « NOW » du site (2026-12-02) : out/now.json = paire -> heure de sa dernière alerte envoyée + types (BB / BB+RSI / Yellow). Le site l'affiche jusqu'à ce que l'utilisateur l'enlève (effacement gardé sur l'appareil).
 const nowFile = `${OUT}/now.json`, KIND = { Y: 'Yellow' }, alerted = new Map();
@@ -72,7 +80,7 @@ if (process.argv.includes('--test')) { // essai : UN message de test, sans touch
       const r = await shot(tp, rich ? `Exemple : ${rich.yellow} bougie(s) jaune(s), ${rich.marks} boule(s) / étoile(s)` : "Exemple d'image jointe aux alertes", { tfs: [lastY ? String(lastY.tf) : '60'] });
       png = r.png;
       const k = Object.keys(r.sl)[0];
-      if (k) slTxt = slLine(r.sl, { tf: k.split('|')[0], t: k.split('|')[1] });
+      if (k) slTxt = slLine(r.sl, { tf: k.split('|')[0], t: k.split('|')[1] }, r.en);
     }
   } catch { png = null; }
   console.log(png ? `image de test ${tp} : ${png.length} octets` : 'image de test impossible : message texte seul');
@@ -132,9 +140,9 @@ if (process.argv.includes('--test-alert')) { // essai « copie conforme » (2026
   const cand = [...cur.values()].filter((v) => v.pair === 'XAUUSD' && (String(v.tf) === '15' || String(v.tf) === '30')).sort((a, b) => b.ts - a.ts)[0];
   if (!cand || !canSend) { console.log(!cand ? 'aucune bougie jaune XAUUSD 15m / 30m récente' : 'secrets Telegram absents'); process.exit(1); }
   const tfs = TF[cand.tf].toUpperCase();
-  let png = null, sl = {}; try { if (renderSetsPng) ({ png, sl } = await shot('XAUUSD', cand.text.split('\n')[0].slice(0, 110), { tfs: [String(cand.tf)] })); } catch { png = null; }
-  const text = `XAUUSD ${tfs}${slLine(sl, cand)}\n\n${withDetails('XAUUSD', cand)}`;
-  console.log('ligne SL du message :', slLine(sl, cand).trim() || 'AUCUNE');
+  let png = null, sl = {}, en = {}; try { if (renderSetsPng) ({ png, sl, en } = await shot('XAUUSD', cand.text.split('\n')[0].slice(0, 110), { tfs: [String(cand.tf)] })); } catch { png = null; }
+  const text = `XAUUSD ${tfs}${slLine(sl, cand, en)}\n\n${withDetails('XAUUSD', cand)}`;
+  console.log('ligne SL du message :', slLine(sl, cand, en).trim() || 'AUCUNE');
   const long = png && text.length > 1024; let done = await send(long ? text.split('\n\n')[0] : text, png); if (done && long) done = await send(text); if (!done && png) done = await send(text);
   console.log(done ? 'TEST COPIE CONFORME ENVOYE (' + tfs + ', image ' + (png ? 'oui' : 'non') + ')' : 'TEST ECHEC');
   process.exit(done ? 0 : 1);
@@ -144,9 +152,9 @@ const overflow = [];
 for (const [pair, items] of byPair) {
   const tfs = [...new Set(items.map((i) => String(i.tf)).filter((t) => TF[t]))].sort((u, v) => SEC[u] - SEC[v]).map((t) => TF[t].toUpperCase()).join(' · '); // timeframe(s) à droite du symbole, comme le titre de l'image (2026-12-17)
   items.sort((a, b) => a.ts - b.ts);
-  let png = null, sl = {};
-  try { if (renderSetsPng) ({ png, sl } = await shot(pair, items.map((i) => i.text.split('\n')[0]).join(' · ').slice(0, 110), { tfs: [...new Set(items.map((i) => String(i.tf)).filter((t) => t && t !== 'undefined'))] })); /* seuls les jeux concernés par l'alerte */ } catch { png = null; }
-  const text = `${pair}${tfs ? ' ' + tfs : ''}${items.map((i) => slLine(sl, i)).join('')}\n\n` + items.map((i) => withDetails(pair, i)).join('\n\n');
+  let png = null, sl = {}, en = {};
+  try { if (renderSetsPng) ({ png, sl, en } = await shot(pair, items.map((i) => i.text.split('\n')[0]).join(' · ').slice(0, 110), { tfs: [...new Set(items.map((i) => String(i.tf)).filter((t) => t && t !== 'undefined'))] })); /* seuls les jeux concernés par l'alerte */ } catch { png = null; }
+  const text = `${pair}${tfs ? ' ' + tfs : ''}${items.map((i) => slLine(sl, i, en)).join('')}\n\n` + items.map((i) => withDetails(pair, i)).join('\n\n');
   if (n >= MAX_MSG) { overflow.push(pair); if (canSend) { for (const i of items) sent[i.k] = now; noteNow(pair, items); } continue; } // au-delà du plafond : un seul message de synthèse
   n++;
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }

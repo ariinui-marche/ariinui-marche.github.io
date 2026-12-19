@@ -728,17 +728,17 @@ let candleHistTf = '0';
 const TG_REPO = 'ariinui-marche/ariinui-marche.github.io', TG_CFG = 'alerts-config.json', TG_BR = 'candle-data';
 let candleTgFine = false;
 try { candleTgFine = localStorage.getItem('candleTgFine') === '1'; } catch (e) { /* pas de stockage */ }
-async function candleTgFineSet(on) { // écrit { fine: on } sur GitHub ; renvoie '' si réussi, sinon le message d'erreur
+async function candleTgCfgSet(patch) { // modifie alerts-config.json ({ fine, risk }) sur GitHub ; renvoie '' si réussi, sinon le message d'erreur
   let tok = ''; try { tok = localStorage.getItem('candleGhTok') || ''; } catch (e) { /* ignoré */ }
   if (!tok) { tok = (window.prompt('Jeton GitHub (fine-grained, dépôt ' + TG_REPO + ', Contents : Read and write), collé une seule fois :') || '').trim(); if (!tok) return 'annulé'; }
   const url = `https://api.github.com/repos/${TG_REPO}/contents/${TG_CFG}`, H = { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' };
   try {
     // 409 = la branche candle-data a bougé pendant l'envoi (les workflows la réécrivent toutes les 5 min) : on relit le fichier et on réessaie (jusqu'à 4 fois)
     for (let n = 0; n < 4; n++) {
-      let sha; const g = await fetch(url + '?ref=' + TG_BR + '&t=' + Date.now(), { headers: H, cache: 'no-store', signal: AbortSignal.timeout(15000) });
-      if (g.ok) sha = (await g.json()).sha; else if (g.status !== 404) { if (g.status === 401 || g.status === 403) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'GitHub a refusé le jeton (' + g.status + ')'; }
+      let sha, cur = {}; const g = await fetch(url + '?ref=' + TG_BR + '&t=' + Date.now(), { headers: H, cache: 'no-store', signal: AbortSignal.timeout(15000) });
+      if (g.ok) { const j = await g.json(); sha = j.sha; try { cur = JSON.parse(atob(j.content.replace(/\s/g, ''))); } catch (e) { /* fichier illisible : réécrit */ } } else if (g.status !== 404) { if (g.status === 401 || g.status === 403) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ } return 'GitHub a refusé le jeton (' + g.status + ')'; }
       try { localStorage.setItem('candleGhTok', tok); } catch (e) { /* ignoré */ } // le jeton est accepté en lecture : on le garde
-      const r = await fetch(url, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'Alertes 15/30m : ' + (on ? 'activées' : 'désactivées'), branch: TG_BR, sha, content: btoa(JSON.stringify({ fine: on })) }), signal: AbortSignal.timeout(15000) });
+      const r = await fetch(url, { method: 'PUT', headers: { ...H, 'content-type': 'application/json' }, body: JSON.stringify({ message: 'Réglage des alertes Telegram', branch: TG_BR, sha, content: btoa(JSON.stringify({ ...cur, ...patch })) }), signal: AbortSignal.timeout(15000) });
       if (r.ok) return '';
       if ((r.status === 409 || r.status === 422) && n < 3) { await new Promise((ok) => setTimeout(ok, 1500)); continue; }
       if (r.status === 401 || r.status === 403 || r.status === 404) try { localStorage.removeItem('candleGhTok'); } catch (e) { /* ignoré */ }
@@ -3042,6 +3042,24 @@ document.getElementById('candlePivRow')?.addEventListener('click', (e) => { // n
       try { localStorage.setItem('candleRiskUsd', String(candleRiskUsd)); } catch (err) { /* pas de stockage */ }
       redraw();
     });
+    // la somme est aussi envoyée à GitHub (quand on quitte le champ) pour le lot écrit dans les alertes Telegram ; visible dans le dépôt public
+    const lbl = row.querySelector('span'), base = lbl.textContent;
+    let sending = false;
+    const mark = () => { let s = null; try { s = localStorage.getItem('candleRiskSent'); } catch (e) { /* pas de stockage */ } lbl.textContent = base + (candleRiskUsd > 0 && s === String(candleRiskUsd) ? ' ✓ Telegram' : ''); };
+    inp.addEventListener('input', mark);
+    inp.addEventListener('blur', () => {
+      const v = candleRiskUsd;
+      let s = null; try { s = localStorage.getItem('candleRiskSent'); } catch (e) { /* pas de stockage */ }
+      if (sending || s === String(v) || (s === null && !(v > 0))) return;
+      sending = true;
+      candleTgCfgSet({ risk: v }).then((err) => {
+        sending = false;
+        if (err) { if (err !== 'annulé') window.alert('Somme non envoyée à Telegram : ' + err); return; }
+        try { localStorage.setItem('candleRiskSent', String(v)); } catch (e) { /* ignoré */ }
+        mark();
+      });
+    });
+    mark();
   }
 }
 document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
@@ -3065,7 +3083,7 @@ document.getElementById('candleSetMenu')?.addEventListener('click', (e) => {
   } else if (a.dataset.a === 'tgfine') {
     const want = !candleTgFine;
     a.disabled = true;
-    candleTgFineSet(want).then((err) => {
+    candleTgCfgSet({ fine: want }).then((err) => {
       a.disabled = false;
       if (err) { if (err !== 'annulé') window.alert('Alertes 15/30m non modifiées : ' + err); return; }
       candleTgFine = want;
