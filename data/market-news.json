@@ -1,80 +1,80 @@
 {
-  "timestamp": "2026-12-19T04:01:25.478Z",
+  "timestamp": "2026-12-19T04:05:46.897Z",
   "items": [
+    {
+      "title": "Walmart CEO John Furner sells $1.56 million in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/walmart-ceo-john-furner-sells-156-million-in-company-stock-93CH-5096182",
+      "pubDate": "2026-12-19T04:01:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fastly officer sells over $1.4 million in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/fastly-officer-sells-over-14-million-in-common-stock-93CH-5096181",
+      "pubDate": "2026-12-19T04:01:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Marc Andreessen sells $24.7 million in Samsara stock",
+      "link": "https://www.investing.com/news/insider-trading-news/marc-andreessen-sells-247-million-in-samsara-stock-93CH-5096180",
+      "pubDate": "2026-12-19T04:01:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Progyny officer sells $21,492 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/progyny-officer-sells-21492-in-common-stock-93CH-5096179",
+      "pubDate": "2026-12-19T04:00:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-19T04:00:59.000Z",
+      "pubDate": "2026-12-19T03:57:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Turtle Creek sells $525,330 in JELD-WEN Holding shares",
+      "link": "https://www.investing.com/news/insider-trading-news/turtle-creek-sells-525330-in-jeldwen-holding-shares-93CH-5096168",
+      "pubDate": "2026-12-19T03:49:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lightspeed entity sells $167,477 in Netskope stock",
+      "link": "https://www.investing.com/news/insider-trading-news/lightspeed-entity-sells-167477-in-netskope-stock-93CH-5096163",
+      "pubDate": "2026-12-19T03:46:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lightspeed entities sell $167,477 in Netskope stock",
+      "link": "https://www.investing.com/news/insider-trading-news/lightspeed-entities-sell-167477-in-netskope-stock-93CH-5096162",
+      "pubDate": "2026-12-19T03:46:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Clover Health officer sells $11,887 in stock for tax obligations",
+      "link": "https://www.investing.com/news/insider-trading-news/clover-health-officer-sells-11887-in-stock-for-tax-obligations-93CH-5096161",
+      "pubDate": "2026-12-19T03:45:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sharplink director Leslie Bernhard sells $117,700 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/sharplink-director-leslie-bernhard-sells-117700-in-common-stock-93CH-5096160",
+      "pubDate": "2026-12-19T03:45:39.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Trump administration advances nearly $7bn in arms sales to Israel - NYT",
       "link": "https://www.investing.com/news/economy-news/trump-administration-advances-nearly-7bn-in-arms-sales-to-israel--nyt-5096155",
       "pubDate": "2026-12-19T03:41:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Power REIT CEO buys $8,636 in preferred stock, reports sale",
-      "link": "https://www.investing.com/news/insider-trading-news/power-reit-ceo-buys-8636-in-preferred-stock-reports-sale-93CH-5096150",
-      "pubDate": "2026-12-19T03:31:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Farmers & Merchants Bancorp director buys $25,007 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/farmers--merchants-bancorp-director-buys-25007-in-stock-93CH-5096147",
-      "pubDate": "2026-12-19T03:30:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Sunrun director Edward Harris Fenster sells $89,727 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/sunrun-director-edward-harris-fenster-sells-89727-in-common-stock-93CH-5096148",
-      "pubDate": "2026-12-19T03:30:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic expands Claude safeguards on AI research",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-      "pubDate": "2026-12-19T03:30:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-      "link": "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
-      "pubDate": "2026-12-19T03:30:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BJ’s Restaurants COO sells $18,135 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/bjs-restaurants-coo-sells-18135-in-company-stock-93CH-5096140",
-      "pubDate": "2026-12-19T03:15:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Alphabet purchases by Grace Meng disclosed in House filing",
-      "link": "https://www.investing.com/news/company-news/alphabet-purchases-by-grace-meng-disclosed-in-house-filing-93CH-5096131",
-      "pubDate": "2026-12-19T03:07:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump warns of troop withdrawal if South Korea fails to reach trade deal",
-      "link": "https://www.investing.com/news/economy-news/trump-warns-of-troop-withdrawal-if-south-korea-fails-to-reach-trade-deal-5096130",
-      "pubDate": "2026-12-19T03:01:29.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Creative Media & Community director buys $16.38k in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/creative-media--community-director-buys-1638k-in-stock-93CH-5096118",
-      "pubDate": "2026-12-19T02:46:07.000Z",
       "description": "",
       "source": "Investing.com"
     },
