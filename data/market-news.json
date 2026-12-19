@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T04:40:59.067Z",
+  "timestamp": "2026-12-19T04:45:55.389Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,13 @@
       "pubDate": "2026-12-19T04:40:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "authID director Michael Koehneman buys $7,592 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/authid-director-michael-koehneman-buys-7592-in-stock-93CH-5096207",
+      "pubDate": "2026-12-19T04:31:05.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Anthropic tightens Claude safeguards to curb rapid AI development",
@@ -68,13 +75,6 @@
       "title": "Progyny officer sells $21,492 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/progyny-officer-sells-21492-in-common-stock-93CH-5096179",
       "pubDate": "2026-12-19T04:00:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Turtle Creek sells $525,330 in JELD-WEN Holding shares",
-      "link": "https://www.investing.com/news/insider-trading-news/turtle-creek-sells-525330-in-jeldwen-holding-shares-93CH-5096168",
-      "pubDate": "2026-12-19T03:49:44.000Z",
       "description": "",
       "source": "Investing.com"
     },
