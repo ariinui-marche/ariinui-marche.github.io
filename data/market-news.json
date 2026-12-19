@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-19T07:01:28.174Z",
+  "timestamp": "2026-12-19T07:05:41.841Z",
   "items": [
     {
       "title": "2026-12-19 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-19T06:58:59.000Z",
+      "pubDate": "2026-12-19T07:03:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Kevin Tang buys $2,754 in Skye Bioscience shares",
+      "link": "https://www.investing.com/news/insider-trading-news/kevin-tang-buys-2754-in-skye-bioscience-shares-93CH-5096282",
+      "pubDate": "2026-12-19T07:01:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions",
+      "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-recovery-as-us-tightens-oil-sanctions-5096270",
+      "pubDate": "2026-12-19T06:36:51.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Trimble CEO sells $479,970 in company stock",
@@ -65,18 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Topline Capital buys $1.16 million in Zevia PBC stock",
-      "link": "https://www.investing.com/news/insider-trading-news/topline-capital-buys-116-million-in-zevia-pbc-stock-93CH-5096239",
-      "pubDate": "2026-12-19T05:30:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "eBay officer Cornelius Boone sells $553,583 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ebay-officer-cornelius-boone-sells-553583-in-company-stock-93CH-5096238",
-      "pubDate": "2026-12-19T05:30:56.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHlpMlhkc0tqbzJKcTBqTHh2ZHpQQjNQWF9Lcm5neE53Z0NXVTJtTXRmZmtNdzhBNkstV2tmSURlMlBwQUpEZG02TDVGLXhqRjQtakhOb0g5cm5xOUhWcFFZbjZocFllTGplbTRNMWZIVW9MX0tyeVRWSXJ3NUhlZkNtM2NmdUUzX1J0RFdDM19zSDhkWjRj?oc=5",
+      "pubDate": "2026-12-18T22:36:00.000Z",
+      "description": "WSJ Dollar Index Rises 0.69% This Week to 100.65&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -86,11 +93,53 @@
       "source": "Bank of Canada"
     },
     {
+      "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
+      "pubDate": "2026-12-18T20:45:34.000Z",
+      "description": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
+      "pubDate": "2026-12-18T20:37:29.000Z",
+      "description": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Binance Users in 4 EU Countries Have 13 Days Before Their Accounts Close",
       "link": "https://beincrypto.com/binance-eu-accounts-close-december-31/",
       "pubDate": "2026-12-18T20:28:41.000Z",
       "description": "Binance closes accounts in France, Spain, Italy and Poland on December 31, with one more fee due on crypto left behind.\nThe post Binance Users in 4 EU Countries Have 13 Days Before Their Accounts Close appeared first on BeInCrypto.",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+      "pubDate": "2026-12-18T20:26:13.000Z",
+      "description": "Bitcoin likely to remain subdued next year after a painful 2026&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Bitcoin likely to remain sluggish next year after a painful 2026",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yU2hNQ1FORzBDZUE5RjhXRDkyeDRBRkJucXZEYzVsZTNKamJzTVl6VU1wWFVJc0VHNkpRa2NNRDEtUHVCajZNMlFHU3Mtc29zLUxvRlUzWnVZcXNMYjZHQ0Z1c1Q5dk0?oc=5",
+      "pubDate": "2026-12-18T20:10:50.000Z",
+      "description": "Bitcoin likely to remain sluggish next year after a painful 2026&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Canadian dollar heads for weekly decline as interest-rate divergence weighs",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWliVmlpVkViY2drOThzcUswX01qSmgtVk9rQ09ibHNoYU9ZYWNITjJ2WEl6WU1WWVdYa3BYSUJVQW9pWGR3aTkyNkpZNGRBUjRGd21feElMMEk4YTdTVUd4SnIzcWtTQXpoYk1DWERjTzZHeEw2RUtLMVZ6eFFoNk5JeHV3NC1ra0t3M3lMU29pejZUSTBfdW9wUGpwaVRabk5INlI5aFlhQ0VQY3Z1dkdaRGVRZw?oc=5",
+      "pubDate": "2026-12-18T18:13:46.000Z",
+      "description": "Canadian dollar heads for weekly decline as interest-rate divergence weighs&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+      "pubDate": "2026-12-18T17:55:52.000Z",
+      "description": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Anthropic Hits All-Time High as Wall Street Sinks, Hours Before $18.7 Billion Index Buy",
@@ -121,6 +170,20 @@
       "source": "BeInCrypto"
     },
     {
+      "title": "UK dealmaking at highest since 2021 on multibillion-dollar foreign takeovers",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWWJFX3F3SkZrSm52OFFPb3d1MVFjc0J4UTlqUGUyOXJKNW8xRVV6aTVxeWF6WGFNejRqLVpTcHV3TGU4MjhMT0FEOUlJUmJoUFVYeWtUNk41R3B2czlacTZURGszS3c5aE9KaFB0SC1GdV9rUmpjR0NPRk56UzVjUmZnajVVd1ZnZG5fd1lGb2NKeGxiV2dBRXFjM2FwTE1ZZnRRajM3SERvZEVlUldJb3BRVHZKSmlOWjdKbGxlb0h1dUFD?oc=5",
+      "pubDate": "2026-12-18T16:36:10.000Z",
+      "description": "UK dealmaking at highest since 2021 on multibillion-dollar foreign takeovers&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
+      "pubDate": "2026-12-18T16:29:34.000Z",
+      "description": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
       "title": "Speed or Transparency? TxFlow, DefiLlama and ETHGlobal on the Trust Stack of Onchain Finance",
       "link": "https://beincrypto.com/txflow-defillama-ethglobal-trust-stack-onchain-finance/",
       "pubDate": "2026-12-18T16:21:45.000Z",
@@ -140,6 +203,13 @@
       "pubDate": "2026-12-18T14:28:59.000Z",
       "description": "A record $7.6 trillion options expiration settles Friday, but Morgan Stanley data puts the bigger stock risk on December 31.\nThe post Record $7.6 Trillion Options Expiry Hides a Big S&P 500 Test Right After Christmas appeared first on BeInC",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Yen Pares Gains After BOJ Raises Rates With Two Dissents - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5",
+      "pubDate": "2026-12-18T14:26:35.000Z",
+      "description": "Yen Pares Gains After BOJ Raises Rates With Two Dissents&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
     },
     {
       "title": "How a Crypto Influencer Says He Lost 107 Bitcoin",
@@ -184,6 +254,20 @@
       "source": "BeInCrypto"
     },
     {
+      "title": "The WSJ Dollar Index Rises 0.03% to 100.33",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUNIMVNBV0c2bkRPY0JJUnpqeWdUbXVES19RMTdNdDl5MDdpX0p6SFRmdkhhOUhlbDIxN1FVN2pGdlhIblRtd0Vnc3hHS210YzZqNkFqVWk0MEFBdFRNbWVYaHFKTjBPTkx1UjZvczFfSGgtbzJEX01qNUFxbzJGQy1PX1BWbW1IRTJVc0RhV0ROZklEQzJndGFlalNac1J0aHhVei1QcjAwRUpoV3JYN01rWHVBNkl4WVRlZjh6WFZ1c28?oc=5",
+      "pubDate": "2026-12-18T12:15:45.000Z",
+      "description": "The WSJ Dollar Index Rises 0.03% to 100.33&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Indian rupee slips to one-week low on dollar rally, debt outflows",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMk5DZTFFMkJ4YjBCT2kyLVV5NW5ZNlA4TWNqUDZERnRpVzE0VXVvWFJSa2JIdEg2VzBMQW9QQVZlVjlRQmwxMzlmSVNwMTBSd0paOWhKTkdvR0VMLUxfd1p2VlVlaVE4TVRscmdhQTZkRkM2RWRNN210aW56UVNYdUpHSkRFbWhzWFdOY3MzaVAxdHZzSy1N?oc=5",
+      "pubDate": "2026-12-18T10:08:06.000Z",
+      "description": "Indian rupee slips to one-week low on dollar rally, debt outflows&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
       "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
       "pubDate": "2026-12-18T10:00:00.000Z",
@@ -203,6 +287,13 @@
       "pubDate": "2026-12-18T09:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5",
+      "pubDate": "2026-12-18T08:46:01.000Z",
+      "description": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Change in the Guideline for Money Market Operations",
@@ -226,6 +317,41 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXlWdVB2M2NPQUhIT0RRVnJaNGlyRnU2RFdZc18wazE4dDh1WHRSVGFSUXF0V1BFdkJyajJndFRjOHRLdVVKUDJXcWwwbkhfWFpra3VIT3J3YkVjeFZuWHhxWXRNZ2ZDbWdjUDRhdmJkYnpIWFNwTkJwN2oxUDJTWWxIWENSVVVSbFRVeGItTzlrY1Y0amNFTXJfYkN1WFd3d1o1V2Q4bjQ4SGh6WVJQYTBn?oc=5",
+      "pubDate": "2026-12-18T02:47:00.000Z",
+      "description": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmJqNGtYcXBkMlBKakpnaFpMSTc3NVdFWGVzOGwwbGhxdzZUSDBGNmRqUC14TndXWGVxdFBJVy1pOXBwemcya2dLNG84cnhxV2hmcjc2RVhEQmR6TVVLcFhHdmVoT3pYZWVZVTdad0ZLcHFONTN3amJYbEpySi1iYmNpZm1DNWlm0gGOAUFVX3lxTE1QeXgzNXl3eHV3LUJOVzZCa0VFNlQ3a1pNeVJaWTJWZU8zOHRxTFMwdHpZc2R2RmlPTEs5dzRUWDFsV2JuOTk4NUNXakd3aENOMHA3SnpVaFVBN1o2a21QeFBNSFFlOUhmVW9Cakl4TGtmdGlYSFdLLWlGeDl0alFFQkN5dTduZ1ViV0JudkE?oc=5",
+      "pubDate": "2026-12-18T02:11:00.000Z",
+      "description": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+      "pubDate": "2026-12-18T01:03:00.000Z",
+      "description": "Gold set for second weekly fall as hawkish Fed keeps investors wary&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
+      "pubDate": "2026-12-17T23:30:58.000Z",
+      "description": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+      "pubDate": "2026-12-17T23:22:57.000Z",
+      "description": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "2026-12-18 - SNB Economic Notes - Bedeutung von Bargeld für vulnerable Gruppen",
       "link": "https://www.snb.ch/en/publications/research/economic-notes/2026/economic_note_2026_09",
       "pubDate": "2026-12-17T23:00:00.000Z",
@@ -233,11 +359,67 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "WSJ Dollar Index Falls 0.39% to 100.47",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVG5SOTZYeTlRcDVqWnpMdnAtUHZoeUdOX3ZwbnBUZmxHdEd2cGphdmdJdy01cXNENUlKd0pneTNlWHEyRTB0UGR1UFFfZDZEQy0yeDlMcG1PeVpmNE0zUFJjZ0JYbnNaUklDUDMtSGRrbFBra2ljcHI3TFd6UWZnVlpDTmZIQy1hejlhVHVoVnNuaWRoa0xSVGIyTFQtWFE?oc=5",
+      "pubDate": "2026-12-17T22:53:00.000Z",
+      "description": "WSJ Dollar Index Falls 0.39% to 100.47&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
+      "pubDate": "2026-12-17T21:36:41.000Z",
+      "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXN4eUdaSUdFcFJ6RmNYYUh5TENpb25JNTVqa3R5OEl1RlJiTFhqemEyNnlKdkh0cE1MOXhEU095OFBXMng1Y0dCU3YxZmdJNzRLT254VHJMSndGZlFYelA5V0RUX1pObWNkLTlVX0ZIT3FIazYtTkFJVjJxakVjZ0ZmTUdmY2ZYYmdoSW9iYXBDSnBOcXF3SkFVNTJ6dXUtdVRsNy1RSE9RaWFYNUtZNW9Cek9qNnJHeFNXdFduSQ?oc=5",
+      "pubDate": "2026-12-17T20:37:04.000Z",
+      "description": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "pubDate": "2026-12-17T20:30:00.000Z",
       "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGpZb1hEYnFtdk1JdjlLVkl1d0EtUzlDakdGR2lmVzI3OW1tVGRQM0ROQkxhN09Nb3FnZ0VJYjUwSUt4aVNHN2NId3FNc1NPZXl1QkVnRUJlNHY2ZjFFZzRiX0ZEUVlzVC04Ty1mNDVnc19Fei1QNjl1NmVpQ1RMbHlDbzNZM3BUUGF3dVBxU0FKcTJl?oc=5",
+      "pubDate": "2026-12-17T19:50:13.000Z",
+      "description": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+      "pubDate": "2026-12-17T19:08:37.000Z",
+      "description": "Gold rises from two-week low as dollar eases, Fed outlook caps gains&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Canadian dollar edges off 21-month low as oil and stocks rally",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVFpiVjlnMzR3NGtEVWlEZFA2aWtCZ0tiR2N0VC13NTExS1psa1F6Z1pCS0pDM3RoOUhwbDFaNGpmVm93YVc4U1k1X3VRbHhOeUtsT0VNSlFqRThWazFJMVI3QzgxTHFTRF9OT1FkLVlPOEdfNW9iVHhjVjdLOUlKbjdoNkFQbUd2TXJHR1VkVEtFV1RCWHRRQld4ckJJNGY4WUktbg?oc=5",
+      "pubDate": "2026-12-17T17:31:13.000Z",
+      "description": "Canadian dollar edges off 21-month low as oil and stocks rally&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Japan's yen intervention dilemma: When to act, and will it work?",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc19tOGVVZTlkOEtpOW1CSjBramliNUdqV3k5UTRpTTkwbVUtQnBJNFc2XzJGa3VvMnJmOHRPVzlFSDhGSzNMbUdrQzg1MXVibmZiUXUwbHMtb2RuSEZwdEthcFExeHB1R0s5SFllOFN1NDlOUUwyOHh2YzR2SWszLTU0SGVjZEtqNkZzWmtmbGVic1lQeF9UOVBTdFJrS1E?oc=5",
+      "pubDate": "2026-12-17T17:17:42.000Z",
+      "description": "Japan's yen intervention dilemma: When to act, and will it work?&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Dollar retreats, pound rises after BoE unexpectedly leaves rates unchanged",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5",
+      "pubDate": "2026-12-17T16:21:36.000Z",
+      "description": "Dollar retreats, pound rises after BoE unexpectedly leaves rates unchanged&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -275,6 +457,27 @@
       "source": "European Central Bank"
     },
     {
+      "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc?oc=5",
+      "pubDate": "2026-12-17T13:08:06.000Z",
+      "description": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Sterling falls as Bank of England unexpectedly holds rates steady",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3RJcF84ZE5kX2Qxb0hXNmFSRzdDMUhtOFVySkdQeVNhQXRLTDFLX1JYVWE4SDdMN1dIZ0VPMDVZUGZoTmNmSE1qNVJNWDFfMnlBZ2VnMHhsemxKNnAyako2WDl5ZHQ1U1QtS193X3BublBVV2U4TjAzeFRMc2VHNW1Sc0Y2Y0Z1S3luTXNFVWZQd25sNXBJc0pIUG5JMEVCTENOVEdBeXdudldD?oc=5",
+      "pubDate": "2026-12-17T12:48:44.000Z",
+      "description": "Sterling falls as Bank of England unexpectedly holds rates steady&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "AFRICA-FX-Most currencies expected to be stable as holiday season approaches",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa1lCakRBTnFLYm1QQVJTQko5ZGRBVGc3Rm1KcFNaVDQycGhqU0dORWxuQnFiaDR4Z0xxaU9sRjJkeDdTUUxCcTN5SzF4ZHRXbUJ0dnBqdlc0WVI3MDdsQXlDaUhzM3VyOE1sQ3lMSmYtOUtkdTRDUXhvRUxMTUdHQ1Q2V3NIMlhEUTdUVWpCa2FRcGFxbzV1S0djcHRsZnFPYjAwbGg2eEI3dWJJVm1WenF5b2hUcGxhUXBZ?oc=5",
+      "pubDate": "2026-12-17T12:18:36.000Z",
+      "description": "AFRICA-FX-Most currencies expected to be stable as holiday season approaches&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
       "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
@@ -296,6 +499,13 @@
       "source": "Bank of England"
     },
     {
+      "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkliakJJWFZXWFlBeFhRUkt5U0ZsSjlVVmRmeEw1QzZVdlBhWW43OHMyamdWNFdQNkxhcnJwMXNnVjFmYkZWMC14Q0VpV2pzb18yTTEycW13aXYtb1ZIQVFDWW1yWk9zMmI4RzFDZE5oMXc2eG9Zc085S1d3dHFnVXNLOTZYVDlXNEQ2Z2pIYU5rMFB5S2VlcUI2TkhubGJjdjhWSUI0YWRPUlMwVXBmRlB1Yw?oc=5",
+      "pubDate": "2026-12-17T09:57:58.000Z",
+      "description": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
       "title": "Developments in Real Exports and Real Imports",
       "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
@@ -303,11 +513,81 @@
       "source": "Bank of Japan"
     },
     {
+      "title": "Dollar and yen remain top safe havens heading into 2027: ITC Markets",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1BVUENPQUNfNGwwVnBFOEUxX2JpUTRFZG0wekNadkdTMi1NT0VZVDJrclZuR3lIYXlhUlNFYS1ZVVV3UmdJbWJPb284NmpXckxtREdERGtfUzVWcjQtM09FcGxuSThzOU5UMGhKaHAweEVLOVF2UjhEUmc2UDdqaGZCUHdZY2l4MzVjcHo3R3pBRWttMk9ia1hqMVJYOXFrZTJyZkVfWUlQY290anlz?oc=5",
+      "pubDate": "2026-12-17T06:43:00.000Z",
+      "description": "Dollar and yen remain top safe havens heading into 2027: ITC Markets&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWhDTXdkWi1wa01OMTZsYmx3cUprdjNJSGs4b0NTUzBBTDh1djRJaXBhVk9VNVRudWpJMUQwSzJKeE8tWHJoeWkwU3lvX3ctbHgwMjhUWVpXeWh2YlEwS3pGRS05c09lMVh1bVdLMXlwVlk4ZzhsVnJKNk9XSjNPVzQ1VXVMUW9PcE9oV2FjSk8tdVJfUmxSRWtqSmNGaFNTUnVtTktJVFN3Rzg?oc=5",
+      "pubDate": "2026-12-17T06:09:00.000Z",
+      "description": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar retreats, pound falls after Bank of England meeting",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWhLNHJQMFpiTnJkS1ZScWFZSW9yeU1YNmYtZ3dZQk1Sb01SN1UtLWdma1ZCbTBKR3oyTC11RlZqbjlUQm9Ic1BGTFR6N1ZyUmtDNm85NWQtVEc3dk1XdjJPMEdqUmx5YWVNY1lXcXY2c1hJdEpiQUNVMkx6SDk2T2J30gGHAUFVX3lxTE80OWgzX3pJd2FTOG93bXNobDh1VFlEZU4yZjl2Q1M5UkxEc2djeGJnZDQxdmMyamRWYzBMbHhXNHpoeWN5SnZqVWZVdVptbnFTdDYxMkV5NTMxdE1xak5ZTDk3WnJYb3lqX0xXaThtNUwyeVhyVkYxQWdOUG5tb013M0JkMXhZVQ?oc=5",
+      "pubDate": "2026-12-17T02:37:00.000Z",
+      "description": "Dollar retreats, pound falls after Bank of England meeting&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWF0ck55TXZfMnd3bEY1MnhWYVZya3NnejB2OHVYY3hGaEZGX05YWWczbXIwbUcxRFQ1N094cERicWhhbjFxa1ItSVUxSWdURXowR0FiaE5XSV9ucTA0d0U3TVVpVk5iMlVBSkdyLVFVTlpPSTVHcnpBM3pHVE90dFlCV0R4XzhoQ3hWWEMxb3ZLWUlKWTB6WV9ZVVdVdmVHR3plNEsxSVRzLUszd2pUdg?oc=5",
+      "pubDate": "2026-12-17T01:59:00.000Z",
+      "description": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc19pMUtUa3VZbjBpX2FMX0JOZ2NibDFYNUR0VFhJdkRmWnJqZ3lBTFFOUDdFNDQxNTlZRHZIWURTaEdNUW1YUlc3WEx4Z1lGbnFHcmNCXzVpT3lHVE90NzM0cGRJd1FKdEl5VXR5MHhIUDNCMDJkMzc4NU5VTlFQQ0JuM3N6YjJqSDdaTGo0Yw?oc=5",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "description": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
       "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUNCQU9JbHhxYmlnOVFFYkNxb1doUWlIWnJXV1BDa0RGeWNyRTRfUVhlWXlOZWtPbHJIRFUtak1OZG9sTG95bTc1c3lsR1V1bWhPOFF5TUpmZkloNFNrWHU0LVgwTHZla3cwWlBmY1N0T29zdzQ2VzFEa0NxQUpSZVJKRkFaS01YaGd4NWg0bUZuSGFIODk3Y1lUMjdpTWZf?oc=5",
+      "pubDate": "2026-12-16T22:28:00.000Z",
+      "description": "Google Agrees to Record $1 Billion Settlement Over AI for Kids&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
+      "pubDate": "2026-12-16T21:52:01.000Z",
+      "description": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
+      "title": "Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OYUp4d3E4QjlrNnhIVFJnQUYtWjlraTFUWlJIT2JRNm92Y2cxd0hOYk1ReTdqa3ZlNk11NzJOa1BiTkc3Q05xR2V4NndTVUpMME1mV2NueWFXSEZEMS1oc3Ewb3J2cElmSGxBdkNIM1RtenZGWU81QlhZOA?oc=5",
+      "pubDate": "2026-12-16T21:13:00.000Z",
+      "description": "Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
+      "pubDate": "2026-12-16T19:14:00.000Z",
+      "description": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "The Dollar Is On an AI-Fueled Bull Run",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOExscHRtd2ZFX0llbGpadUtNaTcybmxIVUUyUW5ITFp2QmV6NVBqLVdLZW1HOHlVOWh3ZVlTT2J6Vm5UVl96LTVUUDhRYjhpajVEYWxqeUhVQWNFdG0yR29uZEZmQ1pVRndUTDdPQWhhbGZvUWd6MEhHQWRoTVppbVhKOWVCSXB1NGNJT0N6aw?oc=5",
+      "pubDate": "2026-12-16T17:55:00.000Z",
+      "description": "The Dollar Is On an AI-Fueled Bull Run&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "Index-linked Treasury Stock",
@@ -338,6 +618,20 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5",
+      "pubDate": "2026-12-16T12:02:50.000Z",
+      "description": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI&nbsp;&nbsp;Bloomberg",
+      "source": "Google News"
+    },
+    {
+      "title": "Trillion Dollar Companies Will Be Mediocre Investments",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0RwQzFkVEtBQVFKeFRuUnBMRjdqWExKUnlzd1BERDVWbk5ud3d6R0RVVDhrWm1RcjZGdVZ5QW8zYXpZMGh6R0hLV0lpQ3d0UGRTTkMtb19NeGdTQkpDazR6YTZ5cDAzLUFHc1lGTFpndVNEQl9Fb3NGaGpnaDZSbnJUVHFkeFlHT2RmeC1NVzlrMzN3UE9qQ05mSmZwNGs?oc=5",
+      "pubDate": "2026-12-16T11:13:00.000Z",
+      "description": "Trillion Dollar Companies Will Be Mediocre Investments&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "Announcement of the publication of the Governor's interview transcript",
       "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
       "pubDate": "2026-12-16T10:00:00.000Z",
@@ -345,18 +639,18 @@
       "source": "Bank of England"
     },
     {
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "pubDate": "2026-12-16T08:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
+      "title": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPendXdmpEN3NveTdrUkh0ZlFlZTlIa0hybms3aFZSbzVfMjFsN3RkMkwzckZ2QnNUYkpFaHI2bXMxaE5QMC1lUWE1QXFCVTFaeUQtTzRfREpzajliaWV5Y0dwN012eDgzNGhIWmpLUHI1bU1ITXM4ekduM1h6UkRFaHlrSjRpT0IyUGhNR1RxdUcxQ0V3MnFnbmdmRFJUYVd0cVdxazVJRTZQaUR6ekNnOEZTc1Z3RWRIbmc?oc=5",
+      "pubDate": "2026-12-16T09:44:00.000Z",
+      "description": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
-      "title": "Bowman, Introductory Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
-      "pubDate": "2026-12-15T12:00:00.000Z",
-      "description": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
-      "source": "Federal Reserve"
+      "title": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3MwN0lRRVN4SUY4ak8talk3SjBxUjR1T0RMVWZuZnlLTWw5NzhPSmItQUxkWDA1MVJrdGdzeF80RUlqeDNDVENGSXV3bGZoY1BXQWNBS19lQ3haZ1NpaTR1bnA2MklfYzBQVTAwYkg3cWFyREVweG1hRXJIYThfR2J1V01RZVNOa054Q2kwdkZzRnhGZGFPTjBSekNLdW1ySkY5eU1JSVNaRF9fUXNjR0VLc2lBdw?oc=5",
+      "pubDate": "2026-12-16T08:49:00.000Z",
+      "description": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "2026-12-15 - Press release\t - Management takeover of Landqart AG",
@@ -366,163 +660,9 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Tankan (Dec.): Comprehensive Data Set",
-      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-      "pubDate": "2026-12-14T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
       "title": "ECB selects design for new euro banknotes",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
       "pubDate": "2026-12-14T16:40:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-      "pubDate": "2026-12-14T15:00:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "2026-12-14 - Data portal - Important monetary policy data, 14 December 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261214_gwd",
-      "pubDate": "2026-12-14T09:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-14 - Press release\t - SNB adjusts remuneration of sight deposits",
-      "link": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261214",
-      "pubDate": "2026-12-14T08:30:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "pubDate": "2026-12-14T08:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "2026-12-14 - Data portal - IMF SDDS Plus, 14 December 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261214_sddsplus",
-      "pubDate": "2026-12-14T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Bank of Japan Accounts (December 10)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
-      "pubDate": "2026-12-14T01:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Tankan (Dec.): Summary and Outline",
-      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
-      "pubDate": "2026-12-13T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Cook, Continuous Improvement in Financial Stability Analysis",
-      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-      "pubDate": "2026-12-11T19:15:00.000Z",
-      "description": "Speech At the New York Association for Business Economics, New York, New York",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "2026-12-11 - Press release\t - Silvan Wildhaber nominated for election to Bank Council of Swiss National Bank",
-      "link": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261211_2",
-      "pubDate": "2026-12-11T16:45:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-11 - Interview - Interview with Martin Schlegel - Die Volkswirtschaft",
-      "link": "https://www.snb.ch/en/publications/communication/interviews/int_20261211_msl",
-      "pubDate": "2026-12-11T13:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-      "pubDate": "2026-12-11T10:00:00.000Z",
-      "description": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets.",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Payments: building connections − speech by Victoria Cleland",
-      "link": "https://www.bankofengland.co.uk/speech/2026/december/victoria-cleland-cls-fx-market-leaders-shaping-fx-event-london",
-      "pubDate": "2026-12-11T10:00:00.000Z",
-      "description": "Given at CLS FX Market Leaders Shaping FX event, London",
-      "source": "Bank of England"
-    },
-    {
-      "title": "2026-12-11 - Press release\t - Direct Investment, 2025 edition",
-      "link": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261211_1",
-      "pubDate": "2026-12-11T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-11 - Statistics - Direct Investment, 2025",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/direct-investment/2026/direktinvestitionen_2025",
-      "pubDate": "2026-12-11T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-11 - Data portal - Direct Investment, 2025",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261211_fdi",
-      "pubDate": "2026-12-11T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
-      "pubDate": "2026-12-11T05:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "pubDate": "2026-12-10T16:45:00.000Z",
-      "description": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "2026-12-10 - Speech - Introductory remarks, news conference",
-      "link": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20261210_mslanmargpe",
-      "pubDate": "2026-12-10T09:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-10 - Press release\t - Monetary policy assessment of 10 December 2026",
-      "link": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
-      "pubDate": "2026-12-10T08:30:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Basic Figures on Fails (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
-      "pubDate": "2026-12-10T07:30:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Frank Elderson: Interview with Milano Finanza",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-      "pubDate": "2026-12-10T07:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
     },
@@ -532,146 +672,6 @@
       "pubDate": "2026-12-10T05:45:00.000Z",
       "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
       "source": "Reserve Bank of Australia"
-    },
-    {
-      "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
-      "pubDate": "2026-12-10T02:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
-      "pubDate": "2026-12-10T02:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Corporate Goods Price Index (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "pubDate": "2026-12-09T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "pubDate": "2026-12-09T19:00:00.000Z",
-      "description": "Federal Reserve issues FOMC statement",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "pubDate": "2026-12-09T19:00:00.000Z",
-      "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "pubDate": "2026-12-09T17:30:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "First meeting of the Systemic Resilience Council",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-      "pubDate": "2026-12-09T15:00:00.000Z",
-      "description": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system.",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Trends in the Money Market in Japan",
-      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
-      "pubDate": "2026-12-09T04:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Money Stock (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
-      "pubDate": "2026-12-08T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Philip R. Lane: Interview with Le Monde",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-      "pubDate": "2026-12-08T07:30:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
-      "pubDate": "2026-12-08T01:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-      "pubDate": "2026-12-07T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
-      "link": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
-      "pubDate": "2026-12-07T09:15:00.000Z",
-      "description": "Given at UK Policy Series: The Roadmap to Tokenised Markets",
-      "source": "Bank of England"
-    },
-    {
-      "title": "2026-12-07 - Data portal - Important monetary policy data, 7 December 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_gwd",
-      "pubDate": "2026-12-07T09:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-      "pubDate": "2026-12-07T08:30:00.000Z",
-      "description": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "source": "Bank of England"
-    },
-    {
-      "title": "2026-12-07 - Data portal - Exchange rate indices, December 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_wki",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-07 - Data portal - IMF SDDS Plus, 7 December 2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_sddsplus",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
-      "pubDate": "2026-12-07T06:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Consumption Activity Index",
-      "link": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
-      "pubDate": "2026-12-07T05:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
-      "pubDate": "2026-12-06T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
