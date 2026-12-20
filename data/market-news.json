@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-20T03:15:53.053Z",
+  "timestamp": "2026-12-20T03:21:10.201Z",
   "items": [
     {
       "title": "2026-12-20 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-20T03:14:00.000Z",
+      "pubDate": "2026-12-20T03:13:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Grace Meng reports Alphabet purchases, L3Harris stock sale",
+      "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-stock-sale-93CH-5096752",
+      "pubDate": "2026-12-20T03:01:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Blackstone Mortgage Trust CFO sells $8,858 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-cfo-sells-8858-in-stock-93CH-5096750",
+      "pubDate": "2026-12-20T03:00:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Blackstone Mortgage Trust president sells $11,558 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-president-sells-11558-in-stock-93CH-5096749",
+      "pubDate": "2026-12-20T03:00:57.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "ServiceTitan CFO David Sherry sells $81,368 in company stock",
@@ -54,34 +75,6 @@
       "title": "Ceribell CTO Raymond Woo sells $94,264 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-94264-in-company-stock-93CH-5096705",
       "pubDate": "2026-12-20T01:45:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
-      "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096687",
-      "pubDate": "2026-12-20T01:06:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "DraftKings director Jocelyn Moore sells $89,270 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/draftkings-director-jocelyn-moore-sells-89270-in-stock-93CH-5096685",
-      "pubDate": "2026-12-20T01:00:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan moves to revive options market as single-stock trading nearly doubles",
-      "link": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
-      "pubDate": "2026-12-20T00:56:30.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
-      "link": "https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
-      "pubDate": "2026-12-19T23:55:00.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -650,6 +643,13 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUNIMVNBV0c2bkRPY0JJUnpqeWdUbXVES19RMTdNdDl5MDdpX0p6SFRmdkhhOUhlbDIxN1FVN2pGdlhIblRtd0Vnc3hHS210YzZqNkFqVWk0MEFBdFRNbWVYaHFKTjBPTkx1UjZvczFfSGgtbzJEX01qNUFxbzJGQy1PX1BWbW1IRTJVc0RhV0ROZklEQzJndGFlalNac1J0aHhVei1QcjAwRUpoV3JYN01rWHVBNkl4WVRlZjh6WFZ1c28?oc=5",
       "pubDate": "2026-12-15T22:21:00.000Z",
       "description": "The WSJ Dollar Index Rises 0.03% to 100.33&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
+      "pubDate": "2026-12-15T22:12:18.000Z",
+      "description": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
