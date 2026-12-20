@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-20T01:10:53.068Z",
+  "timestamp": "2026-12-20T01:15:54.204Z",
   "items": [
     {
       "title": "2026-12-20 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-20T01:07:00.000Z",
+      "pubDate": "2026-12-20T01:11:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
+      "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096687",
+      "pubDate": "2026-12-20T01:06:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "DraftKings director Jocelyn Moore sells $89,270 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/draftkings-director-jocelyn-moore-sells-89270-in-stock-93CH-5096685",
+      "pubDate": "2026-12-20T01:00:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan moves to revive options market as single-stock trading nearly doubles",
+      "link": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
+      "pubDate": "2026-12-20T00:56:30.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
@@ -44,37 +65,9 @@
       "source": "Investing.com"
     },
     {
-      "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
-      "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096632",
-      "pubDate": "2026-12-19T23:06:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Expro CEO buys $257,625 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/expro-ceo-buys-257625-in-stock-93CH-5096627",
       "pubDate": "2026-12-19T23:01:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Arcutis Biotherapeutics director sells $152,241 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/arcutis-biotherapeutics-director-sells-152241-in-common-stock-93CH-5096628",
-      "pubDate": "2026-12-19T23:01:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BJ’s Wholesale Club CEO sells $771,644 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/bjs-wholesale-club-ceo-sells-771644-in-company-stock-93CH-5096626",
-      "pubDate": "2026-12-19T23:00:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin climbs above $47,000 as dormant wallets stir, exchange curbs tighten",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
-      "pubDate": "2026-12-19T22:57:07.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -651,6 +644,13 @@
       "pubDate": "2026-12-15T12:45:53.000Z",
       "description": "China’s Record Dollar Receipts Signal Source of Yuan Support&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Bowman, Introductory Remarks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+      "pubDate": "2026-12-15T12:00:00.000Z",
+      "description": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+      "source": "Federal Reserve"
     },
     {
       "title": "2026-12-15 - Press release\t - Management takeover of Landqart AG",
