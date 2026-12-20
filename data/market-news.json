@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-20T07:35:53.423Z",
+  "timestamp": "2026-12-20T07:41:03.747Z",
   "items": [
     {
       "title": "2026-12-20 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-20T07:26:59.000Z",
+      "pubDate": "2026-12-20T07:40:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "US Senate defeats Mufarrige to serve on Federal Trade Commission",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+      "pubDate": "2026-12-20T07:24:23.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Grace Meng reports Alphabet buys, L3Harris stock sale",
@@ -75,13 +82,6 @@
       "title": "Dropbox chief accounting officer sells $46,778 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/dropbox-chief-accounting-officer-sells-46778-in-company-stock-93CH-5096840",
       "pubDate": "2026-12-20T05:30:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
-      "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096825",
-      "pubDate": "2026-12-20T05:05:56.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -310,18 +310,18 @@
       "source": "Google News"
     },
     {
+      "title": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5",
+      "pubDate": "2026-12-18T09:03:57.000Z",
+      "description": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "ECB wage tracker at 2.7% in 2027",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
       "pubDate": "2026-12-18T09:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5",
-      "pubDate": "2026-12-18T08:46:01.000Z",
-      "description": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Bitcoin likely to remain sluggish next year after a painful 2026",
