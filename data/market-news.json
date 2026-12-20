@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-20T16:10:53.546Z",
+  "timestamp": "2026-12-20T16:15:56.252Z",
   "items": [
     {
       "title": "2026-12-20 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-20T16:06:59.000Z",
+      "pubDate": "2026-12-20T16:09:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "US Senate rejects Trump’s FTC pick as departing Republicans join Democrats",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+      "pubDate": "2026-12-20T16:06:20.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Investing.com’s stocks to watch in the week ahead: December 21–25, 2026",
@@ -68,13 +75,6 @@
       "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
       "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097148",
       "pubDate": "2026-12-20T15:06:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ceribell director sells $741,000 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ceribell-director-sells-741000-in-common-stock-93CH-5097144",
-      "pubDate": "2026-12-20T15:00:53.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -318,21 +318,21 @@
     },
     {
       "title": "Change in the Guideline for Money Market Operations",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "pubDate": "2026-12-18T03:40:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "pubDate": "2026-12-18T03:08:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -458,7 +458,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -507,7 +507,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -605,7 +605,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
