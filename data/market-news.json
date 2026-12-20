@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-20T08:10:55.565Z",
+  "timestamp": "2026-12-20T08:16:10.049Z",
   "items": [
     {
       "title": "2026-12-20 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-20T08:05:00.000Z",
+      "pubDate": "2026-12-20T08:15:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Senate confirms Trump’s CFPB choice Johnson and other nominees",
+      "link": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+      "pubDate": "2026-12-20T08:06:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cloudastructure founder sells $1,185 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/cloudastructure-founder-sells-1185-in-common-stock-93CH-5096905",
+      "pubDate": "2026-12-20T08:00:55.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool?",
@@ -33,13 +47,6 @@
       "title": "U.S. Senate confirms Trump’s CFPB pick as major workforce cuts loom",
       "link": "https://www.investing.com/news/economy-news/us-senate-confirms-trumps-cfpb-pick-as-major-workforce-cuts-loom-5096887",
       "pubDate": "2026-12-20T07:01:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Senate confirms Trump’s CFPB choice Johnson and other nominees",
-      "link": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
-      "pubDate": "2026-12-20T06:36:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -75,13 +82,6 @@
       "title": "Old Republic executive sells $277,827 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/old-republic-executive-sells-277827-in-common-stock-93CH-5096860",
       "pubDate": "2026-12-20T06:15:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846",
-      "pubDate": "2026-12-20T05:48:01.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -247,13 +247,6 @@
       "source": "Reuters"
     },
     {
-      "title": "UK dealmaking at highest since 2021 on multibillion-dollar foreign takeovers",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWWJFX3F3SkZrSm52OFFPb3d1MVFjc0J4UTlqUGUyOXJKNW8xRVV6aTVxeWF6WGFNejRqLVpTcHV3TGU4MjhMT0FEOUlJUmJoUFVYeWtUNk41R3B2czlacTZURGszS3c5aE9KaFB0SC1GdV9rUmpjR0NPRk56UzVjUmZnajVVd1ZnZG5fd1lGb2NKeGxiV2dBRXFjM2FwTE1ZZnRRajM3SERvZEVlUldJb3BRVHZKSmlOWjdKbGxlb0h1dUFD?oc=5",
-      "pubDate": "2026-12-18T16:36:10.000Z",
-      "description": "UK dealmaking at highest since 2021 on multibillion-dollar foreign takeovers&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
       "pubDate": "2026-12-18T16:29:34.000Z",
@@ -339,21 +332,21 @@
     },
     {
       "title": "Change in the Guideline for Money Market Operations",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "pubDate": "2026-12-18T03:40:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "pubDate": "2026-12-18T03:08:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -493,7 +486,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -535,7 +528,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -633,7 +626,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -650,6 +643,13 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc3ZEalljYk5obExyUEZEd1BiVDRWakE1MkNHcXQ2eVNsak5jaDY5Y2hUenRZbWVOOXN5UGhtd1hrdU9BZTdMdnhxMERhN0RxeVBEVm0zbjhQSXBka0FOZmNRNjN5RDJwRHV5UkNRUDJ1MkJKeEFocEx1SHBTelJhNUlR0gGHAUFVX3lxTFBCaEhVZzAxU3BXVjJaWVFURVo1Y3JXdUxiWDFYdDdNSTIwVlAtOWxjVlFtRDRZT28zMzZJc2UxZGo1aEt3c1FIZ3NkaXU4TEZmdTRweDhBMnl4VFhMNXd0a1IzRFZ4TnprbFJsUGZFUWxyazNyVFBOR0tJMmp4RmRMdTlnU2JfYw?oc=5",
       "pubDate": "2026-12-16T03:32:00.000Z",
       "description": "Dollar scales new heights before economic data, Swedish crown slides&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
+      "pubDate": "2026-12-15T22:12:18.000Z",
+      "description": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
