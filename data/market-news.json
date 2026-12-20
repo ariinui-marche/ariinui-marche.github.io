@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-20T05:35:43.137Z",
+  "timestamp": "2026-12-20T05:40:53.004Z",
   "items": [
     {
       "title": "2026-12-20 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-20T05:31:00.000Z",
+      "pubDate": "2026-12-20T05:34:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Dropbox chief accounting officer sells $46,778 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/dropbox-chief-accounting-officer-sells-46778-in-company-stock-93CH-5096840",
+      "pubDate": "2026-12-20T05:30:51.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
@@ -75,13 +82,6 @@
       "title": "Australia’s Home Affairs department hit as nationwide cyberattacks intensify",
       "link": "https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791",
       "pubDate": "2026-12-20T03:56:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Maplebear chief accounting officer sells $169,826 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
-      "pubDate": "2026-12-20T03:46:02.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -310,6 +310,13 @@
       "source": "Bank of England"
     },
     {
+      "title": "Zambia’s Currency Gives Up 27% Gain in Topsy-Turvy Year",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSDdOZ2VGdV9pRUhXd2pSdGFLWEhaY1hPZ1B4RjAzcGJiVmk5elI3WktlZXZLNDM0WkpRZzdKUjlBXzllYndySTRUbGRuTkE4cDdjRVBTU3p5WlVSWUNFQWZMX3NxUmFvOGdHNGQ4LXcxSlR1R1JHM1ZOR3gzTkxIUEpLMW1VZ05oQTFTODNHM1JXNmRZUmJwU0kyLWNiM2V1LU9zNFpwQUs?oc=5",
+      "pubDate": "2026-12-18T09:56:15.000Z",
+      "description": "Zambia’s Currency Gives Up 27% Gain in Topsy-Turvy Year&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
       "title": "ECB wage tracker at 2.7% in 2027",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
       "pubDate": "2026-12-18T09:00:00.000Z",
@@ -339,21 +346,21 @@
     },
     {
       "title": "Change in the Guideline for Money Market Operations",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "pubDate": "2026-12-18T03:40:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "pubDate": "2026-12-18T03:08:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -493,7 +500,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -535,7 +542,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -633,7 +640,7 @@
     },
     {
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -643,13 +650,6 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2JRZ01NNWFxRXBwSEI2TU5Pc3E1UTJMQk9aSWs5UmJzOHp1U1lqMlN3Uk9walVBeHgybFg1MGdxYl9VczhxUWtaOFVqckc0YnpWbDhlZnZ6dUZTUzktZWNpMXZZRURFT0Y5Q0loMENRM1RMbnE1QkRmRjQ0U2d6SU9B0gGHAUFVX3lxTE9TTmt5dFFxaDd2SS0zWXBfVTJrRi1iMFU5azVkM1pRbnEwcjFuVzdwYVdOYmFVTjVtZmZoeXU5WThjNEJFb3VxY29WSHJsU25Kam1yRVB1YWo1WTlMZS13VFQ0N2hzNUdJNWVMWE1JaGZnMUJJcVBpWlJPQW9mcVpIT0RldGs4OA?oc=5",
       "pubDate": "2026-12-16T03:48:00.000Z",
       "description": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar scales new heights before economic data, Swedish crown slides",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc3ZEalljYk5obExyUEZEd1BiVDRWakE1MkNHcXQ2eVNsak5jaDY5Y2hUenRZbWVOOXN5UGhtd1hrdU9BZTdMdnhxMERhN0RxeVBEVm0zbjhQSXBka0FOZmNRNjN5RDJwRHV5UkNRUDJ1MkJKeEFocEx1SHBTelJhNUlR0gGHAUFVX3lxTFBCaEhVZzAxU3BXVjJaWVFURVo1Y3JXdUxiWDFYdDdNSTIwVlAtOWxjVlFtRDRZT28zMzZJc2UxZGo1aEt3c1FIZ3NkaXU4TEZmdTRweDhBMnl4VFhMNXd0a1IzRFZ4TnprbFJsUGZFUWxyazNyVFBOR0tJMmp4RmRMdTlnU2JfYw?oc=5",
-      "pubDate": "2026-12-16T03:32:00.000Z",
-      "description": "Dollar scales new heights before economic data, Swedish crown slides&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
