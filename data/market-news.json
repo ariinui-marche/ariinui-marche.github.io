@@ -1,12 +1,40 @@
 {
-  "timestamp": "2026-12-20T18:50:54.541Z",
+  "timestamp": "2026-12-20T18:55:42.988Z",
   "items": [
     {
       "title": "2026-12-20 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-20T18:49:00.000Z",
+      "pubDate": "2026-12-20T18:52:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Uscb Financial director Howard Feinglass buys $8,540 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/uscb-financial-director-howard-feinglass-buys-8540-in-stock-93CH-5097207",
+      "pubDate": "2026-12-20T18:46:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "CrossAmerica director Justin Gannon buys $15,280 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/crossamerica-director-justin-gannon-buys-15280-in-stock-93CH-5097206",
+      "pubDate": "2026-12-20T18:45:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Robert Wolf buys $45,660 of First Trust fund shares",
+      "link": "https://www.investing.com/news/insider-trading-news/robert-wolf-buys-45660-of-first-trust-fund-shares-93CH-5097205",
+      "pubDate": "2026-12-20T18:45:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia to help develop research centre with Israel’s Sheba medical center",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
+      "pubDate": "2026-12-20T18:36:25.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Lifemd CEO Justin Schreiber buys $113,520 in common stock",
@@ -51,37 +79,16 @@
       "source": "Investing.com"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-20T17:08:48.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Alphabet purchases by Grace Meng reported in custodial accounts",
       "link": "https://www.investing.com/news/company-news/alphabet-purchases-by-grace-meng-reported-in-custodial-accounts-93CH-5097188",
       "pubDate": "2026-12-20T17:06:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Old Republic CEO Craig Smiddy sells $300,925 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/old-republic-ceo-craig-smiddy-sells-300925-in-stock-93CH-5097185",
-      "pubDate": "2026-12-20T17:01:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Atmos Energy director sells $74,023 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/atmos-energy-director-sells-74023-in-common-stock-93CH-5097184",
-      "pubDate": "2026-12-20T17:00:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Lula confirms Audo Faleiro as Brazil’s next foreign minister",
-      "link": "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
-      "pubDate": "2026-12-20T16:54:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US Senate rejects Trump’s FTC pick as departing Republicans join Democrats",
-      "link": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
-      "pubDate": "2026-12-20T16:06:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -119,13 +126,6 @@
       "pubDate": "2026-12-20T06:30:29.000Z",
       "description": "In December 2018, Bitcoin gained 26% in just nine days after months of relentless selling. Now, a similar pattern is emerging, with Bitcoin having fallen 67% from its all-time high. At the December 2018 bottom, roughly 60% of Bitcoin&#8217;",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-20T05:12:44.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "The WSJ Dollar Index Rises 0.03% to 100.33",
