@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-21T03:05:45.022Z",
+  "timestamp": "2026-12-21T03:10:56.528Z",
   "items": [
+    {
+      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-21T03:10:03.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Vanguard Australia names Renae Smith as new MD for Asia-Pacific",
       "link": "https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432",
@@ -21,13 +28,6 @@
       "pubDate": "2026-12-21T03:00:52.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T03:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
