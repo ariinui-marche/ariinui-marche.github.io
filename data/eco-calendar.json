@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T04:40:54.780Z",
+  "timestamp": "2026-12-21T04:45:57.741Z",
   "ffWeek": {
     "start": "2026-12-20T00:00:00-05:00",
     "end": "2026-12-27T05:00:00.000Z"
@@ -18105,15 +18105,6 @@
       "actual": "1.8%"
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-12-21T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%",
-      "actual": ""
-    },
-    {
       "title": "German Buba Monthly Report",
       "country": "EUR",
       "date": "2026-12-21T06:00:00-05:00",
@@ -18183,6 +18174,15 @@
       "impact": "Low",
       "forecast": "0.4%",
       "previous": "0.4%",
+      "actual": ""
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "country": "CNY",
+      "date": "2026-12-22T02:02:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%",
       "actual": ""
     },
     {
