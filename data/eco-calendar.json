@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T00:55:44.405Z",
+  "timestamp": "2026-12-21T01:01:27.644Z",
   "ffWeek": {
     "start": "2026-12-20T00:00:00-05:00",
     "end": "2026-12-27T05:00:00.000Z"
@@ -18084,7 +18084,7 @@
       "impact": "Low",
       "forecast": "3.00%",
       "previous": "3.00%",
-      "actual": ""
+      "actual": "3.00%"
     },
     {
       "title": "5-y Loan Prime Rate",
@@ -18093,7 +18093,7 @@
       "impact": "Low",
       "forecast": "3.50%",
       "previous": "3.50%",
-      "actual": ""
+      "actual": "3.50%"
     },
     {
       "title": "Credit Card Spending y/y",
