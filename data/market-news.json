@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-21T18:05:44.992Z",
+  "timestamp": "2026-12-21T18:11:15.981Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T18:00:59.000Z",
+      "pubDate": "2026-12-21T18:10:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "TSX rises despite gold slump as investors await U.S. inflation data",
+      "link": "https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383",
+      "pubDate": "2026-12-21T18:06:10.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "RH stock hits 52-week low at 56.26 USD",
+      "link": "https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-5626-usd-93CH-5098708",
+      "pubDate": "2026-12-21T18:01:03.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -14,6 +28,20 @@
       "pubDate": "2026-12-21T17:58:45.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
+    },
+    {
+      "title": "XAU Resources shares to resume trading after deal collapse",
+      "link": "https://www.investing.com/news/company-news/xau-resources-shares-to-resume-trading-after-deal-collapse-93CH-5098706",
+      "pubDate": "2026-12-21T17:56:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "ALPHEA Advances Distributed AI Infrastructure Expansion in Southeast Asia",
+      "link": "https://www.investing.com/news/press-releases/alphea-advances-distributed-ai-infrastructure-expansion-in-southeast-asia-5098699",
+      "pubDate": "2026-12-21T17:45:13.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Veterans STAND Act Clears Congress, Opening the Door to Wider ReWalk Adoption for Lifeward (NASDAQ: LFWD)",
@@ -54,34 +82,6 @@
       "title": "ANI Pharmaceuticals closes Egetis tender offer at 92% acceptance",
       "link": "https://www.investing.com/news/company-news/ani-pharmaceuticals-closes-egetis-tender-offer-at-92-acceptance-93CH-5098688",
       "pubDate": "2026-12-21T17:24:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US House to vote on sweeping chips export-control legislation",
-      "link": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
-      "pubDate": "2026-12-21T17:18:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall Street pares gains, Nasdaq flat as Anthropic drags down AI stocks",
-      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-      "pubDate": "2026-12-21T17:14:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
-      "link": "https://www.investing.com/news/stock-market-news/us-shale-deals-to-top-100-billion-in-1218-months-as-ai-and-lng-spur-bets-5098681",
-      "pubDate": "2026-12-21T17:12:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European stocks climb amid strength in tech, defense shares",
-      "link": "https://www.investing.com/news/stock-market-news/european-stocks-edge-higher-amid-strength-in-tech-defense-shares-5097687",
-      "pubDate": "2026-12-21T17:09:45.000Z",
       "description": "",
       "source": "Investing.com"
     },
