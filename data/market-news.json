@@ -1,12 +1,47 @@
 {
-  "timestamp": "2026-12-21T00:41:05.370Z",
+  "timestamp": "2026-12-21T00:45:56.100Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T00:32:59.000Z",
+      "pubDate": "2026-12-21T00:44:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+      "pubDate": "2026-12-21T00:36:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "LiveWire Group officer Erica Case sells $5,544 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/livewire-group-officer-erica-case-sells-5544-in-company-stock-93CH-5097360",
+      "pubDate": "2026-12-21T00:31:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "CrossAmerica Partners director buys $95,250 in common units",
+      "link": "https://www.investing.com/news/insider-trading-news/crossamerica-partners-director-buys-95250-in-common-units-93CH-5097359",
+      "pubDate": "2026-12-21T00:30:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bracket Wins Best Cash & FX Treasury Platform for Mid-Market Companies 2026 at TrustFinance Performance Awards",
+      "link": "https://www.investing.com/news/company-news/bracket-wins-best-cash--fx-treasury-platform-for-midmarket-companies-2026-at-trustfinance-performance-awards-5097354",
+      "pubDate": "2026-12-21T00:29:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
+      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
+      "pubDate": "2026-12-21T00:28:12.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "amd executive sells $3.17M in company stock",
@@ -51,41 +86,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "OpenAI halts experimental AI model after agents develop their own goals",
-      "link": "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322",
-      "pubDate": "2026-12-20T23:42:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ollie’s Bargain Outlet CFO sells $524,800 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ollies-bargain-outlet-cfo-sells-524800-in-common-stock-93CH-5097319",
-      "pubDate": "2026-12-20T23:31:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Triumph Financial director buys $1.5 million in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/triumph-financial-director-buys-15-million-in-common-stock-93CH-5097318",
-      "pubDate": "2026-12-20T23:30:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Atlanta Braves Holdings executive sells $253,676 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-executive-sells-253676-in-stock-93CH-5097311",
-      "pubDate": "2026-12-20T23:15:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Grace Meng reports Alphabet buys and L3Harris stock sale",
-      "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5097306",
-      "pubDate": "2026-12-20T23:01:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
       "link": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/",
       "pubDate": "2026-12-20T22:09:08.000Z",
@@ -98,6 +98,13 @@
       "pubDate": "2026-12-20T18:26:00.000Z",
       "description": "BitGo leads Coinbase, custodian of BlackRock's Bitcoin fund, by 0.8 points in the BeInCrypto Live Index's ranking of 21 crypto custodians.\nThe post BitGo Beats Coinbase, Keeper of BlackRock&#039;s Bitcoin, by 0.8 Points appeared first on Be",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-20T17:08:48.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
@@ -126,13 +133,6 @@
       "pubDate": "2026-12-20T06:30:29.000Z",
       "description": "In December 2018, Bitcoin gained 26% in just nine days after months of relentless selling. Now, a similar pattern is emerging, with Bitcoin having fallen 67% from its all-time high. At the December 2018 bottom, roughly 60% of Bitcoin&#8217;",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-20T05:12:44.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "France Drops Controversial Crypto Tax Plans From Its 2027 Budget",
