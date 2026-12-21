@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T02:44:22.471Z",
+  "timestamp": "2026-12-21T02:46:37.616Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,13 @@
       "pubDate": "2026-12-21T02:37:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "US Senate rejects Trump’s FTC pick as departing Republicans join Democrats",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+      "pubDate": "2026-12-21T02:36:20.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
@@ -98,13 +105,6 @@
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Drone attack affects two tankers off Iraq as shipping risks mount",
-      "link": "https://www.investing.com/news/economy-news/drone-attack-affects-two-tankers-off-iraq-as-shipping-risks-mount-5097407",
-      "pubDate": "2026-12-21T01:58:04.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Michael Saylor Makes a Bold Bitcoin Quantum Claim",
