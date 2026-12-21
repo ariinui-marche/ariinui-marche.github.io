@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-21T07:35:43.220Z",
+  "timestamp": "2026-12-21T07:40:52.891Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T07:30:21.000Z",
+      "pubDate": "2026-12-21T07:40:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -163,11 +163,32 @@
       "source": "Google News"
     },
     {
+      "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "pubDate": "2026-12-21T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "pubDate": "2026-12-21T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Michael Saylor Makes a Bold Bitcoin Quantum Claim",
       "link": "https://beincrypto.com/michael-saylor-bitcoin-quantum-security/",
       "pubDate": "2026-12-21T00:47:05.000Z",
       "description": "Michael Saylor has dismissed fears that quantum computers could compromise Bitcoin, pointing to Satoshi Nakamoto&#8217;s untouched early coins as evidence of the network&#8217;s cryptographic resilience. The Strategy chairman argues that th",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Statistics on Securities Financing Transactions in Japan",
+      "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "pubDate": "2026-12-20T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
@@ -317,6 +338,13 @@
       "source": "European Central Bank"
     },
     {
+      "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "pubDate": "2026-12-18T02:53:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmJqNGtYcXBkMlBKakpnaFpMSTc3NVdFWGVzOGwwbGhxdzZUSDBGNmRqUC14TndXWGVxdFBJVy1pOXBwemcya2dLNG84cnhxV2hmcjc2RVhEQmR6TVVLcFhHdmVoT3pYZWVZVTdad0ZLcHFONTN3amJYbEpySi1iYmNpZm1DNWlm0gGOAUFVX3lxTE1QeXgzNXl3eHV3LUJOVzZCa0VFNlQ3a1pNeVJaWTJWZU8zOHRxTFMwdHpZc2R2RmlPTEs5dzRUWDFsV2JuOTk4NUNXakd3aENOMHA3SnpVaFVBN1o2a21QeFBNSFFlOUhmVW9Cakl4TGtmdGlYSFdLLWlGeDl0alFFQkN5dTduZ1ViV0JudkE?oc=5",
       "pubDate": "2026-12-18T02:11:00.000Z",
@@ -443,6 +471,13 @@
       "source": "Google News"
     },
     {
+      "title": "Developments in Real Exports and Real Imports",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "pubDate": "2026-12-17T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Dollar and yen remain top safe havens heading into 2027: ITC Markets",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1BVUENPQUNfNGwwVnBFOEUxX2JpUTRFZG0wekNadkdTMi1NT0VZVDJrclZuR3lIYXlhUlNFYS1ZVVV3UmdJbWJPb284NmpXckxtREdERGtfUzVWcjQtM09FcGxuSThzOU5UMGhKaHAweEVLOVF2UjhEUmc2UDdqaGZCUHdZY2l4MzVjcHo3R3pBRWttMk9ia1hqMVJYOXFrZTJyZkVfWUlQY290anlz?oc=5",
       "pubDate": "2026-12-17T06:43:00.000Z",
@@ -483,6 +518,13 @@
       "pubDate": "2026-12-17T00:00:00.000Z",
       "description": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "pubDate": "2026-12-16T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
@@ -576,6 +618,13 @@
       "source": "Google News"
     },
     {
+      "title": "BOJ Current Account Balances by Sector (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "pubDate": "2026-12-16T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2JRZ01NNWFxRXBwSEI2TU5Pc3E1UTJMQk9aSWs5UmJzOHp1U1lqMlN3Uk9walVBeHgybFg1MGdxYl9VczhxUWtaOFVqckc0YnpWbDhlZnZ6dUZTUzktZWNpMXZZRURFT0Y5Q0loMENRM1RMbnE1QkRmRjQ0U2d6SU9B0gGHAUFVX3lxTE9TTmt5dFFxaDd2SS0zWXBfVTJrRi1iMFU5azVkM1pRbnEwcjFuVzdwYVdOYmFVTjVtZmZoeXU5WThjNEJFb3VxY29WSHJsU25Kam1yRVB1YWo1WTlMZS13VFQ0N2hzNUdJNWVMWE1JaGZnMUJJcVBpWlJPQW9mcVpIT0RldGs4OA?oc=5",
       "pubDate": "2026-12-16T03:48:00.000Z",
@@ -604,60 +653,11 @@
       "source": "Google News"
     },
     {
-      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
-      "pubDate": "2026-12-15T19:25:00.000Z",
-      "description": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "China’s Record Dollar Receipts Signal Source of Yuan Support - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3VHai1lV2toaU12aHJnLWNKRndTVjRadHIxWU1KRGFicFpMWDBZam5aUU1lZUpEdTU2UnNmWUtUM3dxV29QRzhLRFlpY0ozczRSTVBfM3dsM0JWTXhueUtmTHZoMXJLc1pLeG82VktReFNCeUNwQ2s3Zi1SZmk2VndBODVZbU5LYl9lYzRMbmRMSVU5d1ZCbUFWSmlITVNSeEZYOTlzNWZuQjZ3MTZiYQ?oc=5",
-      "pubDate": "2026-12-15T12:45:53.000Z",
-      "description": "China’s Record Dollar Receipts Signal Source of Yuan Support&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "Bowman, Introductory Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
-      "pubDate": "2026-12-15T12:00:00.000Z",
-      "description": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHRLMENqYUM0VmE0bnI5c3ZZZ2RRaW1LOEtPODBNdHlPT2JrOENUZnk0SHVCZ2VGMHhzMElHeVNfNTlrMFhGUVdXZnVXQnFKeXZFd0Vrd1hsMU85VWdvWm5ST3AxMGZURjZuN2duSm5LamxlcGtFa3NURjBIMHVpODR4VFc1bi1mZHZiNHNnbTIzVDA0M3ZEUmx0NmdOZ001YUJhX3lzTkxRUlBxNW9rM3FfNA?oc=5",
-      "pubDate": "2026-12-15T07:38:00.000Z",
-      "description": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "2026-12-15 - Press release\t - Management takeover of Landqart AG",
       "link": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261215",
       "pubDate": "2026-12-15T06:15:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHlJYmZmeUhJMFRhS1AwQ01yNUpBelhZazg4dG9LZDh3N19uVzdic0hjdmxUOGNqTlBPV2V3MkJpZ21Xa2JvMG5QbE1TRzc2VnVMZG4wRDF1Qi1aQnZ0ekgzMUZGZTZnMUlvMWw1ODNfa0k5cV9LZ2tVN2N6aWdoSWxSNHNyaHFUV08xdnhvRHBJUkpucTUwbUI2V2paeEJjb0d0V24xOGZZdGQzX3g3MHhMeEY?oc=5",
-      "pubDate": "2026-12-15T02:34:00.000Z",
-      "description": "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
-      "title": "Budget Woes And Falling Metal Prices Hit The Australian Dollar",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHdUSEtHWFF6NXhxOE5wTFJCTlVvajFpMGx3Y3BFa3RXdkhLM0pyRU1nWEZ5Tl9Fb0FGVFF2WHhpUEdXX2c5S2twYzY0VVdTWFY0OHF6YV9RWEJ1eHo1NnNGU1dOcm9RNUoySjFpc1BnMkxBSXY2X3RhTElYUWptQVJOVmphaGJveGpMd2JqcGxDYjFJeW1hX1F5eFVYQnhpdWdIUktMa3Q4c3ZHMjF6SjRQckpFSms?oc=5",
-      "pubDate": "2026-12-15T00:52:44.000Z",
-      "description": "Budget Woes And Falling Metal Prices Hit The Australian Dollar&nbsp;&nbsp;Forbes",
-      "source": "Google News"
-    },
-    {
-      "title": "Singapore Dollar Hits One-Year Low as MAS Seen Holding Policy - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1M5a3l6M2I5V1NldWJ1ZVRaODl6Q3MzT0pLUzdkemRyZU9ZTW5IbExOWl83ci00Q3hseDlIQ1UyYzdOUzM4TEV4LUNnVFR0bzVoUFNZRm94R2JDejd2b3A0SGgzWGhETFhlS2VYSVdUQ1g4eHJXM2NUblphdlp6NkU1dklGQzFCbDZtVUpMczRnNFRnNXRxRVcxRmxMZjVPRXExNFNXd05aSHJSWWc?oc=5",
-      "pubDate": "2026-12-15T00:23:00.000Z",
-      "description": "Singapore Dollar Hits One-Year Low as MAS Seen Holding Policy&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
     },
     {
       "title": "ECB selects design for new euro banknotes",
