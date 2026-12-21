@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-21T08:55:39.005Z",
+  "timestamp": "2026-12-21T09:01:27.680Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T08:47:00.000Z",
+      "pubDate": "2026-12-21T09:00:12.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "2026-12-21 - Data portal - Important monetary policy data, 21 December 2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261221_gwd",
+      "pubDate": "2026-12-21T09:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -63,6 +70,13 @@
       "pubDate": "2026-12-21T08:32:54.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Who Runs Ondo? A Delaware Court Weighed In, and ONDO Fell 16%",
+      "link": "https://beincrypto.com/ondo-founder-mother-wins-court-ruling/",
+      "pubDate": "2026-12-21T08:32:48.000Z",
+      "description": "Nate Allman founded a crypto firm that made him a billionaire, then died in May without a signed will. On Friday, a Delaware court ruled that his mother had properly named herself CEO of Ondo Finance. The decision has not ended the fight ov",
+      "source": "BeInCrypto"
     },
     {
       "title": "Why is Anglo American stock sliding today?",
@@ -205,6 +219,13 @@
       "source": "Google News"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-21T02:48:44.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
       "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
@@ -247,13 +268,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-20T17:08:48.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
       "link": "https://beincrypto.com/gold-2027-outlook-robin-brooks/",
       "pubDate": "2026-12-20T12:42:44.000Z",
@@ -265,13 +279,6 @@
       "link": "https://beincrypto.com/bitcoin-quantum-exposure-record-migration-below-30/",
       "pubDate": "2026-12-20T10:16:14.000Z",
       "description": "The share of Bitcoin exposed to potential quantum attacks has fallen below 30% following the largest migration of its kind in Bitcoin&#8217;s history. In just over two weeks, roughly $77 billion worth of Bitcoin has moved out of the categor",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
-      "link": "https://beincrypto.com/bitcoin-cycle-pattern-christmas-relief-rally/",
-      "pubDate": "2026-12-20T06:30:29.000Z",
-      "description": "In December 2018, Bitcoin gained 26% in just nine days after months of relentless selling. Now, a similar pattern is emerging, with Bitcoin having fallen 67% from its all-time high. At the December 2018 bottom, roughly 60% of Bitcoin&#8217;",
       "source": "BeInCrypto"
     },
     {
@@ -651,13 +658,6 @@
       "pubDate": "2026-12-16T08:49:00.000Z",
       "description": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "pubDate": "2026-12-16T08:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "ECB selects design for new euro banknotes",
