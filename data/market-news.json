@@ -1,38 +1,80 @@
 {
-  "timestamp": "2026-12-21T10:45:55.578Z",
+  "timestamp": "2026-12-21T10:50:52.376Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T10:42:59.000Z",
+      "pubDate": "2026-12-21T10:45:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Dollar nudges down as market awaits inflation data, minutes later this week",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
-      "pubDate": "2026-12-21T10:25:46.000Z",
-      "description": "Dollar nudges down as market awaits inflation data, minutes later this week&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Stocks post gains as investors weigh AI, inflation risks",
-      "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
-      "pubDate": "2026-12-21T10:25:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
-      "link": "https://www.investing.com/news/commodities-news/brazils-top-corn-ethanol-producers-burned-wood-from-the-amazon-rainforest-5097706",
-      "pubDate": "2026-12-21T10:24:45.000Z",
+      "title": "Bitcoin dips to $45k as ETF outflows, security fears weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+      "pubDate": "2026-12-21T10:43:48.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "Imperial Brands mulling sweetened $38 billion takeover bid",
       "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
-      "pubDate": "2026-12-21T10:24:26.000Z",
+      "pubDate": "2026-12-21T10:43:15.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "pubDate": "2026-12-21T10:43:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
+      "link": "https://www.investing.com/news/commodities-news/brazils-top-corn-ethanol-producers-burned-wood-from-the-amazon-rainforest-5097706",
+      "pubDate": "2026-12-21T10:42:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+      "link": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
+      "pubDate": "2026-12-21T10:42:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sterling today: Pound edges up as dollar eases into holiday week",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738",
+      "pubDate": "2026-12-21T10:42:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Eikon Therapeutics stock initiated at Outperform by BMO Capital on blockbuster drug potential",
+      "link": "https://www.investing.com/news/analyst-ratings/eikon-therapeutics-stock-initiated-at-outperform-by-bmo-capital-on-blockbuster-drug-potential-93CH-5097742",
+      "pubDate": "2026-12-21T10:40:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "EU investigators to arrive in Serbia to probe deadly munitions factory blast",
+      "link": "https://www.investing.com/news/economy-news/eu-investigators-to-arrive-in-serbia-to-probe-deadly-munitions-factory-blast-5097723",
+      "pubDate": "2026-12-21T10:36:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Five things to watch in markets in the week ahead",
+      "link": "https://www.investing.com/news/economy-news/five-things-to-watch-in-markets-in-the-week-ahead-5097737",
+      "pubDate": "2026-12-21T10:33:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dollar nudges down as market awaits inflation data, minutes later this week",
+      "link": "https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373",
+      "pubDate": "2026-12-21T10:30:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -42,55 +84,6 @@
       "pubDate": "2026-12-21T10:22:57.000Z",
       "description": "Six years ago, Anthropic co-founders Sam McCandlish and Dario Amodei helped publish a paper explaining how researchers could build more powerful AI models. Anyone could read it for free. On Friday, McCandlish announced that Anthropic would ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Carnival stock price target raised to $40 by Goldman Sachs on strong results",
-      "link": "https://www.investing.com/news/analyst-ratings/carnival-stock-price-target-raised-to-40-by-goldman-sachs-on-strong-results-93CH-5097727",
-      "pubDate": "2026-12-21T10:18:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stifel upgrades Dollar General stock to Buy, raises price target to $170",
-      "link": "https://www.investing.com/news/analyst-ratings/stifel-upgrades-dollar-general-stock-to-buy-raises-price-target-to-170-93CH-5097725",
-      "pubDate": "2026-12-21T10:18:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Technoprobe stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-technoprobe-stock-rallying-today-93CH-5097724",
-      "pubDate": "2026-12-21T10:18:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "EU investigators to arrive in Serbia to probe deadly munitions factory blast",
-      "link": "https://www.investing.com/news/economy-news/eu-investigators-to-arrive-in-serbia-to-probe-deadly-munitions-factory-blast-5097723",
-      "pubDate": "2026-12-21T10:18:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Evercore ISI initiates First Citizens BancShares stock at In Line, sets $2,100 target",
-      "link": "https://www.investing.com/news/analyst-ratings/evercore-isi-initiates-first-citizens-bancshares-stock-at-in-line-sets-2100-target-93CH-5097720",
-      "pubDate": "2026-12-21T10:13:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "SouthState stock initiated at Outperform by Evercore ISI with $100 target",
-      "link": "https://www.investing.com/news/analyst-ratings/southstate-stock-initiated-at-outperform-by-evercore-isi-with-100-target-93CH-5097721",
-      "pubDate": "2026-12-21T10:13:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stock positioning bounces as discretionary investors lead recovery: DB",
-      "link": "https://www.investing.com/news/stock-market-news/stock-positioning-bounces-as-discretionary-investors-lead-recovery-db-93CH-5097718",
-      "pubDate": "2026-12-21T10:12:47.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "3 US Economic Events That Could Move Bitcoin Before Christmas",
@@ -233,13 +226,6 @@
       "source": "Google News"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T02:48:44.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
       "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
@@ -280,6 +266,13 @@
       "pubDate": "2026-12-20T18:26:00.000Z",
       "description": "BitGo leads Coinbase, custodian of BlackRock's Bitcoin fund, by 0.8 points in the BeInCrypto Live Index's ranking of 21 crypto custodians.\nThe post BitGo Beats Coinbase, Keeper of BlackRock&#039;s Bitcoin, by 0.8 Points appeared first on Be",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-20T17:08:48.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Gold Futures Gain as Yields, U.S. Dollar Slip",
@@ -658,6 +651,13 @@
       "pubDate": "2026-12-16T08:49:00.000Z",
       "description": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "BOJ Current Account Balances by Sector (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "pubDate": "2026-12-16T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "ECB selects design for new euro banknotes",
