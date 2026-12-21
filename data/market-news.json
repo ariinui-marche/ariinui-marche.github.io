@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-21T21:05:45.129Z",
+  "timestamp": "2026-12-21T21:10:58.254Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T21:01:00.000Z",
+      "pubDate": "2026-12-21T21:09:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Mdxhealth Exo mdx shows 94% sensitivity in new study",
+      "link": "https://www.investing.com/news/company-news/mdxhealth-exo-mdx-shows-94-sensitivity-in-new-study-93CH-5098849",
+      "pubDate": "2026-12-21T21:04:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitdeer acquires 163-acre Texas site for 620 MW capacity",
+      "link": "https://www.investing.com/news/company-news/bitdeer-acquires-163acre-texas-site-for-620-mw-capacity-93CH-5098848",
+      "pubDate": "2026-12-21T21:04:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Alkermes names new board member, taps Lurker as chair",
+      "link": "https://www.investing.com/news/company-news/alkermes-names-new-board-member-taps-lurker-as-chair-93CH-5098847",
+      "pubDate": "2026-12-21T21:04:32.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -16,72 +37,51 @@
       "source": "Federal Reserve"
     },
     {
-      "title": "Wells Fargo names its top picks in transportation for 2027",
-      "link": "https://www.investing.com/news/stock-market-news/wells-fargo-names-its-top-picks-in-transportation-for-2027-5098812",
-      "pubDate": "2026-12-21T20:43:34.000Z",
+      "title": "Lattice Semiconductor stock hits all-time high at 190.13 USD",
+      "link": "https://www.investing.com/news/company-news/lattice-semiconductor-stock-hits-alltime-high-at-19013-usd-93CH-5098833",
+      "pubDate": "2026-12-21T20:58:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "South Korea’s Kakao Pay partners with Coinbase on won-backed stablecoin initiative",
-      "link": "https://www.investing.com/news/stock-market-news/south-koreas-kakao-pay-partners-with-coinbase-on-wonbacked-stablecoin-initiative-5097453",
-      "pubDate": "2026-12-21T20:42:41.000Z",
+      "title": "Which sector faces the clearest downside risk among US sectors in 2027?",
+      "link": "https://www.investing.com/news/stock-market-news/which-sector-faces-the-clearest-downside-risk-among-us-sectors-in-2027-93CH-5098832",
+      "pubDate": "2026-12-21T20:57:49.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Musk’s donated SpaceX shares distributed to US kids via Trump Accounts",
-      "link": "https://www.investing.com/news/stock-market-news/musks-donated-spacex-shares-distributed-to-us-kids-via-trump-accounts-5098810",
-      "pubDate": "2026-12-21T20:41:07.000Z",
+      "title": "Software buyout targets for 2027: 12 US names that fit the take-private profile",
+      "link": "https://www.investing.com/news/stock-market-news/software-buyout-targets-for-2027-12-us-names-that-fit-the-takeprivate-profile-93CH-5098831",
+      "pubDate": "2026-12-21T20:56:29.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
-      "link": "https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775",
-      "pubDate": "2026-12-21T20:36:58.000Z",
+      "title": "Freight sector outlook for 2027: XPO, CSX, and rail stocks after the cycle turn",
+      "link": "https://www.investing.com/news/stock-market-news/freight-sector-outlook-for-2027-xpo-csx-and-rail-stocks-after-the-cycle-turn-93CH-5098830",
+      "pubDate": "2026-12-21T20:56:17.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Merry but moderate: US consumers bring wellness mindset to holidays",
-      "link": "https://www.investing.com/news/stock-market-news/merry-but-moderate-us-consumers-bring-wellness-mindset-to-holidays-5097791",
-      "pubDate": "2026-12-21T20:36:41.000Z",
+      "title": "Mining stocks outlook for 2027: Kinross Gold leads on valuation",
+      "link": "https://www.investing.com/news/stock-market-news/mining-stocks-outlook-for-2027-kinross-gold-leads-on-valuation-93CH-5098829",
+      "pubDate": "2026-12-21T20:56:09.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Fate of Fed’s rate-projection chart uncertain as Warsh retools public communications",
-      "link": "https://www.investing.com/news/economy-news/fate-of-feds-rateprojection-chart-uncertain-as-warsh-retools-public-communications-5097795",
-      "pubDate": "2026-12-21T20:36:27.000Z",
+      "title": "Viking Therapeutics M&A premium debate after AbbVie’s Raynovent deal",
+      "link": "https://www.investing.com/news/stock-market-news/viking-therapeutics-ma-premium-debate-after-abbvies-raynovent-deal-93CH-5098828",
+      "pubDate": "2026-12-21T20:51:12.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "AlTi Global shares jump on buyout talks report",
-      "link": "https://www.investing.com/news/stock-market-news/alti-global-shares-jump-on-buyout-talks-report-5098808",
-      "pubDate": "2026-12-21T20:33:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Viking Therapeutics stock plummeting today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-viking-therapeutics-stock-plummeting-today-93CH-5098807",
-      "pubDate": "2026-12-21T20:31:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stifel reiterates FactSet stock Hold rating amid AI adoption gains",
-      "link": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-factset-stock-hold-rating-amid-ai-adoption-gains-93CH-5098806",
-      "pubDate": "2026-12-21T20:31:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Roblox stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-roblox-stock-surging-today-93CH-5098805",
-      "pubDate": "2026-12-21T20:31:09.000Z",
+      "title": "Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor",
+      "link": "https://www.investing.com/news/stock-market-news/cantor-fitzgerald-downgrades-four-ai-infrastructure-stocks-what-to-monitor-93CH-5098827",
+      "pubDate": "2026-12-21T20:51:00.000Z",
       "description": "",
       "source": "Investing.com"
     },
