@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-21T18:35:55.284Z",
+  "timestamp": "2026-12-21T18:40:51.552Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T18:29:00.000Z",
+      "pubDate": "2026-12-21T18:38:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -28,6 +28,13 @@
       "pubDate": "2026-12-21T18:06:10.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Arbitrum Breaks Crypto’s Sacred Rule Again to Recover Binance Funds",
+      "link": "https://beincrypto.com/arbitrum-breaks-crypto-rule-binance-hack-recovery/",
+      "pubDate": "2026-12-21T18:04:42.000Z",
+      "description": "Binance has recovered $20.51 million in cryptocurrency stolen during its October 29 hack, thanks to an intervention that challenges one of crypto&#8217;s oldest promises &#8211; &#8216;whoever holds the private keys controls the money.&#821",
+      "source": "BeInCrypto"
     },
     {
       "title": "RH stock hits 52-week low at 56.26 USD",
@@ -289,13 +296,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Dollar Retraces Its 2018 Path, and That Year Ended With a Pullback",
-      "link": "https://beincrypto.com/dollar-index-2018-path-december-pullback/",
-      "pubDate": "2026-12-21T06:24:32.000Z",
-      "description": "The dollar heads into the holidays at the point where its 2018 rally ran out of road. The US Dollar Index (DXY) has tracked that year&#8217;s path, and the next stop was a late-December drop. This time, the index sits near 106.3, just below",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWU05aURJakJNbmZGR0tBaW1kdjNFdEMybDd1QlltVXJYVUp5U1JDNE11cUpJcncyVHMwTkxKQi13YlkyUmZuWWdHODliUmRQeU0zTEpPRjVBMGl5eS0wN1VSal8zQmtFNUFlT1kzckFmS2M1TlBMYnlTeEVTVTRMZm9WVXdrODV3bjh3LXdlWkVEQXQwWEp2REVkYmlwdmVGaWVFVlRQZnJ6VGJTY0NRa0s4WEl0T3FCTzUxM3d4YmVPQQ?oc=5",
       "pubDate": "2026-12-21T05:59:21.000Z",
@@ -304,14 +304,14 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -325,7 +325,7 @@
     },
     {
       "title": "Statistics on Securities Financing Transactions in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "pubDate": "2026-12-20T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -423,7 +423,7 @@
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -563,7 +563,7 @@
     },
     {
       "title": "Developments in Real Exports and Real Imports",
-      "link": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "pubDate": "2026-12-17T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -612,7 +612,7 @@
     },
     {
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "pubDate": "2026-12-16T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
