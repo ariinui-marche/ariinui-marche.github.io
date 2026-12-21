@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-21T17:31:16.701Z",
+  "timestamp": "2026-12-21T17:35:45.655Z",
   "items": [
+    {
+      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-21T17:32:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Curis stock rating cut to Neutral by H.C. Wainwright on Nasdaq delisting, strategic review",
       "link": "https://www.investing.com/news/analyst-ratings/curis-stock-rating-cut-to-neutral-by-hc-wainwright-on-nasdaq-delisting-strategic-review-93CH-5098690",
@@ -21,13 +28,6 @@
       "pubDate": "2026-12-21T17:24:35.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T17:23:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "US House to vote on sweeping chips export-control legislation",
@@ -77,13 +77,6 @@
       "pubDate": "2026-12-21T17:08:23.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T15:46:58.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Dollar dips as improving risk appetite lifts stocks",
@@ -301,6 +294,13 @@
       "pubDate": "2026-12-21T05:59:21.000Z",
       "description": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-21T02:48:44.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
