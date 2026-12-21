@@ -1,12 +1,61 @@
 {
-  "timestamp": "2026-12-21T20:25:55.483Z",
+  "timestamp": "2026-12-21T20:31:17.065Z",
   "items": [
+    {
+      "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push",
+      "link": "https://www.investing.com/news/stock-market-news/us-lender-capital-one-to-buy-carscom-in-993-million-autofinance-push-5098341",
+      "pubDate": "2026-12-21T20:24:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Oscar Health stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-oscar-health-stock-rallying-today-93CH-5098790",
+      "pubDate": "2026-12-21T20:23:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is MARA Holdings stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-sliding-today-93CH-5098789",
+      "pubDate": "2026-12-21T20:22:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Bitdeer Technologies stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-bitdeer-technologies-stock-sliding-today-93CH-5098788",
+      "pubDate": "2026-12-21T20:22:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is WhiteFiber stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-whitefiber-stock-sliding-today-93CH-5098787",
+      "pubDate": "2026-12-21T20:22:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
       "pubDate": "2026-12-21T20:22:08.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Some Oracle executives want to shrink workforce below 100,000, report says",
+      "link": "https://www.investing.com/news/stock-market-news/some-oracle-executives-want-to-shrink-workforce-below-100000-report-says-5098781",
+      "pubDate": "2026-12-21T20:12:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary",
+      "link": "https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599",
+      "pubDate": "2026-12-21T20:06:19.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Canadian yields climb amid move to equities from bonds as 2026 winds down",
@@ -23,13 +72,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary",
-      "link": "https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599",
-      "pubDate": "2026-12-21T20:00:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
       "link": "https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775",
       "pubDate": "2026-12-21T20:00:43.000Z",
@@ -37,53 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "PACS stock hits all-time high at 51.79 USD",
-      "link": "https://www.investing.com/news/company-news/pacs-stock-hits-alltime-high-at-5179-usd-93CH-5098767",
-      "pubDate": "2026-12-21T19:58:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T19:53:17.000Z",
+      "pubDate": "2026-12-21T19:53:18.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
-    },
-    {
-      "title": "HyOrc Corp enters $91,800 convertible note agreement with Labrys Fund II",
-      "link": "https://www.investing.com/news/sec-filings/hyorc-corp-enters-91800-convertible-note-agreement-with-labrys-fund-ii-93CH-5098766",
-      "pubDate": "2026-12-21T19:52:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic launches two AI models amid safety policy backlash",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-launches-two-ai-models-amid-safety-policy-backlash-5098762",
-      "pubDate": "2026-12-21T19:48:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall St eyes fourth day of gains as Alphabet, Meta climb",
-      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
-      "pubDate": "2026-12-21T19:48:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Kaskela Law LLC Announces Shareholder Guide on Corporate Governance and Derivative Litigation",
-      "link": "https://www.investing.com/news/press-releases/kaskela-law-llc-announces-shareholder-guide-on-corporate-governance-and-derivative-litigation-5098761",
-      "pubDate": "2026-12-21T19:47:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Planet Labs co-founder sells $630,700 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/planet-labs-cofounder-sells-630700-in-common-stock-93CH-5098759",
-      "pubDate": "2026-12-21T19:46:03.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
