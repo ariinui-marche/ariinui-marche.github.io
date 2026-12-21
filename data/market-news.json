@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-21T11:50:58.996Z",
+  "timestamp": "2026-12-21T11:55:43.748Z",
   "items": [
+    {
+      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-21T11:51:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Sterling nudges up versus dollar, falls against euro",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWm5JV1pvck1wQWxBd2hqdmp1eU9jUnRpMFh5dFdVR3NoUUY2NXpsVkIzcm5FSFIycmlnOWhBcXZYQmxEaG16RHdGcGRDcEhxT2JWMk04REZfM3BTVU9IS0pRNklmNzQxbkVCVzFPdGZDNFhCb0tFS2dwemNXNVhTbjdIYWE5LXVlX0tuOU5ONGhaXzBoNmRDaVlXcmg?oc=5",
@@ -21,13 +28,6 @@
       "pubDate": "2026-12-21T11:42:41.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T11:41:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Why is X Energy stock surging today?",
@@ -226,13 +226,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Rupee trades steady as flow-spurred dollar selling blunts oil worries",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5",
-      "pubDate": "2026-12-21T05:41:27.000Z",
-      "description": "Rupee trades steady as flow-spurred dollar selling blunts oil worries&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "OpenAI Pulls the Plug on Agents That Trained an AI &#8220;Daughter&#8221;",
       "link": "https://beincrypto.com/openai-shuts-down-ai-agents-wedding/",
       "pubDate": "2026-12-21T05:26:53.000Z",
@@ -259,13 +252,6 @@
       "pubDate": "2026-12-21T03:06:00.000Z",
       "description": "Gold rises on softer dollar ahead of key U.S. inflation data&nbsp;&nbsp;CNBC",
       "source": "Google News"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T02:48:44.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
@@ -308,6 +294,13 @@
       "pubDate": "2026-12-20T22:09:08.000Z",
       "description": "Two weeks after announcing he had sold all his crypto over fears of AI, Robert Kiyosaki published a strange message on X that left thousands of followers wondering what he was trying to say. The December 19 post began with eight characters,",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-20T17:08:48.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Gold Futures Gain as Yields, U.S. Dollar Slip",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-16T12:02:50.000Z",
       "description": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Announcement of the publication of the Governor's interview transcript",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+      "pubDate": "2026-12-16T10:00:00.000Z",
+      "description": "Statement from the Bank of England",
+      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
