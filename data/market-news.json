@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-21T11:01:38.898Z",
+  "timestamp": "2026-12-21T11:05:43.948Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T10:54:59.000Z",
+      "pubDate": "2026-12-21T11:04:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "pubDate": "2026-12-21T11:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "pubDate": "2026-12-21T11:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
     },
     {
       "title": "Bitcoin dips to $45k as ETF outflows, security fears weigh",
@@ -651,20 +665,6 @@
       "pubDate": "2026-12-16T08:49:00.000Z",
       "description": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "pubDate": "2026-12-16T08:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "ECB selects design for new euro banknotes",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "pubDate": "2026-12-14T16:40:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
