@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-20T23:55:43.211Z",
+  "timestamp": "2026-12-21T00:01:37.464Z",
   "items": [
+    {
+      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-20T23:54:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Statistics on Securities Financing Transactions in Japan",
       "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "pubDate": "2026-12-20T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-20T23:48:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "NetApp accounting chief sells $437,607 in stock",
@@ -107,20 +107,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Facebook to launch bitcoin digital currency rival",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zdTg5V0VGemlFSHNYRUhSR0JYYkdDNFI5ZHdETWpYYzhyZGVocV8xbHhZeTFDZzFhMzJ4SG5UaHczaVZGV1I1U0dCcmp4cDBaaDdCOG1CV3plaE1V?oc=5",
-      "pubDate": "2026-12-20T11:42:49.000Z",
-      "description": "Facebook to launch bitcoin digital currency rival&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHloUVJ3aVlUTFpmbm5yYm12VURXWEd1aXYwejdZVUdhSjRER1FES05tOHdhTFpjaFEySE1RaEJjS3dQY3FXZ1lDbnQ5SDlYVkF3Q2pMdzBSS3d5UkZxZTNsbTdnYWUyR2RLTHdpRkYza0tTMlR1Q3lGQk01OTVSTmRua0tXeG1pRkdzclBzWkRxa2ZPQUt1QlVmVQ?oc=5",
-      "pubDate": "2026-12-20T10:35:13.000Z",
-      "description": "Gold Futures Bounce Back As U.S. Dollar Relents&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
       "link": "https://beincrypto.com/bitcoin-quantum-exposure-record-migration-below-30/",
       "pubDate": "2026-12-20T10:16:14.000Z",
@@ -189,13 +175,6 @@
       "pubDate": "2026-12-19T13:09:36.000Z",
       "description": "A US soldier was convicted after betting on the capture of Venezuela&#8217;s president Nicol&#225;s Maduro.&#160; Gannon Van Dyke allegedly profited $400,000 on Polymarket by placing a bet on Maduro&#8217;s capture before Trump announced it",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
-      "pubDate": "2026-12-19T04:18:57.000Z",
-      "description": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
@@ -363,6 +342,13 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGpZb1hEYnFtdk1JdjlLVkl1d0EtUzlDakdGR2lmVzI3OW1tVGRQM0ROQkxhN09Nb3FnZ0VJYjUwSUt4aVNHN2NId3FNc1NPZXl1QkVnRUJlNHY2ZjFFZzRiX0ZEUVlzVC04Ty1mNDVnc19Fei1QNjl1NmVpQ1RMbHlDbzNZM3BUUGF3dVBxU0FKcTJl?oc=5",
       "pubDate": "2026-12-17T19:50:13.000Z",
       "description": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
+      "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHloUVJ3aVlUTFpmbm5yYm12VURXWEd1aXYwejdZVUdhSjRER1FES05tOHdhTFpjaFEySE1RaEJjS3dQY3FXZ1lDbnQ5SDlYVkF3Q2pMdzBSS3d5UkZxZTNsbTdnYWUyR2RLTHdpRkYza0tTMlR1Q3lGQk01OTVSTmRua0tXeG1pRkdzclBzWkRxa2ZPQUt1QlVmVQ?oc=5",
+      "pubDate": "2026-12-17T19:00:00.000Z",
+      "description": "Gold Futures Bounce Back As U.S. Dollar Relents&nbsp;&nbsp;WSJ",
       "source": "Google News"
     },
     {
@@ -658,6 +644,20 @@
       "pubDate": "2026-12-15T01:41:00.000Z",
       "description": "Dollar hovers around one-year high ahead of central bank meetings&nbsp;&nbsp;CNBC",
       "source": "Google News"
+    },
+    {
+      "title": "Budget Woes And Falling Metal Prices Hit The Australian Dollar",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHdUSEtHWFF6NXhxOE5wTFJCTlVvajFpMGx3Y3BFa3RXdkhLM0pyRU1nWEZ5Tl9Fb0FGVFF2WHhpUEdXX2c5S2twYzY0VVdTWFY0OHF6YV9RWEJ1eHo1NnNGU1dOcm9RNUoySjFpc1BnMkxBSXY2X3RhTElYUWptQVJOVmphaGJveGpMd2JqcGxDYjFJeW1hX1F5eFVYQnhpdWdIUktMa3Q4c3ZHMjF6SjRQckpFSms?oc=5",
+      "pubDate": "2026-12-15T00:52:44.000Z",
+      "description": "Budget Woes And Falling Metal Prices Hit The Australian Dollar&nbsp;&nbsp;Forbes",
+      "source": "Google News"
+    },
+    {
+      "title": "Tankan (Dec.): Comprehensive Data Set",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "pubDate": "2026-12-14T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "ECB selects design for new euro banknotes",
