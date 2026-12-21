@@ -1,6 +1,41 @@
 {
-  "timestamp": "2026-12-21T11:20:58.236Z",
+  "timestamp": "2026-12-21T11:25:44.380Z",
   "items": [
+    {
+      "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-indexdriven-support-put-to-test-5097762",
+      "pubDate": "2026-12-21T11:21:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
+      "link": "https://www.investing.com/news/stock-market-news/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-teens-5097794",
+      "pubDate": "2026-12-21T11:20:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia’s troubles spur shareholder push for boardroom changes",
+      "link": "https://www.investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787",
+      "pubDate": "2026-12-21T11:20:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Exclusive-US bank regulators shelve long-awaited liquidity rules, sources say",
+      "link": "https://www.investing.com/news/economy-news/exclusiveus-bank-regulators-shelve-longawaited-liquidity-rules-sources-say-5097796",
+      "pubDate": "2026-12-21T11:20:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Merry but moderate: US consumers bring wellness mindset to holidays",
+      "link": "https://www.investing.com/news/stock-market-news/merry-but-moderate-us-consumers-bring-wellness-mindset-to-holidays-5097791",
+      "pubDate": "2026-12-21T11:20:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
@@ -9,72 +44,37 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "CKX Lands raises $1.5B via private placement tied to JPE deal",
-      "link": "https://www.investing.com/news/company-news/ckx-lands-raises-15b-via-private-placement-tied-to-jpe-deal-93CH-5097781",
-      "pubDate": "2026-12-21T11:04:56.000Z",
+      "title": "US Senate bans sexual relations between members and staff",
+      "link": "https://www.investing.com/news/economy-news/us-senate-bans-sexual-relations-between-members-and-staff-5097111",
+      "pubDate": "2026-12-21T11:19:28.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "FreeCast CEO joins Stocktwits interview on deals and financials",
-      "link": "https://www.investing.com/news/company-news/freecast-ceo-joins-stocktwits-interview-on-deals-and-financials-93CH-5097780",
-      "pubDate": "2026-12-21T11:04:54.000Z",
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+      "pubDate": "2026-12-21T11:19:12.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "NESR wins $350M coiled tubing contracts in Kuwait, North Africa",
-      "link": "https://www.investing.com/news/company-news/nesr-wins-350m-coiled-tubing-contracts-in-kuwait-north-africa-93CH-5097777",
-      "pubDate": "2026-12-21T11:04:44.000Z",
+      "title": "UK retail sales slide in December following bumper month, CBI says",
+      "link": "https://www.investing.com/news/economic-indicators/uk-retail-sales-slide-in-december-following-bumper-month-cbi-says-5097815",
+      "pubDate": "2026-12-21T11:18:59.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "DuPont to acquire Nelipak for $1.625B in all-cash deal",
-      "link": "https://www.investing.com/news/company-news/dupont-to-acquire-nelipak-for-1625b-in-allcash-deal-93CH-5097778",
-      "pubDate": "2026-12-21T11:04:44.000Z",
+      "title": "Fate of Fed’s rate-projection chart uncertain as Warsh retools public communications",
+      "link": "https://www.investing.com/news/economy-news/fate-of-feds-rateprojection-chart-uncertain-as-warsh-retools-public-communications-5097795",
+      "pubDate": "2026-12-21T11:18:40.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Hyperscale Data terminates exchange offer after minimum tender unmet",
-      "link": "https://www.investing.com/news/company-news/hyperscale-data-terminates-exchange-offer-after-minimum-tender-unmet-93CH-5097779",
-      "pubDate": "2026-12-21T11:04:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "InterDigital wins 10th injunction against Disney in HDR patent case",
-      "link": "https://www.investing.com/news/company-news/interdigital-wins-10th-injunction-against-disney-in-hdr-patent-case-93CH-5097776",
-      "pubDate": "2026-12-21T11:04:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FBRT declares Q4 dividend, expands share repurchase program",
-      "link": "https://www.investing.com/news/company-news/fbrt-declares-q4-dividend-expands-share-repurchase-program-93CH-5097775",
-      "pubDate": "2026-12-21T11:04:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bank of Portugal raises 2026 growth forecast to 2.4%",
-      "link": "https://www.investing.com/news/economy-news/bank-of-portugal-raises-2026-growth-forecast-to-24-93CH-5097773",
-      "pubDate": "2026-12-21T11:03:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "How InvestingPro spotted Cameco’s 40% decline before it happened",
-      "link": "https://www.investing.com/news/investment-ideas/how-investingpro-spotted-camecos-40-decline-before-it-happened-93CH-5097772",
-      "pubDate": "2026-12-21T11:02:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall St futures tick higher as tech rebound boost hopes for year-end rally",
-      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-      "pubDate": "2026-12-21T11:01:52.000Z",
+      "title": "Jefferies sees growing opportunities in defense space as Europe advances satellite",
+      "link": "https://www.investing.com/news/stock-market-news/jefferies-sees-growing-opportunities-in-defense-space-as-europe-advances-satellite-5097818",
+      "pubDate": "2026-12-21T11:17:59.000Z",
       "description": "",
       "source": "Investing.com"
     },
