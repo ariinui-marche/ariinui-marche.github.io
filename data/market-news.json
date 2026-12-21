@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-21T06:20:54.294Z",
+  "timestamp": "2026-12-21T06:25:46.083Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T06:15:59.000Z",
+      "pubDate": "2026-12-21T06:24:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -121,13 +121,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T02:48:44.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5",
       "pubDate": "2026-12-21T02:35:00.000Z",
@@ -189,6 +182,13 @@
       "pubDate": "2026-12-20T18:26:00.000Z",
       "description": "BitGo leads Coinbase, custodian of BlackRock's Bitcoin fund, by 0.8 points in the BeInCrypto Live Index's ranking of 21 crypto custodians.\nThe post BitGo Beats Coinbase, Keeper of BlackRock&#039;s Bitcoin, by 0.8 Points appeared first on Be",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-20T17:08:48.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
