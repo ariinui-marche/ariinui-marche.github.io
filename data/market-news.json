@@ -1,12 +1,61 @@
 {
-  "timestamp": "2026-12-21T07:45:56.638Z",
+  "timestamp": "2026-12-21T07:51:08.372Z",
   "items": [
     {
       "title": "2026-12-21 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T07:40:00.000Z",
+      "pubDate": "2026-12-21T07:49:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Altria, Japan Tobacco raise Imperial Brands bid for fourth time to £29.87 billion",
+      "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-brands-bid-for-fourth-time-to-2987-billion-5097588",
+      "pubDate": "2026-12-21T07:42:10.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Russia’s LNG output set to hold steady in 2026",
+      "link": "https://www.investing.com/news/commodities-news/russias-lng-output-set-to-hold-steady-in-2026-93CH-5097584",
+      "pubDate": "2026-12-21T07:32:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Daktronics CEO purchases $51,200 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/daktronics-ceo-purchases-51200-in-company-stock-93CH-5097582",
+      "pubDate": "2026-12-21T07:31:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Daktronics CFO buys $20,370 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/daktronics-cfo-buys-20370-in-company-stock-93CH-5097577",
+      "pubDate": "2026-12-21T07:30:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands",
+      "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
+      "pubDate": "2026-12-21T07:30:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Winchester Bancorp director buys $26,705 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/winchester-bancorp-director-buys-26705-in-stock-93CH-5097576",
+      "pubDate": "2026-12-21T07:30:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
+      "link": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5097575",
+      "pubDate": "2026-12-21T07:30:28.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Saint-Gobain sells Dahl Finland and Baltics unit to Sonepar",
@@ -23,58 +72,9 @@
       "source": "Investing.com"
     },
     {
-      "title": "Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands",
-      "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
-      "pubDate": "2026-12-21T07:24:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Jefferies resumes Sysco stock coverage with Buy on Restaurant Depot deal close",
       "link": "https://www.investing.com/news/analyst-ratings/jefferies-resumes-sysco-stock-coverage-with-buy-on-restaurant-depot-deal-close-93CH-5097571",
       "pubDate": "2026-12-21T07:22:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says",
-      "link": "https://www.investing.com/news/economy-news/boj-to-raise-rates-to-20-next-year-then-pause-excentral-bank-policymaker-says-5097568",
-      "pubDate": "2026-12-21T07:18:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asian stocks climb as Taiwan, South Korea lead gains; India slips",
-      "link": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5097437",
-      "pubDate": "2026-12-21T07:16:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-      "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
-      "pubDate": "2026-12-21T07:12:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ipsen licenses Corellia ADC in deal worth up to $880 mln",
-      "link": "https://www.investing.com/news/stock-market-news/ipsen-licenses-corellia-adc-in-deal-worth-up-to-880-mln-5097560",
-      "pubDate": "2026-12-21T07:07:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Williams Trading cuts Nike stock rating to Sell on headwinds, slashes price target to $21",
-      "link": "https://www.investing.com/news/analyst-ratings/williams-trading-cuts-nike-stock-rating-to-sell-on-headwinds-slashes-price-target-to-21-93CH-5097559",
-      "pubDate": "2026-12-21T07:07:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan stocks higher at close of trade; Nikkei 225 up 1.59%",
-      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-159-5097557",
-      "pubDate": "2026-12-21T07:05:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -156,6 +156,13 @@
       "source": "Google News"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-21T02:48:44.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5",
       "pubDate": "2026-12-21T02:35:00.000Z",
@@ -210,13 +217,6 @@
       "pubDate": "2026-12-20T18:26:00.000Z",
       "description": "BitGo leads Coinbase, custodian of BlackRock's Bitcoin fund, by 0.8 points in the BeInCrypto Live Index's ranking of 21 crypto custodians.\nThe post BitGo Beats Coinbase, Keeper of BlackRock&#039;s Bitcoin, by 0.8 Points appeared first on Be",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-20T17:08:48.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
