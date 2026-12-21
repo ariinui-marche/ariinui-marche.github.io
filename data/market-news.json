@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-21T11:10:54.328Z",
+  "timestamp": "2026-12-21T11:15:51.453Z",
   "items": [
+    {
+      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-21T11:12:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "CKX Lands raises $1.5B via private placement tied to JPE deal",
       "link": "https://www.investing.com/news/company-news/ckx-lands-raises-15b-via-private-placement-tied-to-jpe-deal-93CH-5097781",
@@ -49,13 +56,6 @@
       "pubDate": "2026-12-21T11:04:42.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T11:04:01.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Bank of Portugal raises 2026 growth forecast to 2.4%",
