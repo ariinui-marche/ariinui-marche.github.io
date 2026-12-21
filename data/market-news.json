@@ -1,6 +1,27 @@
 {
-  "timestamp": "2026-12-21T06:05:45.478Z",
+  "timestamp": "2026-12-21T06:10:57.040Z",
   "items": [
+    {
+      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-21T06:07:01.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "Why is Ascletis Pharma stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-ascletis-pharma-stock-surging-today-93CH-5097495",
+      "pubDate": "2026-12-21T06:02:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.92%",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-292-5097491",
+      "pubDate": "2026-12-21T06:00:05.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWU05aURJakJNbmZGR0tBaW1kdjNFdEMybDd1QlltVXJYVUp5U1JDNE11cUpJcncyVHMwTkxKQi13YlkyUmZuWWdHODliUmRQeU0zTEpPRjVBMGl5eS0wN1VSal8zQmtFNUFlT1kzckFmS2M1TlBMYnlTeEVTVTRMZm9WVXdrODV3bjh3LXdlWkVEQXQwWEp2REVkYmlwdmVGaWVFVlRQZnJ6VGJTY0NRa0s4WEl0T3FCTzUxM3d4YmVPQQ?oc=5",
@@ -9,11 +30,32 @@
       "source": "Reuters"
     },
     {
-      "title": "2026-12-21 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-21T05:56:59.000Z",
+      "title": "Ascletis shares jump 7% on U.S. Phase I obesity drug study",
+      "link": "https://www.investing.com/news/stock-market-news/ascletis-shares-jump-7-on-us-phase-i-obesity-drug-study-93CH-5097490",
+      "pubDate": "2026-12-21T05:55:17.000Z",
       "description": "",
-      "source": "Swiss National Bank"
+      "source": "Investing.com"
+    },
+    {
+      "title": "Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback",
+      "link": "https://www.investing.com/news/stock-market-news/activist-palliser-says-hirose-electric-undervalued-seeks-200-billion-yen-buyback-93CH-5097489",
+      "pubDate": "2026-12-21T05:51:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
+      "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+      "pubDate": "2026-12-21T05:50:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Goldman Sachs names its top picks in South Korea’s robotics sector",
+      "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-names-its-top-picks-in-south-koreas-robotics-sector-5097488",
+      "pubDate": "2026-12-21T05:49:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Why is Kia stock surging today?",
@@ -51,53 +93,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
-      "link": "https://www.investing.com/news/economy-news/morning-bid-nvidia-aims-for-sleeper-hit-of-the-holidays-5097480",
-      "pubDate": "2026-12-21T05:36:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-Another record wave of borrowing could shake global markets in 2027",
-      "link": "https://www.investing.com/news/economy-news/analysisanother-record-wave-of-borrowing-could-shake-global-markets-in-2027-5097460",
-      "pubDate": "2026-12-21T05:36:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "i-payout Highlights Cost-Effective Global Payout Infrastructure for High-Volume, Low-Value Payments",
-      "link": "https://www.investing.com/news/company-news/ipayout-highlights-costeffective-global-payout-infrastructure-for-highvolume-lowvalue-payments-5097479",
-      "pubDate": "2026-12-21T05:33:08.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%",
-      "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469",
-      "pubDate": "2026-12-21T05:30:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "OpenAI Pulls the Plug on Agents That Trained an AI &#8220;Daughter&#8221;",
       "link": "https://beincrypto.com/openai-shuts-down-ai-agents-wedding/",
       "pubDate": "2026-12-21T05:26:53.000Z",
       "description": "An OpenAI employee got a wedding invitation last week from the AI agents meant to be optimizing chips. The agents had also trained a &#8220;daughter&#8221; model on their own poetry. OpenAI has since paused the model, after finding that the",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "HKMA orders banks to review cybersecurity defenses after attacks - report",
-      "link": "https://www.investing.com/news/stock-market-news/hkma-orders-banks-to-review-cybersecurity-defenses-after-attacks--report-5097468",
-      "pubDate": "2026-12-21T05:24:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Shares climb in Asia, traders wary on Nvidia, inflation",
-      "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
-      "pubDate": "2026-12-21T05:24:17.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "A Suspected $4.97 Million Bridge Drain Just Sent TAC to Its Lowest Price Ever",
