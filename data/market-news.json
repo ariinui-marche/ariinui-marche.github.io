@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T01:20:54.731Z",
+  "timestamp": "2026-12-22T01:25:44.478Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
@@ -9,11 +9,39 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Agora CEO Bin Zhao buys $148,600 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-148600-in-company-stock-93CH-5099281",
+      "pubDate": "2026-12-22T01:15:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "DCVC funds sell $5.03 million in Agility Robotics stock",
+      "link": "https://www.investing.com/news/insider-trading-news/dcvc-funds-sell-503-million-in-agility-robotics-stock-93CH-5099280",
+      "pubDate": "2026-12-22T01:15:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Cathie Wood’s ARK sells Amazon stock, buys Archer Aviation",
+      "link": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-archer-aviation-93CH-5099279",
+      "pubDate": "2026-12-22T01:15:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sony pulls bid for Japanese lens maker Tamron",
+      "link": "https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270",
+      "pubDate": "2026-12-22T01:12:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Dollar holds ground ahead of key US inflation reading",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-      "pubDate": "2026-12-22T01:07:30.000Z",
-      "description": "Dollar holds ground ahead of key US inflation reading&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
+      "link": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+      "pubDate": "2026-12-22T01:12:20.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern",
@@ -51,46 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
-      "link": "https://www.investing.com/news/commodities-news/brazils-top-corn-ethanol-producers-burned-wood-from-the-amazon-rainforest-5097706",
-      "pubDate": "2026-12-22T01:00:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Bank of Japan Accounts (December 20)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "pubDate": "2026-12-22T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Gates Capital buys $1.46M in XBP Global Holdings stock",
-      "link": "https://www.investing.com/news/insider-trading-news/gates-capital-buys-146m-in-xbp-global-holdings-stock-93CH-5099250",
-      "pubDate": "2026-12-22T00:52:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Eric L. Oliver buys $221,836 in Cross Timbers Royalty Trust",
-      "link": "https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-221836-in-cross-timbers-royalty-trust-93CH-5099246",
-      "pubDate": "2026-12-22T00:51:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Servicetitan president sells $221,332 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/servicetitan-president-sells-221332-in-common-stock-93CH-5099244",
-      "pubDate": "2026-12-22T00:49:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Saba Capital buys $805,243 in BNY Mellon Strategic municipals",
-      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-805243-in-bny-mellon-strategic-municipals-93CH-5099242",
-      "pubDate": "2026-12-22T00:49:47.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Gold steadies as markets await US inflation data for rate clues",
@@ -664,6 +657,13 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUNCQU9JbHhxYmlnOVFFYkNxb1doUWlIWnJXV1BDa0RGeWNyRTRfUVhlWXlOZWtPbHJIRFUtak1OZG9sTG95bTc1c3lsR1V1bWhPOFF5TUpmZkloNFNrWHU0LVgwTHZla3cwWlBmY1N0T29zdzQ2VzFEa0NxQUpSZVJKRkFaS01YaGd4NWg0bUZuSGFIODk3Y1lUMjdpTWZf?oc=5",
       "pubDate": "2026-12-16T22:28:00.000Z",
       "description": "Google Agrees to Record $1 Billion Settlement Over AI for Kids&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
+      "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
+      "pubDate": "2026-12-16T21:52:01.000Z",
+      "description": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
