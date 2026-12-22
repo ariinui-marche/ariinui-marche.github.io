@@ -1,12 +1,82 @@
 {
-  "timestamp": "2026-12-22T22:25:48.375Z",
+  "timestamp": "2026-12-22T22:31:30.540Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T22:16:00.000Z",
+      "pubDate": "2026-12-22T22:30:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+      "link": "https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
+      "pubDate": "2026-12-22T22:24:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Ernexa Therapeutics appoints David Polinsky as chair of audit committee",
+      "link": "https://www.investing.com/news/sec-filings/ernexa-therapeutics-appoints-david-polinsky-as-chair-of-audit-committee-93CH-5101337",
+      "pubDate": "2026-12-22T22:24:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin surges, closing in on $49k and heading for its best day since February",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550",
+      "pubDate": "2026-12-22T22:22:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "ReAlpha Tech issues shares to former Prevu stockholders as merger payment",
+      "link": "https://www.investing.com/news/sec-filings/realpha-tech-issues-shares-to-former-prevu-stockholders-as-merger-payment-93CH-5101326",
+      "pubDate": "2026-12-22T22:20:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Earnings call transcript: SRX Global posts stronger sales in Q4 2026, shares swing",
+      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-srx-global-posts-stronger-sales-in-q4-2026-shares-swing-93CH-5101325",
+      "pubDate": "2026-12-22T22:20:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Omega Pacific closes $810K private placement first tranche",
+      "link": "https://www.investing.com/news/company-news/omega-pacific-closes-810k-private-placement-first-tranche-93CH-5101324",
+      "pubDate": "2026-12-22T22:20:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Torr Metals closes upsized C$1.95M flow-through private placement",
+      "link": "https://www.investing.com/news/company-news/torr-metals-closes-upsized-c195m-flowthrough-private-placement-93CH-5101323",
+      "pubDate": "2026-12-22T22:20:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BlackSky Technology CFO sells $77,734 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/blacksky-technology-cfo-sells-77734-in-stock-93CH-5101314",
+      "pubDate": "2026-12-22T22:16:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "ZipRecruiter president sells $174,333 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/ziprecruiter-president-sells-174333-in-company-stock-93CH-5101312",
+      "pubDate": "2026-12-22T22:16:17.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Hagerty director Robert I. Kauffman reports $2,845 stock sale",
+      "link": "https://www.investing.com/news/insider-trading-news/hagerty-director-robert-i-kauffman-reports-2845-stock-sale-93CH-5101313",
+      "pubDate": "2026-12-22T22:16:17.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Bitcoin rises 6% to $47,580",
@@ -14,76 +84,6 @@
       "pubDate": "2026-12-22T22:11:43.000Z",
       "description": "Bitcoin rises 6% to $47,580&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "FDA approves Viatris KLADGLO for moderate-to-severe acute pain",
-      "link": "https://www.investing.com/news/company-news/fda-approves-viatris-kladglo-for-moderatetosevere-acute-pain-93CH-5101269",
-      "pubDate": "2026-12-22T22:04:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Laiva Gold to list on CSE as SISU after Edgemont reverse takeover",
-      "link": "https://www.investing.com/news/company-news/laiva-gold-to-list-on-cse-as-sisu-after-edgemont-reverse-takeover-93CH-5101268",
-      "pubDate": "2026-12-22T22:04:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Enlivex announces 1-for-5 reverse stock split effective Dec. 28",
-      "link": "https://www.investing.com/news/company-news/enlivex-announces-1for5-reverse-stock-split-effective-dec-28-93CH-5101266",
-      "pubDate": "2026-12-22T22:04:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trident Digital Tech sets 100-for-1 share consolidation",
-      "link": "https://www.investing.com/news/company-news/trident-digital-tech-sets-100for1-share-consolidation-93CH-5101267",
-      "pubDate": "2026-12-22T22:04:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Shutterstock shareholders elect directors and approve executive compensation",
-      "link": "https://www.investing.com/news/sec-filings/shutterstock-shareholders-elect-directors-and-approve-executive-compensation-93CH-5101263",
-      "pubDate": "2026-12-22T22:02:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Disc Medicine legal chief Rahul Khara sells $419,032 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/disc-medicine-legal-chief-rahul-khara-sells-419032-in-stock-93CH-5101258",
-      "pubDate": "2026-12-22T22:01:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
-      "link": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
-      "pubDate": "2026-12-22T22:00:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Durant ’heartbroken’ after Nike ends lifetime contract with NBA player",
-      "link": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188",
-      "pubDate": "2026-12-22T22:00:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Global Interactive Technologies elects directors and approves equity plan at annual meeting",
-      "link": "https://www.investing.com/news/sec-filings/global-interactive-technologies-elects-directors-and-approves-equity-plan-at-annual-meeting-93CH-5101237",
-      "pubDate": "2026-12-22T21:58:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "KB Home stock drops 4% as Q4 earnings and revenue miss estimates",
-      "link": "https://www.investing.com/news/earnings/kb-home-stock-drops-4-as-q4-earnings-and-revenue-miss-estimates-5101236",
-      "pubDate": "2026-12-22T21:57:22.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "S&#038;P 500 Faces Worst Losing Streak in 85 Years",
@@ -168,13 +168,6 @@
       "pubDate": "2026-12-22T14:11:48.000Z",
       "description": "Nvidia shares fell as Congress advanced tougher China chip restrictions, pressuring artificial intelligence stocks. Reports that Chinese technology giants are turning to Intel have added another challenge for the chipmaker. Beijing has warn",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Goldco Survey With Money.com Finds More Savers Trust Gold Than Individual Stocks to Protect Wealth, Yet Fewer Than 1 in 12 Own It",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHRzd2hub1lwX18wZ1BKSVVtQm5RWEkzYm14dUJtazZVd2lzTUdJRlpjZDl6S3BjbHR1UnhDT1BkblRsYmtJSm0tZzJjYi12cnpFSV9sMEFpZ044ZHI4N0NMSThVbzZRQ2gzdS1tLXN1bHlEVGFSQTBVdElKQ1lNQk5qY3hmTXhIYnpMd3JOUldyOVVEYXc?oc=5",
-      "pubDate": "2026-12-22T14:11:06.000Z",
-      "description": "Goldco Survey With Money.com Finds More Savers Trust Gold Than Individual Stocks to Protect Wealth, Yet Fewer Than 1 in 12 Own It&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Will Bitcoin&#039;s Decline Spread to Stocks in 2027? Two Wall Street Views",
@@ -273,6 +266,13 @@
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Stock Profile information is not available at this time.",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaUJCUm1iSnJLWWdVNWNLU3EzSmVSRXQwWTM1M3dUc2ZlT280dVpIUDFfeTZjbi1Zc2F3T3o5Y3B4dEpBV1plOE4xdWh4TXhJUEp2cFdyeGZPa2c2b3hXRThkTkpzdVpjdXlRVkh3?oc=5",
+      "pubDate": "2026-12-22T04:27:55.000Z",
+      "description": "Stock Profile information is not available at this time.&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
