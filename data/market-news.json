@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-22T04:35:46.612Z",
+  "timestamp": "2026-12-22T04:40:57.771Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T04:29:00.000Z",
+      "pubDate": "2026-12-22T04:37:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -35,6 +35,13 @@
       "pubDate": "2026-12-22T04:16:22.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Gold hits near three-week low as US rate hike bets weigh",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "pubDate": "2026-12-22T04:13:20.000Z",
+      "description": "Gold hits near three-week low as US rate hike bets weigh&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote",
@@ -91,13 +98,6 @@
       "pubDate": "2026-12-22T02:40:00.000Z",
       "description": "Japan Said to See $22 Billion Forex Windfall to Fund Budget&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Gold hits near three-week low; US inflation data in focus",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-      "pubDate": "2026-12-22T02:13:55.000Z",
-      "description": "Gold hits near three-week low; US inflation data in focus&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Dollar holds ground ahead of key US inflation reading",
@@ -165,7 +165,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T19:53:22.000Z",
+      "pubDate": "2026-12-21T19:53:18.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
