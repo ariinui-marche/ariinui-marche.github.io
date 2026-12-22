@@ -1,61 +1,89 @@
 {
-  "timestamp": "2026-12-22T20:25:45.873Z",
+  "timestamp": "2026-12-22T20:31:15.342Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T20:22:59.000Z",
+      "pubDate": "2026-12-22T20:30:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+      "link": "https://www.investing.com/news/stock-market-news/crowdstrikes-439b-allstock-acquisition-of-zscaler-deal-math-synergies-and-risks-93CH-5100920",
+      "pubDate": "2026-12-22T20:21:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "JFrog stock: sentiment and valuation after an 85% rally",
+      "link": "https://www.investing.com/news/stock-market-news/jfrog-stock-sentiment-and-valuation-after-an-85-rally-93CH-5100919",
+      "pubDate": "2026-12-22T20:20:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "DoorDash-Instacart deal: risk, valuation, and what the spread signals",
+      "link": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-risk-valuation-and-what-the-spread-signals-93CH-5100918",
+      "pubDate": "2026-12-22T20:20:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Paychex earnings analysis: questions answered and next catalysts",
+      "link": "https://www.investing.com/news/stock-market-news/paychex-earnings-analysis-questions-answered-and-next-catalysts-93CH-5100917",
+      "pubDate": "2026-12-22T20:20:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Durant ’heartbroken’ after Nike ends lifetime contract with NBA player",
+      "link": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188",
+      "pubDate": "2026-12-22T20:18:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "River City Bank tops $5B in loans, joins Russell 2000 index",
+      "link": "https://www.investing.com/news/company-news/river-city-bank-tops-5b-in-loans-joins-russell-2000-index-93CH-5100913",
+      "pubDate": "2026-12-22T20:16:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "DataMeds AI interim co-CEO buys $10,900 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/datameds-ai-interim-coceo-buys-10900-in-stock-93CH-5100912",
+      "pubDate": "2026-12-22T20:15:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bluerock Homes Trust CFO buys $54,000 in preferred stock",
+      "link": "https://www.investing.com/news/insider-trading-news/bluerock-homes-trust-cfo-buys-54000-in-preferred-stock-93CH-5100911",
+      "pubDate": "2026-12-22T20:15:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dollar flat near 21-month high a day ahead of key U.S. inflation data",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
+      "pubDate": "2026-12-22T20:15:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nike weighed ending LeBron James lifetime deal over rival youth league - Bloomberg",
+      "link": "https://www.investing.com/news/stock-market-news/nike-weighed-ending-lebron-james-lifetime-deal-over-rival-youth-league--bloomberg-5100907",
+      "pubDate": "2026-12-22T20:15:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Dollar slips ahead of PCE inflation data",
-      "link": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
-      "pubDate": "2026-12-22T19:54:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "SpaceX catches Starship orbiter at launch tower in historic flight",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-catches-starship-orbiter-at-launch-tower-in-historic-flight-5100894",
-      "pubDate": "2026-12-22T19:51:47.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US CDC sets out plan to regain measles elimination status",
-      "link": "https://www.investing.com/news/stock-market-news/us-cdc-sets-out-plan-to-regain-measles-elimination-status-5100891",
-      "pubDate": "2026-12-22T19:48:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing",
-      "link": "https://www.investing.com/news/stock-market-news/mexico-watchdog-backs-vivavolaris-merger-with-conditions-to-shield-domestic-flights-pricing-5100471",
-      "pubDate": "2026-12-22T19:48:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nuveen Dividend Advantage Municipal stock hits 52-week low at $9.52",
-      "link": "https://www.investing.com/news/company-news/nuveen-dividend-advantage-municipal-stock-hits-52week-low-at-952-93CH-5100890",
-      "pubDate": "2026-12-22T19:48:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "SpaceX’s Starship lands in Texas, completing first full recovery of orbital rocket",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
-      "pubDate": "2026-12-22T19:48:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "XAI floating rate VP buys $14,330 in trust shares",
-      "link": "https://www.investing.com/news/insider-trading-news/xai-floating-rate-vp-buys-14330-in-trust-shares-93CH-5100887",
-      "pubDate": "2026-12-22T19:45:47.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+      "pubDate": "2026-12-22T19:50:10.000Z",
+      "description": "Dollar slips ahead of PCE inflation data&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
@@ -63,27 +91,6 @@
       "pubDate": "2026-12-22T19:42:37.000Z",
       "description": "Gold hits more than three-week low as energy-driven inflation fears lift yields&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
-      "link": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
-      "pubDate": "2026-12-22T19:37:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Exclusive-States must act ’right now’ to protect ICC from US sanctions, top court official says",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
-      "pubDate": "2026-12-22T19:36:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849",
-      "pubDate": "2026-12-22T19:36:37.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Beyond Bitcoin: How WEEX Expanded Into Global Markets and AI Trading in 2026",
@@ -130,7 +137,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-22T14:44:56.000Z",
+      "pubDate": "2026-12-22T14:44:57.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -252,6 +259,13 @@
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Stock Profile information is not available at this time.",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaUJCUm1iSnJLWWdVNWNLU3EzSmVSRXQwWTM1M3dUc2ZlT280dVpIUDFfeTZjbi1Zc2F3T3o5Y3B4dEpBV1plOE4xdWh4TXhJUEp2cFdyeGZPa2c2b3hXRThkTkpzdVpjdXlRVkh3?oc=5",
+      "pubDate": "2026-12-22T04:27:55.000Z",
+      "description": "Stock Profile information is not available at this time.&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
@@ -650,20 +664,6 @@
       "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "Exchange of letters between the Governor and the Chancellor",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Monetary Policy Committee dates for 2028",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
       "source": "Bank of England"
     },
     {
