@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T06:05:47.616Z",
+  "timestamp": "2026-12-22T06:11:04.572Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,62 @@
       "pubDate": "2026-12-22T06:03:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging",
+      "link": "https://beincrypto.com/ricchezza-coin-announces-global-trading-debut-biconomy/",
+      "pubDate": "2026-12-22T06:03:58.000Z",
+      "description": "Additional international exchange listings expected to follow as Ricchezza expands its global ecosystem. Ricchezza Global Holdings Inc. announces the official global trading debut of Ricchezza Coin (RICZ), the native cryptocurrency powering",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+      "link": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+      "pubDate": "2026-12-22T06:00:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Taiwan stocks lower at close of trade; Taiwan Weighted down 2.15%",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-215-5099532",
+      "pubDate": "2026-12-22T06:00:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nike ends lifetime contract with NBA star Kevin Durant",
+      "link": "https://www.investing.com/news/stock-market-news/nike-ends-lifetime-contract-with-nba-star-kevin-durant-5099188",
+      "pubDate": "2026-12-22T05:54:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
+      "pubDate": "2026-12-22T05:54:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "EU car sales jump 7.8% in November; electric cars race past petrol in 2026",
+      "link": "https://www.investing.com/news/economy-news/eu-car-sales-jump-78-in-november-electric-cars-race-past-petrol-in-2026-5099530",
+      "pubDate": "2026-12-22T05:52:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Korea&#039;s Biggest Bitcoin Treasury Firm Is Dumping Its BTC, and Its Stock Is Soaring",
+      "link": "https://beincrypto.com/bitmax-sells-bitcoin-treasury-stock-jumps/",
+      "pubDate": "2026-12-22T05:47:52.000Z",
+      "description": "Bitmax set out to copy MicroStrategy&#8217;s Bitcoin playbook in South Korea. Now it is dumping all its Bitcoin (BTC) at a steep loss, and its stock just climbed as high as Korean trading rules allow in a day. Investors have more than a Bit",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Satellogic CFO Dustin Greer buys $43,596 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/satellogic-cfo-dustin-greer-buys-43596-in-company-stock-93CH-5099528",
+      "pubDate": "2026-12-22T05:45:50.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Nike ends lifetime deal with NBA star Kevin Durant",
@@ -33,48 +89,6 @@
       "title": "Morning Bid: Congress turns up the heat on the AI trade",
       "link": "https://www.investing.com/news/economy-news/morning-bid-congress-turns-up-the-heat-on-the-ai-trade-5099519",
       "pubDate": "2026-12-22T05:36:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Global GP LLC buys $292,120 in Global Partners LP units",
-      "link": "https://www.investing.com/news/insider-trading-news/global-gp-llc-buys-292120-in-global-partners-lp-units-93CH-5099516",
-      "pubDate": "2026-12-22T05:31:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Smith & Wesson CFO sells $180,743 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/smith--wesson-cfo-sells-180743-in-company-stock-93CH-5099515",
-      "pubDate": "2026-12-22T05:30:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China summons chipmakers over threat from new US export controls, FT reports",
-      "link": "https://www.investing.com/news/economic-indicators/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports-5099513",
-      "pubDate": "2026-12-22T05:30:37.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "IMF approves $2 billion Senegal programme, waives ’deliberate’ misreporting",
-      "link": "https://www.investing.com/news/economy-news/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting-5099378",
-      "pubDate": "2026-12-22T05:30:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.17%",
-      "link": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-017-5099507",
-      "pubDate": "2026-12-22T05:30:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China’s Moonshot rolls out new lower-cost AI model",
-      "link": "https://www.investing.com/news/stock-market-news/chinas-moonshot-rolls-out-new-lowercost-ai-model-5099435",
-      "pubDate": "2026-12-22T05:28:36.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -275,13 +289,6 @@
       "source": "Bank of England"
     },
     {
-      "title": "Bitget Wins MiCA License as Binance Grows More Isolated in Europe",
-      "link": "https://beincrypto.com/bitget-mica-license-europe-austria/",
-      "pubDate": "2026-12-21T12:20:20.000Z",
-      "description": "Seven of the world&#8217;s 10 largest crypto exchanges now hold a European MiCA license, leaving Binance increasingly isolated as it prepares to close customer accounts across four EU countries. Bitget became the latest exchange to secure r",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Sterling nudges up versus dollar, falls against euro",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWm5JV1pvck1wQWxBd2hqdmp1eU9jUnRpMFh5dFdVR3NoUUY2NXpsVkIzcm5FSFIycmlnOWhBcXZYQmxEaG16RHdGcGRDcEhxT2JWMk04REZfM3BTVU9IS0pRNklmNzQxbkVCVzFPdGZDNFhCb0tFS2dwemNXNVhTbjdIYWE5LXVlX0tuOU5ONGhaXzBoNmRDaVlXcmg?oc=5",
       "pubDate": "2026-12-21T12:15:25.000Z",
@@ -308,13 +315,6 @@
       "pubDate": "2026-12-21T11:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Ready for Q-Day? Bitrue Lists Quantum-Security Tokens",
-      "link": "https://beincrypto.com/bitrue-quantum-security-tokens-fhe-naoris-listing/",
-      "pubDate": "2026-12-21T10:34:23.000Z",
-      "description": "COSTA RICA, Dec. 21, 2026 &#8212; Ready for Q-Day? Bitrue lists quantum-security tokens FHE and NAORIS, adding two more projects to its growing lineup of quantum-resistant assets. Both tokens are now available for spot and futures trading o",
-      "source": "BeInCrypto"
     },
     {
       "title": "Sibanye-Stillwater to sell some gold assets to DRDGOLD",
