@@ -1,12 +1,54 @@
 {
-  "timestamp": "2026-12-22T20:05:45.604Z",
+  "timestamp": "2026-12-22T20:10:55.414Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T19:58:00.000Z",
+      "pubDate": "2026-12-22T20:07:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Dollar slips ahead of PCE inflation data",
+      "link": "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
+      "pubDate": "2026-12-22T19:54:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SpaceX catches Starship orbiter at launch tower in historic flight",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-catches-starship-orbiter-at-launch-tower-in-historic-flight-5100894",
+      "pubDate": "2026-12-22T19:51:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US CDC sets out plan to regain measles elimination status",
+      "link": "https://www.investing.com/news/stock-market-news/us-cdc-sets-out-plan-to-regain-measles-elimination-status-5100891",
+      "pubDate": "2026-12-22T19:48:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Mexico watchdog backs Viva-Volaris merger with conditions to shield domestic flights, pricing",
+      "link": "https://www.investing.com/news/stock-market-news/mexico-watchdog-backs-vivavolaris-merger-with-conditions-to-shield-domestic-flights-pricing-5100471",
+      "pubDate": "2026-12-22T19:48:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nuveen Dividend Advantage Municipal stock hits 52-week low at $9.52",
+      "link": "https://www.investing.com/news/company-news/nuveen-dividend-advantage-municipal-stock-hits-52week-low-at-952-93CH-5100890",
+      "pubDate": "2026-12-22T19:48:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SpaceX’s Starship lands in Texas, completing first full recovery of orbital rocket",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
+      "pubDate": "2026-12-22T19:48:20.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "XAI floating rate VP buys $14,330 in trust shares",
@@ -40,48 +82,6 @@
       "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
       "link": "https://www.investing.com/news/stock-market-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-5100849",
       "pubDate": "2026-12-22T19:36:37.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-5100560",
-      "pubDate": "2026-12-22T19:36:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic’s AI oversight gaps flagged by independent evaluator",
-      "link": "https://www.investing.com/news/stock-market-news/anthropics-ai-oversight-gaps-flagged-by-independent-evaluator-5100874",
-      "pubDate": "2026-12-22T19:33:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
-      "link": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
-      "pubDate": "2026-12-22T19:32:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nasdaq sheds over 1% as new U.S. chip export curbs dent year-end rally hopes",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
-      "pubDate": "2026-12-22T19:22:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Unum Group stock hits 52-week low at $18.30",
-      "link": "https://www.investing.com/news/company-news/unum-group-stock-hits-52week-low-at-1830-93CH-5100864",
-      "pubDate": "2026-12-22T19:21:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "SharkNinja shares drop after FDA flags LED mask safety concerns",
-      "link": "https://www.investing.com/news/stock-market-news/sharkninja-shares-drop-after-fda-flags-led-mask-safety-concerns-5100863",
-      "pubDate": "2026-12-22T19:21:19.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -125,13 +125,6 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGxZN0xkNHdKVGNjNlQ0cWE1MThsYXB2OUxrWm8tckZTVVRMUUZjRFF4Q2w1NmtxUlF0MGFMZFJwLXJpcmhZNTVhTk9oYkNpbmdPNEh4MDV5d0NCMnU2TVY0UDR1QkF2YllQaF8zNkt0WE9TWnNMbzlSX0JwMUU1WTBTTFZxNHRsbXV5YmtocS1PWTBvbmdKZGs0Q2FmY01xZENaN013VG1CRzViY2dmd25wYW83SEU?oc=5",
       "pubDate": "2026-12-22T16:03:37.000Z",
       "description": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Dollar slips ahead of inflation data",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-      "pubDate": "2026-12-22T15:19:07.000Z",
-      "description": "Dollar slips ahead of inflation data&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -259,13 +252,6 @@
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Stock Profile information is not available at this time.",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaUJCUm1iSnJLWWdVNWNLU3EzSmVSRXQwWTM1M3dUc2ZlT280dVpIUDFfeTZjbi1Zc2F3T3o5Y3B4dEpBV1plOE4xdWh4TXhJUEp2cFdyeGZPa2c2b3hXRThkTkpzdVpjdXlRVkh3?oc=5",
-      "pubDate": "2026-12-22T04:27:55.000Z",
-      "description": "Stock Profile information is not available at this time.&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
@@ -664,6 +650,20 @@
       "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "Exchange of letters between the Governor and the Chancellor",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Monetary Policy Committee dates for 2028",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
       "source": "Bank of England"
     },
     {
