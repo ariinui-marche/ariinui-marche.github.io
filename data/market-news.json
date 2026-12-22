@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-22T17:50:56.597Z",
+  "timestamp": "2026-12-22T17:55:44.802Z",
   "items": [
+    {
+      "title": "2026-12-22 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-22T17:51:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Perma-Fix Environmental receives first Hanford waste task order valued at $5.3 million",
       "link": "https://www.investing.com/news/sec-filings/permafix-environmental-receives-first-hanford-waste-task-order-valued-at-53-million-93CH-5100738",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-22T17:42:21.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-22 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T17:41:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "American Healthcare REIT stock hits all-time high at 64.67 USD",
