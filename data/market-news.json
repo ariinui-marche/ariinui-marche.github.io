@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-22T03:05:45.394Z",
+  "timestamp": "2026-12-22T03:10:57.132Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T03:03:00.000Z",
+      "pubDate": "2026-12-22T03:01:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Neil Subin buys $2.5 million of Optimum Communications stock",
+      "link": "https://www.investing.com/news/insider-trading-news/neil-subin-buys-25-million-of-optimum-communications-stock-93CH-5099364",
+      "pubDate": "2026-12-22T02:45:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Protagonist Therapeutics CEO sells $920,066 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/protagonist-therapeutics-ceo-sells-920066-in-company-stock-93CH-5099363",
+      "pubDate": "2026-12-22T02:45:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Ultragenyx interim CEO Howard Horn sells $87,040 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/ultragenyx-interim-ceo-howard-horn-sells-87040-in-stock-93CH-5099362",
+      "pubDate": "2026-12-22T02:45:52.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Binance Irish holding company reports €2.8 billion pre-tax profit",
@@ -54,27 +75,6 @@
       "title": "Dorman Products director Steven L Berman sells $365,708 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-l-berman-sells-365708-in-stock-93CH-5099334",
       "pubDate": "2026-12-22T02:16:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Natera director Jonathan Sheena sells $480,052 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/natera-director-jonathan-sheena-sells-480052-in-stock-93CH-5099333",
-      "pubDate": "2026-12-22T02:16:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dorman Products director Steven L. Berman sells $992,294 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-l-berman-sells-992294-in-stock-93CH-5099332",
-      "pubDate": "2026-12-22T02:15:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Tamron shares plunge 17% after Sony scraps takeover proposal",
-      "link": "https://www.investing.com/news/stock-market-news/tamron-shares-plunge-17-after-sony-scraps-takeover-proposal-5099324",
-      "pubDate": "2026-12-22T02:14:21.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -151,7 +151,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T19:53:22.000Z",
+      "pubDate": "2026-12-21T19:53:18.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
