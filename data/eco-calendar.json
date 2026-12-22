@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T09:25:49.491Z",
+  "timestamp": "2026-12-22T09:31:19.593Z",
   "ffWeek": {
     "start": "2026-12-20T00:00:00-05:00",
     "end": "2026-12-27T05:00:00.000Z"
@@ -18845,6 +18845,26 @@
       "impact": "High",
       "forecast": "",
       "previous": "0.3%",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "S&P Global Manufacturing PMI Flash",
+      "country": "GBP",
+      "date": "2027-01-22T09:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "S&P Global Services PMI Flash",
+      "country": "GBP",
+      "date": "2027-01-22T09:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
       "actual": "",
       "src": "tv"
     }
