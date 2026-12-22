@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-22T04:45:55.170Z",
+  "timestamp": "2026-12-22T04:50:57.202Z",
   "items": [
+    {
+      "title": "2026-12-22 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-22T04:46:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Australia’s central bank says policy needs to stay restrictive for a time",
       "link": "https://www.investing.com/news/economy-news/australias-central-bank-says-policy-needs-to-stay-restrictive-for-a-time-5099466",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-22T04:42:21.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-22 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T04:37:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
