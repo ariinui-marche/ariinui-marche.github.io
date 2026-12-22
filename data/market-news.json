@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-22T10:45:58.467Z",
+  "timestamp": "2026-12-22T10:50:56.840Z",
   "items": [
+    {
+      "title": "2026-12-22 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-22T10:49:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Bitcoin pinned at $45,000 as ETF outflows continue",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550",
       "pubDate": "2026-12-22T10:42:43.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-22 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T10:40:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Exclusive-WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
@@ -49,6 +49,13 @@
       "pubDate": "2026-12-22T10:30:54.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom",
+      "link": "https://beincrypto.com/xerox-stock-rally-ai-cyberattack-fears/",
+      "pubDate": "2026-12-22T10:30:47.000Z",
+      "description": "Xerox stock surged 42.67% Monday as fears over AI-driven cyberattacks revived demand for paper backups, turning a struggling printer maker into an unexpected market winner. The rally also exposed how short positioning and fragile fundamenta",
+      "source": "BeInCrypto"
     },
     {
       "title": "Exclusive-Italy widens VAT crackdown to Spotify, TikTok and Google",
@@ -240,13 +247,6 @@
       "source": "Reuters"
     },
     {
-      "title": "SpaceX Stock Reaches 9.2 Million Kids as Trump Accounts Expand",
-      "link": "https://beincrypto.com/spacex-stock-giveaway-trump-accounts/",
-      "pubDate": "2026-12-21T21:50:48.000Z",
-      "description": "SpaceX has given stock to 9.2 million children through Trump Accounts, while Elon Musk added a personal share to each eligible account in a landmark giveaway. The move creates an early ownership stake in the private aerospace company and co",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "pubDate": "2026-12-21T21:00:00.000Z",
@@ -270,7 +270,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T19:53:18.000Z",
+      "pubDate": "2026-12-21T19:53:17.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
