@@ -1,12 +1,75 @@
 {
-  "timestamp": "2026-12-22T12:05:48.593Z",
+  "timestamp": "2026-12-22T12:10:57.103Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T11:56:00.000Z",
+      "pubDate": "2026-12-22T12:04:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Capital Economics lists key economic risks to watch in 2027",
+      "link": "https://www.investing.com/news/economy-news/capital-economics-lists-key-economic-risks-to-watch-in-2027-5100048",
+      "pubDate": "2026-12-22T12:02:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "H.C. Wainwright initiates General Fusion stock with Buy, $10 target",
+      "link": "https://www.investing.com/news/analyst-ratings/hc-wainwright-initiates-general-fusion-stock-with-buy-10-target-93CH-5100022",
+      "pubDate": "2026-12-22T11:52:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Evaxion Biotech stock Buy rating reiterated on new MSD research deal",
+      "link": "https://www.investing.com/news/analyst-ratings/evaxion-biotech-stock-buy-rating-reiterated-on-new-msd-research-deal-93CH-5100020",
+      "pubDate": "2026-12-22T11:52:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "H.C. Wainwright reiterates Emergent BioSolutions stock Buy on Saudi approval",
+      "link": "https://www.investing.com/news/analyst-ratings/hc-wainwright-reiterates-emergent-biosolutions-stock-buy-on-saudi-approval-93CH-5100021",
+      "pubDate": "2026-12-22T11:52:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Autolus stock price target maintained at $10 by H.C. Wainwright on revenue beat",
+      "link": "https://www.investing.com/news/analyst-ratings/autolus-stock-price-target-maintained-at-10-by-hc-wainwright-on-revenue-beat-93CH-5100019",
+      "pubDate": "2026-12-22T11:52:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lifeward stock Buy rating maintained by H.C. Wainwright on Numotion deal",
+      "link": "https://www.investing.com/news/analyst-ratings/lifeward-stock-buy-rating-maintained-by-hc-wainwright-on-numotion-deal-93CH-5100018",
+      "pubDate": "2026-12-22T11:52:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Brookfield Renewable Partners reorganizes, new shares to begin NYSE and TSX trading",
+      "link": "https://www.investing.com/news/sec-filings/brookfield-renewable-partners-reorganizes-new-shares-to-begin-nyse-and-tsx-trading-93CH-5100017",
+      "pubDate": "2026-12-22T11:52:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Do new U.S. chip export controls create a buy setup or more risk?",
+      "link": "https://www.investing.com/news/stock-market-news/do-new-us-chip-export-controls-create-a-buy-setup-or-more-risk-93CH-5100016",
+      "pubDate": "2026-12-22T11:51:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Santa Rally on hold? U.S. equity bears refuse to back down",
+      "link": "https://www.investing.com/news/stock-market-news/santa-rally-on-hold-us-equity-bears-refuse-to-back-down-5100014",
+      "pubDate": "2026-12-22T11:49:31.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Dollar Looks Overvalued Against Euro and Sterling",
@@ -16,51 +79,9 @@
       "source": "Google News"
     },
     {
-      "title": "Greenland wants prosperity payoff from US and Danish military buildup",
-      "link": "https://www.investing.com/news/economic-indicators/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup-5099994",
-      "pubDate": "2026-12-22T11:42:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-Chastened by the US midterms, data center industry tries to win over wary Americans",
-      "link": "https://www.investing.com/news/stock-market-news/analysischastened-by-the-us-midterms-data-center-industry-tries-to-win-over-wary-americans-5099958",
-      "pubDate": "2026-12-22T11:42:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Hartford Financial stock rating upgraded to Strong Buy by Raymond James on workers’ comp outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/hartford-financial-stock-rating-upgraded-to-strong-buy-by-raymond-james-on-workers-comp-outlook-93CH-5099990",
-      "pubDate": "2026-12-22T11:41:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Mercury General stock rating downgraded by Raymond James on California regulatory shift",
-      "link": "https://www.investing.com/news/analyst-ratings/mercury-general-stock-rating-downgraded-by-raymond-james-on-california-regulatory-shift-93CH-5099989",
-      "pubDate": "2026-12-22T11:40:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Brazil police carry out searches in money-laundering probe involving Flavio Bolsonaro, sources say",
-      "link": "https://www.investing.com/news/economy-news/brazil-police-conduct-raids-in-probe-involving-flavio-bolsonaro-sources-say-5099872",
-      "pubDate": "2026-12-22T11:36:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BofA’s 2026 Santa Rally playbook: Signals and S&P 500 levels to watch",
-      "link": "https://www.investing.com/news/stock-market-news/bofas-2026-santa-rally-playbook-signals-and-sp-500-levels-to-watch-5099978",
-      "pubDate": "2026-12-22T11:35:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Raymond James cuts Chubb stock rating, lowers price target to $400",
-      "link": "https://www.investing.com/news/analyst-ratings/raymond-james-cuts-chubb-stock-rating-lowers-price-target-to-400-93CH-5099977",
-      "pubDate": "2026-12-22T11:34:55.000Z",
+      "title": "FDA accepts Merck-Moderna melanoma therapy application for review",
+      "link": "https://www.investing.com/news/company-news/fda-accepts-merckmoderna-melanoma-therapy-application-for-review-93CH-5100011",
+      "pubDate": "2026-12-22T11:48:35.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -70,27 +91,6 @@
       "pubDate": "2026-12-22T11:29:21.000Z",
       "description": "Sterling nudges higher as traders process latest UK data&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "International Paper completes delisting from London Stock Exchange",
-      "link": "https://www.investing.com/news/sec-filings/international-paper-completes-delisting-from-london-stock-exchange-93CH-5099966",
-      "pubDate": "2026-12-22T11:27:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is FMC stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-fmc-stock-sliding-today-93CH-5099965",
-      "pubDate": "2026-12-22T11:24:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Paradium.AI reports results of annual shareholder meeting and director elections",
-      "link": "https://www.investing.com/news/sec-filings/paradiumai-reports-results-of-annual-shareholder-meeting-and-director-elections-93CH-5099964",
-      "pubDate": "2026-12-22T11:24:04.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Gold extends losses as dollar firms ahead of US inflation data",
