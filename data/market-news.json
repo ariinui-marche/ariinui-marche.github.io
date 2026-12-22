@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-22T21:35:44.151Z",
+  "timestamp": "2026-12-22T21:40:59.273Z",
   "items": [
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T21:28:00.000Z",
+      "pubDate": "2026-12-22T21:37:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Bitcoin rises 6% to $47,580",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
+      "pubDate": "2026-12-22T21:30:06.000Z",
+      "description": "Bitcoin rises 6% to $47,580&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Colombia stocks higher at close of trade; COLCAP up 0.64%",
@@ -158,7 +165,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-22T14:44:56.000Z",
+      "pubDate": "2026-12-22T14:44:57.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -266,6 +273,13 @@
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Stock Profile information is not available at this time.",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaUJCUm1iSnJLWWdVNWNLU3EzSmVSRXQwWTM1M3dUc2ZlT280dVpIUDFfeTZjbi1Zc2F3T3o5Y3B4dEpBV1plOE4xdWh4TXhJUEp2cFdyeGZPa2c2b3hXRThkTkpzdVpjdXlRVkh3?oc=5",
+      "pubDate": "2026-12-22T04:27:55.000Z",
+      "description": "Stock Profile information is not available at this time.&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
@@ -651,20 +665,6 @@
       "pubDate": "2026-12-17T14:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
-    },
-    {
-      "title": "Monetary policy decisions",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "pubDate": "2026-12-17T13:15:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
