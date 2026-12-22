@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-22T04:55:51.848Z",
+  "timestamp": "2026-12-22T05:01:41.126Z",
   "items": [
+    {
+      "title": "Indicators for Core CPI",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "pubDate": "2026-12-22T05:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
     {
       "title": "2026-12-22 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T04:47:00.000Z",
+      "pubDate": "2026-12-22T04:57:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-17T00:00:00.000Z",
       "description": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
-      "pubDate": "2026-12-16T23:50:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Appointments to the Payments System Board",
