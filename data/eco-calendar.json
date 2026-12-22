@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T06:55:44.745Z",
+  "timestamp": "2026-12-22T07:01:33.600Z",
   "ffWeek": {
     "start": "2026-12-20T00:00:00-05:00",
     "end": "2026-12-27T05:00:00.000Z"
@@ -18156,7 +18156,7 @@
       "impact": "Low",
       "forecast": "-20.1B",
       "previous": "-19.9B",
-      "actual": ""
+      "actual": "-14.0B"
     },
     {
       "title": "Final GDP q/q",
@@ -18165,7 +18165,7 @@
       "impact": "Low",
       "forecast": "0.7%",
       "previous": "0.7%",
-      "actual": ""
+      "actual": "0.6%"
     },
     {
       "title": "Public Sector Net Borrowing",
@@ -18174,7 +18174,7 @@
       "impact": "Low",
       "forecast": "10.9B",
       "previous": "17.0B",
-      "actual": ""
+      "actual": "8.7B"
     },
     {
       "title": "Revised Business Investment q/q",
@@ -18183,7 +18183,7 @@
       "impact": "Low",
       "forecast": "0.4%",
       "previous": "0.4%",
-      "actual": ""
+      "actual": "2.4%"
     },
     {
       "title": "Foreign Direct Investment ytd/y",
@@ -18835,6 +18835,16 @@
       "impact": "High",
       "forecast": "",
       "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Retail Sales MoM",
+      "country": "GBP",
+      "date": "2027-01-22T07:00:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.3%",
       "actual": "",
       "src": "tv"
     }
