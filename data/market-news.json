@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-22T05:05:46.301Z",
+  "timestamp": "2026-12-22T05:10:57.532Z",
   "items": [
+    {
+      "title": "2026-12-22 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-22T05:05:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Chewy CFO Christopher Deppe sells $388,800 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/chewy-cfo-christopher-deppe-sells-388800-in-company-stock-93CH-5099490",
@@ -28,13 +35,6 @@
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "2026-12-22 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-22T04:56:01.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
@@ -172,7 +172,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-21T19:53:22.000Z",
+      "pubDate": "2026-12-21T19:53:18.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
