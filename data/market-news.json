@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-23T19:31:14.409Z",
+  "timestamp": "2026-12-23T19:35:45.274Z",
   "items": [
+    {
+      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-23T19:33:01.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "US weekly jobless claims unchanged at historically low levels",
       "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428",
       "pubDate": "2026-12-23T19:24:20.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T19:24:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Canada’s economy rebounds in October as oil and manufacturing offset trade lull",
@@ -224,13 +224,6 @@
       "pubDate": "2026-12-23T06:48:42.000Z",
       "description": "Dollar may wrong-foot bears again in 2027, investors say&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHlpMlhkc0tqbzJKcTBqTHh2ZHpQQjNQWF9Lcm5neE53Z0NXVTJtTXRmZmtNdzhBNkstV2tmSURlMlBwQUpEZG02TDVGLXhqRjQtakhOb0g5cm5xOUhWcFFZbjZocFllTGplbTRNMWZIVW9MX0tyeVRWSXJ3NUhlZkNtM2NmdUUzX1J0RFdDM19zSDhkWjRj?oc=5",
-      "pubDate": "2026-12-23T01:06:52.000Z",
-      "description": "WSJ Dollar Index Rises 0.69% This Week to 100.65&nbsp;&nbsp;WSJ",
-      "source": "Google News"
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T15:00:00.000Z",
       "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
       "source": "Bank of England"
+    },
+    {
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "pubDate": "2026-12-17T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
