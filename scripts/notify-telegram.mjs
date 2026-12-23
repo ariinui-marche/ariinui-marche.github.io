@@ -56,6 +56,7 @@ const sw = rd('sweeps.json'), stateFile = `${OUT}/alerts-state.json`;
 const nowFile = `${OUT}/now.json`, KIND = { Y: 'Yellow' }, alerted = new Map();
 const noteNow = (pair, items) => alerted.set(pair, [...new Set(items.map((i) => KIND[i.k[0]]).filter(Boolean))]);
 const ALERT_OK = (p) => p === 'BTCUSD' || p === 'XAUUSD' || /^(AUD|CAD|CHF|EUR|GBP|JPY|NZD|USD){2}$/.test(p); // forex + BTCUSD + XAUUSD seulement
+const TF_OK = (p, tf) => p === 'XAUUSD' || p === 'BTCUSD' || !(String(tf) === '240' || tf === '1D'); // forex : pas d'alerte 4h ni D (2026-12-22)
 const TF = { 15: '15m', 30: '30m', 60: '1h', 240: '4h', '1D': 'D' };
 const hhmm = (t) => new Date((t - 36000) * 1000).toISOString().slice(11, 16); // heure UTC-10, comme le site
 const SEC = { 5: 300, 15: 900, 30: 1800, 60: 3600, 240: 14400, '1D': 86400 };
@@ -64,7 +65,7 @@ const dm = (t) => new Date((t - 36000) * 1000).toISOString().slice(8, 10) + '/' 
 const cur = new Map();
 const add = (key, pair, ts, tf, t) => { if (!cur.has(key)) cur.set(key, { pair, ts, tf, t }); };
 // message = paire, timeframe, SL et lot : aucun texte de confluence (retiré à la demande, 2026-12-22)
-if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf] && ALERT_OK(x.pair) && (FINE_ON || +x.tf >= 60 || x.tf === '1D')) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, x.close, x.tf, x.t);
+if (sw && Array.isArray(sw.day)) for (const x of sw.day) if (TF[x.tf] && ALERT_OK(x.pair) && TF_OK(x.pair, x.tf) && (FINE_ON || +x.tf >= 60 || x.tf === '1D')) add(`Y|${x.pair}|${x.tf}|${x.t}`, x.pair, x.close, x.tf, x.t);
 
 if (process.argv.includes('--test')) { // essai : UN message de test, sans toucher à l'état des alertes
   if (!TOKEN || !CHAT) { console.log('secrets Telegram absents'); process.exit(1); }
