@@ -269,7 +269,7 @@ function touchedFvg(S, t, c) {
       if ((!up && !(b[2] < a[3])) || K.d1(bars[k - 1][0]) < from) continue;
       const lo = up ? a[2] : b[2], hi = up ? b[3] : a[3];
       if (bars.slice(k + 1).some((x) => (up ? x[4] < lo : x[4] > hi))) continue; // effacé
-      if (c[2] >= lo && c[3] <= hi) out.push({ name, up, lo, hi, t: a[0] });
+      if (c[2] >= lo && c[3] <= hi) out.push({ name, up, lo, hi, t: a[0], mid: bars[k - 1][0] });
     }
   }
   return out;
@@ -342,6 +342,16 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   if (opts.listYellows) return cs.filter((x, i) => x.yl !== null && !cs.slice(i + 1).some((z) => z.tf === x.tf && z.yl !== null)).map((x) => ({ tf: x.tf, t: x.t, sec: secOf(x.tf), bull: x.c[3] > x.c[0], close: x.c[3] }));
   for (const x of cs) x.sl = x.yl !== null && opts.sl ? opts.sl[x.tf + '|' + x.t] : undefined; // SL de la bougie jaune : prix, null = « wait », absent = 1 min indisponible
   const lastYel = cs.filter((x, i) => x.yl !== null && !cs.slice(i + 1).some((z) => z.tf === x.tf && z.yl !== null)); // dernière jaune de chaque jeu : ses FVG touchés sont dessinés
+  for (const x of lastYel) { // FVG touchés formés avant les bougies affichées : dessinés comme les autres (session + médiane)
+    const own = cs.filter((z) => z.g === x.g), bar = S[x.tf].find((b) => b[0] === x.t), sec = secOf(x.tf);
+    const name = { 15: '15m', 30: '30m', 60: '1h', 240: '4h', '1D': 'D' }[x.tf]; // seulement la durée du jeu
+    for (const z of bar ? touchedFvg(S, x.t, bar) : []) {
+      if (z.name !== name || fvgs[x.g].some((q) => q.lo === z.lo && q.hi === z.hi)) continue;
+      const first = own.find((q) => q.t !== null && q.t + sec > z.t) || x;
+      const dead = S[x.tf].some((b) => b[0] > x.t && b[0] + sec <= now && (z.up ? b[4] < z.lo : b[4] > z.hi)); // effacé après la jaune : s'arrête à la jaune
+      fvgs[x.g].push({ i: own.indexOf(first), end: dead ? x.pos : null, up: z.up, lo: z.lo, hi: z.hi, mit: true, sid: fvgSess(z.mid, sec, z.lo, z.hi, S.h1) });
+    }
+  }
   if (opts.scoreOnly) return { yellow: cs.filter((x) => x.yl !== null).length, marks: cs.reduce((a, x) => a + (x.sw ? x.sw.length : 0), 0), kinds: new Set(cs.flatMap((x) => (x.sw || []).map((m) => m.kind))).size }; // essai : ce que l'image montrerait
   const W = 540, H = 960, TOP = 90, BOT = 40, LEFT = 8, AX = 58, /* format 9:16 debout (demandé 2026-12-02), exporté x2 = 1080 x 1920 */ units = pos - GAP + 1;
   let hi = Math.max(...vals.map((x) => Math.max(x.c[1], x.sl || x.c[1]))), lo = Math.min(...vals.map((x) => Math.min(x.c[2], x.sl || x.c[2])));
@@ -358,7 +368,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   if (S.fib) { // Fibo sur toute la largeur des 4 jeux, sous les bougies ; niveau ou zone hors de l'échelle : non affiché (échelle inchangée, comme le site)
     const FB = { up: '#4da6ff', dn: '#ff5252', x: '#b0b7c3' }, yT = TOP, yB = H - BOT, X0 = LEFT, X1 = W - AX; // comme le site : couleurs claires, opacité 20 %
     const boxes = [];
-    fvgs.forEach((list, g) => { const own = cs.filter((x) => x.g === g); for (const z of list) { const x1 = LEFT + step * own[z.i].pos, x2 = LEFT + step * (own[own.length - 1].pos + 0.37); boxes.push(`<rect x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="#000"/>`); } });
+    fvgs.forEach((list, g) => { const own = cs.filter((x) => x.g === g); for (const z of list) { const x1 = LEFT + step * own[z.i].pos, x2 = LEFT + step * ((z.end ?? own[own.length - 1].pos) + 0.37); boxes.push(`<rect x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="#000"/>`); } });
     let bandSvg = '';
     for (const z of S.fib.bands) {
       const a = Math.max(yT, y(z.zh)), b = Math.min(yB, y(z.zl));
@@ -391,24 +401,12 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   fvgs.forEach((list, g) => { // FVG : rectangle de la couleur de session (30 %), du début du FVG jusqu'à la fin du jeu ; mitigé = ligne médiane pointillée blanche
     const own = cs.filter((x) => x.g === g);
     for (const z of list) {
-      const x1 = LEFT + step * own[z.i].pos, x2 = LEFT + step * (own[own.length - 1].pos + 0.37), yy = y((z.lo + z.hi) / 2).toFixed(1);
-      svg += `<rect x="${x1.toFixed(1)}" y="${y(z.hi).toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y(z.lo) - y(z.hi)).toFixed(1)}" fill="${PLAN_SESS[z.sid]}" fill-opacity="0.3"/>`;
-      if (z.mit) svg += `<line x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="4 4"/>`;
+      const x1 = LEFT + step * own[z.i].pos, x2 = LEFT + step * ((z.end ?? own[own.length - 1].pos) + 0.37), yy = y((z.lo + z.hi) / 2).toFixed(1);
+      const y1 = Math.max(TOP, y(z.hi)), y2 = Math.min(H - BOT, y(z.lo)); if (y2 < y1) continue; // zone coupee aux bords du graphique
+      svg += `<rect x="${x1.toFixed(1)}" y="${y1.toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${Math.max(1, y2 - y1).toFixed(1)}" fill="${PLAN_SESS[z.sid]}" fill-opacity="0.3"/>`;
+      if (z.mit && +yy > TOP && +yy < H - BOT) svg += `<line x1="${x1.toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="4 4"/>`;
     }
   });
-  const tfLbl = []; // étiquettes des FVG touchés (timeframe), écartées si elles se chevauchent
-  for (const x of lastYel) {
-    const own = cs.filter((z) => z.g === x.g), bar = S[x.tf].find((b) => b[0] === x.t);
-    for (const z of bar ? touchedFvg(S, x.t, bar).filter((f) => f.name === ({ 15: '15m', 30: '30m', 60: '1h', 240: '4h', '1D': 'D' })[x.tf]) : []) { // seulement les FVG de la duree du jeu (2026-12-22)
-      const first = own.find((q) => q.t !== null && q.t + secOf(x.tf) > z.t) || x, x1 = LEFT + step * (first.pos - 0.45), x2 = LEFT + step * (x.pos + 0.6);
-      const y1 = Math.max(TOP, y(z.hi)), y2 = Math.min(H - BOT, y(z.lo)), col = z.up ? '#26a69a' : '#ef5350';
-      if (!(y2 > y1)) continue;
-      svg += `<rect x="${x1.toFixed(1)}" y="${y1.toFixed(1)}" width="${(x2 - x1).toFixed(1)}" height="${(y2 - y1).toFixed(1)}" fill="${col}" fill-opacity="0.12" stroke="${col}" stroke-width="1" stroke-opacity="0.9"/>`;
-      let ly = y1 + 10; const lx = x1 + 3;
-      while (tfLbl.some((l) => Math.abs(l.y - ly) < 11 && Math.abs(l.x - lx) < 26)) ly += 11;
-      tfLbl.push({ x: lx, y: ly, t: z.name, c: col });
-    }
-  }
   let slSvg = ''; // SL dessinés après toutes les bougies
   for (const x of cs) {
     if (!x.c) continue;
@@ -432,7 +430,6 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       slSvg += `<line x1="${(cx - bw / 2).toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ff5252" stroke-width="1.8" stroke-dasharray="5 3"/><text x="${x2.toFixed(1)}" y="${(y(x.sl) + (c > o ? 13 : -4)).toFixed(1)}" text-anchor="end" style="fill:#ff5252;font:700 12px DejaVu Sans,Arial,sans-serif">SL ${x.sl.toFixed(dec)}</text>`;
     }
   }
-  for (const l of tfLbl) svg += `<text x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" style="fill:${l.c};font:700 11px DejaVu Sans,Arial,sans-serif">${l.t}</text>`;
   svg += slSvg;
   for (const v of grid) if (!tags.some((a) => Math.abs(a.y - y(v)) < 14)) svg += `<text x="${W - AX + 6}" y="${(y(v) + 4).toFixed(1)}" style="fill:#787b86;font:11px DejaVu Sans,Arial,sans-serif">${v.toFixed(dec)}</text>`;
   tags.sort((a, b) => a.y - b.y);
