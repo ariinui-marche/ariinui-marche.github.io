@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-23T22:21:00.995Z",
+  "timestamp": "2026-12-23T22:25:48.584Z",
   "items": [
     {
       "title": "2026-12-23 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T22:14:04.000Z",
+      "pubDate": "2026-12-23T22:18:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -366,13 +366,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Dollar dips as improving risk appetite lifts stocks",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
-      "pubDate": "2026-12-21T22:23:37.000Z",
-      "description": "Dollar dips as improving risk appetite lifts stocks&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "pubDate": "2026-12-21T21:00:00.000Z",
@@ -483,6 +476,13 @@
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Dollar dips as improving risk appetite lifts stocks",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSl9Xc005bnI2MFZNak9GdFFHVE01X2pLX2JFaDBRSHhRd1Nmb21nSUhzRmpYaEVCeFpGSTJoclRDVzZQSmZ4WEI5SlMwejJyaUhJYUtpYUQ3TExwMnYwUXNyODJMdmNrWllWbEhfd0RmMmlNYUZ2NlN1Yjcyb193T2V30gGHAUFVX3lxTFBQQlgyeWt2Rkkya3l2QXJQVy1mTERyOEhIdkNnSlNQM1FDakp0cU9MSWxHenNCZkgyZXJWT2VQdk5VSmZhakJYaXl6ZXRwajB1QWNISWVaT2hZTENSUGxoSlYwcVhac3BGT0QybmtCX0dySHhiOUJXQUZFTUV1SUFOWHgxQmlOcw?oc=5",
+      "pubDate": "2026-12-21T01:49:00.000Z",
+      "description": "Dollar dips as improving risk appetite lifts stocks&nbsp;&nbsp;CNBC",
+      "source": "Google News"
     },
     {
       "title": "Philip R. Lane: The December 2026 monetary policy decision",
@@ -667,11 +667,11 @@
       "source": "European Central Bank"
     },
     {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
+      "title": "Appointments to the Payments System Board",
+      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+      "pubDate": "2026-12-10T05:45:00.000Z",
+      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
+      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
