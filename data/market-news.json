@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-23T07:46:00.476Z",
+  "timestamp": "2026-12-23T07:51:07.484Z",
   "items": [
+    {
+      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-23T07:49:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue",
       "link": "https://www.investing.com/news/economy-news/japan-eyes-record-938-billion-budget-limits-borrowing-on-strong-tax-revenue-5102019",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-23T07:40:07.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T07:40:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Thailand’s central bank holds rate at 1% amid uneven recovery",
@@ -249,7 +249,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-22T14:44:57.000Z",
+      "pubDate": "2026-12-22T14:44:56.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
