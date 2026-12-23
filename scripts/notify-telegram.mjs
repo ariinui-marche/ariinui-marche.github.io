@@ -11,6 +11,20 @@ const renderSetsPng = await import('./render-sets.mjs').then((m) => m.renderSets
 // SL des bougies jaunes de l'image (règle yellow-sl.js, 1 min Deriv) ; en cas de panne : image sans SL
 await import('../yellow-sl.js');
 const { m1Deriv } = await import('./m1-deriv.mjs');
+// 2e image : le graphique 1 min du vrai site (demandé 2026-12-22) ; en cas de panne : l'alerte part avec la seule image des jeux
+const { shot1m, closeShot } = await import('./shot-1m.mjs');
+async function photo1m(pair, png1m) { // 2e photo, séparée (pas d'album) : les deux images s'affichent l'une sous l'autre, en pleine largeur ; sans second son
+  try {
+    const fd = new FormData();
+    fd.append('chat_id', CHAT);
+    fd.append('caption', pair + ' 1m');
+    fd.append('disable_notification', 'true');
+    fd.append('photo', new Blob([png1m], { type: 'image/png' }), '1min.png');
+    let r = await fetch(`https://api.telegram.org/bot${TOKEN}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30000) });
+    if (r.status === 429) { const j = await r.json().catch(() => ({})); await new Promise((ok) => setTimeout(ok, Math.min(30, (j.parameters && j.parameters.retry_after) || 5) * 1000)); r = await fetch(`https://api.telegram.org/bot${TOKEN}/sendPhoto`, { method: 'POST', body: fd, signal: AbortSignal.timeout(30000) }); }
+    if (!r.ok) console.log(pair, ': image 1 min refusée, statut', r.status);
+  } catch (e) { console.log(pair, ': image 1 min non envoyée', e.name); }
+}
 async function shot(pair, title, opts) {
   const sl = {}, en = {}; // en : entrée (clôture de la jaune), sens et valeur d'un lot (or, BTC, forex), pour le lot
   try {
@@ -94,8 +108,12 @@ Image : seul le jeu concerné de ${tp} (${lastY ? TF[lastY.tf] : '1h'}), comme d
       return await fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: CHAT, text }), signal: AbortSignal.timeout(15000) });
     } catch { return null; }
   };
+  const png1m = png ? await shot1m(tp) : null;
+  console.log(png1m ? `capture 1 min : ${png1m.length} octets` : 'capture 1 min impossible');
   let r = await sendOk(png);
   if (!(r && r.ok) && png) { console.log('image refusée (statut ' + (r ? r.status : 'injoignable') + ') : essai en texte seul'); r = await sendOk(null); }
+  if (r && r.ok && png1m) await photo1m(tp, png1m);
+  await closeShot();
   console.log(r && r.ok ? 'TEST ENVOYE : Telegram a accepté le message' : 'TEST ECHEC : statut ' + (r ? r.status : 'injoignable'));
   process.exit(r && r.ok ? 0 : 1);
 }
@@ -145,8 +163,9 @@ if (process.argv.includes('--test-alert')) { // essai « copie conforme » (2026
   let png = null, sl = {}, en = {}; try { if (renderSetsPng) ({ png, sl, en } = await shot('XAUUSD', '', { tfs: [String(cand.tf)] })); } catch { png = null; }
   const text = `XAUUSD ${tfs}${slLine(sl, cand, en)}`;
   console.log('ligne SL du message :', slLine(sl, cand, en).trim() || 'AUCUNE');
-  let done = await send(text, png); if (!done && png) done = await send(text);
+  const png1m = png ? await shot1m('XAUUSD') : null; let done = await send(text, png); if (!done && png) done = await send(text); if (done && png1m) await photo1m('XAUUSD', png1m);
   console.log(done ? 'TEST COPIE CONFORME ENVOYE (' + tfs + ', image ' + (png ? 'oui' : 'non') + ')' : 'TEST ECHEC');
+  await closeShot();
   process.exit(done ? 0 : 1);
 }
 let n = 0, ok = 0;
@@ -162,14 +181,17 @@ for (const [pair, items] of byPair) {
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
   if (!canSend) continue;
   if (!png && renderSetsPng) console.log(pair, ': image impossible, texte seul');
+  const png1m = png && canSend ? await shot1m(pair) : null;
   let done = await send(text, png);
   if (!done && png) done = await send(text); // image refusée : l'alerte part quand même en texte
+  if (done && png1m) await photo1m(pair, png1m);
   if (done) { ok++; for (const i of items) sent[i.k] = now; noteNow(pair, items); }
-  await sleep(1100); // limite de Telegram : environ 1 message par seconde et par conversation
+  await sleep(png1m ? 3000 : 1100); // limite de Telegram : environ 1 message par seconde et par conversation
 }
 if (overflow.length && canSend) await send(`+ ${overflow.length} autres paires : ${overflow.join(', ')}`);
 else if (overflow.length) console.log(`+ ${overflow.length} autres paires : ${overflow.join(', ')}`);
 
+await closeShot();
 for (const k of Object.keys(sent)) if (sent[k] < now - KEEP && !cur.has(k)) delete sent[k]; // l'état ne grossit pas
 if (!DRY) writeFileSync(stateFile, JSON.stringify({ updated: new Date().toISOString(), seeded: true, sent }));
 if (!DRY && alerted.size) { // NOW : on garde toutes les paires déjà alertées (au plus une entrée par paire), la nouvelle alerte remplace l'ancienne

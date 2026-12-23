@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js
+      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js playwright-core
       - name: Choisir les timeframes à surveiller (30m seulement vers :01 et :31)
         run: |
           M=$(date -u +%M)

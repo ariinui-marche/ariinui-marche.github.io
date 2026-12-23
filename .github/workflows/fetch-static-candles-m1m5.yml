@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js
+      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js playwright-core
       - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs ALL 1
       - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs ALL 5
       - run: DATA=out OUT=out node scripts/build-plans.mjs   # plans 1 min XAUUSD sur tout l'historique
