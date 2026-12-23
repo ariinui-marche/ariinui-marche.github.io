@@ -1,12 +1,68 @@
 {
-  "timestamp": "2026-12-23T00:25:42.818Z",
+  "timestamp": "2026-12-23T00:31:31.500Z",
   "items": [
     {
       "title": "2026-12-23 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T00:24:00.000Z",
+      "pubDate": "2026-12-23T00:28:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "BOJ board agreed to keep hiking rates, October minutes show",
+      "link": "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
+      "pubDate": "2026-12-23T00:18:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Vital Farms major owner sells $446,865 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/vital-farms-major-owner-sells-446865-in-company-stock-93CH-5101627",
+      "pubDate": "2026-12-23T00:16:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Smart Sand CFO sells $192,256 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/smart-sand-cfo-sells-192256-in-common-stock-93CH-5101626",
+      "pubDate": "2026-12-23T00:16:14.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Samsara director Marc Andreessen sells $38.9M in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/samsara-director-marc-andreessen-sells-389m-in-company-stock-93CH-5101625",
+      "pubDate": "2026-12-23T00:16:10.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "American Shared Hospital Services insider buys $39,882 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/american-shared-hospital-services-insider-buys-39882-in-stock-93CH-5101623",
+      "pubDate": "2026-12-23T00:15:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Lightspeed entity sells $100,943 in Navan stock",
+      "link": "https://www.investing.com/news/insider-trading-news/lightspeed-entity-sells-100943-in-navan-stock-93CH-5101621",
+      "pubDate": "2026-12-23T00:15:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Arcus Biosciences officer sells $105,847 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/arcus-biosciences-officer-sells-105847-in-common-stock-93CH-5101620",
+      "pubDate": "2026-12-23T00:15:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Boxlight approves 1-for-12 reverse stock split to meet Nasdaq rules",
+      "link": "https://www.investing.com/news/company-news/boxlight-approves-1for12-reverse-stock-split-to-meet-nasdaq-rules-93CH-5101603",
+      "pubDate": "2026-12-23T00:04:26.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Why is Coles stock rising today?",
@@ -23,32 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Allogene Therapeutics director sells $17,677 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/allogene-therapeutics-director-sells-17677-in-common-stock-93CH-5101594",
-      "pubDate": "2026-12-23T00:00:57.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Domino’s Pizza director Andrew Balson sells $3.66M in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/dominos-pizza-director-andrew-balson-sells-366m-in-stock-93CH-5101593",
-      "pubDate": "2026-12-23T00:00:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bristow Group director sells $20,062 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/bristow-group-director-sells-20062-in-common-stock-93CH-5101591",
-      "pubDate": "2026-12-23T00:00:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "ZipRecruiter chief people officer sells $65,934 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ziprecruiter-chief-people-officer-sells-65934-in-stock-93CH-5101590",
-      "pubDate": "2026-12-23T00:00:43.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "VPERP Raises $15M and Launches Public Testnet for Native Post-Quantum L1 Perpetuals Trading",
+      "link": "https://beincrypto.com/vperp-15m-funding-quantum-resistant-dex-testnet/",
+      "pubDate": "2026-12-23T00:00:55.000Z",
+      "description": "Singapore, December 22, 2026 &#8212; VPERP has launched the public testnet for its on-chain perpetual futures platform to give derivatives traders and quantitative desks hands-on access to VPERP L1 and its VCore execution engine. Live at vp",
+      "source": "BeInCrypto"
     },
     {
       "title": "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave",
@@ -56,20 +91,6 @@
       "pubDate": "2026-12-22T23:55:03.000Z",
       "description": "Bitcoin rebounded sharply on Tuesday, rising as much as 10% and briefly approaching $50,000 before trading near $48,250. The advance followed a wave of short liquidations and renewed attention to cryptocurrency security research published b",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Coles sees sales boost from rival Woolworths’ cyber disruption",
-      "link": "https://www.investing.com/news/stock-market-news/coles-sees-sales-boost-from-rival-woolworths-cyber-disruption-5101569",
-      "pubDate": "2026-12-22T23:53:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Qualys chief legal officer sells $263,247 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/qualys-chief-legal-officer-sells-263247-in-company-stock-93CH-5101564",
-      "pubDate": "2026-12-22T23:50:09.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
@@ -86,25 +107,11 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "Qualys CFO Joo Mi Kim sells $242,332 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/qualys-cfo-joo-mi-kim-sells-242332-in-company-stock-93CH-5101561",
-      "pubDate": "2026-12-22T23:49:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Anthropic May Be Unable to Stop Its Own AI From Going Rogue",
       "link": "https://beincrypto.com/anthropic-rogue-ai-agent-safety-report/",
       "pubDate": "2026-12-22T23:47:26.000Z",
       "description": "Anthropic&#8217;s internal safeguards may be unable to detect or stop rogue AI agents with broad access to company systems, according to an assessment released Tuesday. The findings raise questions about whether oversight can keep pace with",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Okta president and COO sells over $1.46M in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/okta-president-and-coo-sells-over-146m-in-company-stock-93CH-5101554",
-      "pubDate": "2026-12-22T23:46:34.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Bitcoin rises 6% to $47,580",
@@ -216,13 +223,6 @@
       "link": "https://beincrypto.com/gpt-powered-bitrue-ai-bot/",
       "pubDate": "2026-12-22T12:09:34.000Z",
       "description": "GPT-powered Bitrue AI Bot celebrates the GPT-Ada launch with special rewards. Bitrue is rolling out five benefits for traders, including up to 1,000 USDT for new users, 66.7% lower bot fees and a 10,000 USDT prize pool. The rewards are part",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "XRP Wallets Hit a Record High. So Why Is the Price Down 60%?",
-      "link": "https://beincrypto.com/xrp-wallets-record-high-price-decline/",
-      "pubDate": "2026-12-22T12:03:06.000Z",
-      "description": "XRP wallets have reached a record 8.44 million, even as the cryptocurrency&#8217;s price fell roughly 60% over the past year, exposing a widening gap between network growth and market performance. Glassnode data show expanding wallet number",
       "source": "BeInCrypto"
     },
     {
