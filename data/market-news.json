@@ -1,12 +1,54 @@
 {
-  "timestamp": "2026-12-23T01:06:02.548Z",
+  "timestamp": "2026-12-23T01:11:00.020Z",
   "items": [
     {
       "title": "2026-12-23 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T00:58:59.000Z",
+      "pubDate": "2026-12-23T01:08:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Gilde Healthcare sells $333,456 in Shoulder Innovations stock",
+      "link": "https://www.investing.com/news/insider-trading-news/gilde-healthcare-sells-333456-in-shoulder-innovations-stock-93CH-5101711",
+      "pubDate": "2026-12-23T01:01:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wayfair CEO Niraj Shah sells $3.9 million in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/wayfair-ceo-niraj-shah-sells-39-million-in-company-stock-93CH-5101710",
+      "pubDate": "2026-12-23T01:00:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oklo general counsel sells $2,002 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/oklo-general-counsel-sells-2002-in-company-stock-93CH-5101709",
+      "pubDate": "2026-12-23T01:00:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "link": "https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451",
+      "pubDate": "2026-12-23T00:54:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+      "link": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
+      "pubDate": "2026-12-23T00:48:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SpaceX’s Starship lands in Texas, completing first full recovery of an orbital rocket",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-aims-to-cap-starship-flight-with-unprecedented-rocket-recovery-5099828",
+      "pubDate": "2026-12-23T00:48:20.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Kodiak Sciences CFO sells $12.6 million in common stock",
@@ -33,48 +75,6 @@
       "title": "Anterix executive chairman Thomas Kuhn sells $550,000 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/anterix-executive-chairman-thomas-kuhn-sells-550000-in-stock-93CH-5101683",
       "pubDate": "2026-12-23T00:45:50.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Saba Capital sells $281,587 in PIMCO Dynamic Income shares",
-      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-281587-in-pimco-dynamic-income-shares-93CH-5101682",
-      "pubDate": "2026-12-23T00:45:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nextech3D.ai completes acquisition of ARway Corporation",
-      "link": "https://www.investing.com/news/company-news/nextech3dai-completes-acquisition-of-arway-corporation-93CH-5101663",
-      "pubDate": "2026-12-23T00:44:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-      "link": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
-      "pubDate": "2026-12-23T00:36:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Lightspeed sells $247k in Netskope stock after distributions",
-      "link": "https://www.investing.com/news/insider-trading-news/lightspeed-sells-247k-in-netskope-stock-after-distributions-93CH-5101656",
-      "pubDate": "2026-12-23T00:31:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Lightspeed sells $247,411 in Netskope stock",
-      "link": "https://www.investing.com/news/insider-trading-news/lightspeed-sells-247411-in-netskope-stock-93CH-5101655",
-      "pubDate": "2026-12-23T00:30:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cerence EVP Nils Schanz sells $269,415 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/cerence-evp-nils-schanz-sells-269415-in-company-stock-93CH-5101653",
-      "pubDate": "2026-12-23T00:30:54.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -163,13 +163,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Dollar on Track for Best Year Since 2015",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
-      "pubDate": "2026-12-22T16:30:00.000Z",
-      "description": "Dollar on Track for Best Year Since 2015&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "Why Bitcoin’s Quantum Problem May Need Satoshi Nakamoto to Return",
       "link": "https://beincrypto.com/bitcoin-quantum-threat-satoshi-nakamoto-return/",
       "pubDate": "2026-12-22T16:12:43.000Z",
@@ -186,9 +179,16 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-22T14:44:56.000Z",
+      "pubDate": "2026-12-22T14:44:57.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
+    },
+    {
+      "title": "Dollar on Track for Best Year Since 2015",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
+      "pubDate": "2026-12-22T14:32:13.000Z",
+      "description": "Dollar on Track for Best Year Since 2015&nbsp;&nbsp;WSJ",
+      "source": "Google News"
     },
     {
       "title": "Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia&#039;s",
@@ -273,6 +273,13 @@
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Stock Profile information is not available at this time.",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaUJCUm1iSnJLWWdVNWNLU3EzSmVSRXQwWTM1M3dUc2ZlT280dVpIUDFfeTZjbi1Zc2F3T3o5Y3B4dEpBV1plOE4xdWh4TXhJUEp2cFdyeGZPa2c2b3hXRThkTkpzdVpjdXlRVkh3?oc=5",
+      "pubDate": "2026-12-22T04:27:55.000Z",
+      "description": "Stock Profile information is not available at this time.&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
@@ -656,13 +663,6 @@
       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "pubDate": "2026-12-17T14:00:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "Monetary policy decisions",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "pubDate": "2026-12-17T13:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
     },
