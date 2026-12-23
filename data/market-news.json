@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-23T18:05:51.235Z",
+  "timestamp": "2026-12-23T18:11:09.962Z",
   "items": [
+    {
+      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-23T18:06:07.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
       "link": "https://www.investing.com/news/stock-market-news/pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions-5102250",
@@ -23,13 +30,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T17:58:12.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
       "title": "Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
       "link": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711",
       "pubDate": "2026-12-23T17:55:00.000Z",
@@ -46,7 +46,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-23T17:52:48.000Z",
+      "pubDate": "2026-12-23T17:52:47.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
