@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-23T15:16:00.709Z",
+  "timestamp": "2026-12-23T15:20:58.310Z",
   "items": [
     {
       "title": "2026-12-23 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T15:09:59.000Z",
+      "pubDate": "2026-12-23T15:18:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -86,6 +86,13 @@
       "source": "Investing.com"
     },
     {
+      "title": "Gold drops as US data bolsters case for Fed rate hikes",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+      "pubDate": "2026-12-23T14:43:08.000Z",
+      "description": "Gold drops as US data bolsters case for Fed rate hikes&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Why Is South Korea Tightening Crypto Rules Now? A 2028 Global Review Is Coming",
       "link": "https://beincrypto.com/south-korea-digital-payment-token-aml-rules/",
       "pubDate": "2026-12-23T14:16:13.000Z",
@@ -114,13 +121,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Gold holds steady ahead of key US inflation data",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "pubDate": "2026-12-23T12:50:00.000Z",
-      "description": "Gold holds steady ahead of key US inflation data&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "&#8220;Fear as a Service&#8221;: Why AI Labs are Cryptic About Crypto Risks",
       "link": "https://beincrypto.com/phemex-ceo-ai-labs-crypto-quantum-fear/",
       "pubDate": "2026-12-23T12:41:02.000Z",
@@ -137,7 +137,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-23T12:20:57.000Z",
+      "pubDate": "2026-12-23T12:20:56.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
