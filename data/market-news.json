@@ -1,12 +1,40 @@
 {
-  "timestamp": "2026-12-23T07:40:57.411Z",
+  "timestamp": "2026-12-23T07:46:00.476Z",
   "items": [
+    {
+      "title": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue",
+      "link": "https://www.investing.com/news/economy-news/japan-eyes-record-938-billion-budget-limits-borrowing-on-strong-tax-revenue-5102019",
+      "pubDate": "2026-12-23T07:42:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bitcoin extends rally above $47,000 as Anthropic research lifts crypto sentiment",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+      "pubDate": "2026-12-23T07:40:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "2026-12-23 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
       "pubDate": "2026-12-23T07:40:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Thailand’s central bank holds rate at 1% amid uneven recovery",
+      "link": "https://www.investing.com/news/stock-market-news/thailands-central-bank-holds-rate-at-1-amid-uneven-recovery-93CH-5102017",
+      "pubDate": "2026-12-23T07:32:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Freenet raises 2026 guidance after Telefónica deal",
+      "link": "https://www.investing.com/news/stock-market-news/freenet-raises-2026-guidance-after-telefonica-deal-5102016",
+      "pubDate": "2026-12-23T07:28:53.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Sweden PPI rises 2.7% in November, up 13.5% year-on-year",
@@ -47,34 +75,6 @@
       "title": "Piper Sandler initiates Talawar Tx stock with Overweight on bispecific drug potential",
       "link": "https://www.investing.com/news/analyst-ratings/piper-sandler-initiates-talawar-tx-stock-with-overweight-on-bispecific-drug-potential-93CH-5102008",
       "pubDate": "2026-12-23T07:06:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
-      "link": "https://www.investing.com/news/commodities-news/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump-5102007",
-      "pubDate": "2026-12-23T07:06:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Harbour Energy sells Indonesia assets to POSCO for $120 mln",
-      "link": "https://www.investing.com/news/stock-market-news/harbour-energy-sells-indonesia-assets-to-posco-for-120-mln-93CH-5102006",
-      "pubDate": "2026-12-23T07:05:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan stocks lower at close of trade; Nikkei 225 down 1.32%",
-      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-132-5102005",
-      "pubDate": "2026-12-23T07:05:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FinWise Bancorp stock gets Buy rating, $18 target from StoneX",
-      "link": "https://www.investing.com/news/analyst-ratings/finwise-bancorp-stock-gets-buy-rating-18-target-from-stonex-93CH-5102000",
-      "pubDate": "2026-12-23T07:01:01.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -249,7 +249,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-22T14:44:56.000Z",
+      "pubDate": "2026-12-22T14:44:57.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
