@@ -426,7 +426,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
       else svg += `<circle cx="${cx.toFixed(1)}" cy="${yy.toFixed(1)}" r="9" fill="${m.kind === 'W' ? '#22c55e' : '#3b82f6'}" fill-opacity=".95"/><text x="${cx.toFixed(1)}" y="${(yy + 4).toFixed(1)}" text-anchor="middle" style="fill:#0b0b0b;font:700 11px DejaVu Sans,sans-serif">${m.kind}</text>`;
     }
     if (x.dn) svg += `<text x="${cx.toFixed(1)}" y="${Math.max(TOP - 4, y(h) - 8 - up).toFixed(1)}" text-anchor="middle" style="fill:${col};font:11px DejaVu Sans,Arial,sans-serif">${x.dn}</text>`;
-    if (x.sl === null) svg += `<text x="${cx.toFixed(1)}" y="${(c > o ? y(l) + 18 : y(h) - 22 - up).toFixed(1)}" text-anchor="middle" style="fill:#d1d4dc;font:700 12px DejaVu Sans,Arial,sans-serif">wait</text>`;
+    if (x.sl === null) svg += `<text x="${cx.toFixed(1)}" y="${(c > o ? y(l) + 18 : y(h) - 22 - up).toFixed(1)}" text-anchor="middle" style="fill:#d1d4dc;font:700 12px DejaVu Sans,Arial,sans-serif">wait ${c > o ? 'BUY' : 'SELL'}</text>`;
     else if (x.sl) {
       const yy = y(x.sl).toFixed(1), x2 = Math.min(W - AX - 2, cx + Math.max(step * 2.5, 50));
       slSvg += `<line x1="${(cx - bw / 2).toFixed(1)}" x2="${x2.toFixed(1)}" y1="${yy}" y2="${yy}" stroke="#ff5252" stroke-width="1.8" stroke-dasharray="5 3"/><text x="${x2.toFixed(1)}" y="${(y(x.sl) + (c > o ? 13 : -4)).toFixed(1)}" text-anchor="end" style="fill:#ff5252;font:700 12px DejaVu Sans,Arial,sans-serif">SL ${x.sl.toFixed(dec)}</text>`;

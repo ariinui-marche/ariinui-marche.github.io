@@ -27,7 +27,7 @@ async function shot(pair, title, opts) {
   return { png, sl, en };
 }
 // prix du SL écrit aussi dans le message (demandé 2026-12-18) : seulement pour la dernière bougie jaune du jeu ; « wait » = pas de creux / sommet ou pas de FVG
-const slLine = (sl, i, en) => { const v = sl[i.tf + '|' + i.t]; return v === undefined ? '' : '\nSL ' + TF[i.tf] + ' : ' + (v === null ? 'wait' : v.toFixed(v >= 1000 ? 2 : v >= 10 ? 3 : 5)) + lotLine(v, en && en[i.tf + '|' + i.t]); }; // placé tout en haut, sous le nom de la paire
+const slLine = (sl, i, en) => { const v = sl[i.tf + '|' + i.t]; return v === undefined ? '' : '\nSL ' + TF[i.tf] + ' : ' + (v === null ? 'wait' + (en && en[i.tf + '|' + i.t] ? ' · ' + (en[i.tf + '|' + i.t].bull ? 'BUY' : 'SELL') : '') : v.toFixed(v >= 1000 ? 2 : v >= 10 ? 3 : 5)) + lotLine(v, en && en[i.tf + '|' + i.t]); }; // placé tout en haut, sous le nom de la paire
 
 const OUT = process.env.OUT || 'out', TOKEN = process.env.TELEGRAM_BOT_TOKEN, CHAT = process.env.TELEGRAM_CHAT_ID, DRY = process.env.DRY === '1';
 const MAX_MSG = 12, KEEP = 3 * 86400, now = Math.floor(Date.now() / 1000);
