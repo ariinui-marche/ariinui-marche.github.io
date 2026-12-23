@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-23T01:35:49.106Z",
+  "timestamp": "2026-12-23T01:40:58.852Z",
   "items": [
     {
       "title": "2026-12-23 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T01:26:59.000Z",
+      "pubDate": "2026-12-23T01:36:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Oil steadies after 3% jump as Middle East attacks threaten supplies",
+      "link": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
+      "pubDate": "2026-12-23T01:26:13.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Relay Therapeutics officer sells $375,425 in company stock",
@@ -77,13 +84,6 @@
       "pubDate": "2026-12-23T01:06:52.000Z",
       "description": "WSJ Dollar Index Rises 0.69% This Week to 100.65&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Gilde Healthcare sells $333,456 in Shoulder Innovations stock",
-      "link": "https://www.investing.com/news/insider-trading-news/gilde-healthcare-sells-333456-in-shoulder-innovations-stock-93CH-5101711",
-      "pubDate": "2026-12-23T01:01:03.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "VPERP Raises $15M and Launches Public Testnet for Native Post-Quantum L1 Perpetuals Trading",
@@ -186,7 +186,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-22T14:44:56.000Z",
+      "pubDate": "2026-12-22T14:44:57.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
