@@ -399,7 +399,7 @@ export function renderSetsPng(pair, title = '', opts = {}) {
   const tfLbl = []; // étiquettes des FVG touchés (timeframe), écartées si elles se chevauchent
   for (const x of lastYel) {
     const own = cs.filter((z) => z.g === x.g), bar = S[x.tf].find((b) => b[0] === x.t);
-    for (const z of bar ? touchedFvg(S, x.t, bar) : []) {
+    for (const z of bar ? touchedFvg(S, x.t, bar).filter((f) => f.name === ({ 15: '15m', 30: '30m', 60: '1h', 240: '4h', '1D': 'D' })[x.tf]) : []) { // seulement les FVG de la duree du jeu (2026-12-22)
       const first = own.find((q) => q.t !== null && q.t + secOf(x.tf) > z.t) || x, x1 = LEFT + step * (first.pos - 0.45), x2 = LEFT + step * (x.pos + 0.6);
       const y1 = Math.max(TOP, y(z.hi)), y2 = Math.min(H - BOT, y(z.lo)), col = z.up ? '#26a69a' : '#ef5350';
       if (!(y2 > y1)) continue;
