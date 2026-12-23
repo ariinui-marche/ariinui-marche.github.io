@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-23T00:50:57.600Z",
+  "timestamp": "2026-12-23T00:55:46.769Z",
   "items": [
+    {
+      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-23T00:47:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Kodiak Sciences CFO sells $12.6 million in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/kodiak-sciences-cfo-sells-126-million-in-common-stock-93CH-5101686",
@@ -42,13 +49,6 @@
       "pubDate": "2026-12-23T00:44:26.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T00:43:01.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
@@ -186,7 +186,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-22T14:44:56.000Z",
+      "pubDate": "2026-12-22T14:44:57.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
