@@ -1,6 +1,55 @@
 {
-  "timestamp": "2026-12-23T14:05:52.173Z",
+  "timestamp": "2026-12-23T14:11:03.785Z",
   "items": [
+    {
+      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-23T14:09:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "Arch Insurance names Matt Olsen as head of surety unit",
+      "link": "https://www.investing.com/news/company-news/arch-insurance-names-matt-olsen-as-head-of-surety-unit-93CH-5102462",
+      "pubDate": "2026-12-23T14:04:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Telos extends executive PSU performance period and increases CEO awards",
+      "link": "https://www.investing.com/news/sec-filings/telos-extends-executive-psu-performance-period-and-increases-ceo-awards-93CH-5102458",
+      "pubDate": "2026-12-23T14:02:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Tuesday insider buys and sells: CMCT, Kodiak Sciences, Samsara",
+      "link": "https://www.investing.com/news/stock-market-news/tuesday-insider-buys-and-sells-cmct-kodiak-sciences-samsara-93CH-5102452",
+      "pubDate": "2026-12-23T14:00:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+      "link": "https://www.investing.com/news/commodities-news/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump-5102007",
+      "pubDate": "2026-12-23T14:00:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gold prices reverse course after key U.S. inflation rose 3.4% in November",
+      "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887",
+      "pubDate": "2026-12-23T14:00:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Canada’s economy posts modest 0.2% growth in October, matching expectations",
+      "link": "https://www.investing.com/news/economy-news/canadas-economy-posts-modest-02-growth-in-october-matching-expectations-5102377",
+      "pubDate": "2026-12-23T14:00:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
       "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
@@ -9,79 +58,30 @@
       "source": "Bank of England"
     },
     {
-      "title": "2026-12-23 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-23T13:59:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "MBody AI shareholders approve all proposals, elect two directors",
-      "link": "https://www.investing.com/news/company-news/mbody-ai-shareholders-approve-all-proposals-elect-two-directors-93CH-5102384",
-      "pubDate": "2026-12-23T13:40:25.000Z",
+      "title": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion",
+      "link": "https://www.investing.com/news/stock-market-news/imperial-brands-stock-surges-as-altria-japan-tobacco-raise-bid-to-40-billion-5102446",
+      "pubDate": "2026-12-23T13:59:49.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
-      "link": "https://www.investing.com/news/economic-indicators/inflation-gauge-closely-watched-by-fed-rises-34-year-over-year-in-november-5102383",
-      "pubDate": "2026-12-23T13:39:23.000Z",
+      "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+      "link": "https://www.investing.com/news/stock-market-news/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-5102426",
+      "pubDate": "2026-12-23T13:55:11.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "U.S. Jobless Claims Steady, Matching Forecasts Amid Economic Uncertainty",
-      "link": "https://www.investing.com/news/economic-indicators/us-jobless-claims-steady-matching-forecasts-amid-economic-uncertainty-93CH-5102382",
-      "pubDate": "2026-12-23T13:38:05.000Z",
+      "title": "Monthly US inflation slows as expected in November",
+      "link": "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
+      "pubDate": "2026-12-23T13:54:37.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Ramp Metals closes first tranche of flow-through placement",
-      "link": "https://www.investing.com/news/company-news/ramp-metals-closes-first-tranche-of-flowthrough-placement-93CH-5102381",
-      "pubDate": "2026-12-23T13:36:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Altria, Japan Tobacco launch final bid for Imperial Brands as takeover deadline looms",
-      "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380",
-      "pubDate": "2026-12-23T13:36:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FFR opens San Bernardino robotics facility targeting 10,000 units",
-      "link": "https://www.investing.com/news/company-news/ffr-opens-san-bernardino-robotics-facility-targeting-10000-units-93CH-5102379",
-      "pubDate": "2026-12-23T13:36:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ondas unit wins $60M NATO member defense contract",
-      "link": "https://www.investing.com/news/company-news/ondas-unit-wins-60m-nato-member-defense-contract-93CH-5102378",
-      "pubDate": "2026-12-23T13:36:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Canada’s economy posts modest 0.2% growth in October, matching expectations",
-      "link": "https://www.investing.com/news/economy-news/canadas-economy-posts-modest-02-growth-in-october-matching-expectations-5102377",
-      "pubDate": "2026-12-23T13:36:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Durable goods orders decline, missing forecasts and previous figures",
-      "link": "https://www.investing.com/news/economic-indicators/durable-goods-orders-decline-missing-forecasts-and-previous-figures-93CH-5102375",
-      "pubDate": "2026-12-23T13:36:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "GDP Growth Holds Steady, Matching Forecast and Previous Figures",
-      "link": "https://www.investing.com/news/economic-indicators/gdp-growth-holds-steady-matching-forecast-and-previous-figures-93CH-5102372",
-      "pubDate": "2026-12-23T13:34:07.000Z",
+      "title": "US weekly jobless claims unchanged at historically low levels",
+      "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428",
+      "pubDate": "2026-12-23T13:54:24.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -123,7 +123,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-23T12:20:56.000Z",
+      "pubDate": "2026-12-23T12:20:57.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -345,17 +345,17 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-      "pubDate": "2026-12-22T00:49:00.000Z",
-      "description": "Gold hits more than three-week low as energy-driven inflation fears lift yields&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Dollar slips ahead of PCE inflation data",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
       "pubDate": "2026-12-22T00:49:00.000Z",
       "description": "Dollar slips ahead of PCE inflation data&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "pubDate": "2026-12-22T00:49:00.000Z",
+      "description": "Gold hits more than three-week low as energy-driven inflation fears lift yields&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
