@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T09:10:58.006Z",
+  "timestamp": "2026-12-23T09:16:00.052Z",
   "items": [
     {
       "title": "2026-12-23 - Web-TV - Web TV: SNB events",
@@ -185,14 +185,14 @@
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -283,7 +283,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -304,7 +304,7 @@
     },
     {
       "title": "Indicators for Core CPI",
-      "link": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -332,7 +332,7 @@
     },
     {
       "title": "Bank of Japan Accounts (December 20)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "pubDate": "2026-12-22T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -471,13 +471,6 @@
       "source": "European Central Bank"
     },
     {
-      "title": "Sibanye-Stillwater to sell some gold assets to DRDGOLD",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdXU0bW5QRnRlNUNlZDFjTVJrYnpCTTZyQV9OSmtjVkFkR3BzSVNGR003NTNqRzhHRl9iUkFHcUI3bmlnSVVoSUZzdEw4dF9HQXhiZ1d3al9XalhGbGdGQkc4V2twRFRvNThPSkhDRFVvWjVCZm1CNFJNYWRrZG5BemRrYmJ5bU4yTWlVR25SclRKY2JYQ1BqZ2N3dFhaQQ?oc=5",
-      "pubDate": "2026-12-21T09:13:13.000Z",
-      "description": "Sibanye-Stillwater to sell some gold assets to DRDGOLD&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "2026-12-21 - Data portal - Important monetary policy data, 21 December 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261221_gwd",
       "pubDate": "2026-12-21T09:00:00.000Z",
@@ -507,14 +500,14 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -528,7 +521,7 @@
     },
     {
       "title": "Statistics on Securities Financing Transactions in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "pubDate": "2026-12-20T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -619,7 +612,7 @@
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -637,6 +630,13 @@
       "pubDate": "2026-12-17T23:30:58.000Z",
       "description": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
+    },
+    {
+      "title": "2026-12-18 - SNB Economic Notes - Bedeutung von Bargeld für vulnerable Gruppen",
+      "link": "https://www.snb.ch/en/publications/research/economic-notes/2026/economic_note_2026_09",
+      "pubDate": "2026-12-17T23:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
     },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
