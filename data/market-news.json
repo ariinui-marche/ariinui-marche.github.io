@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-24T05:56:08.437Z",
+  "timestamp": "2026-12-24T06:01:29.406Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T05:47:59.000Z",
+      "pubDate": "2026-12-24T05:53:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever",
+      "link": "https://beincrypto.com/xrp-price-worst-q4-etf-outflows/",
+      "pubDate": "2026-12-24T05:37:18.000Z",
+      "description": "XRP (XRP) has one week left to avoid the worst fourth quarter in its history. The XRP price is down about 48% since the end of September. A rally of roughly 15% would spare it the record. That rally would need buyers, and one group is alrea",
+      "source": "BeInCrypto"
     },
     {
       "title": "Honda has approached Nissan on ties, including capital tie-up, NHK reports",
@@ -165,7 +172,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-23T18:48:17.000Z",
+      "pubDate": "2026-12-23T18:29:59.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -223,13 +230,6 @@
       "link": "https://beincrypto.com/popdex-trading-cap-surpasses-1-billion-trading-volume/",
       "pubDate": "2026-12-23T13:01:48.000Z",
       "description": "PopDEX, a fully on-chain perpetual decentralized exchange, continues to accelerate its ecosystem growth as its year-end trading competition and global Ambassador Program reach significant milestones, delivering tangible rewards to traders, ",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Is AI Making Christmas Too Risky for Government Websites?",
-      "link": "https://beincrypto.com/governments-online-services-ai-cyberattacks/",
-      "pubDate": "2026-12-23T13:00:12.000Z",
-      "description": "Governments in Australia, Japan, France, and Switzerland are taking selected online services offline over Christmas. Officials fear AI-powered attacks could exploit reduced staffing and weaker holiday defenses. The restrictions affect busin",
       "source": "BeInCrypto"
     },
     {
@@ -541,13 +541,6 @@
       "source": "Google News"
     },
     {
-      "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
-      "pubDate": "2026-12-18T20:45:34.000Z",
-      "description": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen&nbsp;&nbsp;Bloomberg",
-      "source": "Google News"
-    },
-    {
       "title": "Watch Salesforce’s Million Dollar Defense Bet",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVp4eUpRV2YwRmpfX0hXSGpRU2pTcUFRR1VpQ1lHTmZ0dndmMmFCSDNicTVLWFdUYU9HUngxdDZMbjc4S1B3UjFveXBrM1RhcHVqblJZeGFudW9GTnhPM1Z1NkJpTENEX21VOHBHWHgwZDFUcmMtdDdDRklRRElhTnlEa19BTkVfSTUtXzEtZWplNzhQVG4wTmJR?oc=5",
       "pubDate": "2026-12-18T18:17:58.000Z",
@@ -663,6 +656,13 @@
       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "pubDate": "2026-12-17T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Monetary policy decisions",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "pubDate": "2026-12-17T13:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
     },
