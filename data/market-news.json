@@ -1,12 +1,75 @@
 {
-  "timestamp": "2026-12-24T09:25:47.084Z",
+  "timestamp": "2026-12-24T09:31:19.647Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T09:16:02.000Z",
+      "pubDate": "2026-12-24T09:30:16.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
+      "link": "https://www.investing.com/news/economy-news/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says-5103717",
+      "pubDate": "2026-12-24T09:24:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+      "link": "https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
+      "pubDate": "2026-12-24T09:24:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
+      "link": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
+      "pubDate": "2026-12-24T09:24:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan plans $235 billion five-year spending blitz to power growth",
+      "link": "https://www.investing.com/news/economy-news/japan-plans-235-billion-fiveyear-spending-blitz-to-power-growth-5103718",
+      "pubDate": "2026-12-24T09:19:08.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
+      "link": "https://www.investing.com/news/stock-market-news/greece-needs-to-cut-debt-and-boost-competitivenessto-regain-a-rating-says-stournaras-5103716",
+      "pubDate": "2026-12-24T09:18:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Abivax stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5103715",
+      "pubDate": "2026-12-24T09:17:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Andrada Mining stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-andrada-mining-stock-surging-today-93CH-5103714",
+      "pubDate": "2026-12-24T09:15:41.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil falls as Trump rules out immediate Iran action",
+      "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+      "pubDate": "2026-12-24T09:12:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Rare earth stocks drop as U.S.-China trade truce extension eases supply fears",
+      "link": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
+      "pubDate": "2026-12-24T09:09:34.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
@@ -16,74 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Oil extends losses as resilient Hormuz flows offset shipping risks",
-      "link": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
-      "pubDate": "2026-12-24T09:01:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European shares gain on US-China trade truce optimism, lower oil",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
-      "pubDate": "2026-12-24T09:01:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US-China trade truce gives stocks Christmas lift",
-      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
-      "pubDate": "2026-12-24T09:00:46.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin climbs above $48,000 as quantum-security optimism supports crypto",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
-      "pubDate": "2026-12-24T08:59:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
       "pubDate": "2026-12-24T08:59:02.000Z",
       "description": "Gold rises as dollar eases; Fed rate hike concerns linger&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Abivax rises after filing FDA application for ulcerative colitis drug obefazimod",
-      "link": "https://www.investing.com/news/stock-market-news/abivax-rises-after-filing-fda-application-for-ulcerative-colitis-drug-obefazimod-5103712",
-      "pubDate": "2026-12-24T08:58:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Goldman Sachs to take control of South Korea’s TMAP Mobility in $449 million deal",
-      "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
-      "pubDate": "2026-12-24T08:54:28.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Andrada Mining soars 35% on $322 million Huayou Cobalt takeover talks",
-      "link": "https://www.investing.com/news/stock-market-news/andrada-mining-soars-35-on-322-million-huayou-cobalt-takeover-talks-93CH-5103709",
-      "pubDate": "2026-12-24T08:49:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Imperial Brands stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-rallying-today-93CH-5103706",
-      "pubDate": "2026-12-24T08:45:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "+63%, +54%, +44% upside: These profitable AI picks are trading at steep discounts",
-      "link": "https://www.investing.com/news/stock-market-news/63-54-44-upside-these-profitable-ai-picks-are-trading-at-steep-discounts-5103705",
-      "pubDate": "2026-12-24T08:41:37.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
@@ -191,13 +191,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "pubDate": "2026-12-23T20:05:22.000Z",
-      "description": "Gold near one-month low as US rate-hike bets persist despite soft inflation data&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Dollar gains as inflation, growth data back Fed hike bets",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
       "pubDate": "2026-12-23T19:43:36.000Z",
@@ -272,6 +265,13 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ?oc=5",
       "pubDate": "2026-12-23T06:48:42.000Z",
       "description": "Dollar may wrong-foot bears again in 2027, investors say&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
+      "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+      "pubDate": "2026-12-23T02:20:00.000Z",
+      "description": "Gold near one-month low as US rate-hike bets persist despite soft inflation data&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
