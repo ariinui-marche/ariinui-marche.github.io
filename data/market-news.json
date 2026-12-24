@@ -1,24 +1,31 @@
 {
-  "timestamp": "2026-12-24T04:45:56.605Z",
+  "timestamp": "2026-12-24T04:51:12.115Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T04:40:59.000Z",
+      "pubDate": "2026-12-24T04:51:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Sam Altman calls for U.S. AI regulator, says OpenAI has slowed model development",
-      "link": "https://www.investing.com/news/stock-market-news/sam-altman-calls-for-us-ai-regulator-says-openai-has-slowed-model-development-5103655",
-      "pubDate": "2026-12-24T04:19:26.000Z",
+      "title": "US, China trade truce lends Christmas lift to stocks",
+      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+      "pubDate": "2026-12-24T04:42:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
       "title": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
       "link": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
-      "pubDate": "2026-12-24T04:18:22.000Z",
+      "pubDate": "2026-12-24T04:30:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sam Altman calls for U.S. AI regulator, says OpenAI has slowed model development",
+      "link": "https://www.investing.com/news/stock-market-news/sam-altman-calls-for-us-ai-regulator-says-openai-has-slowed-model-development-5103655",
+      "pubDate": "2026-12-24T04:19:26.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -82,13 +89,6 @@
       "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious",
       "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
       "pubDate": "2026-12-24T03:38:02.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US, China trade truce lends Christmas lift to stocks",
-      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
-      "pubDate": "2026-12-24T03:36:57.000Z",
       "description": "",
       "source": "Investing.com"
     },
