@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-24T19:46:00.015Z",
+  "timestamp": "2026-12-24T19:50:57.961Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T19:40:59.000Z",
+      "pubDate": "2026-12-24T19:50:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -116,7 +116,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-24T15:44:44.000Z",
+      "pubDate": "2026-12-24T15:44:43.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -252,13 +252,6 @@
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Canadian dollar dips as slower economy supports rate-hike pause",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdG1iZG9ZRDViZU41OVRCYllZSG8wWDhhUDR1d3ZFMmxIWHFha2RzX0dGMWctX3lSOEFDM3J3MzBlajJjTkxDRFVrNE5XeF9HMk5WWnU3dk5kNnBYcnF4Mm5iYVhRYnZxWlBBai1HWEp4TXlzbXRGMmV4ZmFCU2pwWDFlOHY4RzJnbk9XOXBUOWJ4WHlQVllMYnVjQ0E2cTg5UWNfU1Izem1WU0VObXc?oc=5",
-      "pubDate": "2026-12-23T21:22:56.000Z",
-      "description": "Canadian dollar dips as slower economy supports rate-hike pause&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Dollar gains as inflation, growth data back Fed hike bets",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T15:00:00.000Z",
       "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
       "source": "Bank of England"
+    },
+    {
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "pubDate": "2026-12-17T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
