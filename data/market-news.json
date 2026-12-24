@@ -1,45 +1,80 @@
 {
-  "timestamp": "2026-12-24T01:05:47.725Z",
+  "timestamp": "2026-12-24T01:10:57.251Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T00:59:05.000Z",
+      "pubDate": "2026-12-24T01:03:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Pulse Biosciences officer sells $9.2M in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/pulse-biosciences-officer-sells-92m-in-stock-93CH-5103487",
-      "pubDate": "2026-12-24T00:45:44.000Z",
+      "title": "Workday owner David Duffield sells $17.6M in class A stock",
+      "link": "https://www.investing.com/news/insider-trading-news/workday-owner-david-duffield-sells-176m-in-class-a-stock-93CH-5103518",
+      "pubDate": "2026-12-24T01:03:34.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "NextNRG major shareholder Ezra Jack Cattan sells $13,224 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/nextnrg-major-shareholder-ezra-jack-cattan-sells-13224-in-stock-93CH-5103488",
-      "pubDate": "2026-12-24T00:45:44.000Z",
+      "title": "Applied industrial technologies CFO sells $1.45M in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/applied-industrial-technologies-cfo-sells-145m-in-stock-93CH-5103517",
+      "pubDate": "2026-12-24T01:02:29.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group",
-      "link": "https://www.investing.com/news/stock-market-news/rayban-maker-essilorluxottica-to-acquire-canadas-new-look-vision-group-5103475",
-      "pubDate": "2026-12-24T00:36:58.000Z",
+      "title": "Ibotta CEO Bryan Leach sells $843,074 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/ibotta-ceo-bryan-leach-sells-843074-in-company-stock-93CH-5103515",
+      "pubDate": "2026-12-24T01:02:14.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-      "link": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
-      "pubDate": "2026-12-24T00:36:45.000Z",
+      "title": "Hinge Health president sells over $3.3 million in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/hinge-health-president-sells-over-33-million-in-company-stock-93CH-5103514",
+      "pubDate": "2026-12-24T01:01:32.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Japan’s key services inflation stays elevated in November",
-      "link": "https://www.investing.com/news/economy-news/japans-key-services-inflation-stays-elevated-in-november-5103460",
-      "pubDate": "2026-12-24T00:36:26.000Z",
+      "title": "Consumers Bancorp executive buys $2,629 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/consumers-bancorp-executive-buys-2629-in-stock-93CH-5103513",
+      "pubDate": "2026-12-24T01:01:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Agora CEO Bin Zhao buys $95,181 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-95181-in-company-stock-93CH-5103512",
+      "pubDate": "2026-12-24T01:01:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Jushi Holdings CEO buys $123,000 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/jushi-holdings-ceo-buys-123000-in-common-stock-93CH-5103511",
+      "pubDate": "2026-12-24T01:01:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Adaptive Biotechnologies officer sells $82,025 in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/adaptive-biotechnologies-officer-sells-82025-in-company-stock-93CH-5103509",
+      "pubDate": "2026-12-24T01:00:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+      "link": "https://www.investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491",
+      "pubDate": "2026-12-24T00:54:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
+      "pubDate": "2026-12-24T00:54:21.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -49,41 +84,6 @@
       "pubDate": "2026-12-24T00:31:33.000Z",
       "description": "Taiwan&#8217;s stock market is heading for its worst December since 2000, raising concerns that Nvidia investors could face another wave of selling heading into 2027. The Taiex, Taiwan&#8217;s benchmark index, has lost more than 9% this mon",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "325 Capital buys $6.48 million in American Public Education",
-      "link": "https://www.investing.com/news/insider-trading-news/325-capital-buys-648-million-in-american-public-education-93CH-5103468",
-      "pubDate": "2026-12-24T00:31:08.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "biote major owner 325 Capital sells $741,150 in stock, adds shares",
-      "link": "https://www.investing.com/news/insider-trading-news/biote-major-owner-325-capital-sells-741150-in-stock-adds-shares-93CH-5103467",
-      "pubDate": "2026-12-24T00:31:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "325 capital trims Motorcar Parts of America stake for $45,854",
-      "link": "https://www.investing.com/news/insider-trading-news/325-capital-trims-motorcar-parts-of-america-stake-for-45854-93CH-5103466",
-      "pubDate": "2026-12-24T00:31:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cytokinetics CEO sells $147k in shares to cover taxes",
-      "link": "https://www.investing.com/news/insider-trading-news/cytokinetics-ceo-sells-147k-in-shares-to-cover-taxes-93CH-5103465",
-      "pubDate": "2026-12-24T00:30:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cipher Digital COO sells $746,000 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/cipher-digital-coo-sells-746000-in-common-stock-93CH-5103464",
-      "pubDate": "2026-12-24T00:30:53.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act",
