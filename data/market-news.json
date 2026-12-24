@@ -1,12 +1,54 @@
 {
-  "timestamp": "2026-12-24T06:05:49.161Z",
+  "timestamp": "2026-12-24T06:10:59.060Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T05:57:59.000Z",
+      "pubDate": "2026-12-24T06:03:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "U.S. stock futures tick up after Wall St gains on trade truce extension",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "pubDate": "2026-12-24T06:02:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+      "link": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
+      "pubDate": "2026-12-24T06:00:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Singapore to charge Megaspeed in court on Monday",
+      "link": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+      "pubDate": "2026-12-24T06:00:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.17%",
+      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-217-5103667",
+      "pubDate": "2026-12-24T06:00:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666",
+      "pubDate": "2026-12-24T05:57:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Citius Oncology earnings beat by $0.08, revenue fell short of estimates",
+      "link": "https://www.investing.com/news/earnings/citius-oncology-earnings-beat-by-008-revenue-fell-short-of-estimates-5103665",
+      "pubDate": "2026-12-24T05:47:55.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever",
@@ -26,13 +68,6 @@
       "title": "Toyota global sales fall for 10th straight month on China weakness",
       "link": "https://www.investing.com/news/stock-market-news/toyota-global-sales-fall-for-10th-straight-month-on-china-weakness-5103663",
       "pubDate": "2026-12-24T05:23:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Megaspeed International to be charged in Singapore court on Monday",
-      "link": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
-      "pubDate": "2026-12-24T05:18:24.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -58,46 +93,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
-      "pubDate": "2026-12-24T04:56:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US, China trade truce lends Christmas lift to stocks",
-      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
-      "pubDate": "2026-12-24T04:54:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-      "link": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
-      "pubDate": "2026-12-24T04:30:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "8 Altcoins Slide Within Minutes of Binance&#039;s Christmas Eve Warning",
       "link": "https://beincrypto.com/binance-monitoring-tag-eight-altcoins-delisting/",
       "pubDate": "2026-12-24T04:28:13.000Z",
       "description": "Binance placed eight altcoins under its Monitoring Tag on December 24, and all eight fell within minutes. The label does not remove a token from the exchange. However, several tokens that carried it this year later lost their listings. For ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Sam Altman calls for U.S. AI regulator, says OpenAI has slowed model development",
-      "link": "https://www.investing.com/news/stock-market-news/sam-altman-calls-for-us-ai-regulator-says-openai-has-slowed-model-development-5103655",
-      "pubDate": "2026-12-24T04:19:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Children’s Place earnings missed by $2.34, revenue fell short of estimates",
-      "link": "https://www.investing.com/news/earnings/childrens-place-earnings-missed-by-234-revenue-fell-short-of-estimates-5103654",
-      "pubDate": "2026-12-24T04:12:46.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names",
