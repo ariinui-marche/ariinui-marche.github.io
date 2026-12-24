@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-24T14:05:49.359Z",
+  "timestamp": "2026-12-24T14:11:03.102Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T14:02:00.000Z",
+      "pubDate": "2026-12-24T14:03:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -555,13 +555,6 @@
       "source": "Google News"
     },
     {
-      "title": "Watch Salesforce’s Million Dollar Defense Bet",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVp4eUpRV2YwRmpfX0hXSGpRU2pTcUFRR1VpQ1lHTmZ0dndmMmFCSDNicTVLWFdUYU9HUngxdDZMbjc4S1B3UjFveXBrM1RhcHVqblJZeGFudW9GTnhPM1Z1NkJpTENEX21VOHBHWHgwZDFUcmMtdDdDRklRRElhTnlEa19BTkVfSTUtXzEtZWplNzhQVG4wTmJR?oc=5",
-      "pubDate": "2026-12-18T18:17:58.000Z",
-      "description": "Watch Salesforce’s Million Dollar Defense Bet&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Bowman, Opening Remarks",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
       "pubDate": "2026-12-18T16:00:00.000Z",
@@ -663,6 +656,13 @@
       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "pubDate": "2026-12-17T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Monetary policy decisions",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "pubDate": "2026-12-17T13:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
     },
