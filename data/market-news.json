@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-24T00:50:56.240Z",
+  "timestamp": "2026-12-24T00:56:00.019Z",
   "items": [
+    {
+      "title": "2026-12-24 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-24T00:54:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Pulse Biosciences officer sells $9.2M in stock",
       "link": "https://www.investing.com/news/insider-trading-news/pulse-biosciences-officer-sells-92m-in-stock-93CH-5103487",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-24T00:45:44.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-24 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T00:44:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group",
