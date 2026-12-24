@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-24T18:05:49.649Z",
+  "timestamp": "2026-12-24T18:10:58.631Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T17:58:00.000Z",
+      "pubDate": "2026-12-24T18:08:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
+      "link": "https://www.investing.com/news/stock-market-news/sp-500-chip-stocks-slip-as-trump-says-he-will-sign-chip-export-bill-5103998",
+      "pubDate": "2026-12-24T18:05:13.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Liberty Live Holdings stock hits all-time high at 114.25 USD",
+      "link": "https://www.investing.com/news/company-news/liberty-live-holdings-stock-hits-alltime-high-at-11425-usd-93CH-5103997",
+      "pubDate": "2026-12-24T18:00:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump to sign chip export controls into law ’soon,’ NBC News reports",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "pubDate": "2026-12-24T18:00:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "OA Assets: A Personal Approach to Building and Preserving Long-Term Wealth",
@@ -54,27 +75,6 @@
       "title": "ADT stock hits 52-week high at $10.00",
       "link": "https://www.investing.com/news/company-news/adt-stock-hits-52week-high-at-1000-93CH-5103986",
       "pubDate": "2026-12-24T17:27:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
-      "link": "https://www.investing.com/news/stock-market-news/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving-5103985",
-      "pubDate": "2026-12-24T17:24:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
-      "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-      "pubDate": "2026-12-24T17:15:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-      "link": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
-      "pubDate": "2026-12-24T17:13:14.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -618,6 +618,13 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
+      "pubDate": "2026-12-17T21:36:41.000Z",
+      "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News"
+    },
+    {
       "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXN4eUdaSUdFcFJ6RmNYYUh5TENpb25JNTVqa3R5OEl1RlJiTFhqemEyNnlKdkh0cE1MOXhEU095OFBXMng1Y0dCU3YxZmdJNzRLT254VHJMSndGZlFYelA5V0RUX1pObWNkLTlVX0ZIT3FIazYtTkFJVjJxakVjZ0ZmTUdmY2ZYYmdoSW9iYXBDSnBOcXF3SkFVNTJ6dXUtdVRsNy1RSE9RaWFYNUtZNW9Cek9qNnJHeFNXdFduSQ?oc=5",
       "pubDate": "2026-12-17T20:37:04.000Z",
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-17T15:00:00.000Z",
       "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
       "source": "Bank of England"
-    },
-    {
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "pubDate": "2026-12-17T14:00:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
