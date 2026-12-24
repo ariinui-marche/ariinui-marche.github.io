@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-24T10:50:57.562Z",
+  "timestamp": "2026-12-24T10:56:01.857Z",
   "items": [
+    {
+      "title": "2026-12-24 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-24T10:52:58.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Why is Alstom stock climbing today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-climbing-today-93CH-5103745",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-24T10:47:03.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-24 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T10:45:59.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "ECB very likely to pause rate hikes at next meeting, Stournaras says - report",
@@ -126,13 +126,6 @@
       "pubDate": "2026-12-24T06:42:44.000Z",
       "description": "Some of the companies buying Nvidia&#8217;s chips lean on its good name to fund their projects. This week&#8217;s Nvidia downgrade has put a dent in that name. That could mean higher borrowing costs for OpenAI and smaller artificial intelli",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "India rupee on track for weekly fall, troubled by dollar, corporate flows",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWh6WUc0YzFZOERlTktPVXQwWTFwelJZdXcxTGwyLXgxRzBrNUxwanZuekZMazNoZ1JLZ09UQ3NnYTNnR1B3X1JUQkctMTVGMmpYMEV2by1OMnN0aHRYZkJqUHVNanRrOFJFcXB1NWhWbmFaVFRrVnk4SGpQRG1iS2ZmWmN0QU0xRkVKV3Uyby1xcnFibmtvUkRvWkZuSFI0dUN5VGFjZldLZEgzemc?oc=5",
-      "pubDate": "2026-12-24T06:33:59.000Z",
-      "description": "India rupee on track for weekly fall, troubled by dollar, corporate flows&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever",
@@ -618,13 +611,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
-      "pubDate": "2026-12-17T21:36:41.000Z",
-      "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXN4eUdaSUdFcFJ6RmNYYUh5TENpb25JNTVqa3R5OEl1RlJiTFhqemEyNnlKdkh0cE1MOXhEU095OFBXMng1Y0dCU3YxZmdJNzRLT254VHJMSndGZlFYelA5V0RUX1pObWNkLTlVX0ZIT3FIazYtTkFJVjJxakVjZ0ZmTUdmY2ZYYmdoSW9iYXBDSnBOcXF3SkFVNTJ6dXUtdVRsNy1RSE9RaWFYNUtZNW9Cek9qNnJHeFNXdFduSQ?oc=5",
       "pubDate": "2026-12-17T20:37:04.000Z",
@@ -665,6 +651,20 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "pubDate": "2026-12-17T15:00:00.000Z",
+      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "pubDate": "2026-12-17T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
