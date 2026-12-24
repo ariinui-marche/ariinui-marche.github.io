@@ -1,12 +1,68 @@
 {
-  "timestamp": "2026-12-24T11:26:00.071Z",
+  "timestamp": "2026-12-24T11:31:17.168Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T11:20:00.000Z",
+      "pubDate": "2026-12-24T11:28:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "European shares inch towards  1-month highs as U.S.-China truce fuels 6-day rally",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-inch-towards--1month-highs-as-uschina-truce-fuels-6day-rally-5103670",
+      "pubDate": "2026-12-24T11:19:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "link": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+      "pubDate": "2026-12-24T11:18:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "U.S. stock futures tick up after Wall St gains on trade truce extension",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "pubDate": "2026-12-24T11:15:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+      "pubDate": "2026-12-24T11:13:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
+      "link": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
+      "pubDate": "2026-12-24T11:12:55.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+      "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+      "pubDate": "2026-12-24T11:12:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "PROG Holdings delivers 65% gain after Fair Value spotted opportunity",
+      "link": "https://www.investing.com/news/investment-ideas/prog-holdings-delivers-65-gain-after-fair-value-spotted-opportunity-93CH-5103754",
+      "pubDate": "2026-12-24T11:10:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Deutsche Bank’s top 3 U.S. semicap equipment stocks for 2027 after valuation reset",
+      "link": "https://www.investing.com/news/stock-market-news/deutsche-banks-top-3-semicap-equipment-stocks-for-2027-after-valuation-reset-5103750",
+      "pubDate": "2026-12-24T11:08:13.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "InvestingPro flagged INBX overvalued at $123; stock fell 44%",
@@ -19,62 +75,6 @@
       "title": "Altria, JT win Imperial Brands board backing for takeover bid",
       "link": "https://www.investing.com/news/company-news/altria-jt-win-imperial-brands-board-backing-for-takeover-bid-93CH-5103748",
       "pubDate": "2026-12-24T11:00:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
-      "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5103720",
-      "pubDate": "2026-12-24T11:00:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
-      "pubDate": "2026-12-24T10:48:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
-      "link": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
-      "pubDate": "2026-12-24T10:48:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Goldman Sachs to take control of South Korea’s TMAP Mobility in $449 million deal",
-      "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
-      "pubDate": "2026-12-24T10:48:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Alstom stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-climbing-today-93CH-5103745",
-      "pubDate": "2026-12-24T10:47:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears",
-      "link": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
-      "pubDate": "2026-12-24T10:47:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "ECB very likely to pause rate hikes at next meeting, Stournaras says - report",
-      "link": "https://www.investing.com/news/economy-news/ecb-very-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says--report-5103744",
-      "pubDate": "2026-12-24T10:37:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-China competition, software costs push Nissan towards Japanese rivals",
-      "link": "https://www.investing.com/news/stock-market-news/analysischina-competition-software-costs-push-nissan-towards-japanese-rivals-5103742",
-      "pubDate": "2026-12-24T10:36:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -126,13 +126,6 @@
       "pubDate": "2026-12-24T06:42:44.000Z",
       "description": "Some of the companies buying Nvidia&#8217;s chips lean on its good name to fund their projects. This week&#8217;s Nvidia downgrade has put a dent in that name. That could mean higher borrowing costs for OpenAI and smaller artificial intelli",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "India rupee on track for weekly fall, troubled by dollar, corporate flows",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWh6WUc0YzFZOERlTktPVXQwWTFwelJZdXcxTGwyLXgxRzBrNUxwanZuekZMazNoZ1JLZ09UQ3NnYTNnR1B3X1JUQkctMTVGMmpYMEV2by1OMnN0aHRYZkJqUHVNanRrOFJFcXB1NWhWbmFaVFRrVnk4SGpQRG1iS2ZmWmN0QU0xRkVKV3Uyby1xcnFibmtvUkRvWkZuSFI0dUN5VGFjZldLZEgzemc?oc=5",
-      "pubDate": "2026-12-24T06:33:59.000Z",
-      "description": "India rupee on track for weekly fall, troubled by dollar, corporate flows&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever",
@@ -343,13 +336,6 @@
       "pubDate": "2026-12-22T11:48:45.000Z",
       "description": "Dollar Looks Overvalued Against Euro and Sterling&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Sterling nudges higher as traders process latest UK data",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVElha0ZjdUFQcFhSUzd3ZEVWNnZERDVYYUxRcnppQ282QWF1WFlIaWlqV1gwV0FRUFRnMzNpaXNUNDk0Wm5zTDJhZTRSMmZyVmRudUtrR3B5NE12alkyVkU2czd1Zk0tSTBTTzZCa1ZjMmpwTjRKMXFUS0RCMVV0Y0lVa1dMcXNzWGkzeFFwY3p4ZkhSQ1ZXMUE1X3UzcXM?oc=5",
-      "pubDate": "2026-12-22T11:29:21.000Z",
-      "description": "Sterling nudges higher as traders process latest UK data&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "IMF Backs Senegal With New Loan, Warns on Political Risks Ahead",
@@ -618,13 +604,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
-      "pubDate": "2026-12-17T21:36:41.000Z",
-      "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXN4eUdaSUdFcFJ6RmNYYUh5TENpb25JNTVqa3R5OEl1RlJiTFhqemEyNnlKdkh0cE1MOXhEU095OFBXMng1Y0dCU3YxZmdJNzRLT254VHJMSndGZlFYelA5V0RUX1pObWNkLTlVX0ZIT3FIazYtTkFJVjJxakVjZ0ZmTUdmY2ZYYmdoSW9iYXBDSnBOcXF3SkFVNTJ6dXUtdVRsNy1RSE9RaWFYNUtZNW9Cek9qNnJHeFNXdFduSQ?oc=5",
       "pubDate": "2026-12-17T20:37:04.000Z",
@@ -665,6 +644,27 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "pubDate": "2026-12-17T15:00:00.000Z",
+      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "pubDate": "2026-12-17T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Monetary policy decisions",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "pubDate": "2026-12-17T13:15:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
