@@ -1,12 +1,68 @@
 {
-  "timestamp": "2026-12-24T11:46:39.662Z",
+  "timestamp": "2026-12-24T11:51:07.660Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T11:40:00.000Z",
+      "pubDate": "2026-12-24T11:49:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Mizuho reiterates LeonaBio stock Outperform rating amid CEO change and trial updates",
+      "link": "https://www.investing.com/news/analyst-ratings/mizuho-reiterates-leonabio-stock-outperform-rating-amid-ceo-change-and-trial-updates-93CH-5103766",
+      "pubDate": "2026-12-24T11:41:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Pharming Group stock rating reiterated by H.C. Wainwright on Ruconest update",
+      "link": "https://www.investing.com/news/analyst-ratings/pharming-group-stock-rating-reiterated-by-hc-wainwright-on-ruconest-update-93CH-5103765",
+      "pubDate": "2026-12-24T11:40:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Analysis-China competition, software costs push Nissan towards Japanese rivals",
+      "link": "https://www.investing.com/news/stock-market-news/analysischina-competition-software-costs-push-nissan-towards-japanese-rivals-5103742",
+      "pubDate": "2026-12-24T11:36:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "link": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+      "pubDate": "2026-12-24T11:36:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "B Riley’s top five Christmas wishes for fintech in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/b-rileys-top-five-christmas-wishes-for-fintech-in-2027-5103758",
+      "pubDate": "2026-12-24T11:33:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+      "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+      "pubDate": "2026-12-24T11:30:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
+      "link": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
+      "pubDate": "2026-12-24T11:25:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US-China trade truce gives stocks Christmas lift",
+      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+      "pubDate": "2026-12-24T11:24:23.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
@@ -23,13 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "link": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
-      "pubDate": "2026-12-24T11:18:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "U.S. stock futures tick up after Wall St gains on trade truce extension",
       "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
       "pubDate": "2026-12-24T11:15:48.000Z",
@@ -37,53 +86,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
-      "pubDate": "2026-12-24T11:13:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer",
-      "link": "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
-      "pubDate": "2026-12-24T11:12:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-      "pubDate": "2026-12-24T11:12:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "PROG Holdings delivers 65% gain after Fair Value spotted opportunity",
-      "link": "https://www.investing.com/news/investment-ideas/prog-holdings-delivers-65-gain-after-fair-value-spotted-opportunity-93CH-5103754",
-      "pubDate": "2026-12-24T11:10:12.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Deutsche Bank’s top 3 U.S. semicap equipment stocks for 2027 after valuation reset",
-      "link": "https://www.investing.com/news/stock-market-news/deutsche-banks-top-3-semicap-equipment-stocks-for-2027-after-valuation-reset-5103750",
-      "pubDate": "2026-12-24T11:08:13.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "InvestingPro flagged INBX overvalued at $123; stock fell 44%",
-      "link": "https://www.investing.com/news/investment-ideas/investingpro-flagged-inbx-overvalued-at-123-stock-fell-44-93CH-5103749",
-      "pubDate": "2026-12-24T11:02:16.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Altria, JT win Imperial Brands board backing for takeover bid",
-      "link": "https://www.investing.com/news/company-news/altria-jt-win-imperial-brands-board-backing-for-takeover-bid-93CH-5103748",
-      "pubDate": "2026-12-24T11:00:44.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+      "pubDate": "2026-12-24T10:29:30.000Z",
+      "description": "Gold rises as dollar eases; Fed rate hike concerns linger&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Altcoins Have a New Rival Heading Into 2027, and It Comes From Wall Street",
@@ -91,13 +98,6 @@
       "pubDate": "2026-12-24T10:00:00.000Z",
       "description": "Anyone holding altcoins into 2027 has a new rival to watch, and this one comes from Wall Street. Contracts on stocks, gold, and other traditional assets now out-trade altcoins outside Ethereum (ETH) in crypto futures. Bitcoin (BTC) is addin",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-      "pubDate": "2026-12-24T08:59:02.000Z",
-      "description": "Gold rises as dollar eases; Fed rate hike concerns linger&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
