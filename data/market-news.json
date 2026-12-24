@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T22:45:54.681Z",
+  "timestamp": "2026-12-24T22:50:57.420Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
@@ -266,6 +266,13 @@
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Canadian dollar dips as slower economy supports rate-hike pause",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdG1iZG9ZRDViZU41OVRCYllZSG8wWDhhUDR1d3ZFMmxIWHFha2RzX0dGMWctX3lSOEFDM3J3MzBlajJjTkxDRFVrNE5XeF9HMk5WWnU3dk5kNnBYcnF4Mm5iYVhRYnZxWlBBai1HWEp4TXlzbXRGMmV4ZmFCU2pwWDFlOHY4RzJnbk9XOXBUOWJ4WHlQVllMYnVjQ0E2cTg5UWNfU1Izem1WU0VObXc?oc=5",
+      "pubDate": "2026-12-23T21:22:56.000Z",
+      "description": "Canadian dollar dips as slower economy supports rate-hike pause&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
@@ -665,13 +672,6 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Appointments to the Payments System Board",
-      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "pubDate": "2026-12-10T05:45:00.000Z",
-      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
