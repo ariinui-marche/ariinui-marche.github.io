@@ -1,12 +1,54 @@
 {
-  "timestamp": "2026-12-24T20:10:55.643Z",
+  "timestamp": "2026-12-24T20:16:03.118Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T20:07:59.000Z",
+      "pubDate": "2026-12-24T20:09:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+      "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+      "pubDate": "2026-12-24T20:06:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US state attorneys general urge regulators to reject Dave’s bank charter bid",
+      "link": "https://www.investing.com/news/stock-market-news/us-state-attorneys-general-urge-regulators-to-reject-daves-bank-charter-bid-5104028",
+      "pubDate": "2026-12-24T20:00:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
+      "link": "https://www.investing.com/news/stock-market-news/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving-5103985",
+      "pubDate": "2026-12-24T20:00:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+      "pubDate": "2026-12-24T19:42:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Inside Russia’s $480 Million Dark Web Bitcoin Economy",
+      "link": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/",
+      "pubDate": "2026-12-24T19:39:09.000Z",
+      "description": "Western law enforcement agencies have spent years dismantling dark web marketplaces and sanctioning the financial networks behind them.&#160; Yet, a new investigation reveals how Russia&#8217;s underground economy continues to thrive, with ",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Trump to sign China AI chip crackdown bill despite retaliation threat",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "pubDate": "2026-12-24T19:36:17.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
@@ -40,41 +82,6 @@
       "title": "Gold Strike Resources closes $1.5M private placement",
       "link": "https://www.investing.com/news/company-news/gold-strike-resources-closes-15m-private-placement-93CH-5104024",
       "pubDate": "2026-12-24T19:08:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dell, Generac among market cap stock movers on Thursday",
-      "link": "https://www.investing.com/news/stock-market-news/dell-generac-among-market-cap-stock-movers-on-thursday-93CH-5104023",
-      "pubDate": "2026-12-24T19:05:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968",
-      "pubDate": "2026-12-24T19:01:28.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "CFTC speculative positions data due Friday as markets observe Christmas",
-      "link": "https://www.investing.com/news/stock-market-news/cftc-speculative-positions-data-due-friday-as-markets-observe-christmas-93CH-5104020",
-      "pubDate": "2026-12-24T19:00:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Sable Offshore raises $101.9M in private placement at premium",
-      "link": "https://www.investing.com/news/company-news/sable-offshore-raises-1019m-in-private-placement-at-premium-93CH-5104019",
-      "pubDate": "2026-12-24T19:00:35.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "link": "https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904",
-      "pubDate": "2026-12-24T19:00:25.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -116,7 +123,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-24T15:44:44.000Z",
+      "pubDate": "2026-12-24T15:44:43.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -223,13 +230,6 @@
       "link": "https://beincrypto.com/binance-monitoring-tag-eight-altcoins-delisting/",
       "pubDate": "2026-12-24T04:28:13.000Z",
       "description": "Binance placed eight altcoins under its Monitoring Tag on December 24, and all eight fell within minutes. The label does not remove a token from the exchange. However, several tokens that carried it this year later lost their listings. For ",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names",
-      "link": "https://beincrypto.com/tokenized-stock-trading-15-tickers/",
-      "pubDate": "2026-12-24T04:00:00.000Z",
-      "description": "Crypto platforms filled their shelves with tokenized stocks in 2026, but traders kept reaching for familiar names. Just 15 tickers drew about 70% of spot trading volume. The remaining 30% is spread across a far longer list of less-traded st",
       "source": "BeInCrypto"
     },
     {
@@ -618,13 +618,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
-      "pubDate": "2026-12-17T21:36:41.000Z",
-      "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "pubDate": "2026-12-17T20:30:00.000Z",
@@ -663,6 +656,13 @@
       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "pubDate": "2026-12-17T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
+    },
+    {
+      "title": "Monetary policy decisions",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "pubDate": "2026-12-17T13:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
     },
