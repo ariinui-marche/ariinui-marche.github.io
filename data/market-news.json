@@ -1,17 +1,52 @@
 {
-  "timestamp": "2026-12-24T09:45:56.628Z",
+  "timestamp": "2026-12-24T09:50:58.145Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T09:39:59.000Z",
+      "pubDate": "2026-12-24T09:48:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
+      "title": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
+      "link": "https://www.investing.com/news/stock-market-news/greece-needs-to-cut-debt-and-boost-competitivenessto-regain-a-rating-says-stournaras-5103716",
+      "pubDate": "2026-12-24T09:42:41.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "European gas slides to 4-month lows as Trump’s Iran comments",
+      "link": "https://www.investing.com/news/commodities-news/european-gas-slides-to-4month-lows-as-trumps-iran-comments-5103722",
+      "pubDate": "2026-12-24T09:38:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
       "link": "https://www.investing.com/news/economy-news/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says-5103717",
-      "pubDate": "2026-12-24T09:24:56.000Z",
+      "pubDate": "2026-12-24T09:36:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Factbox-Global finance industry grapples with surge in cyberattacks",
+      "link": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5103720",
+      "pubDate": "2026-12-24T09:30:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+      "link": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
+      "pubDate": "2026-12-24T09:30:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Exclusive-How China’s Dreame went from $2 billion in state pledges to bailout",
+      "link": "https://www.investing.com/news/economy-news/exclusivehow-chinas-dreame-went-from-2-billion-in-state-pledges-to-bailout-5103721",
+      "pubDate": "2026-12-24T09:25:26.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -37,44 +72,9 @@
       "source": "Investing.com"
     },
     {
-      "title": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
-      "link": "https://www.investing.com/news/stock-market-news/greece-needs-to-cut-debt-and-boost-competitivenessto-regain-a-rating-says-stournaras-5103716",
-      "pubDate": "2026-12-24T09:18:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Why is Abivax stock climbing today?",
       "link": "https://www.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5103715",
       "pubDate": "2026-12-24T09:17:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Andrada Mining stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-andrada-mining-stock-surging-today-93CH-5103714",
-      "pubDate": "2026-12-24T09:15:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil falls as Trump rules out immediate Iran action",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-      "pubDate": "2026-12-24T09:12:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Rare earth stocks drop as U.S.-China trade truce extension eases supply fears",
-      "link": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
-      "pubDate": "2026-12-24T09:09:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets",
-      "link": "https://www.investing.com/news/economy-news/us-inflation-sticky-washingtonbeijing-truce-extended--whats-moving-markets-5103707",
-      "pubDate": "2026-12-24T09:02:51.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -618,13 +618,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
-      "pubDate": "2026-12-17T21:36:41.000Z",
-      "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXN4eUdaSUdFcFJ6RmNYYUh5TENpb25JNTVqa3R5OEl1RlJiTFhqemEyNnlKdkh0cE1MOXhEU095OFBXMng1Y0dCU3YxZmdJNzRLT254VHJMSndGZlFYelA5V0RUX1pObWNkLTlVX0ZIT3FIazYtTkFJVjJxakVjZ0ZmTUdmY2ZYYmdoSW9iYXBDSnBOcXF3SkFVNTJ6dXUtdVRsNy1RSE9RaWFYNUtZNW9Cek9qNnJHeFNXdFduSQ?oc=5",
       "pubDate": "2026-12-17T20:37:04.000Z",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "pubDate": "2026-12-17T15:00:00.000Z",
+      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
