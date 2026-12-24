@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-24T02:25:48.524Z",
+  "timestamp": "2026-12-24T02:31:15.397Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T02:18:59.000Z",
+      "pubDate": "2026-12-24T02:28:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "China says US violated WTO obligations in annual compliance report",
+      "link": "https://www.investing.com/news/economy-news/china-says-us-violated-wto-obligations-in-annual-compliance-report-5103612",
+      "pubDate": "2026-12-24T02:24:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US, China trade truce lends Christmas lift to stocks",
+      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+      "pubDate": "2026-12-24T02:18:53.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "eBay CEO Jamie Iannone sells $2.69 million in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/ebay-ceo-jamie-iannone-sells-269-million-in-company-stock-93CH-5103611",
+      "pubDate": "2026-12-24T02:16:01.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Oil holds losses as traders weigh Middle East risks against resilient supply",
@@ -19,13 +40,6 @@
       "title": "Rimini Street officer Nancy Lyskawa sells $74,143 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/rimini-street-officer-nancy-lyskawa-sells-74143-in-company-stock-93CH-5103604",
       "pubDate": "2026-12-24T02:01:11.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US, China trade truce lends Christmas lift to stocks",
-      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
-      "pubDate": "2026-12-24T02:00:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -61,20 +75,6 @@
       "title": "Beta Bionics chief commercial officer sells $30,279 in stock",
       "link": "https://www.investing.com/news/insider-trading-news/beta-bionics-chief-commercial-officer-sells-30279-in-stock-93CH-5103585",
       "pubDate": "2026-12-24T01:30:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Frequency Electronics director sells $952,333 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/frequency-electronics-director-sells-952333-in-common-stock-93CH-5103584",
-      "pubDate": "2026-12-24T01:30:47.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Eric L. Oliver buys $231,525 in San Juan Basin Royalty Trust units",
-      "link": "https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-231525-in-san-juan-basin-royalty-trust-units-93CH-5103582",
-      "pubDate": "2026-12-24T01:30:40.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -478,6 +478,13 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Can't rule out dollar-yen breaching 164 by year-end: Nomura",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU0V0OXJDWjlTMXY2R2IyZFpBYzh5RlZIeTNiWVFYWTBQclcwX2xYUl82TXZFcWtYazEyWjZvOW1QMUZQNGFIWkEtRXpXN2JONmp5RHhfeUg2NU5kZ1AxRGlNMTlRQUJNT3VlUnBoaWRMLW5RQ182eV9PdkhuOE1uS2t1WERnTzVMWTFqQXB2S3VIYl8tb3JxOEM3ZU9OdW5lR0E?oc=5",
+      "pubDate": "2026-12-21T03:23:00.000Z",
+      "description": "Can't rule out dollar-yen breaching 164 by year-end: Nomura&nbsp;&nbsp;CNBC",
+      "source": "Google News"
+    },
+    {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
       "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-      "pubDate": "2026-12-17T15:00:00.000Z",
-      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
-      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
