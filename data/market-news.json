@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-24T00:20:59.946Z",
+  "timestamp": "2026-12-24T00:25:44.073Z",
   "items": [
+    {
+      "title": "2026-12-24 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-24T00:21:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act",
       "link": "https://beincrypto.com/treasury-state-stablecoin-transition-rules/",
       "pubDate": "2026-12-24T00:19:21.000Z",
       "description": "The US Treasury has finalized rules allowing certain state-approved stablecoin issuers to continue operating during a federal transition. The pathway covers eligible businesses with up to $10 billion in outstanding payment stablecoins. Whic",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "2026-12-24 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T00:17:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Eton Pharmaceuticals officer sheds over $11 million in stock",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Services Producer Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -241,14 +241,14 @@
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -282,13 +282,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Goldco Survey With Money.com Finds More Savers Trust Gold Than Individual Stocks to Protect Wealth, Yet Fewer Than 1 in 12 Own It",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHRzd2hub1lwX18wZ1BKSVVtQm5RWEkzYm14dUJtazZVd2lzTUdJRlpjZDl6S3BjbHR1UnhDT1BkblRsYmtJSm0tZzJjYi12cnpFSV9sMEFpZ044ZHI4N0NMSThVbzZRQ2gzdS1tLXN1bHlEVGFSQTBVdElKQ1lNQk5qY3hmTXhIYnpMd3JOUldyOVVEYXc?oc=5",
-      "pubDate": "2026-12-22T14:11:06.000Z",
-      "description": "Goldco Survey With Money.com Finds More Savers Trust Gold Than Individual Stocks to Protect Wealth, Yet Fewer Than 1 in 12 Own It&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Dollar Looks Overvalued Against Euro and Sterling",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUJsRTdRb1N3ZGNOOFM2TnVaTjZidUVteHBrd2MwcTk3RnRaTkY1dGdENkVLNDhhVkJQdkQyTUlVZjgzZXVaTUFiejNFWWVVSTdlMWdraWljLXhmalhzX0E5cWFZbGR6UGpBQ25SY29aQ2lVTlVyNUVSX3NFQmZxeTJIam83TUFYZWlqWnhRdXFLdzJmVjNkYzVqNTMxSXVVWFE?oc=5",
       "pubDate": "2026-12-22T11:48:45.000Z",
@@ -318,7 +311,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -339,10 +332,17 @@
     },
     {
       "title": "Indicators for Core CPI",
-      "link": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Stock Profile information is not available at this time.",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jaUJCUm1iSnJLWWdVNWNLU3EzSmVSRXQwWTM1M3dUc2ZlT280dVpIUDFfeTZjbi1Zc2F3T3o5Y3B4dEpBV1plOE4xdWh4TXhJUEp2cFdyeGZPa2c2b3hXRThkTkpzdVpjdXlRVkh3?oc=5",
+      "pubDate": "2026-12-22T04:27:55.000Z",
+      "description": "Stock Profile information is not available at this time.&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
@@ -360,7 +360,7 @@
     },
     {
       "title": "Bank of Japan Accounts (December 20)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "pubDate": "2026-12-22T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -472,14 +472,14 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -500,7 +500,7 @@
     },
     {
       "title": "Statistics on Securities Financing Transactions in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "pubDate": "2026-12-20T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -570,7 +570,7 @@
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
