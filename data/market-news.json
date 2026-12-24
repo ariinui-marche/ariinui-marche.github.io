@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-24T20:35:44.058Z",
+  "timestamp": "2026-12-24T20:41:16.527Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T20:29:00.000Z",
+      "pubDate": "2026-12-24T20:36:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "pubDate": "2026-12-24T20:30:23.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
@@ -42,13 +49,6 @@
       "pubDate": "2026-12-24T19:39:09.000Z",
       "description": "Western law enforcement agencies have spent years dismantling dark web marketplaces and sanctioning the financial networks behind them.&#160; Yet, a new investigation reveals how Russia&#8217;s underground economy continues to thrive, with ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Trump to sign China AI chip crackdown bill despite retaliation threat",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "pubDate": "2026-12-24T19:36:17.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
@@ -252,13 +252,6 @@
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Canadian dollar dips as slower economy supports rate-hike pause",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdG1iZG9ZRDViZU41OVRCYllZSG8wWDhhUDR1d3ZFMmxIWHFha2RzX0dGMWctX3lSOEFDM3J3MzBlajJjTkxDRFVrNE5XeF9HMk5WWnU3dk5kNnBYcnF4Mm5iYVhRYnZxWlBBai1HWEp4TXlzbXRGMmV4ZmFCU2pwWDFlOHY4RzJnbk9XOXBUOWJ4WHlQVllMYnVjQ0E2cTg5UWNfU1Izem1WU0VObXc?oc=5",
-      "pubDate": "2026-12-23T21:22:56.000Z",
-      "description": "Canadian dollar dips as slower economy supports rate-hike pause&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Dollar gains as inflation, growth data back Fed hike bets",
@@ -632,13 +625,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
-      "pubDate": "2026-12-17T21:36:41.000Z",
-      "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "pubDate": "2026-12-17T20:30:00.000Z",
@@ -665,6 +651,20 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "pubDate": "2026-12-17T15:00:00.000Z",
+      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "pubDate": "2026-12-17T14:00:00.000Z",
+      "description": "",
+      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
