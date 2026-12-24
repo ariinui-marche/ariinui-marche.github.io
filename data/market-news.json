@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-24T03:25:45.152Z",
+  "timestamp": "2026-12-24T03:31:16.589Z",
   "items": [
     {
       "title": "2026-12-24 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-24T03:19:59.000Z",
+      "pubDate": "2026-12-24T03:28:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
+      "link": "https://www.investing.com/news/economy-news/openai-resumes-internal-experiment-after-agent-incident-5103628",
+      "pubDate": "2026-12-24T03:18:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
@@ -26,13 +33,6 @@
       "title": "Japan defends ’bold’ pivot to drones as navy shrinks",
       "link": "https://www.investing.com/news/economy-news/japan-defends-bold-pivot-to-drones-as-navy-shrinks-5103640",
       "pubDate": "2026-12-24T03:00:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
-      "link": "https://www.investing.com/news/economy-news/openai-resumes-internal-experiment-after-agent-incident-5103628",
-      "pubDate": "2026-12-24T02:54:16.000Z",
       "description": "",
       "source": "Investing.com"
     },
