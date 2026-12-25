@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-25T08:31:18.179Z",
+  "timestamp": "2026-12-25T08:35:44.259Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T08:24:59.000Z",
+      "pubDate": "2026-12-25T08:32:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+      "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
+      "pubDate": "2026-12-25T08:07:09.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "S&#038;P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns",
@@ -110,13 +117,6 @@
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "pubDate": "2026-12-25T05:00:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China plans to boost spending next year to prop up economy",
-      "link": "https://www.investing.com/news/economy-news/china-plans-to-boost-spending-next-year-to-prop-up-economy-5104062",
-      "pubDate": "2026-12-25T04:36:17.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -618,13 +618,6 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After 6 Years",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXlWdVB2M2NPQUhIT0RRVnJaNGlyRnU2RFdZc18wazE4dDh1WHRSVGFSUXF0V1BFdkJyajJndFRjOHRLdVVKUDJXcWwwbkhfWFpra3VIT3J3YkVjeFZuWHhxWXRNZ2ZDbWdjUDRhdmJkYnpIWFNwTkJwN2oxUDJTWWxIWENSVVVSbFRVeGItTzlrY1Y0amNFTXJfYkN1WFd3d1o1V2Q4bjQ4SGh6WVJQYTBn?oc=5",
-      "pubDate": "2026-12-18T02:47:13.000Z",
-      "description": "SMBC Nikko Set to Regain Top Yen Bond Ranking After 6 Years&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmJqNGtYcXBkMlBKakpnaFpMSTc3NVdFWGVzOGwwbGhxdzZUSDBGNmRqUC14TndXWGVxdFBJVy1pOXBwemcya2dLNG84cnhxV2hmcjc2RVhEQmR6TVVLcFhHdmVoT3pYZWVZVTdad0ZLcHFONTN3amJYbEpySi1iYmNpZm1DNWlm0gGOAUFVX3lxTE1QeXgzNXl3eHV3LUJOVzZCa0VFNlQ3a1pNeVJaWTJWZU8zOHRxTFMwdHpZc2R2RmlPTEs5dzRUWDFsV2JuOTk4NUNXakd3aENOMHA3SnpVaFVBN1o2a21QeFBNSFFlOUhmVW9Cakl4TGtmdGlYSFdLLWlGeDl0alFFQkN5dTduZ1ViV0JudkE?oc=5",
       "pubDate": "2026-12-18T02:11:00.000Z",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "pubDate": "2026-12-17T15:00:00.000Z",
+      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
+      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
