@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-25T04:35:47.852Z",
+  "timestamp": "2026-12-25T04:41:06.639Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T04:34:00.000Z",
+      "pubDate": "2026-12-25T04:37:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
+      "link": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+      "pubDate": "2026-12-25T04:24:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "pubDate": "2026-12-25T04:24:16.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
@@ -72,25 +86,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "pubDate": "2026-12-25T00:42:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
       "link": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/",
       "pubDate": "2026-12-25T00:30:53.000Z",
       "description": "13 days before Christmas in 2010, Satoshi Nakamoto posted a routine software update on the Bitcoin forum. The first five words gave every impression that Bitcoin&#8217;s creator would be back. &#8220;There&#8217;s more work to do&#8230;&#82",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "KPMG global bosses approve bailout of Australian business, FT reports",
-      "link": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
-      "pubDate": "2026-12-25T00:30:27.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
@@ -266,6 +266,13 @@
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Canadian dollar dips as slower economy supports rate-hike pause",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdG1iZG9ZRDViZU41OVRCYllZSG8wWDhhUDR1d3ZFMmxIWHFha2RzX0dGMWctX3lSOEFDM3J3MzBlajJjTkxDRFVrNE5XeF9HMk5WWnU3dk5kNnBYcnF4Mm5iYVhRYnZxWlBBai1HWEp4TXlzbXRGMmV4ZmFCU2pwWDFlOHY4RzJnbk9XOXBUOWJ4WHlQVllMYnVjQ0E2cTg5UWNfU1Izem1WU0VObXc?oc=5",
+      "pubDate": "2026-12-23T21:22:56.000Z",
+      "description": "Canadian dollar dips as slower economy supports rate-hike pause&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
@@ -637,13 +644,6 @@
       "pubDate": "2026-12-17T23:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
-      "pubDate": "2026-12-17T21:36:41.000Z",
-      "description": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
     },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
