@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-25T03:35:55.491Z",
+  "timestamp": "2026-12-25T03:40:59.243Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T03:27:59.000Z",
+      "pubDate": "2026-12-25T03:39:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
+      "link": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+      "pubDate": "2026-12-25T03:20:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan’s record budget rides tax windfall, but long-term fiscal risks loom",
+      "link": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
+      "pubDate": "2026-12-25T03:18:28.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Japan agrees record $10 billion in US troop hosting payment",
@@ -58,13 +72,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Japan’s cabinet approves record budget, raising sustainability questions",
-      "link": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
-      "pubDate": "2026-12-25T00:30:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "KPMG global bosses approve bailout of Australian business, FT reports",
       "link": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
       "pubDate": "2026-12-25T00:30:27.000Z",
@@ -75,13 +82,6 @@
       "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
       "pubDate": "2026-12-24T22:26:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
-      "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-      "pubDate": "2026-12-24T22:21:47.000Z",
       "description": "",
       "source": "Investing.com"
     },
