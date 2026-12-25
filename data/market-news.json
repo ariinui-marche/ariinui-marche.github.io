@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-25T21:35:47.553Z",
+  "timestamp": "2026-12-25T21:40:55.474Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T21:33:00.000Z",
+      "pubDate": "2026-12-25T21:31:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+      "pubDate": "2026-12-25T21:20:03.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Coinbase says bug led to theft of small amount of corporate cash",
+      "link": "https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+      "pubDate": "2026-12-25T21:16:09.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
@@ -91,20 +105,6 @@
       "pubDate": "2026-12-25T16:02:37.000Z",
       "description": "Coinbase confirmed on Christmas Day that attackers exploited a software bug to steal company funds. Early estimates suggest the theft could exceed everything the crypto exchange earned from its operations last quarter. The vulnerability aff",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-      "pubDate": "2026-12-25T15:55:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-      "pubDate": "2026-12-25T15:30:03.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin",
