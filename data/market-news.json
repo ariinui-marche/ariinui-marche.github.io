@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-25T05:50:58.587Z",
+  "timestamp": "2026-12-25T05:55:46.421Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T05:50:00.000Z",
+      "pubDate": "2026-12-25T05:49:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
+      "link": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
+      "pubDate": "2026-12-25T05:38:58.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Why is Japan Tobacco stock rising today?",
@@ -86,13 +93,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
-      "link": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
-      "pubDate": "2026-12-25T03:20:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox",
       "link": "https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/",
       "pubDate": "2026-12-25T00:30:53.000Z",
@@ -161,6 +161,13 @@
       "pubDate": "2026-12-24T16:43:59.000Z",
       "description": "Exchange rankings tend to focus on trading volume, liquidity and fees. While they are all useful metrics, they tend to tell us very little about how a platform holds up during a market crash, how quickly withdrawals clear, or even how easy ",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Canadian dollar edges higher, clawing back some of its annual decline",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEJWdWFRMExIZzRCbTdYX1RmZVJEM054U0xuUW5XdXJ2QmNwNGlFQ0JVNnl5c1hNSlg0QUhyWUxQSmRNUXQzQmhjTzdLZFJQcXdjeVgzT0Z5UkFpSmpuYlRpRGMtcXRTejhBV0ZkN3BKQTJkVjNBQTM5QjhWMDVHby13MW16NzZHeGZaYV83V3ZPRk1XdkNja3JRakZ4UnRERmdrRF9DUElFdklRMWZnXzhn?oc=5",
+      "pubDate": "2026-12-24T16:25:38.000Z",
+      "description": "Canadian dollar edges higher, clawing back some of its annual decline&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow?",
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-17T15:00:00.000Z",
       "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
       "source": "Bank of England"
-    },
-    {
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "pubDate": "2026-12-17T14:00:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
