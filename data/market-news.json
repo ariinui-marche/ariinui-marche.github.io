@@ -1,10 +1,17 @@
 {
-  "timestamp": "2026-12-25T06:55:44.457Z",
+  "timestamp": "2026-12-25T07:01:29.480Z",
   "items": [
+    {
+      "title": "Liquidity Indicators in the JGB Markets (November)",
+      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "pubDate": "2026-12-25T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T06:48:59.000Z",
+      "pubDate": "2026-12-25T06:58:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-17T15:00:00.000Z",
       "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
       "source": "Bank of England"
-    },
-    {
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "pubDate": "2026-12-17T14:00:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
     },
     {
       "title": "Appointments to the Payments System Board",
