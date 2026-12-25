@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-25T15:31:17.212Z",
+  "timestamp": "2026-12-25T15:35:43.668Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T15:31:00.000Z",
+      "pubDate": "2026-12-25T15:30:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
+      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
+      "pubDate": "2026-12-25T15:30:03.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
@@ -84,13 +91,6 @@
       "pubDate": "2026-12-25T10:25:21.000Z",
       "description": "Bank of India has frozen online transfers after detecting an attempted cyberattack. It is among at least five Indian banks to disclose incidents this month. A breach at another lender drained about $10 million, police say. The freeze leaves",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global   Investing.com",
-      "link": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
-      "pubDate": "2026-12-25T10:18:56.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Who Is the Richest Person in Crypto? The Answer Depends on Who&#039;s Counting",
@@ -273,6 +273,13 @@
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Canadian dollar dips as slower economy supports rate-hike pause",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdG1iZG9ZRDViZU41OVRCYllZSG8wWDhhUDR1d3ZFMmxIWHFha2RzX0dGMWctX3lSOEFDM3J3MzBlajJjTkxDRFVrNE5XeF9HMk5WWnU3dk5kNnBYcnF4Mm5iYVhRYnZxWlBBai1HWEp4TXlzbXRGMmV4ZmFCU2pwWDFlOHY4RzJnbk9XOXBUOWJ4WHlQVllMYnVjQ0E2cTg5UWNfU1Izem1WU0VObXc?oc=5",
+      "pubDate": "2026-12-23T21:22:56.000Z",
+      "description": "Canadian dollar dips as slower economy supports rate-hike pause&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD",
@@ -657,13 +664,6 @@
       "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "Exchange of letters between the Governor and the Chancellor",
       "source": "Bank of England"
     },
     {
