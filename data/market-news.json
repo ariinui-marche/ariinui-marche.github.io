@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-25T07:05:47.333Z",
+  "timestamp": "2026-12-25T07:10:58.339Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T06:58:00.000Z",
+      "pubDate": "2026-12-25T07:07:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Liquidity Indicators in the JGB Markets (November)",
+      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "pubDate": "2026-12-25T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "China plans higher fiscal spending in 2027 to support economic growth",
@@ -226,6 +233,13 @@
       "source": "European Central Bank"
     },
     {
+      "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "pubDate": "2026-12-24T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "One miner dies, 26 rescued from flooded Bolivia gold mine, local media says",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzlmdHdHa3cxQURuTXliZGF0VEsyNl9mU3dNczAxQ0tTSzEwV01Qd3ZIeHg3MnFpLUtfNGd1N0pqTWlvNlpXUnhsRmVnMlRaQktCZzN0ZXphVGJfelItUGF4TV9sUDRCSUtpUXROMkk5TWlCZVBzWUxBU3lwck93QjlNVVdFSE9CNl9FMURfWXluRjlJQWlXRG9fbm1SV0xD?oc=5",
       "pubDate": "2026-12-24T05:16:03.000Z",
@@ -245,6 +259,20 @@
       "pubDate": "2026-12-24T04:29:00.000Z",
       "description": "Dollar eyes best year since 2022, yuan rises on trade truce&nbsp;&nbsp;CNBC",
       "source": "Google News"
+    },
+    {
+      "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+      "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "pubDate": "2026-12-24T03:47:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Services Producer Price Index (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "pubDate": "2026-12-23T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Dollar gains as inflation, growth data back Fed hike bets",
@@ -289,6 +317,20 @@
       "source": "Reuters"
     },
     {
+      "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "pubDate": "2026-12-22T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
+      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "pubDate": "2026-12-22T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Dollar on Track for Best Year Since 2015",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
       "pubDate": "2026-12-22T16:30:00.000Z",
@@ -331,6 +373,20 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "pubDate": "2026-12-22T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "Indicators for Core CPI",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "pubDate": "2026-12-22T05:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlDU2lTeGc1SmFrUG9NRVd2eEZDclhOUWVpVUg1dU9PQzhsRUFGaGtxVzNNY3ByRXlCTDNnVkprMkdNamxoeFJ5V1h1aUFyY1JCelgzLV91Z3pubGxWU0JBaC1ZMWlGeGNzWjl1NW9VaXNxeWNSZUVnZU04UjYteHBfa21hUXpPRlZpaFVLMEtGUEZ6NVJvdmtqUzhlWmxDUGZGakk2X25keGtjU2c?oc=5",
       "pubDate": "2026-12-22T02:40:00.000Z",
@@ -343,6 +399,13 @@
       "pubDate": "2026-12-22T01:50:00.000Z",
       "description": "Dollar slips ahead of U.S. inflation data due out Wednesday&nbsp;&nbsp;CNBC",
       "source": "Google News"
+    },
+    {
+      "title": "Bank of Japan Accounts (December 20)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "pubDate": "2026-12-22T01:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -443,6 +506,20 @@
       "source": "Google News"
     },
     {
+      "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "pubDate": "2026-12-21T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "pubDate": "2026-12-21T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Dollar dips as improving risk appetite lifts stocks",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSl9Xc005bnI2MFZNak9GdFFHVE01X2pLX2JFaDBRSHhRd1Nmb21nSUhzRmpYaEVCeFpGSTJoclRDVzZQSmZ4WEI5SlMwejJyaUhJYUtpYUQ3TExwMnYwUXNyODJMdmNrWllWbEhfd0RmMmlNYUZ2NlN1Yjcyb193T2V30gGHAUFVX3lxTFBQQlgyeWt2Rkkya3l2QXJQVy1mTERyOEhIdkNnSlNQM1FDakp0cU9MSWxHenNCZkgyZXJWT2VQdk5VSmZhakJYaXl6ZXRwajB1QWNISWVaT2hZTENSUGxoSlYwcVhac3BGT0QybmtCX0dySHhiOUJXQUZFTUV1SUFOWHgxQmlOcw?oc=5",
       "pubDate": "2026-12-21T01:49:00.000Z",
@@ -455,6 +532,13 @@
       "pubDate": "2026-12-21T00:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Statistics on Securities Financing Transactions in Japan",
+      "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "pubDate": "2026-12-20T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
@@ -520,6 +604,13 @@
       "source": "European Central Bank"
     },
     {
+      "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "pubDate": "2026-12-18T02:53:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After 6 Years",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXlWdVB2M2NPQUhIT0RRVnJaNGlyRnU2RFdZc18wazE4dDh1WHRSVGFSUXF0V1BFdkJyajJndFRjOHRLdVVKUDJXcWwwbkhfWFpra3VIT3J3YkVjeFZuWHhxWXRNZ2ZDbWdjUDRhdmJkYnpIWFNwTkJwN2oxUDJTWWxIWENSVVVSbFRVeGItTzlrY1Y0amNFTXJfYkN1WFd3d1o1V2Q4bjQ4SGh6WVJQYTBn?oc=5",
       "pubDate": "2026-12-18T02:47:13.000Z",
@@ -574,97 +665,6 @@
       "pubDate": "2026-12-17T15:00:00.000Z",
       "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
       "source": "Bank of England"
-    },
-    {
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "pubDate": "2026-12-17T14:00:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "Monetary policy decisions",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "pubDate": "2026-12-17T13:15:00.000Z",
-      "description": "",
-      "source": "European Central Bank"
-    },
-    {
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "Exchange of letters between the Governor and the Chancellor",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Monetary Policy Committee dates for 2028",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Dollar and yen remain top safe havens heading into 2027: ITC Markets",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1BVUENPQUNfNGwwVnBFOEUxX2JpUTRFZG0wekNadkdTMi1NT0VZVDJrclZuR3lIYXlhUlNFYS1ZVVV3UmdJbWJPb284NmpXckxtREdERGtfUzVWcjQtM09FcGxuSThzOU5UMGhKaHAweEVLOVF2UjhEUmc2UDdqaGZCUHdZY2l4MzVjcHo3R3pBRWttMk9ia1hqMVJYOXFrZTJyZkVfWUlQY290anlz?oc=5",
-      "pubDate": "2026-12-17T06:43:00.000Z",
-      "description": "Dollar and yen remain top safe havens heading into 2027: ITC Markets&nbsp;&nbsp;CNBC",
-      "source": "Google News"
-    },
-    {
-      "title": "Index-linked Treasury Stock",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-      "pubDate": "2026-12-16T14:30:00.000Z",
-      "description": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
-      "pubDate": "2026-12-16T14:00:00.000Z",
-      "description": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
-      "source": "Federal Reserve"
-    },
-    {
-      "title": "2026-12-16 - Publications - Quarterly Bulletin 4/2026",
-      "link": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett",
-      "pubDate": "2026-12-16T14:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "2026-12-16 - Data portal - Selected data from the Quarterly Bulletin 4/2026",
-      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261216_qh",
-      "pubDate": "2026-12-16T14:00:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
-    },
-    {
-      "title": "Announcement of the publication of the Governor's interview transcript",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-      "pubDate": "2026-12-16T10:00:00.000Z",
-      "description": "Statement from the Bank of England",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc19pMUtUa3VZbjBpX2FMX0JOZ2NibDFYNUR0VFhJdkRmWnJqZ3lBTFFOUDdFNDQxNTlZRHZIWURTaEdNUW1YUlc3WEx4Z1lGbnFHcmNCXzVpT3lHVE90NzM0cGRJd1FKdEl5VXR5MHhIUDNCMDJkMzc4NU5VTlFQQ0JuM3N6YjJqSDdaTGo0Yw?oc=5",
-      "pubDate": "2026-12-16T08:00:00.000Z",
-      "description": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
-      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
-      "pubDate": "2026-12-15T22:12:18.000Z",
-      "description": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
     },
     {
       "title": "Appointments to the Payments System Board",
