@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-25T15:10:59.353Z",
+  "timestamp": "2026-12-25T15:15:58.446Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T15:03:59.000Z",
+      "pubDate": "2026-12-25T15:12:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -217,13 +217,6 @@
       "pubDate": "2026-12-24T16:43:59.000Z",
       "description": "Exchange rankings tend to focus on trading volume, liquidity and fees. While they are all useful metrics, they tend to tell us very little about how a platform holds up during a market crash, how quickly withdrawals clear, or even how easy ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Canadian dollar edges higher, clawing back some of its annual decline",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEJWdWFRMExIZzRCbTdYX1RmZVJEM054U0xuUW5XdXJ2QmNwNGlFQ0JVNnl5c1hNSlg0QUhyWUxQSmRNUXQzQmhjTzdLZFJQcXdjeVgzT0Z5UkFpSmpuYlRpRGMtcXRTejhBV0ZkN3BKQTJkVjNBQTM5QjhWMDVHby13MW16NzZHeGZaYV83V3ZPRk1XdkNja3JRakZ4UnRERmdrRF9DUElFdklRMWZnXzhn?oc=5",
-      "pubDate": "2026-12-24T16:25:38.000Z",
-      "description": "Canadian dollar edges higher, clawing back some of its annual decline&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -664,6 +657,13 @@
       "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "Exchange of letters between the Governor and the Chancellor",
       "source": "Bank of England"
     },
     {
