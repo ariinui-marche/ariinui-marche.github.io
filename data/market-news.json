@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T15:05:48.346Z",
+  "timestamp": "2026-12-25T15:10:59.353Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
@@ -548,13 +548,6 @@
       "source": "Google News"
     },
     {
-      "title": "Watch Salesforce’s Million Dollar Defense Bet",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVp4eUpRV2YwRmpfX0hXSGpRU2pTcUFRR1VpQ1lHTmZ0dndmMmFCSDNicTVLWFdUYU9HUngxdDZMbjc4S1B3UjFveXBrM1RhcHVqblJZeGFudW9GTnhPM1Z1NkJpTENEX21VOHBHWHgwZDFUcmMtdDdDRklRRElhTnlEa19BTkVfSTUtXzEtZWplNzhQVG4wTmJR?oc=5",
-      "pubDate": "2026-12-18T18:17:58.000Z",
-      "description": "Watch Salesforce’s Million Dollar Defense Bet&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Bowman, Opening Remarks",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
       "pubDate": "2026-12-18T16:00:00.000Z",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T13:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
