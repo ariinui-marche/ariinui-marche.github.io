@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T11:41:01.078Z",
+  "timestamp": "2026-12-25T11:45:58.937Z",
   "ffWeek": {
     "start": "2026-12-20T00:00:00-05:00",
     "end": "2026-12-27T05:00:00.000Z"
@@ -18483,15 +18483,6 @@
       "actual": ""
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-12-25T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%",
-      "actual": ""
-    },
-    {
       "title": "Italian Bank Holiday",
       "country": "EUR",
       "date": "2026-12-25T02:03:00-05:00",
@@ -18508,6 +18499,15 @@
       "forecast": "",
       "previous": "",
       "actual": ""
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "country": "CNY",
+      "date": "2026-12-25T04:00:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%",
+      "actual": "-4.6%"
     },
     {
       "title": "Bank Holiday",
