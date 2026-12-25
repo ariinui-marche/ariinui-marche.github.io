@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T17:15:57.197Z",
+  "timestamp": "2026-12-25T17:21:00.877Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
@@ -224,6 +224,13 @@
       "pubDate": "2026-12-24T16:50:00.000Z",
       "description": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "Canadian dollar edges higher, clawing back some of its annual decline",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEJWdWFRMExIZzRCbTdYX1RmZVJEM054U0xuUW5XdXJ2QmNwNGlFQ0JVNnl5c1hNSlg0QUhyWUxQSmRNUXQzQmhjTzdLZFJQcXdjeVgzT0Z5UkFpSmpuYlRpRGMtcXRTejhBV0ZkN3BKQTJkVjNBQTM5QjhWMDVHby13MW16NzZHeGZaYV83V3ZPRk1XdkNja3JRakZ4UnRERmdrRF9DUElFdklRMWZnXzhn?oc=5",
+      "pubDate": "2026-12-24T16:25:38.000Z",
+      "description": "Canadian dollar edges higher, clawing back some of its annual decline&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -660,18 +667,11 @@
       "source": "Bank of England"
     },
     {
-      "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
-      "pubDate": "2026-12-17T07:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
-      "title": "Dollar and yen remain top safe havens heading into 2027: ITC Markets",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1BVUENPQUNfNGwwVnBFOEUxX2JpUTRFZG0wekNadkdTMi1NT0VZVDJrclZuR3lIYXlhUlNFYS1ZVVV3UmdJbWJPb284NmpXckxtREdERGtfUzVWcjQtM09FcGxuSThzOU5UMGhKaHAweEVLOVF2UjhEUmc2UDdqaGZCUHdZY2l4MzVjcHo3R3pBRWttMk9ia1hqMVJYOXFrZTJyZkVfWUlQY290anlz?oc=5",
-      "pubDate": "2026-12-17T06:43:00.000Z",
-      "description": "Dollar and yen remain top safe havens heading into 2027: ITC Markets&nbsp;&nbsp;CNBC",
-      "source": "Google News"
+      "title": "Appointments to the Payments System Board",
+      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+      "pubDate": "2026-12-10T05:45:00.000Z",
+      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
+      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
