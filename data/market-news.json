@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-25T11:50:58.286Z",
+  "timestamp": "2026-12-25T11:55:45.999Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T11:43:00.000Z",
+      "pubDate": "2026-12-25T11:53:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -191,13 +191,6 @@
       "source": "Google News"
     },
     {
-      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "pubDate": "2026-12-24T19:41:31.000Z",
-      "description": "Wall Street higher, dollar dips as Trump to sign chip crackdown&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Inside Russia’s $480 Million Dark Web Bitcoin Economy",
       "link": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/",
       "pubDate": "2026-12-24T19:39:09.000Z",
@@ -245,6 +238,13 @@
       "pubDate": "2026-12-24T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "pubDate": "2026-12-24T04:35:00.000Z",
+      "description": "Wall Street higher, dollar dips as Trump to sign chip crackdown&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
