@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-25T14:21:02.751Z",
+  "timestamp": "2026-12-25T14:25:46.449Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T14:15:59.000Z",
+      "pubDate": "2026-12-25T14:23:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -534,13 +534,6 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHlpMlhkc0tqbzJKcTBqTHh2ZHpQQjNQWF9Lcm5neE53Z0NXVTJtTXRmZmtNdzhBNkstV2tmSURlMlBwQUpEZG02TDVGLXhqRjQtakhOb0g5cm5xOUhWcFFZbjZocFllTGplbTRNMWZIVW9MX0tyeVRWSXJ3NUhlZkNtM2NmdUUzX1J0RFdDM19zSDhkWjRj?oc=5",
-      "pubDate": "2026-12-18T22:36:00.000Z",
-      "description": "WSJ Dollar Index Rises 0.69% This Week to 100.65&nbsp;&nbsp;WSJ",
-      "source": "Google News"
-    },
-    {
       "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue - Barron's",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3NQS0lIY1JqSWlpNHVGXzljZUpxbkcxaUZaZURkbXA5dFJXeDItUzgxRE9ocmJ6UVVDVHNGenRjYzBsZFF2b2RxckgxdVgwdE9OU18za0xpNXlValVndl81YUdLWUJfc1o3MkVzTE5ubWVuOXp2NkNtNGJvaTQ0SnFn?oc=5",
       "pubDate": "2026-12-18T21:35:00.000Z",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T13:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
