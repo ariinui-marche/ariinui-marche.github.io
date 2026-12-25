@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T12:50:58.153Z",
+  "timestamp": "2026-12-25T12:55:46.155Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,13 @@
       "pubDate": "2026-12-25T12:49:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
+      "link": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
+      "pubDate": "2026-12-25T12:48:16.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
@@ -91,13 +98,6 @@
       "pubDate": "2026-12-25T09:00:00.000Z",
       "description": "Crypto&#8217;s 2 richest people built their fortunes on companies most investors can&#8217;t buy into. Binance founder Changpeng Zhao (CZ) and Tether chairman Giancarlo Devasini both own large stakes in private firms. Investors who bought l",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
-      "link": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
-      "pubDate": "2026-12-25T08:49:48.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "S&#038;P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns",
@@ -217,13 +217,6 @@
       "pubDate": "2026-12-24T16:43:59.000Z",
       "description": "Exchange rankings tend to focus on trading volume, liquidity and fees. While they are all useful metrics, they tend to tell us very little about how a platform holds up during a market crash, how quickly withdrawals clear, or even how easy ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Canadian dollar edges higher, clawing back some of its annual decline",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEJWdWFRMExIZzRCbTdYX1RmZVJEM054U0xuUW5XdXJ2QmNwNGlFQ0JVNnl5c1hNSlg0QUhyWUxQSmRNUXQzQmhjTzdLZFJQcXdjeVgzT0Z5UkFpSmpuYlRpRGMtcXRTejhBV0ZkN3BKQTJkVjNBQTM5QjhWMDVHby13MW16NzZHeGZaYV83V3ZPRk1XdkNja3JRakZ4UnRERmdrRF9DUElFdklRMWZnXzhn?oc=5",
-      "pubDate": "2026-12-24T16:25:38.000Z",
-      "description": "Canadian dollar edges higher, clawing back some of its annual decline&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T13:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
