@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-25T04:50:56.889Z",
+  "timestamp": "2026-12-25T04:55:47.538Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T04:46:59.000Z",
+      "pubDate": "2026-12-25T04:53:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -21,6 +21,13 @@
       "pubDate": "2026-12-25T04:24:16.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "What Happens to Bitcoin After a Long Dollar Index Streak Ends?",
+      "link": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/",
+      "pubDate": "2026-12-25T04:24:13.000Z",
+      "description": "The US Dollar Index (DXY) has ended an eight-week winning streak, slipping in quiet Christmas trading. Bitcoin (BTC), meanwhile, has climbed back to the edge of $50,000. A weaker dollar has often helped Bitcoin. But BTC holders saw very dif",
+      "source": "BeInCrypto"
     },
     {
       "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
@@ -233,13 +240,6 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "Nvidia Became the AI Boom&#039;s Banker. That Role Looks Riskier Now",
-      "link": "https://beincrypto.com/nvidia-downgrade-ai-customers-openai-risk/",
-      "pubDate": "2026-12-24T06:42:44.000Z",
-      "description": "Some of the companies buying Nvidia&#8217;s chips lean on its good name to fund their projects. This week&#8217;s Nvidia downgrade has put a dent in that name. That could mean higher borrowing costs for OpenAI and smaller artificial intelli",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "One miner dies, 26 rescued from flooded Bolivia gold mine, local media says",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzlmdHdHa3cxQURuTXliZGF0VEsyNl9mU3dNczAxQ0tTSzEwV01Qd3ZIeHg3MnFpLUtfNGd1N0pqTWlvNlpXUnhsRmVnMlRaQktCZzN0ZXphVGJfelItUGF4TV9sUDRCSUtpUXROMkk5TWlCZVBzWUxBU3lwck93QjlNVVdFSE9CNl9FMURfWXluRjlJQWlXRG9fbm1SV0xD?oc=5",
       "pubDate": "2026-12-24T05:16:03.000Z",
@@ -266,6 +266,13 @@
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+      "pubDate": "2026-12-23T20:05:22.000Z",
+      "description": "Gold near one-month low as US rate-hike bets persist despite soft inflation data&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Dollar gains as inflation, growth data back Fed hike bets",
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-      "pubDate": "2026-12-17T15:00:00.000Z",
-      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
-      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
