@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-25T21:05:46.501Z",
+  "timestamp": "2026-12-25T21:15:59.886Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T21:03:01.000Z",
+      "pubDate": "2026-12-25T21:13:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "pubDate": "2026-12-25T21:00:20.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
@@ -89,13 +96,6 @@
       "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
       "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
       "pubDate": "2026-12-25T15:30:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "pubDate": "2026-12-25T15:10:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -191,6 +191,13 @@
       "source": "Google News"
     },
     {
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "pubDate": "2026-12-24T20:36:53.000Z",
+      "description": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "U.S. Dollar Little Changed",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDd5NkUtZVpNbzhiNjF4LVZvZkUyWDRkV2Q3REVaYzJRRm1uZEZ2N1YxT0J0b0JZT2NPNXVyeldEUWY2ZVVuSkdFeFZnT1M4U2o1RXlSa0lWUkpnZkd1a0Nhc1ppaC1ZaDdCOHpBUnBJWGdRYnJRMnlSVkt1UERxb3hiZDdodUhqajVJcHBua05NM1JIWXlCLTNkYWJBWDd6YnhRVzdLWkp2a292eDZ2cDktMmQ?oc=5",
       "pubDate": "2026-12-24T20:36:00.000Z",
@@ -245,13 +252,6 @@
       "pubDate": "2026-12-24T03:47:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-      "pubDate": "2026-12-24T01:58:00.000Z",
-      "description": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Services Producer Price Index (Nov.)",
