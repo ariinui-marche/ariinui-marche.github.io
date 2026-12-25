@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-25T16:11:05.000Z",
+  "timestamp": "2026-12-25T16:15:56.646Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T16:07:59.000Z",
+      "pubDate": "2026-12-25T16:10:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
+      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
+      "pubDate": "2026-12-25T15:55:04.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
@@ -79,13 +86,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "South Korea customs says suspected AI hack leaked personal data",
-      "link": "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
-      "pubDate": "2026-12-25T10:49:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Indian Banks Are Under Attack. Who Pays for the Stolen Money?",
       "link": "https://beincrypto.com/indian-banks-cyberattacks-rbi-fraud-rules/",
       "pubDate": "2026-12-25T10:25:21.000Z",
@@ -108,7 +108,7 @@
     },
     {
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "pubDate": "2026-12-25T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -129,7 +129,7 @@
     },
     {
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "link": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "pubDate": "2026-12-25T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -226,6 +226,13 @@
       "source": "BeInCrypto"
     },
     {
+      "title": "Canadian dollar edges higher, clawing back some of its annual decline",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEJWdWFRMExIZzRCbTdYX1RmZVJEM054U0xuUW5XdXJ2QmNwNGlFQ0JVNnl5c1hNSlg0QUhyWUxQSmRNUXQzQmhjTzdLZFJQcXdjeVgzT0Z5UkFpSmpuYlRpRGMtcXRTejhBV0ZkN3BKQTJkVjNBQTM5QjhWMDVHby13MW16NzZHeGZaYV83V3ZPRk1XdkNja3JRakZ4UnRERmdrRF9DUElFdklRMWZnXzhn?oc=5",
+      "pubDate": "2026-12-24T16:25:38.000Z",
+      "description": "Canadian dollar edges higher, clawing back some of its annual decline&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
+    {
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
       "pubDate": "2026-12-24T07:00:00.000Z",
@@ -234,7 +241,7 @@
     },
     {
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "link": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "pubDate": "2026-12-24T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -255,14 +262,14 @@
     },
     {
       "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-      "link": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
       "pubDate": "2026-12-24T03:47:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Services Producer Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -304,14 +311,14 @@
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -360,14 +367,14 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Indicators for Core CPI",
-      "link": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -388,7 +395,7 @@
     },
     {
       "title": "Bank of Japan Accounts (December 20)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "pubDate": "2026-12-22T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -493,14 +500,14 @@
     },
     {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -521,7 +528,7 @@
     },
     {
       "title": "Statistics on Securities Financing Transactions in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "pubDate": "2026-12-20T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -577,7 +584,7 @@
     },
     {
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "pubDate": "2026-12-18T02:53:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -657,13 +664,6 @@
       "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "Exchange of letters between the Governor and the Chancellor",
-      "source": "Bank of England"
-    },
-    {
-      "title": "Monetary Policy Committee dates for 2028",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "pubDate": "2026-12-17T12:00:00.000Z",
-      "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
       "source": "Bank of England"
     },
     {
