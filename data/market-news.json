@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-25T16:50:56.807Z",
+  "timestamp": "2026-12-25T16:55:42.206Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T16:48:59.000Z",
+      "pubDate": "2026-12-25T16:53:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+      "pubDate": "2026-12-25T16:36:23.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
@@ -82,13 +89,6 @@
       "title": "Uzbek president promises banking privatisations and IPOs in 2027",
       "link": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
       "pubDate": "2026-12-25T11:12:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Fulgent Genetics surged 64% after InvestingPro flagged it as undervalued",
-      "link": "https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
-      "pubDate": "2026-12-25T11:09:27.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -224,13 +224,6 @@
       "pubDate": "2026-12-24T16:50:00.000Z",
       "description": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Canadian dollar edges higher, clawing back some of its annual decline",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEJWdWFRMExIZzRCbTdYX1RmZVJEM054U0xuUW5XdXJ2QmNwNGlFQ0JVNnl5c1hNSlg0QUhyWUxQSmRNUXQzQmhjTzdLZFJQcXdjeVgzT0Z5UkFpSmpuYlRpRGMtcXRTejhBV0ZkN3BKQTJkVjNBQTM5QjhWMDVHby13MW16NzZHeGZaYV83V3ZPRk1XdkNja3JRakZ4UnRERmdrRF9DUElFdklRMWZnXzhn?oc=5",
-      "pubDate": "2026-12-24T16:25:38.000Z",
-      "description": "Canadian dollar edges higher, clawing back some of its annual decline&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
       "source": "Bank of England"
+    },
+    {
+      "title": "Developments in Real Exports and Real Imports",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "pubDate": "2026-12-17T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Appointments to the Payments System Board",
