@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-25T05:31:19.961Z",
+  "timestamp": "2026-12-25T05:35:51.279Z",
   "items": [
     {
       "title": "2026-12-25 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-25T05:31:00.000Z",
+      "pubDate": "2026-12-25T05:34:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Why is Japan Tobacco stock rising today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+      "pubDate": "2026-12-25T05:32:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Toyo Engineering stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+      "pubDate": "2026-12-25T05:31:07.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
@@ -75,20 +89,6 @@
       "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
       "link": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
       "pubDate": "2026-12-25T03:20:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan’s record budget rides tax windfall, but long-term fiscal risks loom",
-      "link": "https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
-      "pubDate": "2026-12-25T03:18:28.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump says he imposed 100% tariff on anthracite coal imports",
-      "link": "https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
-      "pubDate": "2026-12-25T01:30:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -266,6 +266,13 @@
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
+    },
+    {
+      "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+      "pubDate": "2026-12-23T20:05:22.000Z",
+      "description": "Gold near one-month low as US rate-hike bets persist despite soft inflation data&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Dollar gains as inflation, growth data back Fed hike bets",
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-17T16:00:00.000Z",
       "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-      "pubDate": "2026-12-17T15:00:00.000Z",
-      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
-      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
