@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-26T13:11:00.235Z",
+  "timestamp": "2026-12-26T13:15:58.558Z",
   "items": [
     {
       "title": "2026-12-26 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-26T13:04:00.000Z",
+      "pubDate": "2026-12-26T13:15:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
+      "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+      "pubDate": "2026-12-26T13:00:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Iranian military says four tankers catch fire after hitting mines near Strait",
@@ -21,13 +28,6 @@
       "pubDate": "2026-12-26T12:36:59.000Z",
       "description": "Binance will shift some users to a Bhutan company on January 1. The local regulator's register does not list it yet.\nThe post Binance to Move User Accounts to Bhutan as License Questions Linger appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Iraq’s Kataib Hezbollah warns residents near US embassy to move away",
-      "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
-      "pubDate": "2026-12-26T12:18:22.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
