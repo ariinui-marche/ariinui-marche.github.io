@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-26T23:35:58.465Z",
+  "timestamp": "2026-12-26T23:41:01.781Z",
   "items": [
+    {
+      "title": "2026-12-27 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-26T23:33:59.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Coinbase says hackers exploited bug to steal corporate cash",
       "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
       "pubDate": "2026-12-26T23:30:24.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-27 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-26T23:30:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Coinbase hit by Christmas Day hack via deposit bug",
@@ -58,18 +58,18 @@
       "source": "Investing.com"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-26T17:56:58.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
       "link": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
       "pubDate": "2026-12-26T17:30:23.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-26T16:15:06.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
