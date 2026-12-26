@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-26T16:11:00.901Z",
+  "timestamp": "2026-12-26T16:16:01.620Z",
   "items": [
     {
       "title": "2026-12-26 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-26T16:05:59.000Z",
+      "pubDate": "2026-12-26T16:15:03.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
+      "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+      "pubDate": "2026-12-26T16:04:27.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Is Wall Street too bullish for 2027?",
@@ -107,13 +114,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "InvestingPro’s Fair Value called Ciena’s 43% drop six months early",
-      "link": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-cienas-43-drop-six-months-early-93CH-5104141",
-      "pubDate": "2026-12-26T11:02:28.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
       "link": "https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/",
       "pubDate": "2026-12-26T09:23:01.000Z",
@@ -130,7 +130,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-25T18:39:06.000Z",
+      "pubDate": "2026-12-25T20:20:58.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
