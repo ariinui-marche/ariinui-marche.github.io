@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-26T15:55:47.511Z",
+  "timestamp": "2026-12-26T16:01:36.188Z",
   "items": [
     {
       "title": "2026-12-26 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-26T15:47:01.000Z",
+      "pubDate": "2026-12-26T15:57:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Is Wall Street too bullish for 2027?",
+      "link": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
+      "pubDate": "2026-12-26T15:51:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
+      "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+      "pubDate": "2026-12-26T15:46:22.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Iraq puts nationwide security forces on highest alert after militia threat",
@@ -105,20 +119,6 @@
       "pubDate": "2026-12-26T09:23:01.000Z",
       "description": "Arthur Hayes says the AI bubble will end in a 2008-style crash that hits Bitcoin before money printing lifts it again.\nThe post Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "pubDate": "2026-12-26T08:31:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan Airlines, ANA cancel 117 flights amid Japan snowstorm",
-      "link": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
-      "pubDate": "2026-12-26T08:14:01.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
@@ -384,13 +384,6 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlDU2lTeGc1SmFrUG9NRVd2eEZDclhOUWVpVUg1dU9PQzhsRUFGaGtxVzNNY3ByRXlCTDNnVkprMkdNamxoeFJ5V1h1aUFyY1JCelgzLV91Z3pubGxWU0JBaC1ZMWlGeGNzWjl1NW9VaXNxeWNSZUVnZU04UjYteHBfa21hUXpPRlZpaFVLMEtGUEZ6NVJvdmtqUzhlWmxDUGZGakk2X25keGtjU2c?oc=5",
       "pubDate": "2026-12-22T02:40:00.000Z",
       "description": "Japan Said to See $22 Billion Forex Windfall to Fund Budget&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Dollar slips ahead of U.S. inflation data due out Wednesday",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbE5JMUw0dkpBSm9sLVRPODFrNmo5YUt6Sy1nc2o4M1h2RGRtNEFGMm5tZ3B4cU1tck52X3ZZOC1fcms4ZlVIemlFV1ltNDkyWVhYelhDYlFuV21zS3l4SmFWUVRtQ2JmTVdnRDRXQzJiLVEwdnRPOGNZUXBhVWJXZTlR0gGHAUFVX3lxTE44QTZBczV4cTF5Umx4ejMtUUNCVklsUE9weFpXcWdKU00xQkh1UTJwMWduZzlKZE1qazhwNUJleEk5aFRNdFdKcTRZeHdRUS03VGZ3WENRdW83bzdFWTlROG5WSUhJSUwxRWR6VnU2TlRNR2szMjZZMW13UC1KQlJCdV8zMERNbw?oc=5",
-      "pubDate": "2026-12-22T01:50:00.000Z",
-      "description": "Dollar slips ahead of U.S. inflation data due out Wednesday&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-17T13:15:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "source": "Bank of England"
     },
     {
       "title": "Appointments to the Payments System Board",
