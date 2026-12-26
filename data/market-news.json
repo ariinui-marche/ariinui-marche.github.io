@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T12:31:16.633Z",
+  "timestamp": "2026-12-26T12:35:43.885Z",
   "items": [
     {
       "title": "2026-12-26 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,20 @@
       "pubDate": "2026-12-26T12:26:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Iraq’s Kataib Hezbollah warns residents near US embassy to move away",
+      "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+      "pubDate": "2026-12-26T12:18:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+      "pubDate": "2026-12-26T12:12:17.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "US fire truck maker struggles to clear backlog despite expansion",
@@ -72,20 +86,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
-      "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-      "pubDate": "2026-12-26T07:30:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "South Korea starts nuclear submarine design work",
-      "link": "https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132",
-      "pubDate": "2026-12-26T04:36:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
       "link": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/",
       "pubDate": "2026-12-25T21:04:37.000Z",
@@ -95,7 +95,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-25T18:39:09.000Z",
+      "pubDate": "2026-12-25T18:39:06.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -667,11 +667,11 @@
       "source": "Bank of England"
     },
     {
-      "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
-      "pubDate": "2026-12-17T07:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
+      "title": "Appointments to the Payments System Board",
+      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+      "pubDate": "2026-12-10T05:45:00.000Z",
+      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
+      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
