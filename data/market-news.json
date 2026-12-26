@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-26T13:50:58.350Z",
+  "timestamp": "2026-12-26T13:55:45.209Z",
   "items": [
     {
       "title": "2026-12-26 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-26T13:45:00.000Z",
+      "pubDate": "2026-12-26T13:51:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "US fire truck maker struggles to clear backlog despite expansion",
+      "link": "https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142",
+      "pubDate": "2026-12-26T13:48:43.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Michael Dell Wins CEO of the Year. The Last Winner’s Stock Fell 47%",
@@ -54,13 +61,6 @@
       "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
       "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
       "pubDate": "2026-12-26T12:12:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US fire truck maker struggles to clear backlog despite expansion",
-      "link": "https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142",
-      "pubDate": "2026-12-26T11:36:16.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -191,25 +191,11 @@
       "source": "Google News"
     },
     {
-      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-      "pubDate": "2026-12-24T20:36:53.000Z",
-      "description": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "U.S. Dollar Little Changed",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDd5NkUtZVpNbzhiNjF4LVZvZkUyWDRkV2Q3REVaYzJRRm1uZEZ2N1YxT0J0b0JZT2NPNXVyeldEUWY2ZVVuSkdFeFZnT1M4U2o1RXlSa0lWUkpnZkd1a0Nhc1ppaC1ZaDdCOHpBUnBJWGdRYnJRMnlSVkt1UERxb3hiZDdodUhqajVJcHBua05NM1JIWXlCLTNkYWJBWDd6YnhRVzdLWkp2a292eDZ2cDktMmQ?oc=5",
       "pubDate": "2026-12-24T20:36:00.000Z",
       "description": "U.S. Dollar Little Changed&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "pubDate": "2026-12-24T20:15:02.000Z",
-      "description": "Wall Street higher, dollar dips as Trump to sign chip crackdown&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
     },
     {
       "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
@@ -665,6 +651,20 @@
       "pubDate": "2026-12-17T12:00:00.000Z",
       "description": "Exchange of letters between the Governor and the Chancellor",
       "source": "Bank of England"
+    },
+    {
+      "title": "Monetary Policy Committee dates for 2028",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "source": "Bank of England"
+    },
+    {
+      "title": "Developments in Real Exports and Real Imports",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "pubDate": "2026-12-17T07:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Appointments to the Payments System Board",
