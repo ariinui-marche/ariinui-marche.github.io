@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-27T00:31:29.246Z",
+  "timestamp": "2026-12-27T00:35:48.893Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T00:22:00.000Z",
+      "pubDate": "2026-12-27T00:28:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "SK Hynix begins mass production of next-generation HBM4E chips",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+      "pubDate": "2026-12-27T00:25:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+      "pubDate": "2026-12-27T00:18:23.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Iraq puts security forces on highest alert after militia threat",
@@ -58,13 +72,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-26T17:56:58.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
       "link": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
       "pubDate": "2026-12-26T17:30:23.000Z",
@@ -72,23 +79,16 @@
       "source": "Investing.com"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-26T16:15:07.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
       "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
       "pubDate": "2026-12-26T16:04:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Is Wall Street too bullish for 2027?",
-      "link": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
-      "pubDate": "2026-12-26T15:51:21.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-      "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-      "pubDate": "2026-12-26T15:46:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
