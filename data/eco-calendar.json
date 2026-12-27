@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T19:05:46.077Z",
+  "timestamp": "2026-12-27T19:10:57.537Z",
   "ffWeek": {
     "start": "2026-12-27T00:00:00-05:00",
     "end": "2027-01-03T05:00:00.000Z"
@@ -19234,6 +19234,16 @@
       "title": "Interest Rate",
       "country": "CAD",
       "date": "2027-01-27T14:45:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "actual": "",
+      "src": "tv"
+    },
+    {
+      "title": "Interest Rate",
+      "country": "USD",
+      "date": "2027-01-27T19:00:00.000Z",
       "impact": "High",
       "forecast": "",
       "previous": "",
