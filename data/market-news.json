@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-27T02:50:58.510Z",
+  "timestamp": "2026-12-27T02:55:45.862Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T02:42:59.000Z",
+      "pubDate": "2026-12-27T02:52:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+      "link": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+      "pubDate": "2026-12-27T02:48:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
       "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
       "pubDate": "2026-12-27T02:30:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China’s industrial profits rise 14.8% in January-November",
-      "link": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
-      "pubDate": "2026-12-27T01:42:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -88,7 +88,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-26T17:56:58.000Z",
+      "pubDate": "2026-12-26T16:15:06.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
