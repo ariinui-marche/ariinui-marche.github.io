@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T10:51:09.493Z",
+  "timestamp": "2026-12-27T10:55:46.026Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
@@ -7,6 +7,20 @@
       "pubDate": "2026-12-27T10:47:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+      "pubDate": "2026-12-27T10:39:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bohemiax AI Announces Framework for AI-Assisted Trading and Financial Market Analysis",
+      "link": "https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
+      "pubDate": "2026-12-27T10:34:43.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "China completes US trade barrier probes, holds back findings",
@@ -51,13 +65,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-      "pubDate": "2026-12-27T03:42:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
       "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
       "pubDate": "2026-12-27T03:09:24.000Z",
@@ -72,13 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-      "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
-      "pubDate": "2026-12-27T02:30:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
       "link": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/",
       "pubDate": "2026-12-26T19:02:09.000Z",
@@ -88,7 +88,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-26T16:15:07.000Z",
+      "pubDate": "2026-12-26T17:56:58.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
