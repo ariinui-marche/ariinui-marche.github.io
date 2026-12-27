@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-27T22:10:53.954Z",
+  "timestamp": "2026-12-27T22:15:59.048Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T22:06:00.000Z",
+      "pubDate": "2026-12-27T22:16:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
+      "link": "https://beincrypto.com/cerebras-lawsuit-ai-accounting-risk/",
+      "pubDate": "2026-12-27T22:00:00.000Z",
+      "description": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question.\nThe post Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "The S&#038;P 500 Made All Its 2026 Gains While Most Investors Slept",
+      "link": "https://beincrypto.com/sp500-overnight-gains-stock-market-2026/",
+      "pubDate": "2026-12-27T21:53:18.000Z",
+      "description": "Buying the S&#038;P 500 at the close returned 14.2% in 2026. See what drove the gap and why it is hard to capture.\nThe post The S&P 500 Made All Its 2026 Gains While Most Investors Slept appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+      "link": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/",
+      "pubDate": "2026-12-27T21:45:00.000Z",
+      "description": "A White House text calls a Chinese attack on Taiwan inevitable. Here is what is at stake for Nvidia, Apple and US stocks.\nThe post How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
     },
     {
       "title": "Google rolls out Gemini safeguards to curb cryptography risks",
@@ -114,18 +135,18 @@
       "source": "Investing.com"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-27T15:32:59.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
       "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
       "pubDate": "2026-12-27T14:30:54.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-27T13:51:07.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
@@ -146,27 +167,6 @@
       "link": "https://beincrypto.com/gold-price-forecast-2027-wall-street/",
       "pubDate": "2026-12-27T12:11:34.000Z",
       "description": "Banks missed gold's 2026 slump. See why UBS and others still put their gold price forecast for 2027 at $5,000.\nThe post Why Wall Street’s Gold Prediction Went Wrong in 2026 appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin?",
-      "link": "https://beincrypto.com/us-m2-record-bitcoin-price-impact/",
-      "pubDate": "2026-12-27T11:09:17.000Z",
-      "description": "US M2 money supply hit a record $23.6 trillion, yet Bitcoin is down 44% this year. See where the money is going.\nThe post US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin? appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
-      "link": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/",
-      "pubDate": "2026-12-26T19:02:09.000Z",
-      "description": "While Bitcoin has lost 19% of its value over the past 30 days, Hyperliquid (HYPE) has gained more than 11%. Five major developments in December could help explain why the altcoin has held up so well during the bear market. The developments ",
-      "source": "BeInCrypto"
-    },
-    {
-      "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
-      "link": "https://beincrypto.com/nvidia-stock-huang-ai-models-customers/",
-      "pubDate": "2026-12-26T15:13:49.000Z",
-      "description": "Nvidia stock faces a new test as Jensen Huang builds AI models that compete with chip buyers OpenAI and Anthropic.\nThe post Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak appeared first on BeInCrypto.",
       "source": "BeInCrypto"
     },
     {
