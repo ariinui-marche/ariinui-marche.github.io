@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-27T02:25:47.291Z",
+  "timestamp": "2026-12-27T02:31:15.457Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T02:23:00.000Z",
+      "pubDate": "2026-12-27T02:22:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -79,18 +79,18 @@
       "source": "Investing.com"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-26T17:56:58.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
       "link": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
       "pubDate": "2026-12-26T17:30:23.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-26T16:15:06.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
@@ -667,11 +667,11 @@
       "source": "Bank of England"
     },
     {
-      "title": "Appointments to the Payments System Board",
-      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "pubDate": "2026-12-10T05:45:00.000Z",
-      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "source": "Reserve Bank of Australia"
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "pubDate": "2026-12-16T14:00:00.000Z",
+      "description": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+      "source": "Federal Reserve"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
