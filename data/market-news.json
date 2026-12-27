@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-27T19:45:56.828Z",
+  "timestamp": "2026-12-27T19:50:59.197Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T19:41:00.000Z",
+      "pubDate": "2026-12-27T19:42:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Israel central bank chief to step down nearly two years early",
+      "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+      "pubDate": "2026-12-27T19:36:16.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy?",
@@ -35,13 +42,6 @@
       "pubDate": "2026-12-27T17:24:15.000Z",
       "description": "CARF crypto tax sharing starts in 2027. See whose data goes first and what Binance and OKX users will be asked for.\nThe post Binance and OKX Users Face New Crypto Tax Rules in 79 Countries appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Israel’s central bank governor to step down early in March after eight years",
-      "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-      "pubDate": "2026-12-27T16:48:17.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Charles Schwab Warns Stock Market Investors to Expect Less in 2027",
@@ -79,13 +79,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-27T15:32:59.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
       "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
       "pubDate": "2026-12-27T14:30:54.000Z",
@@ -98,6 +91,13 @@
       "pubDate": "2026-12-27T14:30:25.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-27T13:51:07.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
