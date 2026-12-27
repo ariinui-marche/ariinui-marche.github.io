@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-27T05:31:18.701Z",
+  "timestamp": "2026-12-27T05:35:46.628Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T05:26:59.000Z",
+      "pubDate": "2026-12-27T05:33:01.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "Israel kills Hezbollah military commander near Beirut",
+      "link": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+      "pubDate": "2026-12-27T05:28:25.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
@@ -68,13 +75,6 @@
       "title": "Coinbase says hackers exploited bug to steal corporate cash",
       "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
       "pubDate": "2026-12-26T23:30:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Coinbase hit by Christmas Day hack via deposit bug",
-      "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
-      "pubDate": "2026-12-26T22:21:26.000Z",
       "description": "",
       "source": "Investing.com"
     },
