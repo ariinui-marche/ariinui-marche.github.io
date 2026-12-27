@@ -1,19 +1,12 @@
 {
-  "timestamp": "2026-12-27T14:25:47.292Z",
+  "timestamp": "2026-12-27T14:31:15.172Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T14:16:59.000Z",
+      "pubDate": "2026-12-27T14:27:06.000Z",
       "description": "",
       "source": "Swiss National Bank"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-27T13:51:07.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
@@ -119,6 +112,13 @@
       "pubDate": "2026-12-26T19:02:09.000Z",
       "description": "While Bitcoin has lost 19% of its value over the past 30 days, Hyperliquid (HYPE) has gained more than 11%. Five major developments in December could help explain why the altcoin has held up so well during the bear market. The developments ",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-26T17:56:58.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
