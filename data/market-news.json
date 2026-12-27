@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T18:35:45.279Z",
+  "timestamp": "2026-12-27T18:40:58.668Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
@@ -492,13 +492,6 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "Watch Salesforce’s Million Dollar Defense Bet",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVp4eUpRV2YwRmpfX0hXSGpRU2pTcUFRR1VpQ1lHTmZ0dndmMmFCSDNicTVLWFdUYU9HUngxdDZMbjc4S1B3UjFveXBrM1RhcHVqblJZeGFudW9GTnhPM1Z1NkJpTENEX21VOHBHWHgwZDFUcmMtdDdDRklRRElhTnlEa19BTkVfSTUtXzEtZWplNzhQVG4wTmJR?oc=5",
-      "pubDate": "2026-12-18T18:17:58.000Z",
-      "description": "Watch Salesforce’s Million Dollar Defense Bet&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Bowman, Opening Remarks",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
       "pubDate": "2026-12-18T16:00:00.000Z",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-16T10:00:00.000Z",
       "description": "Statement from the Bank of England",
       "source": "Bank of England"
+    },
+    {
+      "title": "BOJ Current Account Balances by Sector (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "pubDate": "2026-12-16T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Appointments to the Payments System Board",
