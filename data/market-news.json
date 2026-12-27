@@ -1,19 +1,33 @@
 {
-  "timestamp": "2026-12-27T14:40:55.806Z",
+  "timestamp": "2026-12-27T14:46:06.527Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T14:37:00.000Z",
+      "pubDate": "2026-12-27T14:39:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-27T13:51:07.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
+      "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
+      "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+      "pubDate": "2026-12-27T14:30:54.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+      "pubDate": "2026-12-27T14:30:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+      "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
+      "pubDate": "2026-12-27T14:30:25.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
@@ -33,13 +47,6 @@
       "title": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
       "link": "https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
       "pubDate": "2026-12-27T13:27:13.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-      "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
-      "pubDate": "2026-12-27T13:18:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -100,25 +107,18 @@
       "source": "Investing.com"
     },
     {
-      "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-      "pubDate": "2026-12-27T10:39:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bohemiax AI Announces Framework for AI-Assisted Trading and Financial Market Analysis",
-      "link": "https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
-      "pubDate": "2026-12-27T10:34:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
       "link": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/",
       "pubDate": "2026-12-26T19:02:09.000Z",
       "description": "While Bitcoin has lost 19% of its value over the past 30 days, Hyperliquid (HYPE) has gained more than 11%. Five major developments in December could help explain why the altcoin has held up so well during the bear market. The developments ",
       "source": "BeInCrypto"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-26T17:56:58.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
