@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-27T03:55:46.973Z",
+  "timestamp": "2026-12-27T04:01:27.713Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T03:50:59.000Z",
+      "pubDate": "2026-12-27T04:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
@@ -244,13 +244,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3lUNHdXWGktU3NUOXdXX0xrLXBZcHBRYmtBN29SMDkwNzR3UFpFTWN1a3NxNjRvN3NGczZOVE02dlIwQW15QjMyc0pyYjJ3QXpBdkxRSTlJcWlPOFdlaGk2XzB3R2VlWnhYeFVrbjJHcWV1YktTZFJqdVNhbm5YTVoxS3pvXzJmTGozUVh0alVfVkM0azFIWDctV3hqZXVTMXRrbHRfX3Q5WDBpZFJFaFB4ZEdEUQ?oc=5",
       "pubDate": "2026-12-23T18:18:38.000Z",
       "description": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
-      "title": "Calls of the Day: Financials, Goldman Sachs, Airbnb, Viking Holdings and Dollar General",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN0FBYm1ldm9LLW9OVkZuc1JuVlRLNEV0Y2Yzd1Q5UERqOEtGUVY1aGMzMVNRbEJuT05CZTdrUHY0SmdNUlhsMGg1dkRIX0JJUTNyY3Npb2RHc3gwTHh3WjF1SzBIcDVfczYtN1UtVUk0X0NXWVBUYm5KLVRIVC0xV2REdG9jbWU5eEpPZlBWMF9FSHJrTndhTm5GSHpIUmZFOGhwdktLUC1TOUJmeTF4anJlb09XYk42TU1zZG5WaWdYbTZP?oc=5",
-      "pubDate": "2026-12-23T18:11:00.000Z",
-      "description": "Calls of the Day: Financials, Goldman Sachs, Airbnb, Viking Holdings and Dollar General&nbsp;&nbsp;CNBC",
       "source": "Google News"
     },
     {
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-16T14:30:00.000Z",
       "description": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
       "source": "Bank of England"
+    },
+    {
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "pubDate": "2026-12-16T14:00:00.000Z",
+      "description": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+      "source": "Federal Reserve"
     },
     {
       "title": "Appointments to the Payments System Board",
