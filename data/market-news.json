@@ -1,12 +1,19 @@
 {
-  "timestamp": "2026-12-27T04:31:15.068Z",
+  "timestamp": "2026-12-27T04:35:43.887Z",
   "items": [
     {
       "title": "2026-12-27 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-27T04:29:00.000Z",
+      "pubDate": "2026-12-27T04:27:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
+      "link": "https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+      "pubDate": "2026-12-27T04:20:41.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
@@ -68,13 +75,6 @@
       "title": "Coinbase hit by Christmas Day hack via deposit bug",
       "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
       "pubDate": "2026-12-26T22:21:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-      "pubDate": "2026-12-26T21:20:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
