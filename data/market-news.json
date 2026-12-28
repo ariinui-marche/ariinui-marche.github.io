@@ -1,10 +1,73 @@
 {
-  "timestamp": "2026-12-28T14:05:49.973Z",
+  "timestamp": "2026-12-28T14:11:01.084Z",
   "items": [
     {
-      "title": "Virax Biolabs faces Nasdaq delisting threat amid share consolidation",
-      "link": "https://www.investing.com/news/company-news/virax-biolabs-faces-nasdaq-delisting-threat-amid-share-consolidation-93CH-5104645",
-      "pubDate": "2026-12-28T13:44:31.000Z",
+      "title": "Chegg plans 1-for-10 reverse stock split to meet NYSE standards",
+      "link": "https://www.investing.com/news/company-news/chegg-plans-1for10-reverse-stock-split-to-meet-nyse-standards-93CH-5104678",
+      "pubDate": "2026-12-28T14:04:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Photronics authorizes $50M share buyback after prior program depleted",
+      "link": "https://www.investing.com/news/company-news/photronics-authorizes-50m-share-buyback-after-prior-program-depleted-93CH-5104677",
+      "pubDate": "2026-12-28T14:04:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Algorhythm Holdings announces at-the-market equity offering of up to $3.1 million",
+      "link": "https://www.investing.com/news/sec-filings/algorhythm-holdings-announces-atthemarket-equity-offering-of-up-to-31-million-93CH-5104676",
+      "pubDate": "2026-12-28T14:02:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Moderna stock rating maintained by William Blair on mRNA-3927 trial results",
+      "link": "https://www.investing.com/news/analyst-ratings/moderna-stock-rating-maintained-by-william-blair-on-mrna3927-trial-results-93CH-5104661",
+      "pubDate": "2026-12-28T13:54:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil futures stabilise after spike from US strike on Cuba",
+      "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
+      "pubDate": "2026-12-28T13:54:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares",
+      "link": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
+      "pubDate": "2026-12-28T13:53:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Versant Media stock gets Buy reiteration, $50 target from StoneX",
+      "link": "https://www.investing.com/news/analyst-ratings/versant-media-stock-gets-buy-reiteration-50-target-from-stonex-93CH-5104657",
+      "pubDate": "2026-12-28T13:48:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dave stock price target cut by StoneX on bank charter opposition",
+      "link": "https://www.investing.com/news/analyst-ratings/dave-stock-price-target-cut-by-stonex-on-bank-charter-opposition-93CH-5104658",
+      "pubDate": "2026-12-28T13:48:52.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "U.S. strikes Cuba, Havana vows to ’respond forcefully to any aggression’",
+      "link": "https://www.investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283",
+      "pubDate": "2026-12-28T13:48:41.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US stock bull market under pressure as 2027 kicks off",
+      "link": "https://www.investing.com/news/economy-news/analysisus-stock-bull-market-under-pressure-as-2027-kicks-off-5104311",
+      "pubDate": "2026-12-28T13:48:25.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -14,69 +77,6 @@
       "pubDate": "2026-12-28T13:42:29.000Z",
       "description": "Bitunix, one of the leading chart trading cryptocurrency exchanges, is turning five after another year of growth, living up to its slogan, &#8220;Better Liquidity, Better Trading.&#8221; Since starting as a small exchange in 2021, it has gr",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Nomad Power Solutions announces consulting agreement and strategic partnership",
-      "link": "https://www.investing.com/news/sec-filings/nomad-power-solutions-announces-consulting-agreement-and-strategic-partnership-93CH-5104641",
-      "pubDate": "2026-12-28T13:40:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitmine hits 5% of ETH supply, reports $10.1B in holdings",
-      "link": "https://www.investing.com/news/company-news/bitmine-hits-5-of-eth-supply-reports-101b-in-holdings-93CH-5104639",
-      "pubDate": "2026-12-28T13:36:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "LiveOne reschedules investor call, reports $11M debt reduction",
-      "link": "https://www.investing.com/news/company-news/liveone-reschedules-investor-call-reports-11m-debt-reduction-93CH-5104638",
-      "pubDate": "2026-12-28T13:36:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Quantum X Labs receives USPTO patent allowance for AI quantum error correction",
-      "link": "https://www.investing.com/news/company-news/quantum-x-labs-receives-uspto-patent-allowance-for-ai-quantum-error-correction-93CH-5104637",
-      "pubDate": "2026-12-28T13:36:29.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "SEALSQ stock falls on $150M capital allocation plan for 2027",
-      "link": "https://www.investing.com/news/stock-market-news/sealsq-stock-falls-on-150m-capital-allocation-plan-for-2027-5104633",
-      "pubDate": "2026-12-28T13:35:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Service Properties Trust replaces credit facility with new $525 million agreement",
-      "link": "https://www.investing.com/news/sec-filings/service-properties-trust-replaces-credit-facility-with-new-525-million-agreement-93CH-5104632",
-      "pubDate": "2026-12-28T13:34:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cadeler stock rises after winning €200-300M wind foundation deal",
-      "link": "https://www.investing.com/news/stock-market-news/cadeler-stock-rises-after-winning-200300m-wind-foundation-deal-5104627",
-      "pubDate": "2026-12-28T13:33:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wholesale inventories rise less than expected, signaling potential USD strength",
-      "link": "https://www.investing.com/news/economic-indicators/wholesale-inventories-rise-less-than-expected-signaling-potential-usd-strength-93CH-5104619",
-      "pubDate": "2026-12-28T13:32:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Metlen to sell PPC full ownership of 1,000 MW of energy storage projects",
-      "link": "https://www.investing.com/news/stock-market-news/metlen-to-sell-ppc-full-ownership-of-1000-mw-of-energy-storage-projects-5104617",
-      "pubDate": "2026-12-28T13:31:31.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "PopDEX Distributes 57,000+ USDT in Final MegaPop Draw of 2026",
