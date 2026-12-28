@@ -1649,6 +1649,31 @@ function candleYelHitSvg(id, cs, sets, xOf, step, y) { // zones à toucher sur l
     return `<rect class="pc-yhit" data-id="${id}" data-t="${x.t}" data-sec="${sec}" data-o="${x.c[0]}" data-h="${x.c[1]}" data-l="${x.c[2]}" data-c="${x.c[3]}" x="${(xOf(x) - w / 2).toFixed(1)}" y="${((y(x.c[1]) + y(x.c[2]) - h) / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="#000" fill-opacity="0" pointer-events="all"/>`;
   }).join('');
 }
+// aller sur le graphique 1 min en cours, cadré sur le plan et les dernières heures
+function candleGoPlan(id) {
+  if (candleHistTf !== '1') {
+    candleHistTf = '1';
+    try { localStorage.setItem('candleHistTf', '1'); } catch (e) { /* pas de stockage */ }
+    if (window.candleHistSync) window.candleHistSync();
+    candleRender();
+    candleHistEnsure(id);
+  }
+  let tries = 0;
+  const frame = () => {
+    candleViewSave(id, Object.assign({}, CANDLE_DEF)); // échelle de base, pour la mesurer
+    candleRedraw(id, candleViewOf());
+    const h = candleHistBars(id), g = candleTpGeo, pax = [...document.querySelectorAll(`.cd-chart[data-pair="${id}"] .pc-pax`)];
+    if (!h || !h.length || !g || g.id !== id || pax.length < 2) { if (++tries < 25) setTimeout(frame, 400); return; } // 1 min ou SL pas encore là
+    const { H } = candleDims(), { TOP, BOT } = CANDLE_G, plot = H - TOP - BOT;
+    const pt = (e) => ({ v: +e.textContent, y: +e.getAttribute('y') - 4 }), a = pt(pax[0]), b = pt(pax[pax.length - 1]);
+    const rng = ((b.v - a.v) / (a.y - b.y)) * plot, lo = a.v - (TOP + plot - a.y) * (rng / plot), cen = lo + rng / 2;
+    const vis = h.slice(-185), hi = Math.max(g.entry, g.sl, g.tp, ...vis.map((x) => x[2])), low = Math.min(g.entry, g.sl, g.tp, ...vis.map((x) => x[3]));
+    const want = (hi - low) / 0.68, mid = (hi + low) / 2;
+    candleViewSave(id, { yz: rng / want, yp: (mid - cen) / rng, xz: 1.56, xp: 0.21 }); // dernière bougie au bord droit
+    candleRedraw(id, candleViewOf());
+  };
+  setTimeout(frame, 50);
+}
 function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
   candleTpGeo = null;
   const v = candleVals[id];
@@ -1666,6 +1691,7 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
   const txt = (yy, col, t) => `<text class="pc-live" x="${(x1 - 20).toFixed(1)}" y="${clampY(yy).toFixed(1)}" text-anchor="end" fill="${col}" stroke="#000" stroke-width="3" paint-order="stroke" style="font-size:10px">${t}</text>`;
   const entry = v.e !== undefined ? v.e : v.c, fmt = (q) => q.toFixed(candleLotDec(id)), cx = Math.max(12, x0), cyx = clampY(y(entry));
   const close = `<g class="pc-valx" style="cursor:pointer"><circle cx="${cx.toFixed(1)}" cy="${cyx.toFixed(1)}" r="16" fill="#000" fill-opacity="0" pointer-events="all"/><circle cx="${cx.toFixed(1)}" cy="${cyx.toFixed(1)}" r="8" fill="#14161a" stroke="#fff" stroke-width="1"/><text x="${cx.toFixed(1)}" y="${(cyx + 4).toFixed(1)}" text-anchor="middle" fill="#fff" style="font-size:12px">×</text></g>`;
+  if (sl === null && v.slh === undefined && v.h !== undefined) candleValSave(id, Object.assign(v, { slh: window.YSL.pad(bull ? v.l : v.h, id, bull) }));
   if (v.slh !== undefined) sl = v.slh;
   if (sl === undefined || sl === null || sl === entry) return line(entry, '#ffffff', true) + txt(y(entry) - 4, '#b0b7c3', `${side} · ${sl === undefined ? 'SL…' : 'SL wait'}`) + close;
   const risk = entry - sl, key = id + '|' + v.sec + '|' + v.t;
@@ -1685,34 +1711,17 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
 }
 { // toucher une jaune (bouton « Valider ») ou le « × » ; un glissement ou un appui long restent des gestes du graphique
   let tap = null;
-  const hide = () => document.getElementById('candleValPop')?.remove();
-  function show(d, px, py) {
-    hide();
-    const id = d.id, bull = d.c > d.o, name = CANDLE_LIVE_TF[d.sec];
-    const pop = document.createElement('button');
-    pop.id = 'candleValPop';
-    pop.type = 'button';
-    pop.style.cssText = `position:fixed;z-index:9999;left:${Math.max(8, Math.min(innerWidth - 208, px - 100))}px;top:${Math.max(8, py - 70)}px;width:200px;height:46px;border-radius:8px;border:1px solid #fff;color:#fff;font:700 15px sans-serif;background:${bull ? '#00796b' : '#c62828'}`;
-    const paint = () => {
-      const sl = candleValSl(id, d.t, d.sec, bull, () => setTimeout(() => { if (pop.isConnected) paint(); }, 100));
-      pop.textContent = `Valider ${bull ? 'BUY' : 'SELL'} ${name}` + (sl === null ? ' (SL wait)' : ''); // « wait » : SL sur la mèche, à ajuster (2026-12-28)
-    };
-    paint();
-    pop.addEventListener('click', (e) => {
-      e.stopPropagation();
+  function show(d) { // le plan est posé au toucher (2026-12-28) ; la même jaune retouchée garde les niveaux déjà ajustés
+    const id = d.id, bull = d.c > d.o, old = candleVals[id];
+    if (!old || old.t !== d.t || old.sec !== d.sec || old.day !== candleValDay()) {
       const sl = candleValSl(id, d.t, d.sec, bull, () => {});
-      const v = { t: d.t, sec: d.sec, o: d.o, c: d.c, day: candleValDay(), sl };
-      if (sl === null) v.slh = window.YSL.pad(bull ? d.l : d.h, id, bull); // 1 pip au-delà de la mèche, déplaçable
-      candleValSave(id, v);
-      hide();
-      candleValRedraw();
-    });
-    document.body.appendChild(pop);
+      candleValSave(id, { t: d.t, sec: d.sec, o: d.o, h: d.h, l: d.l, c: d.c, day: candleValDay(), sl });
+    }
+    candleGoPlan(id);
   }
   document.addEventListener('pointerdown', (e) => {
     const t = e.target.closest ? e.target : null;
-    if (!t || t.closest('#candleValPop')) return;
-    hide();
+    if (!t) return;
     if (t.closest('.pc-valx')) { e.preventDefault(); e.stopPropagation(); candleValSave(candleCurId(), null); candleValRedraw(); return; }
     const snd = t.closest('.pc-send'), g = candleTpGeo;
     if (snd && g) {
@@ -1727,7 +1736,7 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
   document.addEventListener('pointerup', (e) => {
     const k = tap; tap = null;
     if (!k || e.pointerId !== k.pid || Math.hypot(e.clientX - k.x, e.clientY - k.y) > 10 || Date.now() - k.at > 500) return;
-    setTimeout(() => show(k.d, k.x, k.y), 0); // après les gestes du graphique
+    setTimeout(() => show(k.d), 0); // après les gestes du graphique
   }, true);
   document.addEventListener('pointercancel', () => { tap = null; }, true);
 }
