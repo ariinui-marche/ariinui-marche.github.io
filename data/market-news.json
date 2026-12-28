@@ -1,12 +1,26 @@
 {
-  "timestamp": "2026-12-28T02:41:04.695Z",
+  "timestamp": "2026-12-28T02:45:59.985Z",
   "items": [
     {
       "title": "2026-12-28 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-28T02:34:59.000Z",
+      "pubDate": "2026-12-28T02:44:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+      "link": "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235",
+      "pubDate": "2026-12-28T02:30:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
+      "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
+      "pubDate": "2026-12-28T02:24:21.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Yen briefly hits 5-month low after BOJ policy signals",
@@ -65,18 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Israel central bank chief to step down nearly two years early",
-      "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-      "pubDate": "2026-12-28T01:24:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US probed Susquehanna’s copper trades, closed case, document shows",
-      "link": "https://www.investing.com/news/economy-news/us-probed-susquehannas-copper-trades-closed-case-document-shows-5104215",
-      "pubDate": "2026-12-28T01:18:29.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
+      "pubDate": "2026-12-28T00:19:24.000Z",
+      "description": "BOJ debated inflationary impact of weak yen, December meeting summary shows&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
@@ -165,7 +172,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-27T13:51:07.000Z",
+      "pubDate": "2026-12-27T15:32:59.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-16T10:00:00.000Z",
       "description": "Statement from the Bank of England",
       "source": "Bank of England"
-    },
-    {
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "pubDate": "2026-12-16T08:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Appointments to the Payments System Board",
