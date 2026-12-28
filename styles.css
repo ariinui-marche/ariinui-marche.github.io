@@ -862,3 +862,6 @@ body.cc-lock { overflow: hidden; }
 .cc-wchip { display: inline-flex; align-items: center; gap: 4px; background: #14161a; border: 1px solid #2a2d33; border-radius: 8px; padding: 0 4px 0 10px; height: 30px; font-size: 13px; color: #e5e5e5; }
 .cc-wchip small { color: #787b86; font-size: 11px; }
 .cc-wchip button { background: none; border: 0; color: #9aa0a6; font-size: 18px; line-height: 1; padding: 0 6px; cursor: pointer; }
+
+/* le réticule ne doit pas bloquer les poignées entrée / SL / TP (2026-12-28) */
+[class^="pc-xh"] { pointer-events: none; }
