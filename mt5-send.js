@@ -66,6 +66,13 @@
     const side = plan.bull ? 'BUY' : 'SELL', market = type === 'market';
     const d = box();
     d.textContent = `${side} XAUUSD ${market ? 'au marché' : 'en attente à ' + plan.entry.toFixed(2)} · SL ${plan.sl.toFixed(2)} · TP ${plan.tp.toFixed(2)} · risque $${plan.risk} (MT5 démo)`;
+    // R réel : au marché l'achat / la vente part au prix actuel, pas à l'entrée du plan
+    const from = market ? plan.ref : plan.entry, r = Math.abs(plan.tp - from) / Math.abs(from - plan.sl);
+    const ok = plan.bull ? plan.sl < from && from < plan.tp : plan.tp < from && from < plan.sl;
+    const line = document.createElement('div');
+    line.style.cssText = `margin-top:8px;font:700 16px sans-serif;color:${ok && r >= 1 ? '#26a69a' : '#ffb300'}`;
+    line.textContent = !ok ? 'Le prix a déjà dépassé le SL ou le TP : MT5 refusera.' : `R réel : ${r.toFixed(1)}R` + (market ? ` (prix actuel ${from.toFixed(2)})` : '') + (r < 1 ? ' · gain visé plus petit que le risque' : '');
+    d.appendChild(line);
     d.appendChild(document.createElement('br'));
     button(d, 'Confirmer', plan.bull ? '#00796b' : '#c62828', () => post({ sym: 'XAUUSD', side, type, entry: plan.entry, sl: plan.sl, tp: plan.tp, ref: plan.ref, risk: plan.risk, exp: plan.exp }));
     button(d, 'Annuler', '#444a55', () => d.remove());
