@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-28T07:25:45.175Z",
+  "timestamp": "2026-12-28T07:31:22.171Z",
   "items": [
+    {
+      "title": "2026-12-28 - Web-TV - Web TV: SNB events",
+      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
+      "pubDate": "2026-12-28T07:30:19.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
     {
       "title": "Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
@@ -14,13 +21,6 @@
       "pubDate": "2026-12-28T07:19:12.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "2026-12-28 - Web-TV - Web TV: SNB events",
-      "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-28T07:19:00.000Z",
-      "description": "",
-      "source": "Swiss National Bank"
     },
     {
       "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
