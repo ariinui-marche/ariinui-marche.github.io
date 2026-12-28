@@ -1,17 +1,52 @@
 {
-  "timestamp": "2026-12-28T01:25:48.090Z",
+  "timestamp": "2026-12-28T01:32:05.938Z",
   "items": [
     {
       "title": "2026-12-28 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-28T01:18:59.000Z",
+      "pubDate": "2026-12-28T01:26:59.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
     {
       "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
       "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
-      "pubDate": "2026-12-28T01:00:23.000Z",
+      "pubDate": "2026-12-28T01:24:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Israel central bank chief to step down nearly two years early",
+      "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+      "pubDate": "2026-12-28T01:24:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US probed Susquehanna’s copper trades, closed case, document shows",
+      "link": "https://www.investing.com/news/economy-news/us-probed-susquehannas-copper-trades-closed-case-document-shows-5104215",
+      "pubDate": "2026-12-28T01:18:29.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Maybank Singapore cyber incident leads to unauthorised transfers",
+      "link": "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227",
+      "pubDate": "2026-12-28T01:18:15.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Stocks hesitant as US bill to curb China’s chip access casts shadow",
+      "link": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
+      "pubDate": "2026-12-28T01:12:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist",
+      "link": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226",
+      "pubDate": "2026-12-28T01:10:53.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -44,39 +79,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
-      "pubDate": "2026-12-28T00:36:38.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-      "pubDate": "2026-12-28T00:36:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan factory output, retail sales miss forecasts in Nov",
-      "link": "https://www.investing.com/news/economic-indicators/japan-factory-output-retail-sales-miss-forecasts-in-nov-5104223",
-      "pubDate": "2026-12-28T00:27:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
       "pubDate": "2026-12-28T00:19:24.000Z",
       "description": "BOJ debated inflationary impact of weak yen, December meeting summary shows&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
-      "link": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
-      "pubDate": "2026-12-28T00:18:16.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
@@ -658,13 +665,6 @@
       "pubDate": "2026-12-16T10:00:00.000Z",
       "description": "Statement from the Bank of England",
       "source": "Bank of England"
-    },
-    {
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "pubDate": "2026-12-16T08:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Appointments to the Payments System Board",
