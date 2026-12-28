@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-28T13:05:55.445Z",
+  "timestamp": "2026-12-28T13:11:02.001Z",
   "items": [
+    {
+      "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "pubDate": "2026-12-28T13:06:53.000Z",
+      "description": "Stocks dip on chip worries; US attack on Cuba boosts dollar&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
+    },
     {
       "title": "SNAP near-term technical setup: cautiously bullish",
       "link": "https://www.investing.com/news/stock-market-news/snap-nearterm-technical-setup-cautiously-bullish-93CH-5104560",
@@ -86,6 +93,13 @@
       "source": "Reuters"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-28T11:27:13.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
       "link": "https://beincrypto.com/bitcoin-fell-america-rescued-yen/",
       "pubDate": "2026-12-28T11:21:08.000Z",
@@ -111,13 +125,6 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
       "pubDate": "2026-12-28T10:06:34.000Z",
       "description": "Upbeat dollar drags rupee to one-month low, forward premiums slide&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-      "pubDate": "2026-12-28T10:01:06.000Z",
-      "description": "Stocks falter on chip worries; US attack on Cuba lifts dollar&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -252,13 +259,6 @@
       "pubDate": "2026-12-27T22:00:00.000Z",
       "description": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question.\nThe post Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-27T15:32:59.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
@@ -667,11 +667,11 @@
       "source": "Bank of England"
     },
     {
-      "title": "Appointments to the Payments System Board",
-      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "pubDate": "2026-12-10T05:45:00.000Z",
-      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "source": "Reserve Bank of Australia"
+      "title": "Monetary Policy Committee dates for 2028",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "pubDate": "2026-12-17T12:00:00.000Z",
+      "description": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "source": "Bank of England"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
