@@ -1,12 +1,33 @@
 {
-  "timestamp": "2026-12-28T00:21:02.168Z",
+  "timestamp": "2026-12-28T00:25:44.996Z",
   "items": [
     {
       "title": "2026-12-28 - Web-TV - Web TV: SNB events",
       "link": "https://www.snb.ch/en/services-events/digital-services/webtv/webtv-2026-12-10",
-      "pubDate": "2026-12-28T00:20:00.000Z",
+      "pubDate": "2026-12-28T00:22:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
+    },
+    {
+      "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+      "link": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+      "pubDate": "2026-12-28T00:18:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
+      "link": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
+      "pubDate": "2026-12-28T00:18:16.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan November factory output edges up 0.2% month-on-month",
+      "link": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
+      "pubDate": "2026-12-28T00:06:24.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
@@ -128,20 +149,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
-      "link": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
-      "pubDate": "2026-12-27T18:40:28.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
-      "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
-      "pubDate": "2026-12-27T17:34:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Binance and OKX Users Face New Crypto Tax Rules in 79 Countries",
       "link": "https://beincrypto.com/binance-okx-crypto-tax-reporting-carf-2027/",
       "pubDate": "2026-12-27T17:24:15.000Z",
@@ -156,16 +163,9 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
-      "link": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
-      "pubDate": "2026-12-27T16:35:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-27T15:32:59.000Z",
+      "pubDate": "2026-12-27T13:51:07.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -182,13 +182,6 @@
       "pubDate": "2026-12-25T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Currencies",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rNy1HLWE3TXJEUUhmRUktZ2toMmNvdlR3TjcxWGgzc0dNS0tZQXlDQ3JSaWN0Sjl2Tk9YYkpWZTZTWnRscUdfczlkenl5TXVfcjRLb21qVQ?oc=5",
-      "pubDate": "2026-12-25T08:00:00.000Z",
-      "description": "Currencies&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
     },
     {
       "title": "Liquidity Indicators in the JGB Markets (November)",
@@ -665,6 +658,13 @@
       "pubDate": "2026-12-16T10:00:00.000Z",
       "description": "Statement from the Bank of England",
       "source": "Bank of England"
+    },
+    {
+      "title": "BOJ Current Account Balances by Sector (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "pubDate": "2026-12-16T08:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Appointments to the Payments System Board",
