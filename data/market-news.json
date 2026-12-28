@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T08:01:33.870Z",
+  "timestamp": "2026-12-28T08:05:51.042Z",
   "items": [
     {
       "title": "2026-12-28 - Web-TV - Web TV: SNB events",
@@ -9,9 +9,23 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Coinbase hit by Christmas Day hack via deposit bug, shares fall overnight",
+      "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
+      "pubDate": "2026-12-28T07:52:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
       "link": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
       "pubDate": "2026-12-28T07:42:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump says U.S. launches ‘precision strike’ against Cuba",
+      "link": "https://www.investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283",
+      "pubDate": "2026-12-28T07:39:59.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -61,20 +75,6 @@
       "title": "Japan’s education minister resigns amid fundraising scandal",
       "link": "https://www.investing.com/news/stock-market-news/japans-education-minister-resigns-amid-fundraising-scandal-93CH-5104275",
       "pubDate": "2026-12-28T07:25:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asia FX: Yen approaches five-month low as BOJ flags inflation risks from currency",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
-      "pubDate": "2026-12-28T07:22:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Asia stocks fall on U.S. bill targeting China’s access to AI chips",
-      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
-      "pubDate": "2026-12-28T07:19:12.000Z",
       "description": "",
       "source": "Investing.com"
     },
