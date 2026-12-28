@@ -1,6 +1,34 @@
 {
-  "timestamp": "2026-12-28T18:25:47.591Z",
+  "timestamp": "2026-12-28T18:31:30.775Z",
   "items": [
+    {
+      "title": "US FDA ends all COVID-19 medical device emergency use authorizations",
+      "link": "https://www.investing.com/news/stock-market-news/us-fda-ends-all-covid19-medical-device-emergency-use-authorizations-5104954",
+      "pubDate": "2026-12-28T18:24:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nike stock rating maintained at Neutral by UBS amid survey weakness",
+      "link": "https://www.investing.com/news/analyst-ratings/nike-stock-rating-maintained-at-neutral-by-ubs-amid-survey-weakness-93CH-5104955",
+      "pubDate": "2026-12-28T18:18:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nucor CEO Leon J Topalian sells $4.19M in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/nucor-ceo-leon-j-topalian-sells-419m-in-company-stock-93CH-5104951",
+      "pubDate": "2026-12-28T18:16:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Director sells $790,910 in Casey’s General Stores stock",
+      "link": "https://www.investing.com/news/insider-trading-news/director-sells-790910-in-caseys-general-stores-stock-93CH-5104949",
+      "pubDate": "2026-12-28T18:15:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Trump Media and Technology Group stock hits 52-week low at 0.95 USD",
       "link": "https://www.investing.com/news/company-news/trump-media-and-technology-group-stock-hits-52week-low-at-095-usd-93CH-5104944",
@@ -47,34 +75,6 @@
       "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
       "link": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903",
       "pubDate": "2026-12-28T17:48:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European stocks starts final week of year higher as energy, defensives gain",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-muted-as-energy-gains-offset-tech-losses-5104287",
-      "pubDate": "2026-12-28T17:48:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trade Desk and Criteo: fundamentals, valuation, and pairs trade ideas",
-      "link": "https://www.investing.com/news/stock-market-news/trade-desk-and-criteo-fundamentals-valuation-and-pairs-trade-ideas-93CH-5104929",
-      "pubDate": "2026-12-28T17:46:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bitcoin support and resistance zones as BTC trades near $48,600",
-      "link": "https://www.investing.com/news/stock-market-news/bitcoin-support-and-resistance-zones-as-btc-trades-near-48600-93CH-5104928",
-      "pubDate": "2026-12-28T17:46:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FOMC minutes and key events to watch in a holiday-shortened week",
-      "link": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-key-events-to-watch-in-a-holidayshortened-week-93CH-5104927",
-      "pubDate": "2026-12-28T17:46:18.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -163,18 +163,18 @@
       "source": "BeInCrypto"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-28T13:08:59.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Dollar Strengthens After U.S. Announces Attack on Cuba",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTFY1Vmt4cEFwNU01TzNCb3FCRE9CazZJS3NuTndHZ3MybW0yS1ZDTjYxMkpORkdlYXJYTy11SVpfVDR6ekNzWXdrR3RQRjliYTNCU1J0VnFYNmlpNnYzSHJTV0ZYcEFPWjNrVzFfbVMxbXgzeXhRZXA3TkFMVXFpN3YzMHhpbW0wNEhCQl9yemMzbG90Y2VGaHh0Z3RPLTFqbWx5YlhwV05lejNqSHByNU41SF9FaVRTVi1aN2xn?oc=5",
       "pubDate": "2026-12-28T12:17:00.000Z",
       "description": "Dollar Strengthens After U.S. Announces Attack on Cuba&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-28T11:27:07.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
