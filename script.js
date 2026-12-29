@@ -1583,7 +1583,7 @@ const candleYelEmaCache = new WeakMap();
 // Calcul du lot (XAUUSD, BTCUSD, 28 paires forex) : somme risquée et objectif en R réglés dans la roue ⚙ ; entrée = clôture de la jaune, SL = celui de yellow-sl.js ; 1 lot = 100 onces d'or, 1 BTC ou 100 000 unités en forex ; lot arrondi à 0,01 vers le bas ; spread et commission non comptés
 let candleRiskUsd = 0, candleTpR = 2;
 try { candleRiskUsd = Math.max(0, +localStorage.getItem('candleRiskUsd') || 0); candleTpR = Math.min(10, Math.max(1, +localStorage.getItem('candleTpR') || 2)); } catch (e) { /* pas de stockage */ }
-const candleLotDec = (id) => (/JPY$/.test(id) ? 3 : /^(XAU|BTC)/.test(id) ? 2 : 5);
+const candleLotDec = (id) => (/JPY$/.test(id) ? 3 : /^(XAU|BTC|ETH|SOL|XTI|XBR)/.test(id) || CANDLE_IDX_CCY[id] ? 2 : /^XAG/.test(id) ? 3 : 5);
 const candleRates = {}; // cours de conversion vers le dollar (fichiers 1h de la branche candle-data, relus au plus une fois par heure)
 function candleRate(pair) {
   const r = candleRates[pair] || (candleRates[pair] = { c: 0, at: 0 });
