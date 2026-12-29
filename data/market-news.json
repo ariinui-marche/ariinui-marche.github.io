@@ -1,41 +1,6 @@
 {
-  "timestamp": "2026-12-29T20:05:51.055Z",
+  "timestamp": "2026-12-29T20:11:04.197Z",
   "items": [
-    {
-      "title": "Oil prices dip despite Gulf tanker attacks",
-      "link": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
-      "pubDate": "2026-12-29T20:00:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Palomar Holdings stock hits all-time high at 178.33 USD",
-      "link": "https://www.investing.com/news/company-news/palomar-holdings-stock-hits-alltime-high-at-17833-usd-93CH-5106431",
-      "pubDate": "2026-12-29T19:54:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Mizuho reiterates Verastem stock Outperform after year-end portfolio update",
-      "link": "https://www.investing.com/news/analyst-ratings/mizuho-reiterates-verastem-stock-outperform-after-yearend-portfolio-update-93CH-5106429",
-      "pubDate": "2026-12-29T19:54:51.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bank OZK stock hits 52-week low at 13.59 USD",
-      "link": "https://www.investing.com/news/company-news/bank-ozk-stock-hits-52week-low-at-1359-usd-93CH-5106428",
-      "pubDate": "2026-12-29T19:54:43.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Harvard Ave Acquisition postpones annual meeting to January 7 for vote tabulation",
-      "link": "https://www.investing.com/news/sec-filings/harvard-ave-acquisition-postpones-annual-meeting-to-january-7-for-vote-tabulation-93CH-5106425",
-      "pubDate": "2026-12-29T19:52:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
     {
       "title": "Extreme Networks stock hits 52-week high at 34.31 USD",
       "link": "https://www.investing.com/news/company-news/extreme-networks-stock-hits-52week-high-at-3431-usd-93CH-5106424",
@@ -51,9 +16,23 @@
       "source": "Investing.com"
     },
     {
-      "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat",
-      "link": "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420",
-      "pubDate": "2026-12-29T19:50:09.000Z",
+      "title": "Canadian 10-year bond yield rises as global debt selloff pressures markets",
+      "link": "https://www.investing.com/news/economy-news/canadian-10year-bond-yield-rises-as-global-debt-selloff-pressures-markets-5106422",
+      "pubDate": "2026-12-29T19:50:10.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall St eases as AI worries, rising yields spur caution",
+      "link": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+      "pubDate": "2026-12-29T19:48:25.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Dollar reaches 22-month high as Fed minutes loom",
+      "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+      "pubDate": "2026-12-29T19:36:38.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -72,11 +51,18 @@
       "source": "Investing.com"
     },
     {
-      "title": "Dollar reaches 22-month high as Fed minutes loom",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-      "pubDate": "2026-12-29T19:31:43.000Z",
-      "description": "Dollar reaches 22-month high as Fed minutes loom&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
+      "title": "Liberty Star Uranium & Metals increases authorized shares and amends voting rights",
+      "link": "https://www.investing.com/news/sec-filings/liberty-star-uranium--metals-increases-authorized-shares-and-amends-voting-rights-93CH-5106414",
+      "pubDate": "2026-12-29T19:32:48.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UK watchdog tells consumers not to share bank details with AI agents",
+      "link": "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
+      "pubDate": "2026-12-29T19:30:25.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
@@ -84,6 +70,13 @@
       "pubDate": "2026-12-29T19:29:59.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
+    },
+    {
+      "title": "DomainClarity.com Facilitates $1.5 Million Sale of Minee.ai",
+      "link": "https://www.investing.com/news/press-releases/domainclaritycom-facilitates-15-million-sale-of-mineeai-5106410",
+      "pubDate": "2026-12-29T19:27:19.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -630,6 +623,13 @@
       "pubDate": "2026-12-21T00:00:00.000Z",
       "description": "",
       "source": "European Central Bank"
+    },
+    {
+      "title": "Statistics on Securities Financing Transactions in Japan",
+      "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "pubDate": "2026-12-20T23:50:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Bowman, Opening Remarks",
