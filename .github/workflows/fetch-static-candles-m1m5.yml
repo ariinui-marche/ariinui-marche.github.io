@@ -25,6 +25,18 @@ jobs:
         with:
           node-version: 20
       - run: npm install --no-save --no-package-lock ws @resvg/resvg-js playwright-core
+      - name: Alertes Yellow 1h / 4h / D des la cloture de l'heure
+        # 2026-12-29 : au passage de :00, avant les bougies 1m / 5m (alerte ~2 min apres la cloture au lieu de 4-5) ; le workflow 1h/4h de :03 reste en secours, sans doublon
+        run: |
+          if [ $((10#$(date -u +%M))) -lt 3 ]; then
+            OUT=out node scripts/build-sweeps.mjs || true
+            OUT=out RECENT=400 node scripts/fetch-static-candles.mjs ALL 60 || true
+            OUT=out RECENT=400 node scripts/fetch-static-candles.mjs ALL 240 || true
+            OUT=out node scripts/notify-telegram.mjs || true
+          fi
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs ALL 1
       - run: OUT=out RECENT=600 node scripts/fetch-static-candles.mjs ALL 5
       - run: DATA=out OUT=out node scripts/build-plans.mjs   # plans 1 min XAUUSD sur tout l'historique

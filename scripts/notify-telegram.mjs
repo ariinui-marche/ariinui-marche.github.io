@@ -183,10 +183,11 @@ for (const [pair, items] of byPair) {
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
   if (!canSend) continue;
   if (!png && renderSetsPng) console.log(pair, ': image impossible, texte seul');
-  const png1m = png && canSend ? await shot1m(pair) : null;
   let done = await send(text, png);
   if (!done && png) done = await send(text); // image refusée : l'alerte part quand même en texte
-  if (done && png1m) await photo1m(pair, png1m);
+  // graphique 1 min capturé APRÈS l'envoi du message : l'alerte n'attend plus la capture (2026-12-29)
+  const png1m = done && png ? await shot1m(pair) : null;
+  if (png1m) await photo1m(pair, png1m);
   if (done) { ok++; for (const i of items) sent[i.k] = now; noteNow(pair, items); noteBilan(pair, items, sl, en); }
   await sleep(png1m ? 3000 : 1100); // limite de Telegram : environ 1 message par seconde et par conversation
 }
