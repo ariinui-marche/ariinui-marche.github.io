@@ -1702,9 +1702,9 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
   const up = risk > 0;
   candleTpGeo = { id, key, entry, sl, tp, bull, ye: y(entry), ys: y(sl), yt: y(tp), ref: hist.length ? hist[hist.length - 1][4] : 0, at: hist.length ? hist[hist.length - 1][0] : 0 };
   const knob = (yy, col) => `<g class="pc-tph" style="cursor:ns-resize;touch-action:none"><circle cx="${(x1 - 9).toFixed(1)}" cy="${clampY(yy).toFixed(1)}" r="18" fill="#000" fill-opacity="0" pointer-events="all"/><circle cx="${(x1 - 9).toFixed(1)}" cy="${clampY(yy).toFixed(1)}" r="7" fill="${col}" stroke="#fff" stroke-width="1.5"/></g>`;
-  // XAUUSD : envoi vers MT5 (mt5-send.js), en bas à gauche du graphique
+  // envoi vers MT5 (mt5-send.js), en bas à gauche du graphique
   const send = (xx, type, label) => `<g class="pc-send" data-type="${type}" style="cursor:pointer"><rect x="${xx}" y="${(yMax - 34).toFixed(1)}" width="86" height="28" rx="6" fill="${bull ? '#00796b' : '#c62828'}" stroke="#fff"/><text x="${xx + 43}" y="${(yMax - 16).toFixed(1)}" text-anchor="middle" fill="#fff" style="font:700 11px sans-serif">${label}</text></g>`;
-  const sendSvg = id === 'XAUUSD' && window.MT5SEND ? send(8, 'market', 'MT5 Marché') + send(100, 'pending', 'MT5 Attente') : '';
+  const sendSvg = window.MT5SEND ? send(8, 'market', 'MT5 Marché') + send(100, 'pending', 'MT5 Attente') : '';
   return line(entry, '#ffffff') + line(sl, '#ff5252', true) + line(tp, '#26a69a', true) +
     txt(y(entry) - 4, '#ffffff', `${side} · ${lotTxt}`) + txt(y(sl) + (up ? 12 : -4), '#ff5252', `SL ${fmt(sl)}`) + txt(y(tp) + (up ? -4 : 12), '#26a69a', `TP ${fmt(tp)} · ${r.toFixed(1)}R${gain}`) +
     knob(y(entry), '#9e9e9e') + knob(y(sl), '#ff5252') + knob(y(tp), '#26a69a') + sendSvg + close;
@@ -1727,7 +1727,7 @@ function candleLiveLotSvg(id, hist, xOfBar, x1, y, yMin, yMax) {
     if (snd && g) {
       e.preventDefault(); e.stopPropagation();
       if (Date.now() / 1000 - g.at > 180) { alert('Prix du site trop ancien (marché fermé ou hors ligne) : envoi bloqué.'); return; }
-      window.MT5SEND.ask(snd.dataset.type, { bull: g.bull, entry: g.entry, sl: g.sl, tp: g.tp, ref: g.ref, risk: candleRiskUsd, exp: (candleValDay() + 1) * 86400 + 79200 });
+      window.MT5SEND.ask(snd.dataset.type, { sym: g.id, dec: candleLotDec(g.id), bull: g.bull, entry: g.entry, sl: g.sl, tp: g.tp, ref: g.ref, risk: candleRiskUsd, exp: (candleValDay() + 1) * 86400 + 79200 });
       return;
     }
     const h = t.closest('.pc-yhit');
