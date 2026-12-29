@@ -31,6 +31,15 @@ export async function shot1m(pair) { // PNG, ou null en cas de problème : l'ale
       candleRedraw(id, candleViewOf());
     }, pair);
     await page.waitForTimeout(600);
+    // BIAS en grand sur fond sombre, sur la capture seulement (demandé 2026-12-29) ; le site n'est pas modifié
+    await page.evaluate((id) => {
+      for (const t of document.querySelectorAll(`.cd-chart[data-pair="${id}"] .pc-bias`)) {
+        t.setAttribute('y', '96'); t.style.fontSize = '21px'; t.style.fontWeight = '800';
+        const b = t.getBBox(), r = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+        for (const [k, v] of Object.entries({ x: b.x - 7, y: b.y - 5, width: b.width + 14, height: b.height + 10, rx: 6, fill: '#0b0b0b', stroke: '#d1d4dc' })) r.setAttribute(k, v);
+        t.parentNode.insertBefore(r, t);
+      }
+    }, pair);
     return await page.screenshot({ type: 'png' });
   } catch (e) { console.log(pair, ': capture 1 min impossible', e.message.split('\n')[0]); return null; } finally { if (ctx) await ctx.close().catch(() => {}); }
 }

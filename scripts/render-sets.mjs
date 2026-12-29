@@ -441,16 +441,15 @@ export function renderSetsPng(pair, title = '', opts = {}) {
     const cx = LEFT + step * (own[0].pos + own[own.length - 1].pos) / 2;
     svg += `<text x="${cx.toFixed(1)}" y="${H - 12}" text-anchor="middle" style="fill:#d1d4dc;font:700 14px DejaVu Sans,Arial,sans-serif">${own[0].name}</text>`;
   }
-  { // BIAS en haut à gauche, comme sur le site (+ W1) ; flèches dessinées (ne dépendent d'aucune police)
-    const col = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#787b86'), Y = 76;
-    let x = 14;
-    svg += `<text x="${x}" y="${Y}" style="fill:#d1d4dc;font:700 15px DejaVu Sans,Arial,sans-serif">BIAS</text>`; x += 52;
+  { // BIAS en haut à gauche (+ W1) : grandes pastilles pleines, bien visibles (demandé 2026-12-29) ; flèches dessinées (ne dépendent d'aucune police)
+    const col = (v) => (v > 0 ? '#089981' : v < 0 ? '#f23645' : '#4a4e5a');
+    let x = 62;
+    svg += `<text x="10" y="73" style="fill:#ffffff;font:800 18px DejaVu Sans,Arial,sans-serif">BIAS</text>`;
     for (const [lab, k] of [['W1', 'w'], ['D1', 'd'], ['H4', 'h'], ['H1', 'u']]) {
-      const v = S.bias ? S.bias[k] : 0, c = col(v);
-      svg += `<text x="${x}" y="${Y}" style="fill:${c};font:700 15px DejaVu Sans,Arial,sans-serif">${lab}</text>`;
-      const ax = x + 31, ay = Y - 5;
-      svg += v > 0 ? `<polygon points="${ax - 6},${ay + 5} ${ax + 6},${ay + 5} ${ax},${ay - 6}" fill="${c}"/>` : v < 0 ? `<polygon points="${ax - 6},${ay - 5} ${ax + 6},${ay - 5} ${ax},${ay + 6}" fill="${c}"/>` : `<rect x="${ax - 6}" y="${ay - 1}" width="12" height="2.5" fill="${c}"/>`;
-      x += 54;
+      const v = S.bias ? S.bias[k] : 0, ax = x + 53, ay = 67;
+      svg += `<rect x="${x}" y="50" width="70" height="34" rx="6" fill="${col(v)}"/><text x="${x + 8}" y="73" style="fill:#ffffff;font:800 18px DejaVu Sans,Arial,sans-serif">${lab}</text>`;
+      svg += v > 0 ? `<polygon points="${ax - 9},${ay + 7} ${ax + 9},${ay + 7} ${ax},${ay - 9}" fill="#fff"/>` : v < 0 ? `<polygon points="${ax - 9},${ay - 7} ${ax + 9},${ay - 7} ${ax},${ay + 9}" fill="#fff"/>` : `<rect x="${ax - 8}" y="${ay - 2}" width="16" height="4" fill="#fff"/>`;
+      x += 74;
     }
   }
   { // mention « Sweep » en haut à droite, comme sur le site : bleu = bas de D-1 balayé, rouge = haut ; heure (tranche POH) dessous ; bas tout à droite
