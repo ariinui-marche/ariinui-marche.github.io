@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T06:10:58.057Z",
+  "timestamp": "2026-12-29T06:15:58.903Z",
   "items": [
     {
       "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.43%",
@@ -7,6 +7,13 @@
       "pubDate": "2026-12-29T06:00:04.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "TRON (TRX) Adds 200,000 Accounts a Day, but There&#039;s A Catch",
+      "link": "https://beincrypto.com/tron-adds-200000-accounts-theres-catch/",
+      "pubDate": "2026-12-29T06:00:00.000Z",
+      "description": "TRON (TRX) accounts are growing by about 200,000 a day, a pace founder Justin Sun promoted on X on Dec. 29. Yet the network creates an account whenever an address first receives funds, so the count tracks addresses, not people. For TRX hold",
+      "source": "BeInCrypto"
     },
     {
       "title": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
@@ -228,16 +235,9 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-28T11:27:07.000Z",
+      "pubDate": "2026-12-28T13:08:59.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
-    },
-    {
-      "title": "Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close",
-      "link": "https://beincrypto.com/bitcoin-fell-america-rescued-yen/",
-      "pubDate": "2026-12-28T11:21:08.000Z",
-      "description": "Bitcoin fell nearly 4% when America helped rescue the yen in July. Japan's currency is now close to that level again.\nThe post Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close appeared first on BeInCrypto.",
-      "source": "BeInCrypto"
     },
     {
       "title": "IRFC Gets Third Yen Loan of 2026 in $100 Million DBS Deal",
