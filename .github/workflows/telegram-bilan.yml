@@ -1,0 +1,47 @@
+name: Bilan Telegram du jour
+
+# 2026-12-29 : bilan des alertes à 12:00 à Tahiti (22:00 UTC). Lancement manuel : mode « en cours » = journée non terminée.
+on:
+  schedule:
+    - cron: '2 22 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [en-cours, veille]
+        default: en-cours
+
+permissions:
+  contents: write
+
+concurrency:
+  group: candle-data   # même groupe que les autres workflows : jamais deux publications en même temps sur la branche
+  cancel-in-progress: false
+
+jobs:
+  bilan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: candle-data
+          path: out
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-package-lock ws @resvg/resvg-js
+      - run: OUT=out node scripts/bilan-telegram.mjs ${{ inputs.mode == 'en-cours' && '--now' || '' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Publier sur candle-data (commit unique, comme les autres workflows)
+        working-directory: out
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet && exit 0
+          git checkout --orphan tmp
+          git commit -qm "Bilan Telegram $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push --force origin tmp:candle-data

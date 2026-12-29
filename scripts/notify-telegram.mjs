@@ -168,6 +168,8 @@ if (process.argv.includes('--test-alert')) { // essai « copie conforme » (2026
   await closeShot();
   process.exit(done ? 0 : 1);
 }
+// journal du bilan quotidien (2026-12-29) : out/bilan.json = une ligne par alerte partie (sens, entrée, SL), lu par bilan-telegram.mjs
+const journal = [], noteBilan = (pair, items, sl, en) => { for (const i of items) { const e = en[i.tf + '|' + i.t], v = sl[i.tf + '|' + i.t]; if (e && v !== undefined) journal.push({ k: i.k, pair, tf: String(i.tf), t0: i.ts, sent: now, bull: e.bull, e: e.c, sl: v }); } };
 let n = 0, ok = 0;
 const overflow = [];
 for (const [pair, items] of byPair) {
@@ -176,7 +178,7 @@ for (const [pair, items] of byPair) {
   let png = null, sl = {}, en = {};
   try { if (renderSetsPng) ({ png, sl, en } = await shot(pair, '', { tfs: [...new Set(items.map((i) => String(i.tf)).filter((t) => t && t !== 'undefined'))] })); /* seuls les jeux concernés par l'alerte */ } catch { png = null; }
   const text = `${pair}${tfs ? ' ' + tfs : ''}${items.map((i) => slLine(sl, i, en)).join('')}`;
-  if (n >= MAX_MSG) { overflow.push(pair); if (canSend) { for (const i of items) sent[i.k] = now; noteNow(pair, items); } continue; } // au-delà du plafond : un seul message de synthèse
+  if (n >= MAX_MSG) { overflow.push(pair); if (canSend) { for (const i of items) sent[i.k] = now; noteNow(pair, items); noteBilan(pair, items, sl, en); } continue; } // au-delà du plafond : un seul message de synthèse
   n++;
   if (DRY) { console.log('--- message (essai, non envoyé) ---\n' + text); continue; }
   if (!canSend) continue;
@@ -185,7 +187,7 @@ for (const [pair, items] of byPair) {
   let done = await send(text, png);
   if (!done && png) done = await send(text); // image refusée : l'alerte part quand même en texte
   if (done && png1m) await photo1m(pair, png1m);
-  if (done) { ok++; for (const i of items) sent[i.k] = now; noteNow(pair, items); }
+  if (done) { ok++; for (const i of items) sent[i.k] = now; noteNow(pair, items); noteBilan(pair, items, sl, en); }
   await sleep(png1m ? 3000 : 1100); // limite de Telegram : environ 1 message par seconde et par conversation
 }
 if (overflow.length && canSend) await send(`+ ${overflow.length} autres paires : ${overflow.join(', ')}`);
@@ -194,6 +196,10 @@ else if (overflow.length) console.log(`+ ${overflow.length} autres paires : ${ov
 await closeShot();
 for (const k of Object.keys(sent)) if (sent[k] < now - KEEP && !cur.has(k)) delete sent[k]; // l'état ne grossit pas
 if (!DRY) writeFileSync(stateFile, JSON.stringify({ updated: new Date().toISOString(), seeded: true, sent }));
+if (!DRY && journal.length) { // gardé 15 jours
+  const old = rd('bilan.json'), rows = old && Array.isArray(old.rows) ? old.rows.filter((r) => r.sent > now - 15 * 86400 && !journal.some((j) => j.k === r.k)) : [];
+  try { writeFileSync(`${OUT}/bilan.json`, JSON.stringify({ rows: [...rows, ...journal] })); } catch (e) { console.log('bilan.json non écrit :', e.message); }
+}
 if (!DRY && alerted.size) { // NOW : on garde toutes les paires déjà alertées (au plus une entrée par paire), la nouvelle alerte remplace l'ancienne
   const old = rd('now.json'), items = old && old.items && typeof old.items === 'object' ? { ...old.items } : {};
   for (const [pair, k] of alerted) items[pair] = { t: now, k };
