@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T13:55:45.166Z",
+  "timestamp": "2026-12-29T14:01:33.922Z",
   "ffWeek": {
     "start": "2026-12-27T00:00:00-05:00",
     "end": "2027-01-03T05:00:00.000Z"
@@ -18624,7 +18624,7 @@
       "impact": "Low",
       "forecast": "0.1%",
       "previous": "0.0%",
-      "actual": ""
+      "actual": "-0.6%"
     },
     {
       "title": "S&P/CS Composite-20 HPI y/y",
@@ -18633,7 +18633,7 @@
       "impact": "Low",
       "forecast": "2.4%",
       "previous": "2.6%",
-      "actual": ""
+      "actual": "2.45%"
     },
     {
       "title": "API Weekly Statistical Bulletin",
