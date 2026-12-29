@@ -1,45 +1,73 @@
 {
-  "timestamp": "2026-12-29T14:45:58.366Z",
+  "timestamp": "2026-12-29T14:51:00.620Z",
   "items": [
     {
-      "title": "Rigetti stock rises after 108-qubit quantum system installed in India",
-      "link": "https://www.investing.com/news/stock-market-news/rigetti-stock-rises-after-108qubit-quantum-system-installed-in-india-5106116",
-      "pubDate": "2026-12-29T14:24:27.000Z",
+      "title": "AIM ImmunoTech exchanges $1.6 million note for Series C preferred stock",
+      "link": "https://www.investing.com/news/sec-filings/aim-immunotech-exchanges-16-million-note-for-series-c-preferred-stock-93CH-5106144",
+      "pubDate": "2026-12-29T14:36:40.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Lion Group notes Skyfame gets listing extension to March 2027",
-      "link": "https://www.investing.com/news/company-news/lion-group-notes-skyfame-gets-listing-extension-to-march-2027-93CH-5106109",
-      "pubDate": "2026-12-29T14:20:25.000Z",
+      "title": "OLB Group unit to fund 80 MW power study at Tennessee site",
+      "link": "https://www.investing.com/news/company-news/olb-group-unit-to-fund-80-mw-power-study-at-tennessee-site-93CH-5106143",
+      "pubDate": "2026-12-29T14:36:22.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "European shares hover at 7-week highs amid  Cuba caution, Fed cues",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789",
-      "pubDate": "2026-12-29T14:19:44.000Z",
+      "title": "Wall St opens lower as AI trade worries, rising yields hurt risk appetite",
+      "link": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
+      "pubDate": "2026-12-29T14:36:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "NI Holdings CEO resigns; Joel S. Thomsen named interim chief executive",
-      "link": "https://www.investing.com/news/sec-filings/ni-holdings-ceo-resigns-joel-s-thomsen-named-interim-chief-executive-93CH-5106107",
-      "pubDate": "2026-12-29T14:16:35.000Z",
+      "title": "U.S. stocks open mixed as Dow gains, S&P 500 slips amid Cuba, China chip concerns",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+      "pubDate": "2026-12-29T14:35:42.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
-      "pubDate": "2026-12-29T14:13:59.000Z",
+      "title": "Cloudflare stock hits all-time high at 400.86 USD",
+      "link": "https://www.investing.com/news/company-news/cloudflare-stock-hits-alltime-high-at-40086-usd-93CH-5106139",
+      "pubDate": "2026-12-29T14:33:19.000Z",
       "description": "",
       "source": "Investing.com"
     },
     {
-      "title": "Flash Sports & Media Holdings CEO Bradley Nattrass resigns, cites compensation dispute",
-      "link": "https://www.investing.com/news/sec-filings/flash-sports--media-holdings-ceo-bradley-nattrass-resigns-cites-compensation-dispute-93CH-5106102",
-      "pubDate": "2026-12-29T14:12:39.000Z",
+      "title": "Radware stock hits all-time high at 49.85 USD",
+      "link": "https://www.investing.com/news/company-news/radware-stock-hits-alltime-high-at-4985-usd-93CH-5106138",
+      "pubDate": "2026-12-29T14:33:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Tenable stock hits 52-week high at 58.81 USD",
+      "link": "https://www.investing.com/news/company-news/tenable-stock-hits-52week-high-at-5881-usd-93CH-5106137",
+      "pubDate": "2026-12-29T14:33:02.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Arista Networks stock hits all-time high at 236.42 USD",
+      "link": "https://www.investing.com/news/company-news/arista-networks-stock-hits-alltime-high-at-23642-usd-93CH-5106136",
+      "pubDate": "2026-12-29T14:32:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Alphabet reports cyber intrusion affecting Gemini AI model code",
+      "link": "https://www.investing.com/news/sec-filings/alphabet-reports-cyber-intrusion-affecting-gemini-ai-model-code-93CH-5106135",
+      "pubDate": "2026-12-29T14:32:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Netskope stock hits all-time high of 40.78 USD",
+      "link": "https://www.investing.com/news/company-news/netskope-stock-hits-alltime-high-of-4078-usd-93CH-5106133",
+      "pubDate": "2026-12-29T14:31:50.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -49,34 +77,6 @@
       "pubDate": "2026-12-29T14:12:18.000Z",
       "description": "Nasdaq sold Gemini stock at $1.25 after paying $26.25. SEC filings show what it agreed to when the Winklevoss twins bought.\nThe post Nasdaq Sells Gemini Stock at a 95% Loss to the Winklevoss Twins appeared first on BeInCrypto.",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Why is Lifezone Metals stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-lifezone-metals-stock-surging-today-93CH-5106097",
-      "pubDate": "2026-12-29T14:10:28.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Flex Ltd. subsidiary Axiom increases revolving credit facility to $1.4 billion",
-      "link": "https://www.investing.com/news/sec-filings/flex-ltd-subsidiary-axiom-increases-revolving-credit-facility-to-14-billion-93CH-5106096",
-      "pubDate": "2026-12-29T14:07:30.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "T3 Defense unit partners with NEX42 to enter German defense market",
-      "link": "https://www.investing.com/news/company-news/t3-defense-unit-partners-with-nex42-to-enter-german-defense-market-93CH-5106093",
-      "pubDate": "2026-12-29T14:04:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Velo3D names Shai Shahar as CFO, effective January 2027",
-      "link": "https://www.investing.com/news/company-news/velo3d-names-shai-shahar-as-cfo-effective-january-2027-93CH-5106090",
-      "pubDate": "2026-12-29T14:04:39.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Is Buying the Bitcoin Dip a Myth? VanEck Ran the Numbers on Five Crashes",
@@ -105,6 +105,13 @@
       "pubDate": "2026-12-29T12:33:54.000Z",
       "description": "Dollar pauses after rally as investors take Cuba strike in stride&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2026-12-29T12:29:28.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "5 Numbers Show How the AI Chip Boom Took Over Taiwan",
@@ -161,13 +168,6 @@
       "pubDate": "2026-12-29T09:03:58.000Z",
       "description": "Strategists Downplay Intervention Threat Despite Yen Weakness&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-29T09:03:07.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Bitrue Offers 80,000 USDT on Quantum-Resistant Crypto to Watch in 2027",
