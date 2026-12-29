@@ -22,6 +22,9 @@ const monthKey = (t) => { const d = new Date((t + 7200) * 1000); return d.getUTC
 const read = (f) => JSON.parse(readFileSync(f, 'utf8')).bars;
 
 function yellowLevel(prev, b, prev2) { // = candleYellowLevel (script.js)
+  // longue mèche exigée du côté balayé (demandé 2026-12-29) : au moins aussi longue que le corps ET au moins 1/3 de la bougie
+  const meche = b && (b[4] > b[1] ? b[1] - b[3] : b[2] - b[1]);
+  if (b && (meche < Math.abs(b[4] - b[1]) || meche * 3 < b[2] - b[3])) return null;
   if (!prev || !b) return null;
   if (b[4] > b[1] && b[3] < prev[3] && b[4] > prev[1] && (prev[4] > prev[1] || (prev2 && b[3] < prev2[3]))) return prev[3];
   if (b[4] < b[1] && b[2] > prev[2] && b[4] < prev[1] && (prev[4] < prev[1] || (prev2 && b[2] > prev2[2]))) return prev[2];

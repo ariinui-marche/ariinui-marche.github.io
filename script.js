@@ -772,6 +772,9 @@ const candleHistData = {}; // 'PAIR|tf' -> { bars: [[t,o,h,l,c]...], at, busy }
 // Même couleur que la bougie juste avant (doji exclu) ; verte : bas précédent balayé + clôture > ouverture précédente ; rouge : haut précédent balayé + clôture < ouverture précédente.
 const CANDLE_YEL = '#ffe500', CANDLE_YEL_LINE = '#b22833';
 function candleYellowLevel(prev, b, prev2) { // barres [t,o,h,l,c] ; renvoie le niveau balayé, sinon null. La bougie d'avant peut être de sens contraire si celle encore avant (prev2) est aussi balayée (sweep de plus d'une bougie)
+  // longue mèche exigée du côté balayé (demandé 2026-12-29) : au moins aussi longue que le corps ET au moins 1/3 de la bougie
+  const meche = b && (b[4] > b[1] ? b[1] - b[3] : b[2] - b[1]);
+  if (b && (meche < Math.abs(b[4] - b[1]) || meche * 3 < b[2] - b[3])) return null;
   if (!prev || !b) return null;
   if (b[4] > b[1] && b[3] < prev[3] && b[4] > prev[1] && (prev[4] > prev[1] || (prev2 && b[3] < prev2[3]))) return prev[3];
   if (b[4] < b[1] && b[2] > prev[2] && b[4] < prev[1] && (prev[4] < prev[1] || (prev2 && b[2] > prev2[2]))) return prev[2];
