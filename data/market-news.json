@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T00:56:00.154Z",
+  "timestamp": "2026-12-30T01:01:28.401Z",
   "items": [
     {
       "title": "Expensify director Jason Fahr Mills sells $11,146 in stock",
@@ -415,13 +415,6 @@
       "source": "Google News"
     },
     {
-      "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-      "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
-      "pubDate": "2026-12-24T03:47:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
-    },
-    {
       "title": "Services Producer Price Index (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "pubDate": "2026-12-23T23:50:00.000Z",
@@ -620,6 +613,13 @@
     {
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
       "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "pubDate": "2026-12-21T02:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "pubDate": "2026-12-21T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
