@@ -1,82 +1,89 @@
 {
-  "timestamp": "2026-12-30T14:15:59.367Z",
+  "timestamp": "2026-12-30T14:21:51.030Z",
   "items": [
+    {
+      "title": "New AI Breakthrough Could Threaten Google and Apple Passkeys",
+      "link": "https://beincrypto.com/ethereum-researcher-ai-attack-us-encryption/",
+      "pubDate": "2026-12-30T14:15:01.000Z",
+      "description": "An Ethereum Foundation researcher says AI helped beat the best attack on a US encryption curve. He won't show how.\nThe post New AI Breakthrough Could Threaten Google and Apple Passkeys appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "KeyBanc flags court ruling as negative for Coinbase stock, neutral for Robinhood",
+      "link": "https://www.investing.com/news/analyst-ratings/keybanc-flags-court-ruling-as-negative-for-coinbase-stock-neutral-for-robinhood-93CH-5107430",
+      "pubDate": "2026-12-30T14:14:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "ClearOne extends merger deadline with Cortigent and Vivani Medical by 30 days",
+      "link": "https://www.investing.com/news/sec-filings/clearone-extends-merger-deadline-with-cortigent-and-vivani-medical-by-30-days-93CH-5107429",
+      "pubDate": "2026-12-30T14:12:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "NRG Energy shares rise on 1.2 GW Texas gas plant deal for AI hyperscaler",
+      "link": "https://www.investing.com/news/stock-market-news/nrg-energy-shares-rise-on-12-gw-texas-gas-plant-deal-for-ai-hyperscaler-5107428",
+      "pubDate": "2026-12-30T14:12:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Snapchat parent settles with states over claims of harm to teen mental health",
+      "link": "https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
+      "pubDate": "2026-12-30T14:12:18.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Castle Biosciences stock rating reiterated by Roth/MKM on CMS pricing clarity",
+      "link": "https://www.investing.com/news/analyst-ratings/castle-biosciences-stock-rating-reiterated-by-rothmkm-on-cms-pricing-clarity-93CH-5107417",
+      "pubDate": "2026-12-30T14:09:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Permian Basin Royalty Trust stock rises on $250M buyback plan",
+      "link": "https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
+      "pubDate": "2026-12-30T14:07:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Treasury yields rise for second day as investors brace for Fed minutes",
+      "link": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181",
+      "pubDate": "2026-12-30T14:04:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Rafael Holdings stock drops 32% on $12M rights offering plan",
+      "link": "https://www.investing.com/news/stock-market-news/rafael-holdings-stock-drops-32-on-12m-rights-offering-plan-5107414",
+      "pubDate": "2026-12-30T14:04:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "China SXT Pharmaceuticals announces 1-for-4 share consolidation",
+      "link": "https://www.investing.com/news/company-news/china-sxt-pharmaceuticals-announces-1for4-share-consolidation-93CH-5107413",
+      "pubDate": "2026-12-30T14:04:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sol-Gel Technologies renames to Sol-Gel Therapeutics on Nasdaq",
+      "link": "https://www.investing.com/news/company-news/solgel-technologies-renames-to-solgel-therapeutics-on-nasdaq-93CH-5107412",
+      "pubDate": "2026-12-30T14:04:27.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Pharos launches post-quantum devnet spanning transactions, consensus and networking",
       "link": "https://beincrypto.com/pharos-post-quantum-devnet-zan-rwa-security/",
       "pubDate": "2026-12-30T14:03:16.000Z",
       "description": "Hong Kong, December 30, 2026 &#8211; Pharos Network, a financial-grade Layer 1 blockchain for real-world assets (RWA), today launched its Post-Quantum Cryptography Devnet (PQC Devnet). The dedicated environment introduces quantum-resistant ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Palo Alto Networks gets a rare downgrade amid \"increasingly demanding valuation\"",
-      "link": "https://www.investing.com/news/stock-market-news/palo-alto-networks-gets-a-rare-downgrade-amid-increasingly-demanding-valuation-5107391",
-      "pubDate": "2026-12-30T13:53:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Stifel lowers Altimmune stock price target to $17 from $20 on trial timeline",
-      "link": "https://www.investing.com/news/analyst-ratings/stifel-lowers-altimmune-stock-price-target-to-17-from-20-on-trial-timeline-93CH-5107390",
-      "pubDate": "2026-12-30T13:53:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Jazz Pharmaceuticals stock price target raised to $300 by Stifel on growth outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/jazz-pharmaceuticals-stock-price-target-raised-to-300-by-stifel-on-growth-outlook-93CH-5107389",
-      "pubDate": "2026-12-30T13:53:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FDA extends review period for Cogent Biosciences drug application to March 2027",
-      "link": "https://www.investing.com/news/sec-filings/fda-extends-review-period-for-cogent-biosciences-drug-application-to-march-2027-93CH-5107388",
-      "pubDate": "2026-12-30T13:52:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "DataMEDS AI to acquire Todos Medical assets for ~$4.3M",
-      "link": "https://www.investing.com/news/company-news/datameds-ai-to-acquire-todos-medical-assets-for-43m-93CH-5107380",
-      "pubDate": "2026-12-30T13:48:48.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "TransMedics stock rating held at Stifel amid competitive liver, kidney pressures",
-      "link": "https://www.investing.com/news/analyst-ratings/transmedics-stock-rating-held-at-stifel-amid-competitive-liver-kidney-pressures-93CH-5107376",
-      "pubDate": "2026-12-30T13:45:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Yiren Digital Q3 2026 slides: loss widens as credit exit accelerates",
-      "link": "https://www.investing.com/news/company-news/yiren-digital-q3-2026-slides-loss-widens-as-credit-exit-accelerates-93CH-5107375",
-      "pubDate": "2026-12-30T13:44:18.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall St set for higher open as AI sector recovers ahead of Fed minutes",
-      "link": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
-      "pubDate": "2026-12-30T13:42:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anakai AI Presents AI Platform for Affiliate Program Management at Affiliate World Asia 2026",
-      "link": "https://www.investing.com/news/company-news/anakai-ai-presents-ai-platform-for-affiliate-program-management-at-affiliate-world-asia-2026-5107365",
-      "pubDate": "2026-12-30T13:40:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "TD Cowen raises Everest Group stock price target to $425 on higher EPS estimates",
-      "link": "https://www.investing.com/news/analyst-ratings/td-cowen-raises-everest-group-stock-price-target-to-425-on-higher-eps-estimates-93CH-5107361",
-      "pubDate": "2026-12-30T13:39:01.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Indian federation disowns competition in which athlete fled after winning steeplechase gold",
@@ -259,13 +266,6 @@
       "pubDate": "2026-12-30T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
-    },
-    {
-      "title": "Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them",
-      "link": "https://beincrypto.com/arthur-hayes-short-anthropic-openai/",
-      "pubDate": "2026-12-30T01:54:41.000Z",
-      "description": "Arthur Hayes won't short Anthropic or OpenAI, citing Goldman Sachs fees. See what the bet has cost short sellers so far.\nThe post Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them appeared first on BeInCry",
-      "source": "BeInCrypto"
     },
     {
       "title": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books",
