@@ -1,33 +1,82 @@
 {
-  "timestamp": "2026-12-30T17:15:57.995Z",
+  "timestamp": "2026-12-30T17:21:01.093Z",
   "items": [
+    {
+      "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.06%",
+      "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-006-5107648",
+      "pubDate": "2026-12-30T17:09:11.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Spain stocks higher at close of trade; IBEX 35 up 0.05%",
+      "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-005-5107647",
+      "pubDate": "2026-12-30T17:08:44.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Portugal stocks higher at close of trade; PSI up 0.09%",
+      "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-009-5107646",
+      "pubDate": "2026-12-30T17:08:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Netherlands stocks higher at close of trade; AEX up 0.10%",
+      "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-010-5107645",
+      "pubDate": "2026-12-30T17:07:49.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Italy stocks higher at close of trade; Investing.com Italy 40 up 0.28%",
+      "link": "https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-028-5107644",
+      "pubDate": "2026-12-30T17:07:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637",
+      "pubDate": "2026-12-30T17:06:30.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Germany stocks higher at close of trade; DAX up 0.35%",
+      "link": "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-035-5107643",
+      "pubDate": "2026-12-30T17:06:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Markets in 2026: Bombs, bonds and bots",
+      "link": "https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
+      "pubDate": "2026-12-30T17:06:17.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "France stocks higher at close of trade; CAC 40 up 0.11%",
+      "link": "https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-011-5107642",
+      "pubDate": "2026-12-30T17:05:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Belgium stocks higher at close of trade; BEL 20 up 0.05%",
+      "link": "https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-005-5107641",
+      "pubDate": "2026-12-30T17:05:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal",
       "link": "https://beincrypto.com/trump-ukraine-peace-oil-airline-stocks-bitcoin/",
       "pubDate": "2026-12-30T17:01:08.000Z",
       "description": "Bitcoin climbed above $49,000, and US airline stocks rallied on Wednesday after President Donald Trump suggested that Vladimir Putin was ready to end the war in Ukraine.&#160; Oil prices extended their decline to nearly 9% in five trading s",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "ChampionsGate Acquisition postpones annual meeting to January 8 for vote tabulation",
-      "link": "https://www.investing.com/news/sec-filings/championsgate-acquisition-postpones-annual-meeting-to-january-8-for-vote-tabulation-93CH-5107631",
-      "pubDate": "2026-12-30T16:52:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement",
-      "link": "https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
-      "pubDate": "2026-12-30T16:48:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
-      "link": "https://www.investing.com/news/economy-news/emerging-market-investor-mood-at-2year-low-as-fed-ai-fears-mount-hsbc-survey-shows-5107566",
-      "pubDate": "2026-12-30T16:48:23.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal",
@@ -37,27 +86,6 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Major shareholder Carson buys $22,400 in Gaia stock",
-      "link": "https://www.investing.com/news/insider-trading-news/major-shareholder-carson-buys-22400-in-gaia-stock-93CH-5107628",
-      "pubDate": "2026-12-30T16:46:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "European shares rise for 9th straight day, shrugging off cyberattack jitters",
-      "link": "https://www.investing.com/news/stock-market-news/european-shares-extend-gains-to-9th-session-shrugging-off-cyberattack-jitters-5107133",
-      "pubDate": "2026-12-30T16:44:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Banks tighten cyber defences amid wave of year-end attacks",
-      "link": "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
-      "pubDate": "2026-12-30T16:42:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "All the Reasons the Dollar Kept Its Crown in 2026",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlhJdm5EMFh3eDZyOTAzTHRMclpzM2lzcEFwNTZDMmFwaDlvWDFlWEFuVFd5U0gwVVIzRF9ZTURGaTZMLUtaLWdEemIwX2lDOFhINUpQemh6alBabnlSUWtFSkNaQU9BQ3M5bGZtaUxfbWRibEw2VjBrRlFEbzE0U2hjOThsdVRqaEtlc3kzcGNSS092dTM3OVFMSFl5LXBLNlFkcDhB?oc=5",
       "pubDate": "2026-12-30T16:42:02.000Z",
@@ -65,39 +93,11 @@
       "source": "Google News"
     },
     {
-      "title": "Arcus Biosciences stock hits 52-week low at $14.76",
-      "link": "https://www.investing.com/news/company-news/arcus-biosciences-stock-hits-52week-low-at-1476-93CH-5107622",
-      "pubDate": "2026-12-30T16:38:54.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Zillow Group stock hits 52-week low at $26.62",
-      "link": "https://www.investing.com/news/company-news/zillow-group-stock-hits-52week-low-at-2662-93CH-5107621",
-      "pubDate": "2026-12-30T16:38:27.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Swiss bank Julius Baer settles Madoff-linked legal dispute",
-      "link": "https://www.investing.com/news/stock-market-news/swiss-bank-julius-baer-settles-madofflinked-legal-dispute-5107497",
-      "pubDate": "2026-12-30T16:36:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0psQWF1Q3ZEZThqeVJ6enZmOC11a1NSUi1LV2V6Q0hybV93OUVwVWFjNU1PZGNyNWR3dXhBSzhGLTg5ZDNzUEdTTzFIMm51QVdvZHAzSXFHQlVLX09OUXNnZEt6LWFOcGxTbk5UOVdHQk9lZXl2ckdMMTBTYy1Ca1BLN29oQk00Q3lUMVdkdWFtRV96RFF6Qm5od3BUT0dkTHMxRDY4WVhwaDd4Qkp1OWZUMlA?oc=5",
       "pubDate": "2026-12-30T16:36:22.000Z",
       "description": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
-    },
-    {
-      "title": "Poland stocks lower at close of trade; WIG30 down 0.30%",
-      "link": "https://www.investing.com/news/stock-market-news/poland-stocks-lower-at-close-of-trade-wig30-down-030-5107620",
-      "pubDate": "2026-12-30T16:35:03.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Gold nears one-month low as dollar firms ahead of Fed minutes",
