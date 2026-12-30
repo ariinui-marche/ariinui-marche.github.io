@@ -1,6 +1,55 @@
 {
-  "timestamp": "2026-12-30T11:50:59.966Z",
+  "timestamp": "2026-12-30T11:55:57.402Z",
   "items": [
+    {
+      "title": "FTSE 100 today: Stocks eye longest win streak of 2026 as consumer shares support",
+      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-as-defensives-offset-housing-geopolitical-risks-5107145",
+      "pubDate": "2026-12-30T11:44:09.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Mizuho reiterates Verastem stock Outperform after year-end portfolio update",
+      "link": "https://www.investing.com/news/analyst-ratings/mizuho-reiterates-verastem-stock-outperform-after-yearend-portfolio-update-93CH-5107240",
+      "pubDate": "2026-12-30T11:42:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "pubDate": "2026-12-30T11:38:45.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BTIG raises Healthcare Realty stock price target to $24 from $22",
+      "link": "https://www.investing.com/news/analyst-ratings/btig-raises-healthcare-realty-stock-price-target-to-24-from-22-93CH-5107234",
+      "pubDate": "2026-12-30T11:36:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Grizzly Discoveries sells BC mineral claims for $3.4M",
+      "link": "https://www.investing.com/news/company-news/grizzly-discoveries-sells-bc-mineral-claims-for-34m-93CH-5107233",
+      "pubDate": "2026-12-30T11:36:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+      "link": "https://www.investing.com/news/commodities-news/russia-launches-around-55-missiles-and-350-drones-at-ukraine-zelenskiy-says-5107156",
+      "pubDate": "2026-12-30T11:36:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Susquehanna flags IWM puts, SMH call opportunities into 2027",
+      "link": "https://www.investing.com/news/stock-market-news/susquehanna-flags-iwm-puts-smh-call-opportunities-into-2027-93CH-5107232",
+      "pubDate": "2026-12-30T11:35:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "What’s next for markets? Analyst shares his outlook for stocks, forex, gold",
       "link": "https://www.investing.com/news/stock-market-news/whats-next-for-markets-analyst-shares-his-outlook-for-stocks-forex-gold-5107228",
@@ -26,55 +75,6 @@
       "title": "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients ’crazies’",
       "link": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
       "pubDate": "2026-12-30T11:30:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Turkey says its Russian S-400 defence systems have left the country",
-      "link": "https://www.investing.com/news/stock-market-news/turkey-says-its-russian-s400-defence-systems-have-left-the-country-5107142",
-      "pubDate": "2026-12-30T11:25:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-Investors eye space as extension of AI infrastructure bets​",
-      "link": "https://www.investing.com/news/economy-news/analysisinvestors-eye-space-as-extension-of-ai-infrastructure-bets-5107202",
-      "pubDate": "2026-12-30T11:24:59.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-      "link": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
-      "pubDate": "2026-12-30T11:18:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Portugal inflation eases to 3.0% in December",
-      "link": "https://www.investing.com/news/economy-news/portugal-inflation-eases-to-30-in-december-5107218",
-      "pubDate": "2026-12-30T11:17:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "NeOnc Technologies cancels executive restricted stock awards, reduces liability",
-      "link": "https://www.investing.com/news/sec-filings/neonc-technologies-cancels-executive-restricted-stock-awards-reduces-liability-93CH-5107214",
-      "pubDate": "2026-12-30T11:14:07.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
-      "link": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
-      "pubDate": "2026-12-30T11:13:05.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Circle Internet Group stock rating reiterated by William Blair amid crypto headwinds",
-      "link": "https://www.investing.com/news/analyst-ratings/circle-internet-group-stock-rating-reiterated-by-william-blair-amid-crypto-headwinds-93CH-5107213",
-      "pubDate": "2026-12-30T11:12:54.000Z",
       "description": "",
       "source": "Investing.com"
     },
