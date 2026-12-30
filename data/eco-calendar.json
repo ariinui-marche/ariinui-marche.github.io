@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T14:41:00.445Z",
+  "timestamp": "2026-12-30T14:45:57.807Z",
   "ffWeek": {
     "start": "2026-12-27T00:00:00-05:00",
     "end": "2027-01-03T05:00:00.000Z"
@@ -18696,7 +18696,7 @@
       "impact": "Low",
       "forecast": "56.2",
       "previous": "57.4",
-      "actual": ""
+      "actual": "53.9"
     },
     {
       "title": "Crude Oil Inventories",
