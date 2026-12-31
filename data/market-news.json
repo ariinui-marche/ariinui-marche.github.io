@@ -1,13 +1,6 @@
 {
-  "timestamp": "2026-12-31T20:45:55.940Z",
+  "timestamp": "2026-12-31T20:50:58.606Z",
   "items": [
-    {
-      "title": "Flood, avalanche warnings posted as California braces for year-end storms",
-      "link": "https://www.investing.com/news/world-news/flash-floods-and-avalanches-possible-as-california-braces-for-multiday-storm-system-through-new-years-day-5107794",
-      "pubDate": "2026-12-31T20:36:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
     {
       "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
       "link": "https://www.investing.com/news/stock-market-news/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-5109034",
@@ -30,23 +23,9 @@
       "source": "Investing.com"
     },
     {
-      "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
-      "link": "https://www.investing.com/news/world-news/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged-5108815",
-      "pubDate": "2026-12-31T20:18:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "CN Healthy Food Tech Group sets annual meeting date and deadlines for shareholder proposals",
       "link": "https://www.investing.com/news/sec-filings/cn-healthy-food-tech-group-sets-annual-meeting-date-and-deadlines-for-shareholder-proposals-93CH-5109062",
       "pubDate": "2026-12-31T20:12:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
-      "link": "https://www.investing.com/news/world-news/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks-5109051",
-      "pubDate": "2026-12-31T20:12:18.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -72,11 +51,25 @@
       "source": "Investing.com"
     },
     {
+      "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
+      "link": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
+      "pubDate": "2026-12-31T20:06:19.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
       "title": "Dollar posts best year in a decade",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
-      "pubDate": "2026-12-31T19:52:41.000Z",
-      "description": "Dollar posts best year in a decade&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
+      "link": "https://www.investing.com/news/economy-news/dollar-heads-for-best-year-since-2015-5108817",
+      "pubDate": "2026-12-31T19:54:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh",
+      "link": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "pubDate": "2026-12-31T19:54:44.000Z",
+      "description": "",
+      "source": "Investing.com"
     },
     {
       "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
@@ -121,16 +114,9 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "pubDate": "2026-12-31T13:45:03.000Z",
-      "description": "Fed rate hike fears drag gold towards worst annual loss since 2013&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-31T13:32:08.000Z",
+      "pubDate": "2026-12-31T13:32:04.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -611,6 +597,13 @@
       "source": "Google News"
     },
     {
+      "title": "Indicators for Core CPI",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "pubDate": "2026-12-22T05:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
+    },
+    {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "pubDate": "2026-12-21T21:00:00.000Z",
@@ -672,6 +665,13 @@
       "pubDate": "2026-12-17T20:30:00.000Z",
       "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "source": "Federal Reserve"
+    },
+    {
+      "title": "Appointments to the Payments System Board",
+      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+      "pubDate": "2026-12-10T05:45:00.000Z",
+      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
+      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
