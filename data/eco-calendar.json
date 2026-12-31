@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T12:25:45.000Z",
+  "timestamp": "2026-12-31T12:31:20.374Z",
   "ffWeek": {
     "start": "2026-12-27T00:00:00-05:00",
     "end": "2027-01-03T05:00:00.000Z"
@@ -18874,7 +18874,7 @@
       "country": "USD",
       "date": "2027-01-05T15:00:00.000Z",
       "impact": "High",
-      "forecast": "7.75M",
+      "forecast": "7.74M",
       "previous": "7.739M",
       "actual": "",
       "src": "tv"
@@ -18884,7 +18884,7 @@
       "country": "USD",
       "date": "2027-01-05T15:00:00.000Z",
       "impact": "High",
-      "forecast": "55.1",
+      "forecast": "55",
       "previous": "55.4",
       "actual": "",
       "src": "tv"
@@ -18954,7 +18954,7 @@
       "country": "USD",
       "date": "2027-01-07T15:00:00.000Z",
       "impact": "High",
-      "forecast": "55.2",
+      "forecast": "55",
       "previous": "55.8",
       "actual": "",
       "src": "tv"
