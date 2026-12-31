@@ -1,6 +1,27 @@
 {
-  "timestamp": "2026-12-31T18:21:48.442Z",
+  "timestamp": "2026-12-31T18:25:41.175Z",
   "items": [
+    {
+      "title": "US sugar consumers worry about higher prices from proposed tariff increase",
+      "link": "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001",
+      "pubDate": "2026-12-31T18:06:56.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fed injects $20.5B in repo facility ahead of year-end",
+      "link": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
+      "pubDate": "2026-12-31T18:06:38.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "China passes financial sector law to tighten oversight, protect investors",
+      "link": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
+      "pubDate": "2026-12-31T18:06:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "GordonMD buys $199,205 in Pyxis Oncology stock",
       "link": "https://www.investing.com/news/insider-trading-news/gordonmd-buys-199205-in-pyxis-oncology-stock-93CH-5108998",
@@ -47,27 +68,6 @@
       "title": "First Keystone CEO buys $9,390 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/first-keystone-ceo-buys-9390-in-company-stock-93CH-5108992",
       "pubDate": "2026-12-31T17:45:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
-      "link": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
-      "pubDate": "2026-12-31T17:43:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-Wars, hacks and the AI race top investors’ 2027 geopolitical risk watchlist",
-      "link": "https://www.investing.com/news/economy-news/analysiswars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-5108464",
-      "pubDate": "2026-12-31T17:43:04.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks",
-      "link": "https://www.investing.com/news/stock-market-news/bmw-toyota-and-mercedesbenz-set-to-recall-over-900000-vehicles-in-china-over-safety-risks-5108587",
-      "pubDate": "2026-12-31T17:42:45.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -123,7 +123,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-31T13:32:05.000Z",
+      "pubDate": "2026-12-31T13:32:07.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -604,6 +604,13 @@
       "source": "Swiss National Bank"
     },
     {
+      "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeWRTRk5NTGc0LVRLVnlzclB5WGYyZzEtNGRJUmloZEZsME1fUThSelhrUGlzSFItbFBBal9WZUk2MU5YM2dKemRQZk5ET0hFM1VNWERFbS0wclNSaDF4SDA0aGdEZERnaHBUa2UxUU5JTFJSVEFJTUhEaXBZc001b0ZJQTNzZnNpYnVacXI4VFVNQQ?oc=5",
+      "pubDate": "2026-12-22T08:00:00.000Z",
+      "description": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember&nbsp;&nbsp;WSJ",
+      "source": "Google News"
+    },
+    {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "pubDate": "2026-12-21T21:00:00.000Z",
@@ -665,13 +672,6 @@
       "pubDate": "2026-12-17T20:30:00.000Z",
       "description": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "source": "Federal Reserve"
-    },
-    {
-      "title": "Appointments to the Payments System Board",
-      "link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
-      "pubDate": "2026-12-10T05:45:00.000Z",
-      "description": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
-      "source": "Reserve Bank of Australia"
     },
     {
       "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
