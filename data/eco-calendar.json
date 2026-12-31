@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T01:31:14.235Z",
+  "timestamp": "2026-12-31T01:35:47.116Z",
   "ffWeek": {
     "start": "2026-12-27T00:00:00-05:00",
     "end": "2027-01-03T05:00:00.000Z"
@@ -18732,7 +18732,7 @@
       "impact": "Low",
       "forecast": "49.4",
       "previous": "49.4",
-      "actual": ""
+      "actual": "49.5"
     },
     {
       "title": "Non-Manufacturing PMI",
@@ -18741,7 +18741,7 @@
       "impact": "Low",
       "forecast": "49.7",
       "previous": "49.7",
-      "actual": ""
+      "actual": "50.0"
     },
     {
       "title": "German Bank Holiday",
