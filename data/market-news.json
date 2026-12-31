@@ -1,6 +1,41 @@
 {
-  "timestamp": "2026-12-31T16:20:58.679Z",
+  "timestamp": "2026-12-31T16:25:43.970Z",
   "items": [
+    {
+      "title": "Trump hits refined copper imports with 15% tariff",
+      "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+      "pubDate": "2026-12-31T16:18:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Fed injects $20.5B in repo facility ahead of year-end",
+      "link": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
+      "pubDate": "2026-12-31T16:12:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street slides on final day of 2026 as oil prices, yields surge",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+      "pubDate": "2026-12-31T16:10:08.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BlackRock MuniYield Quality stock hits 52-week low at 9.66 USD",
+      "link": "https://www.investing.com/news/company-news/blackrock-muniyield-quality-stock-hits-52week-low-at-966-usd-93CH-5108919",
+      "pubDate": "2026-12-31T16:07:47.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+      "link": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
+      "pubDate": "2026-12-31T16:06:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Merchants Bancorp stock hits 52-week low at 20.0 USD",
       "link": "https://www.investing.com/news/company-news/merchants-bancorp-stock-hits-52week-low-at-200-usd-93CH-5108917",
@@ -37,41 +72,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Why is Hyperliquid Strategies stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-hyperliquid-strategies-stock-rallying-today-93CH-5108909",
-      "pubDate": "2026-12-31T15:56:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BlackRock MuniYield Qual Closed III stock hits 52-week low at 9.3 USD",
-      "link": "https://www.investing.com/news/company-news/blackrock-muniyield-qual-closed-iii-stock-hits-52week-low-at-93-usd-93CH-5108908",
-      "pubDate": "2026-12-31T15:54:44.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-      "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-      "pubDate": "2026-12-31T15:54:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Tootsie Roll stock hits 52-week low at 33.45 USD",
-      "link": "https://www.investing.com/news/company-news/tootsie-roll-stock-hits-52week-low-at-3345-usd-93CH-5108907",
-      "pubDate": "2026-12-31T15:51:56.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Greece stocks higher at close of trade; Athens General Composite up 0.12%",
-      "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-012-5108906",
-      "pubDate": "2026-12-31T15:50:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027",
       "link": "https://beincrypto.com/wall-street-record-streaks-bitcoin-outlook-2027/",
       "pubDate": "2026-12-31T15:04:01.000Z",
@@ -102,7 +102,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-31T13:32:05.000Z",
+      "pubDate": "2026-12-31T13:32:04.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -170,10 +170,10 @@
       "source": "Reuters"
     },
     {
-      "title": "SNB Refrained From Currency Interventions in Third Quarter - Bloomberg",
+      "title": "SNB Refrained From Currency Interventions in Third Quarter",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjl2LVUzejJvWHRVQ1JXYjFyZy02Yk1Yelo5cGxXUjJ5UWNDcXlwR2dVV2dtTl9tQlEyNlprdFRWR0xmTTRnZkJGWmRCeVV1Zi1JdHVNd2VMeDZmT2gzOVp6ZXBtVlZ4ZkhaUjZmTzMyMGtCT2c0RWltU1FZczZ0UDlZbk5qSW90eFE5cmNxOGZVOWNQREF0NlpsS3hFVi00eV9DQ1RpYk9JX0twU0E?oc=5",
       "pubDate": "2026-12-31T08:09:29.000Z",
-      "description": "SNB Refrained From Currency Interventions in Third Quarter&nbsp;&nbsp;Bloomberg",
+      "description": "SNB Refrained From Currency Interventions in Third Quarter&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -261,10 +261,10 @@
       "source": "Federal Reserve"
     },
     {
-      "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months - Bloomberg",
+      "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5",
       "pubDate": "2026-12-30T17:18:57.000Z",
-      "description": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months&nbsp;&nbsp;Bloomberg",
+      "description": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -289,10 +289,10 @@
       "source": "Reuters"
     },
     {
-      "title": "All the Reasons the Dollar Kept Its Crown in 2026 - Bloomberg",
+      "title": "All the Reasons the Dollar Kept Its Crown in 2026",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlhJdm5EMFh3eDZyOTAzTHRMclpzM2lzcEFwNTZDMmFwaDlvWDFlWEFuVFd5U0gwVVIzRF9ZTURGaTZMLUtaLWdEemIwX2lDOFhINUpQemh6alBabnlSUWtFSkNaQU9BQ3M5bGZtaUxfbWRibEw2VjBrRlFEbzE0U2hjOThsdVRqaEtlc3kzcGNSS092dTM3OVFMSFl5LXBLNlFkcDhB?oc=5",
       "pubDate": "2026-12-30T10:39:57.000Z",
-      "description": "All the Reasons the Dollar Kept Its Crown in 2026&nbsp;&nbsp;Bloomberg",
+      "description": "All the Reasons the Dollar Kept Its Crown in 2026&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -324,10 +324,10 @@
       "source": "Reuters"
     },
     {
-      "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys - Bloomberg",
+      "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGc1NnZGQW1ld2RqSFo0ODdLRWl2Vk13djROeGczZWZsSGlGek5MRVMtWENPaWZyZHJRa284UVNZaWRwaG55OFhvQXBuZFltUlp3ckxUWFBRZGhQRFZYWGlfY1daSTc3b0hzODM3M29DVWxlUndxOU5VNkJFNzVuYmJmUHZ6UkRZd2RiWl9YMDR4RXJIRVBwQjg2U2dmWS1NaXpZcEx2TXNjMFZRdmhoZU5YUC0?oc=5",
       "pubDate": "2026-12-30T08:20:07.000Z",
-      "description": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys&nbsp;&nbsp;Bloomberg",
+      "description": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -422,17 +422,17 @@
       "source": "Google News"
     },
     {
-      "title": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand - Bloomberg",
+      "title": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0pOVmFya2ZjWW14VlN1VUNrZWR0alRGcmZLNWR5SXN6bkJyNEZ1SmVwM002cFpYX1h5akw4S0drSzVlRU93U2NCMnk4SlpHRFpZZGVFZUttWkdqbWtERzE1bGxsSzNXV0U3Mm9SWXpaQWhkOGNLX19qSnJpLXBjN2t3R1c3Z01icGVJbFdNdENEcm0zYW0zdFVnbjFKd2dsSlVxRVY3bW5SSkJGamU4a1lubw?oc=5",
       "pubDate": "2026-12-28T21:28:19.000Z",
-      "description": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand&nbsp;&nbsp;Bloomberg",
+      "description": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
-      "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions - Bloomberg",
+      "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
       "pubDate": "2026-12-28T19:42:17.000Z",
-      "description": "Gold Edges Lower as Investors Assess Rising Mideast Tensions&nbsp;&nbsp;Bloomberg",
+      "description": "Gold Edges Lower as Investors Assess Rising Mideast Tensions&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
