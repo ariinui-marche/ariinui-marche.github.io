@@ -1,6 +1,13 @@
 {
-  "timestamp": "2026-12-31T01:35:47.116Z",
+  "timestamp": "2026-12-31T01:40:58.262Z",
   "items": [
+    {
+      "title": "Freenome CEO Aaron Elliott sells $137k in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/freenome-ceo-aaron-elliott-sells-137k-in-company-stock-93CH-5108405",
+      "pubDate": "2026-12-31T01:30:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
       "link": "https://www.investing.com/news/stock-market-news/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms-5108107",
@@ -16,7 +23,7 @@
       "source": "Investing.com"
     },
     {
-      "title": "Oil mixed as U.S. stockpile surge offsets fresh Hormuz shipping attacks",
+      "title": "Brent, WTI set for biggest annual gains since 2021 despite December losses",
       "link": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
       "pubDate": "2026-12-31T01:04:49.000Z",
       "description": "",
@@ -68,13 +75,6 @@
       "title": "Protagonist Therapeutics CEO sells $302,100 in common stock",
       "link": "https://www.investing.com/news/insider-trading-news/protagonist-therapeutics-ceo-sells-302100-in-common-stock-93CH-5108390",
       "pubDate": "2026-12-31T00:30:53.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-      "link": "https://www.investing.com/news/economy-news/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite-5108387",
-      "pubDate": "2026-12-31T00:24:41.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -423,7 +423,7 @@
     },
     {
       "title": "Dollar climbs on chip curbs, Cuba strikes",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTUxX21veHVfVU5BZU41RnI0d0JmSV8xQk40YzZZZ05RcUZpc0Q4VkI4RkZMSDI3bjhWajBYdk5SRFlmRDlhWkkxd3ZmTlRycTFuUUEzelo2SEdJQmtac2NlSTRuU1NwaWlmWWFxc1I5YXhlLTdiSkxqY2stcnlkUExn0gGHAUFVX3lxTE9WMnpMSmdpenZnX0N1QTRpZU9uY1RHQUpiRGNJX2t1cGtOaWdWeTZPbEdlNnlfTVpMSVZfNlBrem9UVGEzYVRkbFp1aEo0MUZpM2kwMFB4eWFmUDFPYzl0RXI1QzNmT3Nnblhnc1gxUUJlREpfU1laTk5HS2R1akN1dlk3N0xkaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTUxX21veHVfVU5BZU41RnI0d0JmSV8xQk40YzZZZ05RcUZpc0Q4VkI4RkZMSDI3bjhWajBYdk5SRFlmRDlhWkkxd3ZmTlRycTFuUUEzelo2SEdJQmtac2NlSTRuU1NwaWlmWWFxc1I5YXhlLTdiSkxqY2stcnlkUExn?oc=5",
       "pubDate": "2026-12-28T05:55:33.000Z",
       "description": "Dollar climbs on chip curbs, Cuba strikes&nbsp;&nbsp;CNBC",
       "source": "Google News"
