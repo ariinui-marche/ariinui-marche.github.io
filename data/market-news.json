@@ -1,6 +1,62 @@
 {
-  "timestamp": "2026-12-31T00:05:45.954Z",
+  "timestamp": "2026-12-31T00:10:59.364Z",
   "items": [
+    {
+      "title": "S. Korea CPI inflation quickens in Dec, keeping pressure on central bank",
+      "link": "https://www.investing.com/news/economic-indicators/s-korea-cpi-inflation-quickens-in-dec-keeping-pressure-on-central-bank-5108374",
+      "pubDate": "2026-12-31T00:03:01.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Meta COO Javier Olivan sells $1.06 million in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/meta-coo-javier-olivan-sells-106-million-in-company-stock-93CH-5108373",
+      "pubDate": "2026-12-31T00:01:23.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Landmark Bancorp director Jim Lewis sells $13,470 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/landmark-bancorp-director-jim-lewis-sells-13470-in-stock-93CH-5108372",
+      "pubDate": "2026-12-31T00:01:07.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Japan Post Holdings sells $1.24 million in Aflac stock",
+      "link": "https://www.investing.com/news/insider-trading-news/japan-post-holdings-sells-124-million-in-aflac-stock-93CH-5108371",
+      "pubDate": "2026-12-31T00:01:06.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Opportunity Bancorp director Kenneth M. Walsh sells $53,115 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/opportunity-bancorp-director-kenneth-m-walsh-sells-53115-in-stock-93CH-5108370",
+      "pubDate": "2026-12-31T00:01:05.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Expensify director sells $98,426 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/expensify-director-sells-98426-in-common-stock-93CH-5108369",
+      "pubDate": "2026-12-31T00:01:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TriplePoint Venture Growth BDC appoints Mike L. Wilhelms as interim president",
+      "link": "https://www.investing.com/news/sec-filings/triplepoint-venture-growth-bdc-appoints-mike-l-wilhelms-as-interim-president-93CH-5108367",
+      "pubDate": "2026-12-30T23:58:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "OppFi terminates merger agreement with BNCCORP and pays $1.46 million settlement",
+      "link": "https://www.investing.com/news/sec-filings/oppfi-terminates-merger-agreement-with-bnccorp-and-pays-146-million-settlement-93CH-5108366",
+      "pubDate": "2026-12-30T23:54:40.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Sanmina chief accounting officer to resign, CFO named interim replacement",
       "link": "https://www.investing.com/news/sec-filings/sanmina-chief-accounting-officer-to-resign-cfo-named-interim-replacement-93CH-5108365",
@@ -12,62 +68,6 @@
       "title": "Apple general counsel sells $853,715 in company stock",
       "link": "https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-853715-in-company-stock-93CH-5108363",
       "pubDate": "2026-12-30T23:46:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nexentis Technologies shareholders approve all proposals at annual meeting",
-      "link": "https://www.investing.com/news/sec-filings/nexentis-technologies-shareholders-approve-all-proposals-at-annual-meeting-93CH-5108362",
-      "pubDate": "2026-12-30T23:46:06.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Ramp Metals closes second tranche of flow-through placement",
-      "link": "https://www.investing.com/news/company-news/ramp-metals-closes-second-tranche-of-flowthrough-placement-93CH-5108358",
-      "pubDate": "2026-12-30T23:44:24.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "BranchOut Food elects directors and approves proposals at annual meeting",
-      "link": "https://www.investing.com/news/sec-filings/branchout-food-elects-directors-and-approves-proposals-at-annual-meeting-93CH-5108357",
-      "pubDate": "2026-12-30T23:42:33.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Limoneira redeems Series B-2 preferred stock in Arizona land deal",
-      "link": "https://www.investing.com/news/company-news/limoneira-redeems-series-b2-preferred-stock-in-arizona-land-deal-93CH-5108355",
-      "pubDate": "2026-12-30T23:40:36.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Brighthouse Financial amends revolving credit agreement, extends maturity date",
-      "link": "https://www.investing.com/news/sec-filings/brighthouse-financial-amends-revolving-credit-agreement-extends-maturity-date-93CH-5108354",
-      "pubDate": "2026-12-30T23:38:41.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
-      "link": "https://www.investing.com/news/economy-news/south-korea-inflation-quickens-to-27-in-2026-keeps-policy-tightening-bias-alive-5108353",
-      "pubDate": "2026-12-30T23:36:17.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "InPoint Commercial Real Estate Income announces common stock distributions",
-      "link": "https://www.investing.com/news/sec-filings/inpoint-commercial-real-estate-income-announces-common-stock-distributions-93CH-5108351",
-      "pubDate": "2026-12-30T23:34:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Varonis Systems completes merger with Proofpoint, delists from Nasdaq",
-      "link": "https://www.investing.com/news/sec-filings/varonis-systems-completes-merger-with-proofpoint-delists-from-nasdaq-93CH-5108349",
-      "pubDate": "2026-12-30T23:31:13.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -416,7 +416,7 @@
     },
     {
       "title": "Dollar climbs on chip curbs, Cuba strikes",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTUxX21veHVfVU5BZU41RnI0d0JmSV8xQk40YzZZZ05RcUZpc0Q4VkI4RkZMSDI3bjhWajBYdk5SRFlmRDlhWkkxd3ZmTlRycTFuUUEzelo2SEdJQmtac2NlSTRuU1NwaWlmWWFxc1I5YXhlLTdiSkxqY2stcnlkUExn0gGHAUFVX3lxTE9WMnpMSmdpenZnX0N1QTRpZU9uY1RHQUpiRGNJX2t1cGtOaWdWeTZPbEdlNnlfTVpMSVZfNlBrem9UVGEzYVRkbFp1aEo0MUZpM2kwMFB4eWFmUDFPYzl0RXI1QzNmT3Nnblhnc1gxUUJlREpfU1laTk5HS2R1akN1dlk3N0xkaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSTUxX21veHVfVU5BZU41RnI0d0JmSV8xQk40YzZZZ05RcUZpc0Q4VkI4RkZMSDI3bjhWajBYdk5SRFlmRDlhWkkxd3ZmTlRycTFuUUEzelo2SEdJQmtac2NlSTRuU1NwaWlmWWFxc1I5YXhlLTdiSkxqY2stcnlkUExn?oc=5",
       "pubDate": "2026-12-28T05:55:33.000Z",
       "description": "Dollar climbs on chip curbs, Cuba strikes&nbsp;&nbsp;CNBC",
       "source": "Google News"
