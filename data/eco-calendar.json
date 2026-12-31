@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T15:25:42.971Z",
+  "timestamp": "2026-12-31T15:31:18.425Z",
   "ffWeek": {
     "start": "2026-12-27T00:00:00-05:00",
     "end": "2027-01-03T05:00:00.000Z"
@@ -18768,7 +18768,7 @@
       "impact": "Low",
       "forecast": "-92B",
       "previous": "-101B",
-      "actual": ""
+      "actual": "-79B"
     },
     {
       "title": "Bank Holiday",
