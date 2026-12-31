@@ -1,6 +1,76 @@
 {
-  "timestamp": "2026-12-31T21:10:55.543Z",
+  "timestamp": "2026-12-31T21:15:54.516Z",
   "items": [
+    {
+      "title": "Oculis dry eye trial fails to meet primary endpoint",
+      "link": "https://www.investing.com/news/company-news/oculis-dry-eye-trial-fails-to-meet-primary-endpoint-93CH-5109103",
+      "pubDate": "2026-12-31T21:08:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "America’s Car-Mart to delist from Nasdaq amid bankruptcy",
+      "link": "https://www.investing.com/news/company-news/americas-carmart-to-delist-from-nasdaq-amid-bankruptcy-93CH-5109102",
+      "pubDate": "2026-12-31T21:08:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Pool Corp completes Team Horner acquisition, eyes $200M sales",
+      "link": "https://www.investing.com/news/company-news/pool-corp-completes-team-horner-acquisition-eyes-200m-sales-93CH-5109101",
+      "pubDate": "2026-12-31T21:08:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
+      "pubDate": "2026-12-31T21:08:14.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gabelli Global Utility & Income Trust announces change to investment policy",
+      "link": "https://www.investing.com/news/sec-filings/gabelli-global-utility--income-trust-announces-change-to-investment-policy-93CH-5109099",
+      "pubDate": "2026-12-31T21:07:28.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
+      "link": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "pubDate": "2026-12-31T21:06:33.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AIBotics extends Empulser acquisition deadline to February 2027",
+      "link": "https://www.investing.com/news/company-news/aibotics-extends-empulser-acquisition-deadline-to-february-2027-93CH-5109094",
+      "pubDate": "2026-12-31T21:04:32.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "IPG Photonics completes Lumibird Medical acquisition",
+      "link": "https://www.investing.com/news/company-news/ipg-photonics-completes-lumibird-medical-acquisition-93CH-5109093",
+      "pubDate": "2026-12-31T21:04:30.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Angel Studios amends merger agreement with Black Autumn Show, adjusts closing terms",
+      "link": "https://www.investing.com/news/sec-filings/angel-studios-amends-merger-agreement-with-black-autumn-show-adjusts-closing-terms-93CH-5109091",
+      "pubDate": "2026-12-31T21:03:00.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Bank of America sells $44,550 in Neuberger municipal fund",
+      "link": "https://www.investing.com/news/insider-trading-news/bank-of-america-sells-44550-in-neuberger-municipal-fund-93CH-5109080",
+      "pubDate": "2026-12-31T21:00:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
       "link": "https://beincrypto.com/nvidia-stock-worst-year-95-warning/",
@@ -9,74 +79,11 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
-      "link": "https://www.investing.com/news/stock-market-news/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-5109034",
-      "pubDate": "2026-12-31T20:30:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "New Trump consumer watchdog rescinds plan to slash agency workforce, email says",
-      "link": "https://www.investing.com/news/economy-news/new-trump-consumer-watchdog-rescinds-plan-to-slash-agency-workforce-email-says-5109068",
-      "pubDate": "2026-12-31T20:30:20.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Freeport-McMoRan stock backed by Goldman Sachs on copper tariff gains",
-      "link": "https://www.investing.com/news/analyst-ratings/freeportmcmoran-stock-backed-by-goldman-sachs-on-copper-tariff-gains-93CH-5109069",
-      "pubDate": "2026-12-31T20:28:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "CN Healthy Food Tech Group sets annual meeting date and deadlines for shareholder proposals",
-      "link": "https://www.investing.com/news/sec-filings/cn-healthy-food-tech-group-sets-annual-meeting-date-and-deadlines-for-shareholder-proposals-93CH-5109062",
-      "pubDate": "2026-12-31T20:12:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "W P Carey stock hits 52-week low at 62.17 USD",
-      "link": "https://www.investing.com/news/company-news/w-p-carey-stock-hits-52week-low-at-6217-usd-93CH-5109059",
-      "pubDate": "2026-12-31T20:10:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FAA signs new tech deal with Air Space Intelligence",
-      "link": "https://www.investing.com/news/stock-market-news/faa-signs-new-tech-deal-with-air-space-intelligence-5109058",
-      "pubDate": "2026-12-31T20:07:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-      "pubDate": "2026-12-31T20:06:31.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
-      "link": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
-      "pubDate": "2026-12-31T20:06:19.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Dollar posts best year in a decade",
-      "link": "https://www.investing.com/news/economy-news/dollar-heads-for-best-year-since-2015-5108817",
-      "pubDate": "2026-12-31T19:54:58.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh",
-      "link": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-      "pubDate": "2026-12-31T19:54:44.000Z",
-      "description": "",
-      "source": "Investing.com"
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+      "pubDate": "2026-12-31T19:52:41.000Z",
+      "description": "Dollar posts best year in a decade&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
@@ -595,13 +602,6 @@
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Indicators for Core CPI",
-      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-      "pubDate": "2026-12-22T05:00:00.000Z",
-      "description": "",
-      "source": "Bank of Japan"
     },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
