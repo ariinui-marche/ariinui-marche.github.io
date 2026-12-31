@@ -1,10 +1,52 @@
 {
-  "timestamp": "2026-12-31T17:05:47.888Z",
+  "timestamp": "2026-12-31T17:10:53.022Z",
   "items": [
+    {
+      "title": "Comstock Resources major owner buys $7.5 million in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/comstock-resources-major-owner-buys-75-million-in-common-stock-93CH-5108957",
+      "pubDate": "2026-12-31T17:01:46.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Hub Cyber Security announces 1-for-30 reverse stock split",
+      "link": "https://www.investing.com/news/company-news/hub-cyber-security-announces-1for30-reverse-stock-split-93CH-5108954",
+      "pubDate": "2026-12-31T17:00:50.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+      "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+      "pubDate": "2026-12-31T17:00:22.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Fed injects $20.5B in repo facility ahead of year-end",
       "link": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
-      "pubDate": "2026-12-31T16:42:59.000Z",
+      "pubDate": "2026-12-31T16:54:39.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Analysis-Dollar may wrong-foot bears again in 2027, investors say",
+      "link": "https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5108852",
+      "pubDate": "2026-12-31T16:54:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "China passes financial sector law to tighten oversight, protect investors",
+      "link": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
+      "pubDate": "2026-12-31T16:48:30.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump hits refined copper imports with 15% tariff",
+      "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+      "pubDate": "2026-12-31T16:48:18.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -26,48 +68,6 @@
       "title": "Advasa Holdings enacts 1-for-100 reverse stock split effective on Nasdaq",
       "link": "https://www.investing.com/news/sec-filings/advasa-holdings-enacts-1for100-reverse-stock-split-effective-on-nasdaq-93CH-5108941",
       "pubDate": "2026-12-31T16:42:23.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Wall Street slides on final day of 2026 as oil prices, yields surge",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-      "pubDate": "2026-12-31T16:41:32.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Dick’s Sporting Goods stock hits 52-week low at $120.15",
-      "link": "https://www.investing.com/news/company-news/dicks-sporting-goods-stock-hits-52week-low-at-12015-93CH-5108934",
-      "pubDate": "2026-12-31T16:36:39.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Mizuho reiterates Chewy stock Outperform rating at $32 price target",
-      "link": "https://www.investing.com/news/analyst-ratings/mizuho-reiterates-chewy-stock-outperform-rating-at-32-price-target-93CH-5108931",
-      "pubDate": "2026-12-31T16:31:00.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Nvg stock hits 52-week low at 9.89 USD",
-      "link": "https://www.investing.com/news/company-news/nvg-stock-hits-52week-low-at-989-usd-93CH-5108924",
-      "pubDate": "2026-12-31T16:28:25.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
-      "link": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
-      "pubDate": "2026-12-31T16:24:42.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump hits refined copper imports with 15% tariff",
-      "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
-      "pubDate": "2026-12-31T16:18:20.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -116,7 +116,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-31T13:32:05.000Z",
+      "pubDate": "2026-12-31T13:32:04.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
