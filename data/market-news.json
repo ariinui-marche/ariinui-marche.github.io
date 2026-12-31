@@ -1,10 +1,73 @@
 {
-  "timestamp": "2026-12-31T09:05:49.128Z",
+  "timestamp": "2026-12-31T09:11:00.265Z",
   "items": [
     {
-      "title": "China passes financial sector law to tighten oversight, protect investors",
-      "link": "https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
-      "pubDate": "2026-12-31T08:42:21.000Z",
+      "title": "Fed hawkishness, Iran tensions and copper tariffs - What’s moving markets",
+      "link": "https://www.investing.com/news/economy-news/fed-hawkishness-iran-tensions-and-copper-tariffs--whats-moving-markets-5108496",
+      "pubDate": "2026-12-31T09:01:12.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump imposes 15% import duty on refined copper from January 1",
+      "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+      "pubDate": "2026-12-31T09:00:34.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Brunello Cucinelli hit by ransom demand after cyberattack",
+      "link": "https://www.investing.com/news/stock-market-news/brunello-cucinelli-hit-by-ransom-demand-after-cyberattack-5108531",
+      "pubDate": "2026-12-31T08:58:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "China passes financial law to boost investor protections, curb illegal activity",
+      "link": "https://www.investing.com/news/economy-news/china-passes-financial-law-to-boost-investor-protections-curb-illegal-activity-5108529",
+      "pubDate": "2026-12-31T08:53:37.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Glencore stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-surging-today-93CH-5108528",
+      "pubDate": "2026-12-31T08:53:04.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Anglo American stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-anglo-american-stock-rallying-today-93CH-5108527",
+      "pubDate": "2026-12-31T08:52:26.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Fresnillo stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-fresnillo-stock-gaining-today-93CH-5108526",
+      "pubDate": "2026-12-31T08:51:42.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Rio Tinto stock rallying today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-rio-tinto-stock-rallying-today-93CH-5108525",
+      "pubDate": "2026-12-31T08:50:58.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Why is Antofagasta stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-antofagasta-stock-surging-today-93CH-5108524",
+      "pubDate": "2026-12-31T08:49:57.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",
+      "link": "https://www.investing.com/news/economy-news/outflows-iran-war-end-indian-shares-11year-winning-streak-earnings-brighten-2027-outlook-5108507",
+      "pubDate": "2026-12-31T08:42:37.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -14,69 +77,6 @@
       "pubDate": "2026-12-31T08:37:30.000Z",
       "description": "Dollar Stays Firm After Fed Minutes Point to Further Rate Hikes&nbsp;&nbsp;WSJ",
       "source": "Google News"
-    },
-    {
-      "title": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
-      "pubDate": "2026-12-31T08:37:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oil prices up over 4% after report that US is weighing new Iran strikes",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-      "pubDate": "2026-12-31T08:36:52.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FTSE 100 today: Stocks eye sixth yearly gain as miners rally on copper surge",
-      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
-      "pubDate": "2026-12-31T08:32:09.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "link": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
-      "pubDate": "2026-12-31T08:30:26.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
-      "link": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
-      "pubDate": "2026-12-31T08:25:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Reaction to US imposing import tariffs on refined copper",
-      "link": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
-      "pubDate": "2026-12-31T08:25:01.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-Asian financial firms sacrifice speed, efficiency as cyber threats mount",
-      "link": "https://www.investing.com/news/stock-market-news/analysisasian-financial-firms-sacrifice-speed-efficiency-as-cyber-threats-mount-5108468",
-      "pubDate": "2026-12-31T08:24:45.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysis-Wars, hacks and the AI race top investors’ 2027 geopolitical risk watchlist",
-      "link": "https://www.investing.com/news/economy-news/analysiswars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-5108464",
-      "pubDate": "2026-12-31T08:24:29.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Palzea Highlights Key Differences Between Crypto Staking and Earn Products in New Educational Overview",
-      "link": "https://www.investing.com/news/press-releases/palzea-highlights-key-differences-between-crypto-staking-and-earn-products-in-new-educational-overview-5108504",
-      "pubDate": "2026-12-31T08:23:12.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "2026-12-31 - Data portal - SNB balance sheet items end of November 2026",
