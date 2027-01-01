@@ -1,6 +1,20 @@
 {
-  "timestamp": "2027-01-01T09:51:07.899Z",
+  "timestamp": "2027-01-01T09:55:54.945Z",
   "items": [
+    {
+      "title": "US raises tariff on Canadian autos, intensifying trade war",
+      "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+      "pubDate": "2027-01-01T09:48:36.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BYD sells 4.6 million vehicles in 2026 as growth stays flat",
+      "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+      "pubDate": "2027-01-01T09:48:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "3 Headwinds Could Slow the AI Spending Boom in 2027, Apollo Economist Warns",
       "link": "https://beincrypto.com/ai-spending-2027-headwinds-apollo-slok/",
@@ -107,25 +121,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
-      "pubDate": "2027-01-01T04:11:34.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
       "title": "Crypto Hackers Ended 2026 With Their Busiest Month of the Year",
       "link": "https://beincrypto.com/crypto-hacks-december-2026-peckshield/",
       "pubDate": "2027-01-01T04:00:00.000Z",
       "description": "Crypto hackers worked through the holidays. They hit Coinbase on Christmas Day and Bittensor five days later, closing out their busiest month of 2026. Who pays for it depends on the platform. Coinbase lost its own money, while Bittensor is ",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
-      "pubDate": "2027-01-01T03:18:19.000Z",
-      "description": "",
-      "source": "Investing.com"
     },
     {
       "title": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far",
@@ -193,7 +193,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-31T13:32:05.000Z",
+      "pubDate": "2026-12-31T13:32:04.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -346,7 +346,7 @@
     },
     {
       "title": "Payment and Settlement Statistics (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
       "pubDate": "2026-12-30T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -409,7 +409,7 @@
     },
     {
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "pubDate": "2026-12-28T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -486,7 +486,7 @@
     },
     {
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "pubDate": "2026-12-27T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -500,14 +500,14 @@
     },
     {
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "pubDate": "2026-12-25T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "link": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "pubDate": "2026-12-25T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -535,14 +535,14 @@
     },
     {
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "link": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "pubDate": "2026-12-24T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Services Producer Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -563,14 +563,14 @@
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -591,7 +591,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
