@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T18:35:41.532Z",
+  "timestamp": "2027-01-01T18:40:57.283Z",
   "items": [
     {
       "title": "TechCreate Group names Susan Lim as financial controller",
@@ -14,13 +14,6 @@
       "pubDate": "2027-01-01T17:54:10.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2027-01-01T17:28:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
@@ -105,6 +98,13 @@
       "pubDate": "2027-01-01T11:29:11.000Z",
       "description": "India RBI receives $166.88 billion under concessional forex swap schemes&nbsp;&nbsp;Reuters",
       "source": "Reuters"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2027-01-01T11:08:05.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Will Tokenized Gold Buyers Stay in 2027? The Next Clue Comes From Tether",
@@ -332,7 +332,7 @@
     },
     {
       "title": "Payment and Settlement Statistics (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
       "pubDate": "2026-12-30T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -395,7 +395,7 @@
     },
     {
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "pubDate": "2026-12-28T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -472,7 +472,7 @@
     },
     {
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "pubDate": "2026-12-27T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -486,14 +486,14 @@
     },
     {
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "pubDate": "2026-12-25T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "link": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "pubDate": "2026-12-25T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -521,14 +521,14 @@
     },
     {
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "link": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "pubDate": "2026-12-24T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Services Producer Price Index (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -549,14 +549,14 @@
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "link": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -577,7 +577,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
