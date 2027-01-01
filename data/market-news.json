@@ -1,6 +1,27 @@
 {
-  "timestamp": "2027-01-01T00:51:16.679Z",
+  "timestamp": "2027-01-01T00:55:39.502Z",
   "items": [
+    {
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
+      "link": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "pubDate": "2027-01-01T00:48:24.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nirmal Bastola buys $20,000 in SRX Global stock",
+      "link": "https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
+      "pubDate": "2027-01-01T00:45:51.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "US raises tariff on Canadian autos, intensifying trade war",
+      "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+      "pubDate": "2027-01-01T00:36:20.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "South Korea trade surplus hits record high in Dec on strong exports",
       "link": "https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581",
@@ -47,27 +68,6 @@
       "title": "Atlantic American extends deadline for financial statement delivery under credit agreement",
       "link": "https://www.investing.com/news/sec-filings/atlantic-american-extends-deadline-for-financial-statement-delivery-under-credit-agreement-93CH-5109568",
       "pubDate": "2026-12-31T23:51:14.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
-      "link": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
-      "pubDate": "2026-12-31T23:48:22.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Endra Life Sciences amends merger agreement, extends closing deadline",
-      "link": "https://www.investing.com/news/sec-filings/endra-life-sciences-amends-merger-agreement-extends-closing-deadline-93CH-5109564",
-      "pubDate": "2026-12-31T23:46:49.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Beta Technologies CEO Kyle Clark sells $669,831 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/beta-technologies-ceo-kyle-clark-sells-669831-in-company-stock-93CH-5109563",
-      "pubDate": "2026-12-31T23:46:15.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -137,7 +137,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-31T13:32:04.000Z",
+      "pubDate": "2026-12-31T13:32:05.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
@@ -317,13 +317,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjY5WXdQaExjOEg3ZV8yOF9acFZmRm5mUUJHbkhmcGpHRGtRRTBBWVhOMzhEQ2pOanRaRkVnQlZBRU5JRVR3d212RkxwWmJYTGN6RTltdU9GR0dvM3BpaDh2SWVQTGdBblFidndtVUNDWXdZQUNjUXV3YkliM3RQdHRBbEhIZ0lTbU5ycEp0ZlMwVUYycDI2ZGhYNkRRd3BFNUpXME9BbUlJc214Y3BrV0U4aThHVDFXalV2alA3dTAtNEpnWFNjSGNn?oc=5",
-      "pubDate": "2026-12-30T08:21:12.000Z",
-      "description": "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
       "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGc1NnZGQW1ld2RqSFo0ODdLRWl2Vk13djROeGczZWZsSGlGek5MRVMtWENPaWZyZHJRa284UVNZaWRwaG55OFhvQXBuZFltUlp3ckxUWFBRZGhQRFZYWGlfY1daSTc3b0hzODM3M29DVWxlUndxOU5VNkJFNzVuYmJmUHZ6UkRZd2RiWl9YMDR4RXJIRVBwQjg2U2dmWS1NaXpZcEx2TXNjMFZRdmhoZU5YUC0?oc=5",
       "pubDate": "2026-12-30T08:20:07.000Z",
@@ -336,6 +329,13 @@
       "pubDate": "2026-12-30T06:28:00.000Z",
       "description": "Top India State Refiners Shift All Dollar Buying to Open Market&nbsp;&nbsp;Bloomberg",
       "source": "Google News"
+    },
+    {
+      "title": "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjY5WXdQaExjOEg3ZV8yOF9acFZmRm5mUUJHbkhmcGpHRGtRRTBBWVhOMzhEQ2pOanRaRkVnQlZBRU5JRVR3d212RkxwWmJYTGN6RTltdU9GR0dvM3BpaDh2SWVQTGdBblFidndtVUNDWXdZQUNjUXV3YkliM3RQdHRBbEhIZ0lTbU5ycEp0ZlMwVUYycDI2ZGhYNkRRd3BFNUpXME9BbUlJc214Y3BrV0U4aThHVDFXalV2alA3dTAtNEpnWFNjSGNn?oc=5",
+      "pubDate": "2026-12-30T02:36:25.000Z",
+      "description": "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say&nbsp;&nbsp;Reuters",
+      "source": "Reuters"
     },
     {
       "title": "Payment and Settlement Statistics (Nov.)",
