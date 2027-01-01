@@ -1,6 +1,27 @@
 {
-  "timestamp": "2027-01-01T01:35:40.693Z",
+  "timestamp": "2027-01-01T01:40:51.646Z",
   "items": [
+    {
+      "title": "MicroStrategy&#039;s New Financial Experiment Puts MSTR Stock on the Line",
+      "link": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/",
+      "pubDate": "2027-01-01T01:25:52.000Z",
+      "description": "MicroStrategy starts daily dividends on STRF, STRK, and STRD in 2027. New MSTR share sales are funding STRC buybacks.\nThe post MicroStrategy&#039;s New Financial Experiment Puts MSTR Stock on the Line appeared first on BeInCrypto.",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase",
+      "link": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
+      "pubDate": "2027-01-01T01:17:43.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Glenbrook Capital buys $41,454 in SenesTech stock",
+      "link": "https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
+      "pubDate": "2027-01-01T01:15:59.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Seabridge Gold KSM joint venture talks collapse, loan extended",
       "link": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
@@ -54,20 +75,6 @@
       "title": "MedX Health proposes C$6.35M convertible note private placement",
       "link": "https://www.investing.com/news/company-news/medx-health-proposes-c635m-convertible-note-private-placement-93CH-5109579",
       "pubDate": "2027-01-01T00:04:40.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Aon announces executive assignment changes and compensation updates",
-      "link": "https://www.investing.com/news/sec-filings/aon-announces-executive-assignment-changes-and-compensation-updates-93CH-5109570",
-      "pubDate": "2026-12-31T23:59:10.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Intel appoints Vishnu Venkatesh as chief accounting officer, effective February",
-      "link": "https://www.investing.com/news/sec-filings/intel-appoints-vishnu-venkatesh-as-chief-accounting-officer-effective-february-93CH-5109569",
-      "pubDate": "2026-12-31T23:55:03.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -219,13 +226,6 @@
       "source": "Swiss National Bank"
     },
     {
-      "title": "Meet 2026&#039;s 3 Biggest Crypto Winners and the 3 That Crashed Hardest",
-      "link": "https://beincrypto.com/top-crypto-gainers-losers-2026/",
-      "pubDate": "2026-12-31T07:21:40.000Z",
-      "description": "Most large cryptocurrencies lost money in 2026, and Bitcoin (BTC) fell about 42%. A few still multiplied in value, while others lost more than 70%. For holders, token choice made the difference. These were the 3 biggest gainers and losers i",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0psQWF1Q3ZEZThqeVJ6enZmOC11a1NSUi1LV2V6Q0hybV93OUVwVWFjNU1PZGNyNWR3dXhBSzhGLTg5ZDNzUEdTTzFIMm51QVdvZHAzSXFHQlVLX09OUXNnZEt6LWFOcGxTbk5UOVdHQk9lZXl2ckdMMTBTYy1Ca1BLN29oQk00Q3lUMVdkdWFtRV96RFF6Qm5od3BUT0dkTHMxRDY4WVhwaDd4Qkp1OWZUMlA?oc=5",
       "pubDate": "2026-12-30T21:33:30.000Z",
@@ -339,7 +339,7 @@
     },
     {
       "title": "Payment and Settlement Statistics (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
       "pubDate": "2026-12-30T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -402,7 +402,7 @@
     },
     {
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "pubDate": "2026-12-28T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -479,7 +479,7 @@
     },
     {
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "pubDate": "2026-12-27T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -493,14 +493,14 @@
     },
     {
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "pubDate": "2026-12-25T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "link": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "pubDate": "2026-12-25T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -528,14 +528,14 @@
     },
     {
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "link": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "pubDate": "2026-12-24T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Services Producer Price Index (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "link": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -556,14 +556,14 @@
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "link": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -584,7 +584,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
