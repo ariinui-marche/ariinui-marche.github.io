@@ -1,6 +1,13 @@
 {
-  "timestamp": "2027-01-01T14:50:52.830Z",
+  "timestamp": "2027-01-01T14:55:52.551Z",
   "items": [
+    {
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "link": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+      "pubDate": "2027-01-01T14:36:31.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
       "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
@@ -82,13 +89,6 @@
       "title": "InvestingPro flagged Vicor as overvalued before its 50% stock decline",
       "link": "https://www.investing.com/news/investment-ideas/investingpro-flagged-vicor-as-overvalued-before-its-50-stock-decline-93CH-5109673",
       "pubDate": "2027-01-01T11:02:55.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-      "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
-      "pubDate": "2027-01-01T11:00:16.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -332,7 +332,7 @@
     },
     {
       "title": "Payment and Settlement Statistics (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
       "pubDate": "2026-12-30T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -395,7 +395,7 @@
     },
     {
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "pubDate": "2026-12-28T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -472,7 +472,7 @@
     },
     {
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "pubDate": "2026-12-27T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -486,14 +486,14 @@
     },
     {
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "pubDate": "2026-12-25T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "link": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "pubDate": "2026-12-25T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -521,14 +521,14 @@
     },
     {
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "link": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "pubDate": "2026-12-24T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Services Producer Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -549,14 +549,14 @@
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -577,7 +577,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
