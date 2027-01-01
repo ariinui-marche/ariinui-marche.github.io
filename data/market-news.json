@@ -1,6 +1,20 @@
 {
-  "timestamp": "2027-01-01T01:15:54.210Z",
+  "timestamp": "2027-01-01T01:20:49.676Z",
   "items": [
+    {
+      "title": "Seabridge Gold KSM joint venture talks collapse, loan extended",
+      "link": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
+      "pubDate": "2027-01-01T01:08:35.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
+    {
+      "title": "South Korea exports post best year in more than half a century on AI boom",
+      "link": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+      "pubDate": "2027-01-01T01:06:21.000Z",
+      "description": "",
+      "source": "Investing.com"
+    },
     {
       "title": "US stocks stumble to end 2026, down for fourth straight day",
       "link": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
@@ -54,20 +68,6 @@
       "title": "Intel appoints Vishnu Venkatesh as chief accounting officer, effective February",
       "link": "https://www.investing.com/news/sec-filings/intel-appoints-vishnu-venkatesh-as-chief-accounting-officer-effective-february-93CH-5109569",
       "pubDate": "2026-12-31T23:55:03.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment",
-      "link": "https://www.investing.com/news/economy-news/norfolk-southern-reaches-165-million-settlements-tied-to-2023-ohio-train-derailment-5109565",
-      "pubDate": "2026-12-31T23:54:15.000Z",
-      "description": "",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Atlantic American extends deadline for financial statement delivery under credit agreement",
-      "link": "https://www.investing.com/news/sec-filings/atlantic-american-extends-deadline-for-financial-statement-delivery-under-credit-agreement-93CH-5109568",
-      "pubDate": "2026-12-31T23:51:14.000Z",
       "description": "",
       "source": "Investing.com"
     },
@@ -137,7 +137,7 @@
     {
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
       "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-31T13:32:05.000Z",
+      "pubDate": "2026-12-31T13:32:04.000Z",
       "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
       "source": "Bank of Canada"
     },
