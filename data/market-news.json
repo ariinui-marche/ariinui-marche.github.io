@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T11:25:58.530Z",
+  "timestamp": "2027-01-01T11:31:13.658Z",
   "items": [
     {
       "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
@@ -14,6 +14,13 @@
       "pubDate": "2027-01-01T11:10:25.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2027-01-01T11:08:05.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "InvestingPro flagged Vicor as overvalued before its 50% stock decline",
@@ -163,13 +170,6 @@
       "source": "Reuters"
     },
     {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2026-12-31T19:52:08.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
-    },
-    {
       "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
       "link": "https://beincrypto.com/anthropic-stock-claude-privacy-claims-sift/",
       "pubDate": "2026-12-31T19:42:31.000Z",
@@ -300,13 +300,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWRyMUdGQ1FfaWN6QWVCZGI5YUVnZDhxV2lzbmdoaGhwd3ZGRlFpN1BNelZ4OFBVek03dDlaWmw3aFRULUs2OERSMnZOV3dmZTNJdC1WajAwanNpYUg3UXhRX0xMYjI3cWNKcFplZU9OTGVjaHlOX3F5QWJLOUxRLXI5akJfRDRjVU5zT3F2ekxFQmhLYWpzbkhlMXBfazlCVmY5bko5T1RUQ2Fxa2NOQzhKLThtN2t6SjdWeFktam0?oc=5",
       "pubDate": "2026-12-30T13:29:55.000Z",
       "description": "Indian federation disowns competition in which athlete fled after winning steeplechase gold&nbsp;&nbsp;Reuters",
-      "source": "Reuters"
-    },
-    {
-      "title": "Sterling slips as dollar firms ahead of Fed minutes",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPODdrcEZzZ01VV3FEV0pMZkswbFRHeXNMc25TWU1meW9xZ0dXZmVhWTk3VGpqZGRuTHU0M1FGczZFa2RXdnNCZVB6OE1SdW53MS13UnBLeTlsSU16ZHlJcS1SQTd3S1V4MXJYX3VqckM4NTI4Z3d1b012WWlOSGtBR2NBMGpiWk9jRTNwVFNEcUFxbjJm?oc=5",
-      "pubDate": "2026-12-30T11:31:00.000Z",
-      "description": "Sterling slips as dollar firms ahead of Fed minutes&nbsp;&nbsp;Reuters",
       "source": "Reuters"
     },
     {
@@ -602,6 +595,13 @@
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember&nbsp;&nbsp;WSJ",
       "source": "Google News"
+    },
+    {
+      "title": "Indicators for Core CPI",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "pubDate": "2026-12-22T05:00:00.000Z",
+      "description": "",
+      "source": "Bank of Japan"
     },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
