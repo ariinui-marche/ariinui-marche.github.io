@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T16:20:52.492Z",
+  "timestamp": "2027-01-02T16:25:43.616Z",
   "items": [
     {
       "title": "Tesla outstrips delivery estimates as European recovery drives growth",
@@ -7,6 +7,20 @@
       "pubDate": "2027-01-02T16:12:40.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Iran War Unlikely To End Soon. How Much Will It Cost Global Markets?",
+      "link": "https://beincrypto.com/iran-war-market-impact-2027-stocks-crypto-inflation/",
+      "pubDate": "2027-01-02T15:51:37.000Z",
+      "description": "President Trump says the US will keep fighting in Iran. Twice last year, when Washington and Tehran moved closer to ending the war, stocks rallied, and oil prices fell. &#8220;We&#8217;re not dropping any war,&#8221; Trump told reporters at",
+      "source": "BeInCrypto"
+    },
+    {
+      "title": "Why Arthur Hayes Just Sold All His Crypto, 25 Days After Buying Back In",
+      "link": "https://beincrypto.com/why-arthur-hayes-sold-all-his-crypto/",
+      "pubDate": "2027-01-02T15:49:28.000Z",
+      "description": "Three weeks ago, Arthur Hayes doubled his crypto bets. On Saturday, he sold every one of them and parked the money in US government debt. The reason was a war he had said markets no longer cared about. Bitcoin (BTC) now trades near $46,900,",
+      "source": "BeInCrypto"
     },
     {
       "title": "Factbox-Which key Iranian figures have been killed in 10 months of US-Israeli strikes?",
@@ -35,6 +49,13 @@
       "pubDate": "2027-01-02T15:12:21.000Z",
       "description": "",
       "source": "Investing.com"
+    },
+    {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2027-01-02T15:04:09.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
     },
     {
       "title": "Polymarket Trader Makes $40,930 Betting the Israel-Iran Ceasefire Would Break",
@@ -84,13 +105,6 @@
       "pubDate": "2027-01-02T11:02:13.000Z",
       "description": "",
       "source": "Investing.com"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2027-01-02T08:44:05.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
@@ -163,25 +177,11 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "When Will Bitcoin Recover? Two Reports Point to the Same Month",
-      "link": "https://beincrypto.com/bitcoin-bottom-zone-recovery-months-2027/",
-      "pubDate": "2027-01-01T11:50:24.000Z",
-      "description": "Bitcoin (BTC) enters 2027 with two research firms pointing to the same hopeful sign. On-chain data puts it back in the zone where past bear markets bottomed. Holders may still need patience. The Bitcoin price is below $50,000 again after a ",
-      "source": "BeInCrypto"
-    },
-    {
       "title": "India RBI receives $166.88 billion under concessional forex swap schemes",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5",
       "pubDate": "2027-01-01T11:29:11.000Z",
       "description": "India RBI receives $166.88 billion under concessional forex swap schemes&nbsp;&nbsp;Reuters",
       "source": "Reuters"
-    },
-    {
-      "title": "Will Tokenized Gold Buyers Stay in 2027? The Next Clue Comes From Tether",
-      "link": "https://beincrypto.com/tokenized-gold-demand-2026-price-drop/",
-      "pubDate": "2027-01-01T10:36:58.000Z",
-      "description": "Tokenized gold won over more buyers in 2026, even as the metal itself had a year to forget. Gold fell about 17%, its worst annual loss since 2013. Those buyers got no shelter from the slump. The two largest gold tokens each represent one ou",
-      "source": "BeInCrypto"
     },
     {
       "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
@@ -318,7 +318,7 @@
     },
     {
       "title": "Payment and Settlement Statistics (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
       "pubDate": "2026-12-30T02:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -381,7 +381,7 @@
     },
     {
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "pubDate": "2026-12-28T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -465,7 +465,7 @@
     },
     {
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "pubDate": "2026-12-27T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -479,14 +479,14 @@
     },
     {
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "pubDate": "2026-12-25T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "link": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "pubDate": "2026-12-25T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -507,14 +507,14 @@
     },
     {
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "link": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "pubDate": "2026-12-24T07:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Services Producer Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "pubDate": "2026-12-23T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -535,14 +535,14 @@
     },
     {
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "link": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "pubDate": "2026-12-22T23:50:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -563,7 +563,7 @@
     },
     {
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "pubDate": "2026-12-22T08:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
@@ -591,14 +591,14 @@
     },
     {
       "title": "Indicators for Core CPI",
-      "link": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "pubDate": "2026-12-22T05:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
     },
     {
       "title": "Bank of Japan Accounts (December 20)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "pubDate": "2026-12-22T01:00:00.000Z",
       "description": "",
       "source": "Bank of Japan"
