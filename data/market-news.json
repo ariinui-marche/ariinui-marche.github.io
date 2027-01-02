@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T19:31:08.190Z",
+  "timestamp": "2027-01-02T19:35:40.291Z",
   "items": [
     {
       "title": "Air travel chaos in Middle East after US-Israeli strikes on Iran",
@@ -93,6 +93,13 @@
       "source": "Investing.com"
     },
     {
+      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "pubDate": "2027-01-02T15:04:09.000Z",
+      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
+      "source": "Bank of Canada"
+    },
+    {
       "title": "Polymarket Trader Makes $40,930 Betting the Israel-Iran Ceasefire Would Break",
       "link": "https://beincrypto.com/polymarket-trader-betting-israel-iran-war/",
       "pubDate": "2027-01-02T14:30:00.000Z",
@@ -105,13 +112,6 @@
       "pubDate": "2027-01-02T13:23:19.000Z",
       "description": "Wall Street&#8217;s appetite for selling Bitcoin appears to be fading. After pulling a record $6.2 billion from US spot Bitcoin ETFs in November, investors ended 2026 putting money back into the funds. For Bitcoin holders hoping for a recov",
       "source": "BeInCrypto"
-    },
-    {
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
-      "link": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "pubDate": "2027-01-02T08:44:05.000Z",
-      "description": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%.",
-      "source": "Bank of Canada"
     },
     {
       "title": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
@@ -163,10 +163,10 @@
       "source": "BeInCrypto"
     },
     {
-      "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg",
+      "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
       "pubDate": "2027-01-01T16:30:07.000Z",
-      "description": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney&nbsp;&nbsp;Bloomberg",
+      "description": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News"
     },
     {
@@ -485,13 +485,6 @@
       "source": "Bank of Japan"
     },
     {
-      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
-      "pubDate": "2026-12-24T21:38:18.000Z",
-      "description": "EM Stocks, Currencies Gain as US-China Trade Truce Extended&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News"
-    },
-    {
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
       "pubDate": "2026-12-24T07:00:00.000Z",
@@ -628,6 +621,13 @@
       "title": "2026-12-21 - Data portal - Important monetary policy data, 21 December 2026",
       "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261221_gwd",
       "pubDate": "2026-12-21T09:00:00.000Z",
+      "description": "",
+      "source": "Swiss National Bank"
+    },
+    {
+      "title": "2026-12-21 - Data portal - Economic data, December 2026",
+      "link": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261221_b",
+      "pubDate": "2026-12-21T08:00:00.000Z",
       "description": "",
       "source": "Swiss National Bank"
     },
